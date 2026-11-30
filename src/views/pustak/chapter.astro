@@ -29,6 +29,11 @@ const label = (c: Chapter) => c.data.label ?? (c.data.order === 0 ? s('भूम
 /** full original text, if this book has one for the chapter */
 const text = await getEntry('booktext', `${d.book}/${slug}`);
 const { Content: FullText } = text ? await render(text) : { Content: null };
+const esc = (x: string) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+/** the book's note on its original text, with [label](url) turned into links */
+const textNote = book.data.textNote
+  ? esc(book.data.textNote).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>')
+  : null;
 const minutes = Math.max(1, Math.round(wordCount(chapter.body) / 180));
 const img = d.image?.src;
 const small = img?.replace(/\.webp$/, '-sm.webp');
@@ -94,13 +99,7 @@ const jsonLd = {
       <section class="fulltext" id="mool-path" lang="en">
         <p class="kicker" lang={lang}>{s('मूल पाठ', 'Original text')}</p>
         <h2 lang={lang}>{s(`${d.title}: पूरा पाठ`, `${d.title}: full text`)}</h2>
-        <p class="ft-note" lang={lang}>
-          {s('नीचे भारत सरकार (विधि और न्याय मंत्रालय, विधायी विभाग) के संस्करण "भारत का संविधान [1 मई, 2026 को यथाविद्यमान]" से लिया गया आधिकारिक अंग्रेज़ी पाठ है। वर्गाकार कोष्ठक [ ] वह पाठ दिखाते हैं जो बाद के संशोधनों से जोड़ा या बदला गया; संशोधनों वाले फ़ुटनोट यहाँ नहीं दिए गए हैं। ',
-             'Below is the official English text from the Government of India edition "The Constitution of India [As on 1st May, 2026]" (Ministry of Law and Justice, Legislative Department). Square brackets [ ] mark text inserted or substituted by later amendments; the amendment footnotes are not reproduced here. ')}
-          {lang === 'hi'
-            ? <>आधिकारिक हिंदी पाठ <a href="https://www.legislative.gov.in/constitution-of-india" rel="noopener">legislative.gov.in</a> पर उपलब्ध है।</>
-            : <>The official edition is available at <a href="https://www.legislative.gov.in/constitution-of-india" rel="noopener">legislative.gov.in</a>.</>}
-        </p>
+        {textNote && <p class="ft-note" lang={lang} set:html={textNote} />}
         <div class="prose ft-body"><FullText /></div>
       </section>
     )}
@@ -160,6 +159,12 @@ const jsonLd = {
   .ft-body :global(h4) { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
   .ft-body :global(h3::before), .ft-body :global(h4::before) { display: none; }
   .ft-body :global(p) { margin: 0 0 .8rem; }
+  .ft-body :global(table) { font-size: .9rem; }
+  .ft-body :global(sup a) { text-decoration: none; padding: 0 .1em; }
+  .ft-body :global(.footnotes) { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .9rem; line-height: 1.65; color: var(--muted); }
+  .ft-body :global(.footnotes h2) { font-size: 1.1rem; margin: 0 0 .75rem; }
+  .ft-body :global(.footnotes li) { margin: 0 0 .6rem; }
+  .ft-body :global(.footnotes p) { margin: 0; }
   .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 1rem; }
   .pg { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.2rem; text-decoration: none; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s; }
   .pg:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }

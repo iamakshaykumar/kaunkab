@@ -7,6 +7,7 @@ authorType: "Organization"
 year: 1950
 order: 2
 note: "Kaun Kab has written the explanation of every Part in plain language; it is not legal advice. Below each explanation is the full official English text from the Government of India edition (as on 1st May, 2026), without the amendment footnotes and the appendices. All pictures are from Wikimedia Commons under free licences."
+textNote: "Below is the official English text from the Government of India edition \"The Constitution of India [As on 1st May, 2026]\" (Ministry of Law and Justice, Legislative Department). Square brackets [ ] mark text inserted or substituted by later amendments; the amendment footnotes are not reproduced here. The official edition is available at [legislative.gov.in](https://www.legislative.gov.in/constitution-of-india)."
 saar: "The world's longest written constitution, Part by Part in plain language: the Preamble, Fundamental Rights, Parliament, the States, Panchayats, Emergency, Amendment and all the Schedules, with the full official text of every Part."
 description: "The Constitution of India explained in plain English: every Part from the Preamble to the Twelfth Schedule, with pictures and the full official text."
 image:

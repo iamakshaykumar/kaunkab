@@ -100,6 +100,8 @@ const books = defineCollection({
     year: z.number().int(),
     /** short note shown under the contents list (how this edition was made) */
     note: z.string().optional(),
+    /** note shown above each chapter's full original text; [label](url) links allowed */
+    textNote: z.string().optional(),
     saar: z.string().min(10),
     description: z.string().max(170).optional(),
     order: z.number().int().optional(),
