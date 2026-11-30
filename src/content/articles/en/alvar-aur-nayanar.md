@@ -1,5 +1,6 @@
 ---
 title: "The Alvars and Nayanars — Saint-Poets of Tamil Bhakti"
+seoTitle: "Alvars and Nayanars: Tamil Bhakti Saint-Poets"
 era: madhyakaal
 kab: { start: 700, circa: true, label: "c. 6th to 9th century CE" }
 published: 2026-11-25

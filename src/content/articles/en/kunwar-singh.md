@@ -1,5 +1,6 @@
 ---
 title: "Babu Kunwar Singh — The Elderly Warrior of Jagdishpur in 1857"
+seoTitle: "Kunwar Singh: Hero of Jagdishpur in 1857"
 era: adhunik
 kab: { start: 1857, end: 1858, month: 4, day: 26, label: "1857–1858 (died 26 April 1858)" }
 published: 2026-11-25

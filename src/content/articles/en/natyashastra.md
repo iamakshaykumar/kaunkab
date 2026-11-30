@@ -1,5 +1,6 @@
 ---
 title: Bharata's Natyashastra — The Ancient Treatise on Theatre, Dance and Rasa
+seoTitle: "Bharata's Natyashastra: Theatre, Dance, Rasa"
 era: prachin
 kab: { start: -200, end: 200, circa: true, label: "c. 200 BCE–200 CE (date disputed)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Malik Ambar — From Slave to Architect of the Deccan"
+seoTitle: "Malik Ambar: From Slave to Deccan Statesman"
 era: madhyakaal
 kab: { start: 1548, end: 1626, circa: true }
 published: 2026-11-24

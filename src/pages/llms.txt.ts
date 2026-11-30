@@ -8,10 +8,12 @@ export async function GET(context: APIContext) {
   const site = context.site!.href.replace(/\/$/, '');
   const articles = await getArticles();
   const series = await getSeriesList();
+  const articlesEn = await getArticles('en');
+  const seriesEn = await getSeriesList('en');
   const lines: string[] = [
     `# ${t.siteName} (Kaun Kab)`,
     '',
-    `> ${t.tagline}। सिंधु घाटी से स्वतंत्रता तक भारतीय इतिहास के ${articles.length} लेख, सरल हिंदी में। हर लेख में स्रोत दिए गए हैं। सामग्री CC BY-SA 4.0 के तहत है।`,
+    `> ${t.tagline}। सिंधु घाटी से इक्कीसवीं सदी तक भारतीय इतिहास के ${articles.length} लेख, सरल हिंदी में। हर लेख में स्रोत दिए गए हैं। सामग्री CC BY-SA 4.0 के तहत है।`,
     '',
     '## काल',
     '',
@@ -30,14 +32,38 @@ export async function GET(context: APIContext) {
     '## अन्य',
     '',
     `- [समयरेखा](${site}/timeline/): सभी लेख तारीख़ के क्रम में`,
+    `- [सुनें (ऑडियो)](${site}/suno/): हर लेख का हिंदी वाचन (AI आवाज़), एक के बाद एक`,
     `- [परिचय और संपादकीय नीति](${site}/parichay/)`,
+    `- [गोपनीयता नीति](${site}/privacy/)`,
     `- [RSS फ़ीड](${site}/rss.xml)`,
     `- [English edition](${site}/en/): the same articles translated into English, under /en/ (e.g. ${site}/en/timeline/)`,
     `- [English RSS feed](${site}/en/rss.xml)`,
     '',
+    '## English edition',
+    '',
+    `Every article is also available in English under /en/ (${articlesEn.length} articles), translated from the Hindi original.`,
+    '',
+    ...ERAS.map((e) => `- [${eraTitle(e.id, 'en')}](${site}/en/kaal/${e.id}/): ${eraRangeLabel(e.id, 'en')}. ${e.blurbEn}`),
+    `- [Timeline](${site}/en/timeline/): all articles in date order`,
+    `- [About and editorial policy](${site}/en/parichay/)`,
+    '',
+    '### Series (English)',
+    '',
+  );
+  for (const s of seriesEn) {
+    const id = s.id.replace(/^en\//, '');
+    const n = (await getSeriesArticles(id, 'en')).length;
+    lines.push(`- [${s.data.title}](${site}/en/series/${id}/): ${s.data.description} (${n} parts)`);
+  }
+  lines.push(
+    '',
     '## Optional',
     '',
-    ...articles.map((a) => `- [${a.data.title}](${site}${articleUrl(a)})`),
+    ...articles.map((a) => `- [${a.data.title}](${site}${articleUrl(a)}): ${a.data.description ?? a.data.saar.split(/(?<=[।.])\s/)[0]}`),
+    '',
+    '### English articles',
+    '',
+    ...articlesEn.map((a) => `- [${a.data.title}](${site}${articleUrl(a)}): ${a.data.description ?? a.data.saar.split(/(?<=[।.])\s/)[0]}`),
     '',
   );
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

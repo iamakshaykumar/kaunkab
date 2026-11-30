@@ -1,5 +1,6 @@
 ---
 title: "D. Gukesh — The Youngest World Chess Champion (2024)"
+seoTitle: "D. Gukesh: Youngest World Chess Champion (2024)"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 12, day: 12, label: "12 December 2024" }
 published: 2026-11-27

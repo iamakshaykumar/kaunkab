@@ -1,5 +1,6 @@
 ---
 title: The Vedic Period and the Rise of the Mahajanapadas
+seoTitle: "Vedic Period and the Rise of Mahajanapadas"
 era: prachin
 kab: { start: -1500, end: -600, circa: true }
 published: 2026-11-24

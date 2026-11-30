@@ -1,11 +1,14 @@
 ---
 title: India's First Passenger Train (1853)
+seoTitle: "First Train in India (1853): Bombay to Thane, 16 April"
 era: adhunik
 kab: { start: 1853, month: 4, day: 16 }
 published: 2026-11-24
+updated: 2026-11-30
 kaun: ["Lord Dalhousie", "Great Indian Peninsula Railway"]
 kahan: ["Bori Bunder (Mumbai)", "Thane"]
-saar: On 16 April 1853, India's first passenger train ran from Bori Bunder in Bombay to Thane, a distance of about 34 kilometres. The train, with 14 coaches and about 400 passengers, was pulled by three steam locomotives — Sahib, Sindh and Sultan.
+saar: "India's first passenger train ran on 16 April 1853 from Bori Bunder in Bombay to Thane, a distance of about 34 kilometres. The train, with 14 coaches and about 400 passengers, was pulled by three steam locomotives — Sahib, Sindh and Sultan."
+description: "India's first passenger train ran on 16 April 1853 from Bori Bunder (Bombay) to Thane, about 34 km, with 14 coaches, about 400 passengers and three engines."
 tags: ["british-rule", "railway", "mumbai", "technology", "dalhousie"]
 series: { id: company-raj, order: 21 }
 sources:

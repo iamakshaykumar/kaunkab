@@ -1,12 +1,14 @@
 ---
+import { pageJsonLd, siteBase } from '../lib/seo';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { langFromUrl, pick, ui } from '../i18n';
 const lang = langFromUrl(Astro.url);
 const t = ui(lang);
 const s = pick(lang);
+const pageDesc = s("कौन कब क्या है और कैसे काम करता है।", "What Kaun Kab is and how it works.");
 ---
-<Base title={t.about} description={s("कौन कब क्या है और कैसे काम करता है।", "What Kaun Kab is and how it works.")}>
+<Base title={t.about} description={pageDesc} jsonLd={pageJsonLd({ type: 'AboutPage', site: siteBase(Astro.site), lang, path: '/parichay/', name: t.about, description: pageDesc, homeName: t.siteName, extra: { about: { '@id': `${siteBase(Astro.site)}/#organization` } } })}>
   <PageHero kicker={s("हमारे बारे में", "About us")} title={t.about} lead={s("भारतीय इतिहास — सरल हिंदी में, स्रोतों के साथ, सबके लिए मुफ़्त।", "Indian history — in simple words, with sources, free for everyone.")} />
   <div class="container prose">
     {lang === 'en' ? (<>
@@ -26,9 +28,9 @@ const s = pick(lang);
     <h2>How does it work?</h2>
     <p>
       The whole site is on <a href="https://github.com/iamakshaykumar/kaunkab">GitHub</a>. Articles are plain-text (Markdown) files.
-      Every change comes in as a "Pull Request" and is added after review. The site is hosted for free on GitHub Pages —
-      no ads, no login. To understand which pages are read, the site collects anonymous usage statistics through Google Tag Manager.
-      Your reading progress stays only in your browser.
+      Every change is recorded publicly in the repository, and anyone can propose a fix through a "Pull Request". The site is hosted on GitHub Pages
+      and needs no login. To cover its costs it may show ads served by Google AdSense, and to understand which pages are read it collects
+      usage statistics through Google Tag Manager — see the <a href="/en/privacy/">privacy policy</a>. Your reading progress stays only in your browser.
     </p>
 
     <h2 id="sampadan">Editorial policy</h2>
@@ -38,10 +40,11 @@ const s = pick(lang);
       the Hindi edition after an update.
     </p>
     <ul>
-      <li><strong>Sources:</strong> every article ends with a list of sources. We prefer NCERT textbooks, the Archaeological Survey of India (ASI), UNESCO and published histories.</li>
-      <li><strong>Dates:</strong> every article shows its publication date and, after a major change, the date it was updated.</li>
+      <li><strong>Sources:</strong> every article ends with a list of sources. Our aim is to rely on NCERT textbooks, the Archaeological Survey of India (ASI), UNESCO and published histories, and we are steadily replacing general web references with them.</li>
+      <li><strong>Dates:</strong> every article shows its publication date and, after a substantial revision, the date it was updated.</li>
+      <li><strong>Audio:</strong> the narrations on the site are read by an AI voice from the Hindi text.</li>
       <li><strong>Disagreements:</strong> where historians do not agree on a date or an event, both views are given with sources.</li>
-      <li><strong>Review:</strong> every change is proposed and reviewed publicly on GitHub, so the full history of every revision can be seen.</li>
+      <li><strong>Transparency:</strong> every change is recorded publicly on GitHub, so the full history of every revision can be seen.</li>
     </ul>
 
     <h2 id="sudhar">Corrections policy</h2>
@@ -84,9 +87,9 @@ const s = pick(lang);
     <h2>यह कैसे चलता है?</h2>
     <p>
       पूरी साइट <a href="https://github.com/iamakshaykumar/kaunkab">GitHub</a> पर है। लेख साधारण टेक्स्ट (Markdown) फ़ाइलें हैं।
-      कोई भी बदलाव "Pull Request" के ज़रिए आता है, जिसे समीक्षा के बाद जोड़ा जाता है। साइट GitHub Pages पर मुफ़्त होस्ट होती है —
-      न कोई विज्ञापन, न कोई लॉगिन। कौन-से पन्ने पढ़े जाते हैं, यह समझने के लिए साइट Google Tag Manager से
-      गुमनाम उपयोग-आँकड़े जुटाती है। आपकी पढ़ने की प्रगति सिर्फ़ आपके ब्राउज़र में रहती है।
+      हर बदलाव रिपॉज़िटरी में सार्वजनिक रूप से दर्ज होता है, और कोई भी "Pull Request" के ज़रिए सुधार सुझा सकता है। साइट GitHub Pages पर होस्ट होती है
+      और इसके लिए किसी लॉगिन की ज़रूरत नहीं। ख़र्च चलाने के लिए साइट पर Google AdSense के विज्ञापन दिख सकते हैं, और कौन-से पन्ने पढ़े जाते हैं,
+      यह समझने के लिए साइट Google Tag Manager से उपयोग-आँकड़े जुटाती है — देखें <a href="/privacy/">गोपनीयता नीति</a>। आपकी पढ़ने की प्रगति सिर्फ़ आपके ब्राउज़र में रहती है।
     </p>
 
     <h2 id="sampadan">संपादकीय नीति</h2>
@@ -95,10 +98,11 @@ const s = pick(lang);
       उसके ऊपर लेखक और तथ्य-जाँचकर्ता का नाम दिखता है।
     </p>
     <ul>
-      <li><strong>स्रोत:</strong> हर लेख के नीचे स्रोतों की सूची होती है। हम NCERT की पाठ्यपुस्तकें, भारतीय पुरातत्व सर्वेक्षण (ASI), UNESCO और प्रकाशित इतिहास-ग्रंथों को प्राथमिकता देते हैं।</li>
-      <li><strong>तारीख़ें:</strong> हर लेख पर प्रकाशन की तारीख़ और, बड़े बदलाव के बाद, अद्यतन की तारीख़ दिखती है।</li>
+      <li><strong>स्रोत:</strong> हर लेख के नीचे स्रोतों की सूची होती है। हमारा लक्ष्य NCERT की पाठ्यपुस्तकों, भारतीय पुरातत्व सर्वेक्षण (ASI), UNESCO और प्रकाशित इतिहास-ग्रंथों पर आधारित रहना है, और सामान्य वेब-संदर्भों को धीरे-धीरे इन्हीं से बदला जा रहा है।</li>
+      <li><strong>तारीख़ें:</strong> हर लेख पर प्रकाशन की तारीख़ और, बड़े संशोधन के बाद, अद्यतन की तारीख़ दिखती है।</li>
+      <li><strong>ऑडियो:</strong> साइट पर लेखों का वाचन हिंदी पाठ से AI आवाज़ द्वारा किया गया है।</li>
       <li><strong>मतभेद:</strong> जहाँ तारीख़ या घटना पर इतिहासकार एकमत नहीं हैं, वहाँ दोनों मत स्रोत सहित लिखे जाते हैं।</li>
-      <li><strong>समीक्षा:</strong> हर बदलाव GitHub पर सार्वजनिक रूप से प्रस्तावित और जाँचा जाता है, इसलिए हर संशोधन का पूरा इतिहास देखा जा सकता है।</li>
+      <li><strong>पारदर्शिता:</strong> हर बदलाव GitHub पर सार्वजनिक रूप से दर्ज होता है, इसलिए हर संशोधन का पूरा इतिहास देखा जा सकता है।</li>
     </ul>
 
     <h2 id="sudhar">सुधार नीति</h2>

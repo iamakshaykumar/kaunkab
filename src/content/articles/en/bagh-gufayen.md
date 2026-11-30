@@ -1,5 +1,6 @@
 ---
 title: "The Bagh Caves — A Treasure of Buddhist Murals on the Slopes of the Vindhyas"
+seoTitle: "Bagh Caves: Buddhist Murals of the Vindhyas"
 era: prachin
 kab: { start: 450, end: 600, circa: true, label: "c. 5th–6th century CE" }
 published: 2026-11-25

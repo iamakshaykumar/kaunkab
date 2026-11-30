@@ -1,5 +1,6 @@
 ---
 title: Guru Arjan Dev — Compiler of the Adi Granth and the First Martyr Guru
+seoTitle: "Guru Arjan Dev: Compiler of the Adi Granth"
 era: madhyakaal
 kab: { start: 1581, end: 1606 }
 published: 2026-11-25

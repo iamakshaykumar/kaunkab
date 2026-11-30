@@ -1,5 +1,6 @@
 ---
 title: "Ramanujacharya — Teacher of Vishishtadvaita and Bhakti"
+seoTitle: "Ramanujacharya: Teacher of Vishishtadvaita"
 era: madhyakaal
 kab: { start: 1017, end: 1137, circa: true, label: "Traditional dates: 1017–1137 CE" }
 published: 2026-11-24

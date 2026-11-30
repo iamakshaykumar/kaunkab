@@ -1,5 +1,6 @@
 ---
 title: "Kambar and the Kamba Ramayanam — The Rama Story in Tamil"
+seoTitle: "Kamba Ramayanam: Kambar's Tamil Ramayana"
 era: madhyakaal
 kab: { start: 1180, end: 1250, circa: true }
 published: 2026-11-25

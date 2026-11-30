@@ -1,5 +1,6 @@
 ---
 title: "Koch Kingdom — Biswa Singha, Naranarayan and Chilarai"
+seoTitle: "Koch Kingdom: Naranarayan and Chilarai"
 era: madhyakaal
 kab: { start: 1515, end: 1587, circa: true, label: "c. 1515–1587 CE (undivided Koch kingdom)" }
 published: 2026-11-25

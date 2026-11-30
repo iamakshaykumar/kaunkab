@@ -1,5 +1,6 @@
 ---
 title: "The Tana Bhagat Movement — the Satyagraha of the Oraons of Chhotanagpur"
+seoTitle: "Tana Bhagat Movement (1914) of the Oraons"
 era: adhunik
 kab: { start: 1914, month: 4, label: "From April 1914" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "The Dilwara Jain Temples — Marble Carving at Mount Abu"
+seoTitle: "Dilwara Jain Temples, Mount Abu"
 era: madhyakaal
 kab: { start: 1031, end: 1230, label: "From 1031 CE (Vimala Vasahi) to 1230 CE (Luna Vasahi)" }
 published: 2026-11-25

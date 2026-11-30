@@ -1,5 +1,6 @@
 ---
 title: Homi Bhabha, TIFR and India's Atomic Energy Programme
+seoTitle: "Homi Bhabha and India's Atomic Energy Programme"
 era: adhunik
 kab: { start: 1945, end: 1966, month: 6, day: 1 }
 published: 2026-11-25

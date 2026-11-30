@@ -1,5 +1,6 @@
 ---
 title: "The Spread of Buddhism Abroad — From Sri Lanka to China, Tibet and Southeast Asia"
+seoTitle: "Spread of Buddhism Outside India"
 era: prachin
 kab: { start: -250, circa: true, label: "From about the 3rd century BCE onward" }
 published: 2026-11-25

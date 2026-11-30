@@ -1,5 +1,6 @@
 ---
 title: "Mahadji Shinde — The Revival of Maratha Power after Panipat"
+seoTitle: "Mahadji Shinde: Maratha Revival after Panipat"
 era: adhunik
 kab: { start: 1761, end: 1794 }
 published: 2026-11-25

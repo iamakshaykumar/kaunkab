@@ -1,5 +1,6 @@
 ---
 title: "Raja Man Singh I — King of Amber and Mughal Commander"
+seoTitle: "Raja Man Singh I of Amber (r. 1589–1614)"
 era: madhyakaal
 kab: { start: 1589, end: 1614, label: "Reign 1589–1614 CE" }
 published: 2026-11-25

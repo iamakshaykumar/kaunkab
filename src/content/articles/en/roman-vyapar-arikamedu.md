@@ -1,5 +1,6 @@
 ---
 title: "India–Rome Trade — Arikamedu, the Muziris Papyrus, the Periplus and the Roman Coin Hoards"
+seoTitle: "India-Rome Trade: Arikamedu and Muziris"
 era: prachin
 kab: { start: -30, end: 250, circa: true, label: "c. 30 BCE – 3rd century CE (peak: 1st–2nd century CE)" }
 published: 2026-11-25

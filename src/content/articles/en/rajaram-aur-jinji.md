@@ -1,5 +1,6 @@
 ---
 title: "Chhatrapati Rajaram and Jinji — The Maratha Struggle Carried On from the South (1689–1700)"
+seoTitle: "Chhatrapati Rajaram and Jinji (1689–1700)"
 era: madhyakaal
 kab: { start: 1689, end: 1700 }
 published: 2026-11-25

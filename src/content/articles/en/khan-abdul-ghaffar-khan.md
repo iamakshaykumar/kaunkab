@@ -1,5 +1,6 @@
 ---
 title: "Khan Abdul Ghaffar Khan — the 'Frontier Gandhi' and the Khudai Khidmatgar"
+seoTitle: "Khan Abdul Ghaffar Khan: The Frontier Gandhi"
 era: adhunik
 kab: { start: 1890, end: 1988, month: 2, day: 6, label: "6 February 1890 – 20 January 1988" }
 published: 2026-11-27

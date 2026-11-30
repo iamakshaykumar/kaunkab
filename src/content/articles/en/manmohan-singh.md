@@ -1,5 +1,6 @@
 ---
 title: "Dr. Manmohan Singh: From Economist to Prime Minister"
+seoTitle: "Manmohan Singh: From Economist to PM"
 era: adhunik
 kab: { start: 1991, end: 2014, label: "1991 (Finance Minister) – 2014 (end of term as Prime Minister)" }
 published: 2026-11-27

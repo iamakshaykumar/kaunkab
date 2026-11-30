@@ -1,5 +1,6 @@
 ---
 title: "The Shunga Dynasty — Pushyamitra, Bharhut and the Heliodorus Pillar"
+seoTitle: "Shunga Dynasty (c. 185–73 BCE): Pushyamitra"
 era: prachin
 kab: { start: -185, end: -73, circa: true, label: "c. 185 – 73 BCE" }
 published: 2026-11-24

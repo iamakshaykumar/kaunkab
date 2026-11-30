@@ -1,11 +1,15 @@
 ---
 title: "Khilafat Movement (1919–1924)"
+seoTitle: "Khilafat Movement (1919–1924): When It Began, Khilafat Day"
 era: adhunik
 kab: { start: 1919, end: 1924 }
 published: 2026-11-25
+updated: 2026-11-30
 kaun: ["Maulana Muhammad Ali", "Maulana Shaukat Ali", "Mahatma Gandhi", "Maulana Abul Kalam Azad", "Hakim Ajmal Khan", "Dr. M. A. Ansari", "Hasrat Mohani"]
 kahan: ["Delhi", "Lucknow", "Karachi", "Calcutta", "Bombay"]
-saar: "After the First World War, Indian Muslims ran the Khilafat Movement to protect the authority of the Sultan-Caliph of Turkey and the holy places of Islam. Led by the Ali brothers, the movement joined hands with Gandhi's Non-Cooperation Movement, and 1920–22 saw an unprecedented period of Hindu-Muslim unity."
+saar: "The Khilafat Movement ran from 1919 to 1924, and its first nationwide 'Khilafat Day' was observed on 17 October 1919. Led by the Ali brothers (Maulana Muhammad Ali and Maulana Shaukat Ali), Indian Muslims ran the movement after the First World War to protect the authority of the Sultan-Caliph of Turkey and the holy places of Islam. In 1920 it joined hands with Gandhi's Non-Cooperation Movement, and it lost its basis when Turkey abolished the Caliphate in March 1924."
+description: "The Khilafat Movement ran from 1919 to 1924; the first Khilafat Day was observed on 17 October 1919. The Ali brothers, the Gandhi alliance and its end in 1924."
+wikidata: Q1365432
 tags: ["khilafat", "non-cooperation", "freedom-struggle", "gandhi", "hindu-muslim-unity"]
 series: { id: azadi-ki-raah, order: 7 }
 sources:
@@ -34,6 +38,8 @@ didYouKnow:
   - "During the Khilafat movement in 1920, about 18,000 Muslims made a 'hijrat' to Afghanistan, but they did not find shelter there and most had to return after suffering hardships."
   - "Gandhi became a member of the Central Khilafat Committee — such a role for a Hindu leader in a Muslim religious-political organisation was considered unique at that time."
 ---
+
+**In brief:** The Khilafat Movement ran from 1919 to 1924. The first all-India **Khilafat Day was observed on 17 October 1919**, with a nationwide hartal, closed shops and prayers in mosques. In Hindi it is called *Khilafat Andolan*.
 
 ## Background: The Question of Turkey After the War
 

@@ -1,5 +1,6 @@
 ---
 title: "Ramakrishna Paramahamsa and the Ramakrishna Mission (1897)"
+seoTitle: "Ramakrishna Mission (1897) and Ramakrishna"
 era: adhunik
 kab: { start: 1897, month: 5, day: 1 }
 published: 2026-11-25

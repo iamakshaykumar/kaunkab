@@ -1,5 +1,6 @@
 ---
 title: The Tripartite Struggle — Pratiharas, Palas and Rashtrakutas for Kannauj
+seoTitle: "Tripartite Struggle for Kannauj"
 era: madhyakaal
 kab: { start: 785, end: 916, circa: true, label: "c. late 8th century to early 10th century" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: Government of India Act 1935 — Provincial Autonomy and an Unfinished Federation
+seoTitle: "Government of India Act 1935"
 era: adhunik
 kab: { start: 1935, month: 8, day: 2 }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: The Surat Split (1907) — Moderates versus Extremists
+seoTitle: "Surat Split (1907): Moderates vs Extremists"
 era: adhunik
 kab: { start: 1907, month: 12, day: 26 }
 published: 2026-11-25

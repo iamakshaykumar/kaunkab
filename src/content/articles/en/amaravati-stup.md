@@ -1,5 +1,6 @@
 ---
 title: "The Amaravati Stupa — Great Buddhist Monument on the Krishna"
+seoTitle: "Amaravati Stupa: Buddhist Monument on Krishna"
 era: prachin
 kab: { start: -250, end: 250, circa: true, label: "c. 3rd century BCE to 250 CE (in several phases)" }
 published: 2026-11-24

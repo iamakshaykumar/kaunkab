@@ -1,5 +1,6 @@
 ---
 title: Guru Gobind Singh — The Life of the Tenth Guru from Patna to Nanded
+seoTitle: "Guru Gobind Singh (1666–1708): Tenth Sikh Guru"
 era: madhyakaal
 kab: { start: 1666, end: 1708 }
 published: 2026-11-25

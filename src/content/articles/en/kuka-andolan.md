@@ -1,5 +1,6 @@
 ---
 title: "The Kuka (Namdhari) Movement and Malerkotla (1872)"
+seoTitle: "Kuka (Namdhari) Movement and Malerkotla (1872)"
 era: adhunik
 kab: { start: 1872, month: 1, day: 17 }
 published: 2026-11-25

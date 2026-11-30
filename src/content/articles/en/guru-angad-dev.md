@@ -1,5 +1,6 @@
 ---
 title: Guru Angad Dev — Gurmukhi, Langar and Khadur Sahib
+seoTitle: "Guru Angad Dev: Gurmukhi, Langar, Khadur Sahib"
 era: madhyakaal
 kab: { start: 1539, end: 1552 }
 published: 2026-11-25

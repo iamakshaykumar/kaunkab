@@ -1,5 +1,6 @@
 ---
 title: "Madhava of Sangamagrama and the Kerala School of Mathematics"
+seoTitle: "Madhava and the Kerala School of Mathematics"
 era: madhyakaal
 kab: { start: 1340, end: 1425, circa: true, label: "Madhava's lifetime c. 1340–1425 CE" }
 published: 2026-11-25

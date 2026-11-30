@@ -1,5 +1,6 @@
 ---
 title: The Pallava Dynasty and the Architecture of Mahabalipuram
+seoTitle: "Pallava Dynasty and Mahabalipuram"
 era: prachin
 kab: { start: 275, end: 690, circa: true }
 published: 2026-11-24

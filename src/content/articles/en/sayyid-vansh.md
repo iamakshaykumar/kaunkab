@@ -1,5 +1,6 @@
 ---
 title: "The Sayyid Dynasty — The Delhi Sultanate After Timur"
+seoTitle: "Sayyid Dynasty (1414–1451): Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1414, end: 1451, month: 5, day: 28 }
 published: 2026-11-25

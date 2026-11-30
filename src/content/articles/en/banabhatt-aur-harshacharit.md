@@ -1,5 +1,6 @@
 ---
 title: "Banabhatta — The Author of the Harshacharita and Kadambari"
+seoTitle: "Banabhatta: Author of the Harshacharita"
 era: prachin
 kab: { start: 606, end: 647, circa: true }
 published: 2026-11-25

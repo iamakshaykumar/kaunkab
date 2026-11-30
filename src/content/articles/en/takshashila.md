@@ -1,5 +1,6 @@
 ---
 title: Taxila — The Ancient City and Centre of Learning of Gandhara
+seoTitle: "Taxila: Ancient Centre of Learning"
 era: prachin
 kab: { start: -600, end: 470, circa: true, label: "c. 6th century BCE to 5th century CE" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "A. P. J. Abdul Kalam — From 'Missile Man' to the People's President"
+seoTitle: "APJ Abdul Kalam (1931–2015): The Missile Man"
 era: adhunik
 kab: { start: 1931, end: 2015, month: 10, day: 15, label: "1931–2015" }
 published: 2026-11-25

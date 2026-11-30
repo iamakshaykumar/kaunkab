@@ -1,5 +1,6 @@
 ---
 title: "The Zamorins of Calicut (Samuthiri), the Spice Trade and the Kunjali Marakkars"
+seoTitle: "Zamorins of Calicut and the Spice Trade"
 era: madhyakaal
 kab: { start: 1300, end: 1766, circa: true }
 published: 2026-11-25

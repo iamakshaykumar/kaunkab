@@ -1,5 +1,6 @@
 ---
 title: Chalcolithic Cultures — The Farming Villages of Ahar, Malwa and Jorwe
+seoTitle: "Chalcolithic Cultures: Ahar, Malwa, Jorwe"
 era: prachin
 kab: { start: -2000, end: -700, circa: true, label: "c. 2000 – 700 BCE (dates differ for each culture; some sites are even older)" }
 published: 2026-11-25

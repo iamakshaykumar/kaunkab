@@ -1,11 +1,15 @@
 ---
 title: "The Non-Cooperation Movement (1920–1922)"
+seoTitle: "When Did the Non-Cooperation Movement Start? (1920–1922)"
 era: adhunik
 kab: { start: 1920, end: 1922, month: 8, day: 1 }
 published: 2026-11-24
+updated: 2026-11-30
 kaun: ["Mahatma Gandhi", "Maulana Mohammad Ali", "Maulana Shaukat Ali", "Chittaranjan Das", "Motilal Nehru", "Lala Lajpat Rai"]
 kahan: ["Calcutta", "Nagpur", "Chauri Chaura (Gorakhpur)", "Bardoli"]
-saar: "The Non-Cooperation Movement, begun in 1920 under Mahatma Gandhi's leadership, was the first nationwide mass movement against British rule. Gandhiji withdrew it in February 1922 after the violent incident at Chauri Chaura."
+saar: "The Non-Cooperation Movement formally began on 1 August 1920 under Mahatma Gandhi's leadership and lasted until February 1922. The Congress accepted it at the special Calcutta session of September 1920 and gave final approval at the Nagpur session of December 1920. The first nationwide mass movement against British rule, it was withdrawn on 12 February 1922 after the Chauri Chaura incident of 4 February 1922."
+description: "Gandhi launched the Non-Cooperation Movement on 1 August 1920; Congress approved it at Calcutta (Sept) and Nagpur (Dec 1920). It was withdrawn on 12 Feb 1922."
+wikidata: Q1479381
 tags: ["freedom-struggle", "gandhi", "non-cooperation", "khilafat"]
 series: { id: azadi-ki-raah, order: 8 }
 sources:

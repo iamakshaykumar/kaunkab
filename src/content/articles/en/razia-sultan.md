@@ -1,5 +1,6 @@
 ---
 title: "Razia Sultan — The First Woman Ruler on the Throne of Delhi"
+seoTitle: "Razia Sultan (r. 1236–1240): Ruler of Delhi"
 era: madhyakaal
 kab: { start: 1236, end: 1240 }
 published: 2026-11-24

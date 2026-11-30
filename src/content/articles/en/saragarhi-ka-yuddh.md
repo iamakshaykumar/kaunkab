@@ -1,5 +1,6 @@
 ---
 title: "The Battle of Saragarhi (12 September 1897) — 21 Soldiers of the 36th Sikhs"
+seoTitle: "Battle of Saragarhi (1897): 21 Sikh Soldiers"
 era: adhunik
 kab: { start: 1897, month: 9, day: 12 }
 published: 2026-11-25

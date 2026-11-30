@@ -1,5 +1,6 @@
 ---
 title: "The Iron Pillar of Mehrauli — Iron That Has Fought Rust for 1,600 Years"
+seoTitle: "Iron Pillar of Mehrauli: 1,600 Years Rust-Free"
 era: prachin
 kab: { start: 400, circa: true }
 published: 2026-11-25

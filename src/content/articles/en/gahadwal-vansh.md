@@ -1,5 +1,6 @@
 ---
 title: "The Gahadavala Dynasty — The Last Great Rajput Rulers of Varanasi and Kannauj"
+seoTitle: "Gahadavala Dynasty of Varanasi and Kannauj"
 era: madhyakaal
 kab: { start: 1089, end: 1194, circa: true, label: "c. 1089–1194 CE" }
 published: 2026-11-25

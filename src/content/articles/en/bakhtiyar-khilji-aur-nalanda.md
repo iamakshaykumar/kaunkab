@@ -1,5 +1,6 @@
 ---
 title: "Bakhtiyar Khilji — The Bihar-Bengal Campaigns and the End of the Buddhist Mahaviharas"
+seoTitle: "Bakhtiyar Khilji: Bihar-Bengal Campaigns"
 era: madhyakaal
 kab: { start: 1193, end: 1206, circa: true, label: "c. 1193–1206 CE" }
 published: 2026-11-25

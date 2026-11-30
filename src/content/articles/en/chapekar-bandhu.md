@@ -1,5 +1,6 @@
 ---
 title: The Chapekar Brothers and the Rand Assassination (1897)
+seoTitle: "Chapekar Brothers and the Rand Murder (1897)"
 era: adhunik
 kab: { start: 1897, month: 6, day: 22 }
 published: 2026-11-25

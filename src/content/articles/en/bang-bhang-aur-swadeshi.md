@@ -1,5 +1,6 @@
 ---
 title: "The Partition of Bengal and the Swadeshi Movement (1905–1911)"
+seoTitle: "Partition of Bengal and Swadeshi (1905–1911)"
 era: adhunik
 kab: { start: 1905, end: 1911, month: 10, day: 16 }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "The Ramayana and the Mahabharata — Two Epics, the Layers of Their Composition and the Critical Editions"
+seoTitle: "Ramayana and Mahabharata: Composition of Epics"
 era: prachin
 kab: { start: -500, end: 400, circa: true, label: "Main phases of composition: c. 500 BCE – 400 CE (scholars' estimates)" }
 published: 2026-11-25

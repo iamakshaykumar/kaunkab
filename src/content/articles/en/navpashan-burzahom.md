@@ -1,5 +1,6 @@
 ---
 title: Neolithic India — Burzahom, Chirand, Koldihwa and the Ash Mounds of the South
+seoTitle: "Neolithic India: Burzahom, Chirand, Koldihwa"
 era: prachin
 kab: { start: -7000, end: -1000, circa: true, label: "c. 7000 – 1000 BCE (different times in different regions)" }
 published: 2026-11-25

@@ -23,6 +23,24 @@ import { t } from '../i18n/hi';
   </section>
 </Base>
 
+<!-- GitHub Pages serves this one 404 page for every missing URL; show English copy under /en/ -->
+<script is:inline>
+  if (/^\/en(\/|$)/.test(location.pathname)) {
+    document.documentElement.lang = 'en';
+    document.title = 'Page not found | Kaun Kab';
+    var q = function (sel) { return document.querySelector(sel); };
+    var h = q('.nf h1'); if (h) h.textContent = 'Page not found';
+    var lead = q('.nf .lead'); if (lead) lead.textContent = 'This page seems lost to history. Pick a way below, or try a search.';
+    var en = q('.nf p[lang="en"]'); if (en) en.remove();
+    var f = q('.nf .find'); if (f) f.setAttribute('action', '/en/khoj/');
+    var i = q('#nf-q'); if (i) i.setAttribute('placeholder', 'e.g. Ashoka, 1857, Panipat…');
+    var b = q('.nf .find button'); if (b) b.textContent = 'Search';
+    var ways = document.querySelectorAll('.nf .ways a');
+    var en2 = [['/en/', 'Home'], ['/en/timeline/', 'Timeline'], ['/en/series/', 'All series']];
+    ways.forEach(function (a, k) { if (en2[k]) { a.href = en2[k][0]; a.textContent = en2[k][1]; } });
+  }
+</script>
+
 <style>
   .nf { text-align: center; padding: clamp(3rem, 8vw, 6rem) 0 2rem; max-width: 640px; }
   .code { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(4.5rem, 14vw, 8rem); line-height: 1; color: var(--gold); opacity: .55; }

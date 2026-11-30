@@ -1,5 +1,6 @@
 ---
 title: "Aryabhata and the Aryabhatiya — A Golden Chapter of Mathematics and Astronomy"
+seoTitle: "Aryabhata and the Aryabhatiya (499 CE)"
 era: prachin
 kab: { start: 499, label: "Aryabhatiya composed, c. 499 CE" }
 published: 2026-11-24

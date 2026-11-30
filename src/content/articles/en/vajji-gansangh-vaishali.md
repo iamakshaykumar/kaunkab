@@ -1,5 +1,6 @@
 ---
 title: The Vajji Confederacy — The Ancient Republic of Vaishali
+seoTitle: "Vajji Confederacy: Republic of Vaishali"
 era: prachin
 kab: { start: -600, circa: true, label: "c. 6th century BCE" }
 published: 2026-11-25

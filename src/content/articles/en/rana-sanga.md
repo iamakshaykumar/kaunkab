@@ -1,5 +1,6 @@
 ---
 title: "Rana Sanga — Maharana Sangram Singh, the Warrior of Mewar"
+seoTitle: "Rana Sanga (1482–1528): Warrior of Mewar"
 era: madhyakaal
 kab: { start: 1482, end: 1528, label: "1482–1528 CE (reign 1508/09–1528)" }
 published: 2026-11-25

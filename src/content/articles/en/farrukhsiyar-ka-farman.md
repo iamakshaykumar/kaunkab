@@ -1,5 +1,6 @@
 ---
 title: "Farrukhsiyar's Farman (1717) — The 'Magna Carta' of the Company's Trade"
+seoTitle: "Farrukhsiyar's Farman (1717)"
 era: madhyakaal
 kab: { start: 1717 }
 published: 2026-11-25

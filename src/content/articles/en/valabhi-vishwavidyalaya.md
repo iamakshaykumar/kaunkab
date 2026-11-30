@@ -1,5 +1,6 @@
 ---
 title: "Valabhi — The Maitraka Capital and a Centre of Learning in Western India"
+seoTitle: "Valabhi: Maitraka Capital, Centre of Learning"
 era: prachin
 kab: { start: 475, end: 776, circa: true, label: "c. 475 – 776 CE" }
 published: 2026-11-25

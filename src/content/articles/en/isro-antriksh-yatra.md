@@ -1,5 +1,6 @@
 ---
 title: "India's Space Journey: From Thumba to Aryabhata (1962–1984)"
+seoTitle: "India's Space Journey: Thumba to Aryabhata"
 era: adhunik
 kab: { start: 1963, end: 1984, month: 11, day: 21, label: "1962–1984" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Meenakshi Temple of Madurai — An Ancient Pilgrimage Site, the Glory of the Nayak Era"
+seoTitle: "Meenakshi Temple, Madurai"
 era: madhyakaal
 kab: { start: 1529, end: 1655, circa: true, label: "Ancient pilgrimage site; the present complex is mainly of the 16th-17th century (Nayak period)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: Guru Amar Das and Guru Ram Das — From Goindwal to Ramdaspur
+seoTitle: "Guru Amar Das and Guru Ram Das"
 era: madhyakaal
 kab: { start: 1552, end: 1581 }
 published: 2026-11-25

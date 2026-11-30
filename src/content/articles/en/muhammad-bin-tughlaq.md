@@ -1,5 +1,6 @@
 ---
 title: "Muhammad bin Tughluq — Daulatabad, Token Currency and Bold Experiments"
+seoTitle: "Muhammad bin Tughluq (r. 1325–1351)"
 era: madhyakaal
 kab: { start: 1325, end: 1351 }
 published: 2026-11-24

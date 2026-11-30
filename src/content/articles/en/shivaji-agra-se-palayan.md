@@ -1,5 +1,6 @@
 ---
 title: "The Treaty of Purandar and Shivaji's Escape from Agra"
+seoTitle: "Shivaji's Escape from Agra (1666)"
 era: madhyakaal
 kab: { start: 1665, end: 1666, label: "1665–1666" }
 published: 2026-11-25

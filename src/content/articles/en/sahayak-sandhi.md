@@ -1,5 +1,6 @@
 ---
 title: "The Subsidiary Alliance — Wellesley's Policy of Expansion (1798–1805)"
+seoTitle: "Subsidiary Alliance: Wellesley (1798–1805)"
 era: adhunik
 kab: { start: 1798, end: 1805, month: 9, day: 1 }
 published: 2026-11-25

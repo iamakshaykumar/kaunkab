@@ -1,5 +1,6 @@
 ---
 title: Madame Bhikaiji Cama and the Stuttgart Flag (1907)
+seoTitle: "Bhikaiji Cama and the Stuttgart Flag (1907)"
 era: adhunik
 kab: { start: 1907, month: 8, day: 22 }
 published: 2026-11-25

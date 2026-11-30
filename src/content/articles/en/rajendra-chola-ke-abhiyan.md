@@ -1,5 +1,6 @@
 ---
 title: "The Campaigns of Rajendra Chola — From the Ganga to Srivijaya"
+seoTitle: "Rajendra Chola's Campaigns: Ganga to Srivijaya"
 era: madhyakaal
 kab: { start: 1019, end: 1025, circa: true, label: "Ganga campaign c. 1019–1021; naval expedition 1025 CE" }
 published: 2026-11-24

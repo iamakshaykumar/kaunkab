@@ -1,5 +1,6 @@
 ---
 title: "The Assam Movement (1979–1985) and the Assam Accord"
+seoTitle: "Assam Movement (1979–1985) and Assam Accord"
 era: adhunik
 kab: { start: 1979, end: 1985, label: "1979 – 15 August 1985" }
 published: 2026-11-27

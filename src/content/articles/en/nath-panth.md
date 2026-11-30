@@ -1,5 +1,6 @@
 ---
 title: Nath Panth — Matsyendranath, Gorakhnath and the Tradition of Hatha Yoga
+seoTitle: "Nath Panth: Gorakhnath and Hatha Yoga"
 era: madhyakaal
 kab: { start: 1000, end: 1300, circa: true, label: "c. 11th–13th century CE" }
 published: 2026-11-25

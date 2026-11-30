@@ -1,5 +1,6 @@
 ---
 title: "Ramappa Temple — The Rudreshwara Temple of Kakatiya Art"
+seoTitle: "Ramappa Temple: Kakatiya Art (1213 CE)"
 era: madhyakaal
 kab: { start: 1213, label: "1213 CE (foundation inscription)" }
 published: 2026-11-25

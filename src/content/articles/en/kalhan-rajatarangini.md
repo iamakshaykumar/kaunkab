@@ -1,5 +1,6 @@
 ---
 title: Kalhana's Rajatarangini — The Historical Epic of Kashmir
+seoTitle: "Kalhana's Rajatarangini (1148–49 CE)"
 era: madhyakaal
 kab: { start: 1148, end: 1149, label: "1148–1149 CE" }
 published: 2026-11-24

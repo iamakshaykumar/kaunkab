@@ -1,5 +1,6 @@
 ---
 title: "Lal Bahadur Shastri — \"Jai Jawan, Jai Kisan\" and Tashkent"
+seoTitle: "Lal Bahadur Shastri: Jai Jawan, Jai Kisan"
 era: adhunik
 kab: { start: 1964, end: 1966, month: 6, day: 9 }
 published: 2026-11-25

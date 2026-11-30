@@ -1,5 +1,6 @@
 ---
 title: "The New Parliament Building and the Nari Shakti Vandan Adhiniyam (2023)"
+seoTitle: "Nari Shakti Vandan Adhiniyam (2023)"
 era: adhunik
 kab: { start: 2023, end: 2023, month: 5, day: 28, label: "28 May – 28 September 2023" }
 published: 2026-11-27

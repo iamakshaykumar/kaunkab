@@ -1,5 +1,6 @@
 ---
 title: "The Kutch-Bhuj Earthquake (2001) and Reconstruction"
+seoTitle: "Gujarat Earthquake 2001 (Kutch-Bhuj)"
 era: adhunik
 kab: { start: 2001, end: 2001, month: 1, day: 26, label: "26 January 2001" }
 published: 2026-11-27

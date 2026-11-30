@@ -1,5 +1,6 @@
 ---
 title: The Non-Aligned Movement — From Bandung to Belgrade
+seoTitle: "Non-Aligned Movement: Bandung to Belgrade"
 era: adhunik
 kab: { start: 1961, month: 9, day: 1, label: "1–6 September 1961 (Belgrade Summit)" }
 published: 2026-11-25

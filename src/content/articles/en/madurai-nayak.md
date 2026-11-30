@@ -1,5 +1,6 @@
 ---
 title: "The Nayaks of Madurai — From Vijayanagara Governors to an Independent Dynasty"
+seoTitle: "Nayaks of Madurai (1529–1736)"
 era: madhyakaal
 kab: { start: 1529, end: 1736 }
 published: 2026-11-25

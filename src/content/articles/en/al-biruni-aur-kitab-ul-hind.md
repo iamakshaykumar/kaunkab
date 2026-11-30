@@ -1,5 +1,6 @@
 ---
 title: "Al-Biruni and the Kitab ul-Hind — A Scholar's Attempt to Understand India"
+seoTitle: "Al-Biruni and the Kitab ul-Hind (c. 1030)"
 era: madhyakaal
 kab: { start: 1030, circa: true }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "Shahaji Bhonsle — Deccan Commander and Father of Shivaji"
+seoTitle: "Shahaji Bhonsle: Father of Shivaji"
 era: madhyakaal
 kab: { start: 1594, end: 1664, month: 3, day: 15 }
 published: 2026-11-25

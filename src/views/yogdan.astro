@@ -1,4 +1,5 @@
 ---
+import { pageJsonLd, siteBase } from '../lib/seo';
 import Base from '../layouts/Base.astro';
 import { ERAS, eraRangeLabel } from '../lib/eras';
 import PageHero from '../components/PageHero.astro';
@@ -7,8 +8,9 @@ const lang = langFromUrl(Astro.url);
 const t = ui(lang);
 const s = pick(lang);
 const repo = 'https://github.com/iamakshaykumar/kaunkab';
+const pageDesc = s("कौन कब में गलती सुधारें या नया लेख जोड़ें — GitHub के ज़रिए।", "Fix a mistake or add a new article to Kaun Kab — through GitHub.");
 ---
-<Base title={t.contribute} description={s("कौन कब में गलती सुधारें या नया लेख जोड़ें — GitHub के ज़रिए।", "Fix a mistake or add a new article to Kaun Kab — through GitHub.")}>
+<Base title={t.contribute} description={pageDesc} jsonLd={pageJsonLd({ type: 'WebPage', site: siteBase(Astro.site), lang, path: '/yogdan/', name: t.contribute, description: pageDesc, homeName: t.siteName })}>
   <PageHero kicker={s("समुदाय", "Community")} title={t.contribute} lead={s("कौन कब समुदाय से बनता है। आपको प्रोग्रामिंग आने की ज़रूरत नहीं — बस एक मुफ़्त GitHub अकाउंट चाहिए।", "Kaun Kab is built by its community. You do not need to know programming — just a free GitHub account.")} />
   <div class="container prose">
     {lang === 'en' ? (<>

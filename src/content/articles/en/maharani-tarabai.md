@@ -1,5 +1,6 @@
 ---
 title: "Maharani Tarabai and the Maratha War of Independence"
+seoTitle: "Maharani Tarabai and the Maratha War (1700–07)"
 era: madhyakaal
 kab: { start: 1700, end: 1707 }
 published: 2026-11-24

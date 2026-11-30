@@ -1,5 +1,6 @@
 ---
 title: "Mahatma Gandhi — Truth, Non-violence and Mass Movements"
+seoTitle: "Mahatma Gandhi (1869–1948): Truth, Non-violence"
 era: adhunik
 kab: { start: 1869, end: 1948, month: 10, day: 2, label: "1869–1948" }
 published: 2026-11-25

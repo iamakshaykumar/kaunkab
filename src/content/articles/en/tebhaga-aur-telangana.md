@@ -1,5 +1,6 @@
 ---
 title: The Tebhaga Movement and the Telangana Armed Struggle (1946–1951)
+seoTitle: "Tebhaga and Telangana Struggle (1946–1951)"
 era: adhunik
 kab: { start: 1946, end: 1951, label: "1946–1951" }
 published: 2026-11-25

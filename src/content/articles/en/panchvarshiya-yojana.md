@@ -1,5 +1,6 @@
 ---
 title: The Planning Commission and the First Five-Year Plan (1950–1956)
+seoTitle: "First Five-Year Plan (1951–1956)"
 era: adhunik
 kab: { start: 1951, end: 1956, label: "1951–1956" }
 published: 2026-11-25

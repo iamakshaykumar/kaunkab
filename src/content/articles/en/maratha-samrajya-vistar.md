@@ -1,11 +1,15 @@
 ---
 title: "The Expansion of the Maratha Empire and the Peshwa Era"
+seoTitle: "Maratha Expansion under the Peshwas (1713–1761): Short Note"
 era: madhyakaal
 kab: { start: 1713, end: 1761 }
 published: 2026-11-24
-kaun: ["Chhatrapati Shahu", "Peshwa Balaji Vishwanath", "Peshwa Baji Rao I", "Sadashivrao Bhau"]
+updated: 2026-11-30
+kaun: ["Chhatrapati Shahu", "Peshwa Balaji Vishwanath", "Peshwa Baji Rao I", "Peshwa Balaji Baji Rao (Nanasaheb)", "Sadashivrao Bhau", "Peshwa Madhavrao I"]
 kahan: ["Pune (Shaniwar Wada)", "Bhopal", "Delhi", "Attock", "Panipat"]
-saar: "The Hindavi Swarajya founded by Chhatrapati Shivaji Maharaj turned in the 18th century, under the leadership of the Peshwas, into an all-India empire. The Maratha flag flew 'from Cuttack to Attock', and the Marathas became the greatest power of the 18th century."
+saar: "Under the Peshwas, Maratha power spread in three phases between 1713 and 1761: Balaji Vishwanath (1713–1720) won the right to chauth and sardeshmukhi in the six Deccan provinces in 1719, Baji Rao I (1720–1740) extended Maratha power into Malwa and Bundelkhand and raided up to Delhi in 1737, and under Balaji Baji Rao (Nanasaheb, 1740–1761) the Marathas reached Attock in 1758. Defeat at Panipat on 14 January 1761 halted the expansion, but Maratha power revived under Madhavrao I."
+description: "How Maratha power spread under Balaji Vishwanath, Baji Rao I and Balaji Baji Rao (Nanasaheb): chauth, Malwa, Delhi 1737, Attock 1758, Panipat 1761."
+wikidata: Q83618
 tags: ["maratha", "peshwa", "empire-expansion"]
 series: { id: maratha-shakti, order: 12 }
 sources:
@@ -34,6 +38,17 @@ didYouKnow:
   - "In 1758 CE the Maratha army under Raghunathrao crossed the Indus and hoisted the saffron flag on the 'Attock Fort', on the present-day Pakistan-Afghanistan border, which made the saying 'from Attock to Cuttack' come true."
   - "Several major dynasties arose in the Maratha confederacy — the Scindias of Gwalior, the Holkars of Indore, the Gaekwads of Baroda and the Bhonsles of Nagpur."
 ---
+
+## Short Note: Expansion of Maratha Power under the Peshwas
+
+After Aurangzeb's death in 1707, Chhatrapati Shahu appointed **Balaji Vishwanath** as Peshwa in 1713. Under the Peshwas, Maratha power spread out of the Deccan into northern and eastern India.
+
+- **Balaji Vishwanath (1713–1720):** After an agreement with the Sayyid brothers, he obtained imperial sanads in 1719 that recognised Shahu's swarajya and gave the right to collect chauth and sardeshmukhi from the six Mughal provinces of the Deccan.
+- **Baji Rao I (1720–1740):** He adopted a policy of aggressive expansion to the north. He defeated the Nizam at Palkhed (1728), established Maratha influence in Malwa, Gujarat and Bundelkhand, raided up to Delhi in 1737, and after the victory at Bhopal (December 1737) won Malwa by the treaty of January 1738.
+- **Balaji Baji Rao / Nanasaheb (1740–1761):** Through Raghuji Bhonsle's campaigns, the Nawab of Bengal agreed in 1751 to pay chauth, and Maratha control was established over Orissa. By the treaty of 1752 the Marathas became protectors of the Mughal emperor, and in 1758 they reached Attock.
+- **Confederacy:** Shinde, Holkar, Gaekwad and Bhonsle chiefs held different regions.
+
+**Conclusion:** Defeat by Ahmad Shah Abdali at the Third Battle of Panipat on 14 January 1761 halted this expansion, but under Madhavrao I (1761–1772) Maratha power rose again.
 
 ## Background: From the Deccan towards North India
 

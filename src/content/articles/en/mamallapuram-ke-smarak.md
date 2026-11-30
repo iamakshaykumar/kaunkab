@@ -1,5 +1,6 @@
 ---
 title: "The Monuments of Mamallapuram — The Pallavas' Poetry Written in Stone"
+seoTitle: "Mamallapuram Monuments of the Pallavas"
 era: prachin
 kab: { start: 630, end: 728, circa: true, label: "c. 630–728 CE (seventh-eighth century)" }
 published: 2026-11-25

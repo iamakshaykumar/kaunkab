@@ -1,5 +1,6 @@
 ---
 title: "Rani Chennabhairadevi — The 'Pepper Queen' of Gerusoppa"
+seoTitle: "Rani Chennabhairadevi: Pepper Queen (1552–1606)"
 era: madhyakaal
 kab: { start: 1552, end: 1606, label: "1552–1606 CE (reign)" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Silappatikaram — The Tamil Epic of Kannagi's Anklet"
+seoTitle: "Silappatikaram: Tamil Epic of Kannagi"
 era: prachin
 kab: { start: 200, end: 600, circa: true, label: "Date of composition disputed — between about the 2nd and 6th century CE" }
 published: 2026-11-25

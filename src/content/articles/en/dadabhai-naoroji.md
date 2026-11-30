@@ -1,5 +1,6 @@
 ---
 title: Dadabhai Naoroji and the Theory of the Drain of Wealth
+seoTitle: "Dadabhai Naoroji and the Drain of Wealth Theory"
 era: adhunik
 kab: { start: 1825, end: 1917, month: 9, day: 4, label: "1825–1917" }
 published: 2026-11-25

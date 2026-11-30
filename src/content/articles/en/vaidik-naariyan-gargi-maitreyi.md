@@ -1,5 +1,6 @@
 ---
 title: Women Scholars of the Vedic Age — Gargi, Maitreyi, Lopamudra and Ghosha
+seoTitle: "Gargi, Maitreyi: Women Scholars of Vedic Age"
 era: prachin
 kab: { start: -1500, end: -500, circa: true }
 published: 2026-11-25

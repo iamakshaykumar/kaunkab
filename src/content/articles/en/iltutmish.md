@@ -1,5 +1,6 @@
 ---
 title: Iltutmish — The Real Founder of the Delhi Sultanate
+seoTitle: "Iltutmish: Real Founder of the Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1211, end: 1236 }
 published: 2026-11-25

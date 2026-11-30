@@ -1,5 +1,6 @@
 ---
 title: "The Chauri Chaura Incident (1922) and the Withdrawal of the Non-Cooperation Movement"
+seoTitle: "Chauri Chaura Incident (1922)"
 era: adhunik
 kab: { start: 1922, month: 2, day: 4, label: "4 February 1922" }
 published: 2026-11-27

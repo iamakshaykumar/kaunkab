@@ -1,5 +1,6 @@
 ---
 title: Nana Phadnavis — Diplomat of the Pune Court (1773–1800)
+seoTitle: "Nana Phadnavis (1773–1800): Maratha Diplomat"
 era: adhunik
 kab: { start: 1773, end: 1800 }
 published: 2026-11-25

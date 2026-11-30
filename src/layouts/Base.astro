@@ -39,7 +39,7 @@ const s = pick(lang);
 const { title, description = t.tagline, image, type = 'website', published, modified, noindex = false, jsonLd, preload, translated = true } = Astro.props;
 const shareImage = image ?? findImage('og-default');
 const shareImageUrl = shareImage ? new URL(shareImage, Astro.site).href : undefined;
-const fullTitle = title === t.siteName ? `${t.siteName} | ${s('भारतीय इतिहास सरल हिंदी में', 'Indian History in Simple English')}` : `${title} | ${t.siteName}`;
+const fullTitle = title === t.siteName ? s('कौन कब (Kaun Kab) | भारतीय इतिहास सरल हिंदी में', 'Kaun Kab | Indian History in Simple English') : `${title} | ${t.siteName}`;
 const desc = metaDescription(description);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ldBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
@@ -51,7 +51,7 @@ const alternates = translated && !noindex ? LANGS.map((l) => ({ l, href: new URL
 <html lang={LANG_META[lang].html}>
   <head>
     <meta charset="utf-8" />
-    <!-- Google Tag Manager: the container script loads once the page is idle so it does not compete with first paint -->
+    <!-- Google Tag Manager: the container loads on the first interaction (or 5s after load), so it never competes with first paint or early input -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -64,8 +64,16 @@ const alternates = translated && !noindex ? LANGS.map((l) => ({ l, href: new URL
           s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5KH7FBJ3';
           document.head.appendChild(s);
         };
-        var idle = function () { 'requestIdleCallback' in window ? requestIdleCallback(load, { timeout: 3000 }) : setTimeout(load, 1500); };
-        document.readyState === 'complete' ? idle() : addEventListener('load', idle, { once: true });
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { removeEventListener(e, go); });
+          load();
+        };
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }); });
+        var later = function () { setTimeout(go, 5000); };
+        document.readyState === 'complete' ? later() : addEventListener('load', later, { once: true });
       })();
     </script>
     <!-- End Google Tag Manager -->

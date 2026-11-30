@@ -1,5 +1,6 @@
 ---
 title: "The Four Sahibzade — Martyrdom at Chamkaur and Sirhind"
+seoTitle: "Char Sahibzade: Martyrdom at Chamkaur, Sirhind"
 era: madhyakaal
 kab: { start: 1704, month: 12, label: "December 1704 (1705 in some sources)" }
 published: 2026-11-27

@@ -1,11 +1,15 @@
 ---
 title: "Treaty of Purandar (1665) — Shivaji and Mirza Raja Jai Singh"
+seoTitle: "Treaty of Purandar (1665): Shivaji, Jai Singh and the 23 Forts"
 era: madhyakaal
 kab: { start: 1665, month: 6, day: 11 }
 published: 2026-11-25
+updated: 2026-11-30
 kaun: ["Chhatrapati Shivaji Maharaj", "Mirza Raja Jai Singh I", "Dilir Khan", "Aurangzeb", "Murarbaji Deshpande", "Sambhaji"]
 kahan: ["Purandar Fort (Pune district)", "Vajragad", "Kondhana", "Konkan", "Bijapur", "Agra"]
-saar: "In 1665 Aurangzeb sent Mirza Raja Jai Singh of Amber against Shivaji. After a fierce siege of Purandar Fort, the two signed the Treaty of Purandar in June 1665. Shivaji handed 23 of his forts to the Mughals and kept 12. The treaty was the biggest setback of Shivaji's life, but it also opened the way to his journey to Agra."
+saar: "The Treaty of Purandar was signed in June 1665 (on 11 June, according to most sources) between Chhatrapati Shivaji and Aurangzeb's commander Mirza Raja Jai Singh of Amber; Shivaji handed 23 of his forts to the Mughals and kept 12. It followed a fierce Mughal siege of Purandar Fort and is regarded as the biggest setback of Shivaji's life, but it also opened the way to his visit to Agra in 1666."
+description: "Signed in June 1665 (most sources say 11 June), the Treaty of Purandar made Shivaji hand 23 forts to Mirza Raja Jai Singh and keep 12. Terms and aftermath."
+wikidata: Q7837197
 tags: ["maratha", "shivaji", "mughal", "aurangzeb", "treaty", "maharashtra"]
 series: { id: maratha-shakti, order: 4 }
 sources:

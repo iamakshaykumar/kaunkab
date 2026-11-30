@@ -1,5 +1,6 @@
 ---
 title: The Panchatantra — India's Stories That Travelled Half the World
+seoTitle: "Panchatantra: Ancient Indian Fables"
 era: prachin
 kab: { start: 300, circa: true, label: "c. 300 CE (estimated)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: The Battle of Colachel — Travancore vs the Dutch (1741)
+seoTitle: "Battle of Colachel (1741): Travancore vs Dutch"
 era: madhyakaal
 kab: { start: 1741, month: 8, day: 10 }
 published: 2026-11-24

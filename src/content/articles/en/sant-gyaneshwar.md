@@ -1,5 +1,6 @@
 ---
 title: "Sant Dnyaneshwar — The Marathi Rendering of the Gita"
+seoTitle: "Sant Dnyaneshwar: The Marathi Gita"
 era: madhyakaal
 kab: { start: 1275, end: 1296, circa: true, label: "Traditional dates: 1275–1296 CE" }
 published: 2026-11-25

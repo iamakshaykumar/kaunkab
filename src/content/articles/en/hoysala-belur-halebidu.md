@@ -1,5 +1,6 @@
 ---
 title: Belur and Halebidu — The Splendour of the Hoysala Temples
+seoTitle: "Belur and Halebidu: Hoysala Temples"
 era: madhyakaal
 kab: { start: 1117, circa: true, label: "From 1117 CE (start of the Belur temple)" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "The Vakataka Dynasty — From Prabhavatigupta to Harishena"
+seoTitle: "Vakataka Dynasty (c. 250–500 CE)"
 era: prachin
 kab: { start: 250, end: 500, circa: true, label: "c. 250–500 CE" }
 published: 2026-11-24

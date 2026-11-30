@@ -1,5 +1,6 @@
 ---
 title: "The Dalai Lama's Arrival in India in 1959 and the Tibetan Community of Dharamshala"
+seoTitle: "Dalai Lama's Arrival in India (1959)"
 era: adhunik
 kab: { start: 1959, end: 1960, month: 3, day: 31, label: "31 March 1959 (Dharamshala: 1960)" }
 published: 2026-11-27

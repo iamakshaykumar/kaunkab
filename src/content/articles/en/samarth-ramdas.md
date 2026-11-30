@@ -1,5 +1,6 @@
 ---
 title: "Samarth Ramdas — Author of the Dasbodh and Manache Shlok"
+seoTitle: "Samarth Ramdas: Author of the Dasbodh"
 era: madhyakaal
 kab: { start: 1608, end: 1681, circa: true, label: "c. 1608–1681 CE" }
 published: 2026-11-25

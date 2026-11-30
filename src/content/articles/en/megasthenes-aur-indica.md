@@ -1,5 +1,6 @@
 ---
 title: "Megasthenes and 'Indica' — Mauryan India Through the Eyes of a Greek Ambassador"
+seoTitle: "Megasthenes and Indica: Mauryan India"
 era: prachin
 kab: { start: -303, end: -290, circa: true, label: "After about 303 BCE (exact date of the journey uncertain)" }
 published: 2026-11-24

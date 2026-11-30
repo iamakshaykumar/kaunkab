@@ -1,11 +1,15 @@
 ---
 title: "Simon Commission: 'Simon Go Back' (1928)"
+seoTitle: "Who Coined 'Simon Go Back'? Simon Commission Protest (1928)"
 era: adhunik
 kab: { start: 1928, end: 1930, month: 2, day: 3 }
 published: 2026-11-24
-kaun: ["John Simon", "Clement Attlee", "Lord Birkenhead", "Lala Lajpat Rai", "Jawaharlal Nehru", "Govind Ballabh Pant", "Motilal Nehru"]
+updated: 2026-11-30
+kaun: ["John Simon", "Clement Attlee", "Lord Birkenhead", "Yusuf Meherally", "Lala Lajpat Rai", "Jawaharlal Nehru", "Govind Ballabh Pant", "Motilal Nehru"]
 kahan: ["Bombay", "Lahore", "Lucknow", "Madras", "Calcutta"]
-saar: "In 1927 the British government set up the seven-member Simon Commission to consider constitutional reforms in India, and it had not a single Indian member. When it reached Bombay on 3 February 1928, there was a strike across the country and the slogan 'Simon Go Back' began to echo everywhere."
+saar: "The slogan 'Simon Go Back' is usually credited to Yusuf Meherally, a young socialist leader from Bombay who organised protests against the Simon Commission through the Bombay Youth League in 1928. The seven-member commission had not a single Indian member, so when it reached Bombay on 3 February 1928 there was a strike across the country and the slogan echoed everywhere. In Lahore on 30 October 1928, Lala Lajpat Rai, who was leading the protest march, was badly injured in a police lathi charge."
+description: "The 'Simon Go Back' slogan is usually credited to Yusuf Meherally. The commission reached Bombay on 3 Feb 1928; Lala Lajpat Rai led the Lahore protest."
+wikidata: Q1642187
 tags: ["freedom-struggle", "simon-commission", "congress", "lajpat-rai", "constitution"]
 series: { id: azadi-ki-raah, order: 14 }
 sources:
@@ -15,6 +19,11 @@ sources:
   - title: "HC Deb 03 December 1928 — Prohibited Procession, Lucknow, Hansard"
     url: https://api.parliament.uk/historic-hansard/commons/1928/dec/03/prohibited-procession-luchnow
   - title: "Jawaharlal Nehru — An Autobiography (1936)"
+  - title: "Yusuf Meherally — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Yusuf_Meherally
+  - title: "Anil Nauriya — 'Simon Go Back' — 75 years after, The Tribune, 31 October 2003"
+  - title: "Lala Lajpat Rai — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Lala_Lajpat_Rai
 image:
   src: /images/lekh/simon-commission-wapas-jao.webp
   alt: "Lala Lajpat Rai, wearing a turban, seated on a cane chair — his portrait printed in a book published in 1915"
@@ -48,9 +57,15 @@ In December 1927 the **Madras session** of the Congress passed a resolution to b
 
 On **3 February 1928** the commission reached **Bombay**. On the same day a **strike** was held across the country. Wherever the commission went — Calcutta, Madras, Lahore, Lucknow, Patna — it was greeted with black flags and the slogan **"Simon Go Back"**. Young people and students took an active part, and through this movement leaders such as Jawaharlal Nehru and Subhas Chandra Bose became more popular among the youth.
 
+## Who Coined "Simon Go Back"?
+
+The slogan "Simon Go Back" is usually credited to **Yusuf Meherally**, a young socialist leader from Bombay. In 1928 he founded the **Bombay Youth League** and organised protests against the commission; accounts say the slogan was raised when the commission landed at the Bombay port. Several sources, including an article by the historian Anil Nauriya (The Tribune, 2003), give Meherally this credit, though details of the date and setting vary between accounts.
+
+Many exam guides attribute the slogan to **Lala Lajpat Rai**. That is generally considered incorrect: Lajpat Rai did not coin it, but he led the protest march in Lahore at which it was raised (see below).
+
 ## The Lathis of Lahore and Lucknow
 
-The government suppressed the demonstrations by force in many places. On **30 October 1928** in Lahore, the police rained lathis on **Lala Lajpat Rai**, who was leading a demonstration. He died on **17 November 1928**. Bhagat Singh and his comrades took revenge for this, the details of which are in a separate article on Bhagat Singh.
+The government suppressed the demonstrations by force in many places. On **30 October 1928** the commission reached Lahore. A peaceful procession with black flags and cries of "Simon Go Back" was led there by **Lala Lajpat Rai**. On the orders of police superintendent James A. Scott the protesters were lathi-charged, and Lajpat Rai was badly injured. He is reported to have declared that the blows struck at him that day would be the last nails in the coffin of British rule in India. He died on **17 November 1928**. Sources differ on the cause of death — many link it to the injuries, some describe a heart attack, and the British government denied in Parliament that the blows caused his death. Bhagat Singh and his comrades took revenge for this, the details of which are in a separate article on Bhagat Singh.
 
 At the end of November 1928, processions in **Lucknow** were also lathi-charged, in which **Jawaharlal Nehru** and **Govind Ballabh Pant** were injured. Questions were also raised in the British Parliament on the Lucknow incident on 3 December 1928.
 

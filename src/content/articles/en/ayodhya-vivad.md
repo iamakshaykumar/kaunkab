@@ -1,5 +1,6 @@
 ---
 title: "The Ayodhya Dispute — From the Babri Demolition to the Supreme Court Verdict and the Ram Temple"
+seoTitle: "Ayodhya Dispute: Babri Demolition to Ram Temple"
 era: adhunik
 kab: { start: 1992, end: 2024, month: 12, day: 6, label: "6 December 1992 – 22 January 2024" }
 published: 2026-11-27

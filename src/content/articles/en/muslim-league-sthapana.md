@@ -1,5 +1,6 @@
 ---
 title: "The Founding of the All-India Muslim League (1906)"
+seoTitle: "Founding of the Muslim League (1906)"
 era: adhunik
 kab: { start: 1906, month: 12, day: 30 }
 published: 2026-11-25

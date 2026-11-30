@@ -1,5 +1,6 @@
 ---
 title: "Rudradaman and the Junagadh Inscription — The Story of Sudarshana Lake"
+seoTitle: "Rudradaman's Junagadh Inscription (c. 150 CE)"
 era: prachin
 kab: { start: 150, circa: true, label: "c. 150 CE (Shaka year 72)" }
 published: 2026-11-25

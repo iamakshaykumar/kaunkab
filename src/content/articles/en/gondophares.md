@@ -1,5 +1,6 @@
 ---
 title: Gondophares — The Indo-Parthian King, the Takht-i-Bahi Inscription and the Tradition of St Thomas
+seoTitle: "Gondophares: Indo-Parthian King"
 era: prachin
 kab: { start: 19, end: 46, circa: true, label: "c. 19 – 46 CE" }
 published: 2026-11-25

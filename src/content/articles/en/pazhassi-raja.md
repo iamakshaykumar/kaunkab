@@ -1,5 +1,6 @@
 ---
 title: The Struggle of Pazhassi Raja Kerala Varma (1793–1805)
+seoTitle: "Pazhassi Raja's Struggle (1793–1805)"
 era: adhunik
 kab: { start: 1793, end: 1805 }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Varahamihira and the Brihat Samhita — A 6th-Century Encyclopedia"
+seoTitle: "Varahamihira and the Brihat Samhita"
 era: prachin
 kab: { start: 505, end: 587, circa: true, label: "c. 505–587 CE" }
 published: 2026-11-24

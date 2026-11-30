@@ -1,5 +1,6 @@
 ---
 title: "Kharavela and the Hathigumpha Inscription — The Story of Kalinga's Jain Emperor"
+seoTitle: "Kharavela and the Hathigumpha Inscription"
 era: prachin
 kab: { start: -50, circa: true, label: "c. 1st century BCE (scholars differ on the date)" }
 published: 2026-11-24

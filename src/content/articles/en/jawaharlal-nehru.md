@@ -1,5 +1,6 @@
 ---
 title: Jawaharlal Nehru — From Freedom Fighter to First Prime Minister
+seoTitle: "Jawaharlal Nehru (1889–1964): First Indian PM"
 era: adhunik
 kab: { start: 1889, end: 1964, month: 11, day: 14, label: "1889–1964" }
 published: 2026-11-25

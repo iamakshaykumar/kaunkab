@@ -1,5 +1,6 @@
 ---
 title: "Kanheri Caves — A Thousand-Year-Old Buddhist Monastery in Mumbai's Forest"
+seoTitle: "Kanheri Caves, Mumbai: Buddhist Monastery"
 era: prachin
 kab: { start: -100, end: 1000, circa: true, label: "c. 1st century BCE/CE to 10th century CE" }
 published: 2026-11-25

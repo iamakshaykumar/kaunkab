@@ -1,5 +1,6 @@
 ---
 title: "The Faraizi Movement — Haji Shariatullah and Dudu Miyan in East Bengal"
+seoTitle: "Faraizi Movement (1818–1862) in East Bengal"
 era: adhunik
 kab: { start: 1818, end: 1862, label: "1818–1862 (era of Shariatullah and Dudu Miyan)" }
 published: 2026-11-27

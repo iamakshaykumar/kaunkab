@@ -1,5 +1,6 @@
 ---
 title: The Assassination of Mahatma Gandhi (30 January 1948)
+seoTitle: "Assassination of Mahatma Gandhi (1948)"
 era: adhunik
 kab: { start: 1948, end: 1949, month: 1, day: 30, label: "30 January 1948" }
 published: 2026-11-25

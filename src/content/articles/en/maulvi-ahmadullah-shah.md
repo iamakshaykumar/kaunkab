@@ -1,5 +1,6 @@
 ---
 title: "Maulvi Ahmadullah Shah — The 'Danka Shah' of Faizabad"
+seoTitle: "Maulvi Ahmadullah Shah of Faizabad (1857)"
 era: adhunik
 kab: { start: 1857, end: 1858, label: "1857–1858 (died: 5 June 1858)" }
 published: 2026-11-27

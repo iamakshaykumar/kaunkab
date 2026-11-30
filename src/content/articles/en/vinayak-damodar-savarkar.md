@@ -1,5 +1,6 @@
 ---
 title: "Vinayak Damodar Savarkar — Revolutionary, Prisoner and Ideologue of Hindutva"
+seoTitle: "V. D. Savarkar (1883–1966): Revolutionary"
 era: adhunik
 kab: { start: 1883, end: 1966, month: 5, day: 28, label: "28 May 1883 – 26 February 1966" }
 published: 2026-11-27

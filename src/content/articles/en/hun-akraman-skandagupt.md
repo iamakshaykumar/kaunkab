@@ -1,5 +1,6 @@
 ---
 title: The Hun Invasions and Skandagupta — From the Bhitari Pillar to Mihirakula
+seoTitle: "Hun Invasions and Skandagupta (c. 455–528 CE)"
 era: prachin
 kab: { start: 455, end: 528, circa: true, label: "c. 455–528 CE" }
 published: 2026-11-25

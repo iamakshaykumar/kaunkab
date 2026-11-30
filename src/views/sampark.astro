@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { langFromUrl, localize, pick, ui } from '../i18n';
+import { REPO_URL, breadcrumb, siteBase, websiteRef } from '../lib/seo';
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const L = (p: string) => localize(p, lang);
+/** Public contact address. Leave empty to show only the GitHub routes. */
+const CONTACT_EMAIL = '';
+const site = siteBase(Astro.site);
+const url = `${site}${L('/sampark/')}`;
+const title = s('संपर्क', 'Contact');
+const issues = `${REPO_URL}/issues/new/choose`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ContactPage',
+      '@id': url,
+      url,
+      name: title,
+      inLanguage: lang,
+      isPartOf: websiteRef(site, lang),
+      about: { '@id': `${site}/#organization` },
+    },
+    breadcrumb([{ name: t.siteName, url: `${site}${L('/')}` }, { name: title, url }]),
+  ],
+};
+---
+<Base title={title} description={s('कौन कब से संपर्क करें: गलती बताएँ, विषय सुझाएँ या कोई सवाल पूछें।', 'Contact Kaun Kab: report a mistake, suggest a topic or ask a question.')} jsonLd={jsonLd}>
+  <PageHero kicker={s('संपर्क', 'Contact')} title={title} lead={s('कौन कब — AMGR Foundation की पहल।', 'Kaun Kab — an initiative of AMGR Foundation.')} />
+  <div class="container prose">
+    {lang === 'en' ? (<>
+    <h2>Report a mistake or suggest a topic</h2>
+    <p>
+      The quickest way is to <a href={issues}>open an issue on GitHub</a>. Please name the article and, if you can, give a source
+      for the correction. Reports that come with a source are checked first, and when an article is corrected its updated date changes.
+      See the <a href={L('/parichay/#sudhar')}>corrections policy</a>.
+    </p>
+    {CONTACT_EMAIL && (<><h2>Email</h2><p>For anything else, including privacy questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p></>)}
+    <h2>Use our articles</h2>
+    <p>Articles are under CC BY-SA 4.0. You do not need to ask before reusing them; see <a href={L('/parichay/#shrey')}>how to give credit</a>.</p>
+    </>) : (<>
+    <h2>गलती बताएँ या विषय सुझाएँ</h2>
+    <p>
+      सबसे तेज़ तरीका है <a href={issues}>GitHub पर issue खोलना</a>। लेख का नाम बताएँ और हो सके तो सुधार का स्रोत भी दें।
+      स्रोत के साथ भेजी गई सूचना को पहले जाँचा जाता है, और सुधार होने पर लेख की अद्यतन तारीख़ बदल जाती है।
+      देखें <a href={L('/parichay/#sudhar')}>सुधार नीति</a>।
+    </p>
+    {CONTACT_EMAIL && (<><h2>ईमेल</h2><p>किसी और बात के लिए, गोपनीयता से जुड़े सवालों सहित: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p></>)}
+    <h2>हमारे लेखों का उपयोग</h2>
+    <p>लेख CC BY-SA 4.0 के तहत हैं। दोबारा उपयोग के लिए पूछने की ज़रूरत नहीं; देखें <a href={L('/parichay/#shrey')}>श्रेय कैसे दें</a>।</p>
+    </>)}
+  </div>
+</Base>

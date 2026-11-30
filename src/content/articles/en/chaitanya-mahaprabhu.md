@@ -1,5 +1,6 @@
 ---
 title: Chaitanya Mahaprabhu — Sankirtan from Navadvip to Puri
+seoTitle: "Chaitanya Mahaprabhu (1486–1534): Sankirtan"
 era: madhyakaal
 kab: { start: 1486, end: 1534 }
 published: 2026-11-25

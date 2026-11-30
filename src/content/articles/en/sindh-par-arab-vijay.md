@@ -1,5 +1,6 @@
 ---
 title: The Arab Conquest of Sindh — King Dahir and Muhammad bin Qasim
+seoTitle: "Arab Conquest of Sindh (711–713 CE)"
 era: madhyakaal
 kab: { start: 711, end: 713, label: "711–713 CE" }
 published: 2026-11-24

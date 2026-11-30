@@ -1,5 +1,6 @@
 ---
 title: "Rao Jodha and the Founding of Jodhpur-Mehrangarh (1459)"
+seoTitle: "Rao Jodha and the Founding of Jodhpur (1459)"
 era: madhyakaal
 kab: { start: 1459, month: 5, day: 12 }
 published: 2026-11-25

@@ -17,7 +17,7 @@ const t = ui(lang);
 const tr = pick(lang);
 const L = (p: string) => localize(p, lang);
 const P = lang === 'en' ? '/en' : '';
-import { LICENSE, ORG_NAME, siteBase } from '../lib/seo';
+import { LICENSE, ORG_ALT_NAMES, ORG_NAME, organization, siteBase, websiteId } from '../lib/seo';
 
 const heroImg = findImage('hero');
 const articles = await getArticles(lang);
@@ -65,26 +65,17 @@ const eraLabel: Record<string, string> = Object.fromEntries(ERAS.map((e) => [e.i
 const heroSm = findImage('hero-sm');
 const heroSrcset = heroImg && heroSm ? `${heroSm} 800w, ${heroImg} 1672w` : undefined;
 const site = siteBase(Astro.site);
-const description = tr(`कौन कब: सिंधु घाटी से स्वतंत्रता तक भारतीय इतिहास के ${articles.length} लेख, ${seriesList.length} शृंखलाएँ और समयरेखा — सरल हिंदी में, स्रोतों के साथ, मुफ़्त।`, `Kaun Kab: ${articles.length} articles, ${seriesList.length} series and a timeline of Indian history from the Indus Valley to independence — in simple English, with sources, free.`);
+const description = tr(`कौन कब: सिंधु घाटी से इक्कीसवीं सदी तक भारतीय इतिहास के ${articles.length} लेख, ${seriesList.length} शृंखलाएँ और समयरेखा — सरल हिंदी में, स्रोतों के साथ, मुफ़्त।`, `Kaun Kab: ${articles.length} articles, ${seriesList.length} series and a timeline of Indian history from the Indus Valley to the twenty-first century — in simple English, with sources, free.`);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    {
-      '@type': 'Organization',
-      '@id': `${site}/#organization`,
-      name: ORG_NAME,
-      alternateName: 'Kaun Kab',
-      url: `${site}/`,
-      logo: { '@type': 'ImageObject', url: `${site}/logo.png`, width: 512, height: 512 },
-      description: t.tagline,
-      sameAs: [repo],
-    },
+    organization(site),
     {
       '@type': 'WebSite',
-      '@id': `${site}/#website`,
+      '@id': websiteId(site, lang),
       url: `${site}${P}/`,
-      name: ORG_NAME,
-      alternateName: 'Kaun Kab',
+      name: lang === 'en' ? 'Kaun Kab' : ORG_NAME,
+      alternateName: lang === 'en' ? [ORG_NAME, 'KaunKab'] : ORG_ALT_NAMES,
       description: t.tagline,
       inLanguage: lang,
       publisher: { '@id': `${site}/#organization` },
@@ -127,7 +118,7 @@ const jsonLd = {
         <p class="eyebrow rise" style="--d: 0">{tr("ओपन सोर्स · मुफ़्त · स्रोतों के साथ", "Open source · Free · With sources")}</p>
         <h1 class="rise" style="--d: 1">{tr("भारत का इतिहास,", "India's history —")}<br /><span>{tr("कौन, कब, कहाँ", "who, when, where")}</span></h1>
         <div class="rise" style="--d: 2"><Ornament light align="left" /></div>
-        <p class="lead rise" style="--d: 3">{tr("सिंधु घाटी से स्वतंत्रता तक — सरल हिंदी में लिखी, समुदाय द्वारा जाँची गई कहानियाँ। पढ़ें, सुनें और हर लेख के अंत में छोटा क्विज़ खेलें।", "From the Indus Valley to independence — stories in simple English, checked by the community. Read, listen, and take a short quiz at the end of every article.")}</p>
+        <p class="lead rise" style="--d: 3">{tr("सिंधु घाटी से इक्कीसवीं सदी तक — सरल हिंदी में, स्रोतों के साथ लिखी कहानियाँ। पढ़ें, सुनें और हर लेख के अंत में छोटा क्विज़ खेलें।", "From the Indus Valley to the twenty-first century — stories in simple English, with sources. Read, listen to the Hindi narration, and take a short quiz at the end of every article.")}</p>
         <div class="cta rise" style="--d: 4">
           <a class="btn btn-primary btn-lg" href={L("/timeline/")}>{tr(`${t.timeline} देखें →`, `Explore the ${t.timeline} →`)}</a>
           <a class="btn btn-ghost-light btn-lg" href={L("/suno/")}>
@@ -267,7 +258,7 @@ const jsonLd = {
     <div class="jaali band-top"></div>
     <div class="container contribute-inner">
       <div>
-        <p class="kicker light">{tr("समुदाय से बनता है", "Built by the community")}</p>
+        <p class="kicker light">{tr("सबके लिए खुला", "Open to everyone")}</p>
         <h2>{tr("इतिहास लिखने में हाथ बँटाइए", "Help write history")}</h2>
         <Ornament light align="left" />
         <p class="c-lead">{tr("कौन कब पूरी तरह ओपन सोर्स है। कोई गलती दिखे या कोई विषय छूटा हो — GitHub पर कुछ ही क्लिक में सुधार भेजें। प्रोग्रामिंग जानना ज़रूरी नहीं।", "Kaun Kab is fully open source. Spot a mistake or a missing topic? Send a fix on GitHub in a few clicks. No programming needed.")}</p>

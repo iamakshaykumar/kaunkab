@@ -1,5 +1,6 @@
 ---
 title: "Gandhara and Mathura Art — The First Images of the Buddha"
+seoTitle: "Gandhara and Mathura Art: First Buddha Images"
 era: prachin
 kab: { start: 1, end: 300, circa: true, label: "c. 1st to 3rd century CE (Kushan period)" }
 published: 2026-11-24

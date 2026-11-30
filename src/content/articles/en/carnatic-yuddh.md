@@ -1,5 +1,6 @@
 ---
 title: The Carnatic Wars — The Anglo-French Rivalry in India (1746–1763)
+seoTitle: "Carnatic Wars (1746–1763): Anglo-French Rivalry"
 era: madhyakaal
 kab: { start: 1746, end: 1763 }
 published: 2026-11-25

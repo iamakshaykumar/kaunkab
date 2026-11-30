@@ -1,5 +1,6 @@
 ---
 title: "Mandu and the Malwa Sultanate — The Story of 'Shadiabad'"
+seoTitle: "Mandu and the Malwa Sultanate (1401–1562)"
 era: madhyakaal
 kab: { start: 1401, end: 1562 }
 published: 2026-11-25

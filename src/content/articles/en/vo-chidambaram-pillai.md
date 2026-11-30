@@ -1,5 +1,6 @@
 ---
 title: "V. O. Chidambaram Pillai and the Swadeshi Steam Navigation Company"
+seoTitle: "V. O. Chidambaram Pillai and Swadeshi Shipping"
 era: adhunik
 kab: { start: 1906, end: 1912, month: 10, day: 16, label: "16 October 1906 (founding of the company); life 1872–1936" }
 published: 2026-11-27

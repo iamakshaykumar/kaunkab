@@ -1,5 +1,6 @@
 ---
 title: "The Montagu-Chelmsford Reforms and the Government of India Act 1919 (Dyarchy)"
+seoTitle: "Montagu-Chelmsford Reforms (1919): Dyarchy"
 era: adhunik
 kab: { start: 1917, end: 1921 }
 published: 2026-11-25

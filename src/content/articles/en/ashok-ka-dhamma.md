@@ -1,5 +1,6 @@
 ---
 title: "Ashoka's Dhamma — Rock Edicts, Pillar Edicts and the Dhamma-Mahamatras"
+seoTitle: "Ashoka's Dhamma: Rock and Pillar Edicts"
 era: prachin
 kab: { start: -260, end: -232, circa: true, label: "c. 260 – 232 BCE" }
 published: 2026-11-25

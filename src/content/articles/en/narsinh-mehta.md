@@ -1,5 +1,6 @@
 ---
 title: Narsinh Mehta — Gujarati's Adi Kavi and 'Vaishnav Jan To'
+seoTitle: "Narsinh Mehta: Poet of 'Vaishnav Jan To'"
 era: madhyakaal
 kab: { start: 1414, end: 1481, circa: true }
 published: 2026-11-25

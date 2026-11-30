@@ -1,5 +1,6 @@
 ---
 title: "The Wahabi Movement and Titu Mir's Bamboo Fort (1831)"
+seoTitle: "Wahabi Movement and Titu Mir's Fort (1831)"
 era: adhunik
 kab: { start: 1818, end: 1831, label: "c. 1818–1831 (bamboo fort fell: 19 November 1831)" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "The Yadavas of Devagiri — The Seuna Dynasty of the Deccan"
+seoTitle: "Yadavas of Devagiri (c. 1187–1317)"
 era: madhyakaal
 kab: { start: 1187, end: 1317, circa: true, label: "c. 1187–1317 CE" }
 published: 2026-11-25

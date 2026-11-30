@@ -1,5 +1,6 @@
 ---
 title: "Lalitaditya Muktapida — The Karkota Emperor of Kashmir"
+seoTitle: "Lalitaditya Muktapida (r. 724–760): Kashmir"
 era: madhyakaal
 kab: { start: 724, end: 760, circa: true, label: "Reign: c. 724–760 CE" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: The Kadamba Dynasty — Mayurasharma, Banavasi and the First Kannada Dynasty
+seoTitle: "Kadamba Dynasty: Mayurasharma and Banavasi"
 era: prachin
 kab: { start: 345, end: 540, circa: true, label: "c. 345 – 540 CE" }
 published: 2026-11-25

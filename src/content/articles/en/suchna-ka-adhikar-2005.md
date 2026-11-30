@@ -1,5 +1,6 @@
 ---
 title: "The Right to Information Act (2005) — From People's Movement to Law"
+seoTitle: "Right to Information Act (2005)"
 era: adhunik
 kab: { start: 2005, end: 2005, month: 6, day: 15, label: "15 June 2005 (Presidential assent); 12 October 2005 (fully in force)" }
 published: 2026-11-27

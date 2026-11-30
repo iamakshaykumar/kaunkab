@@ -1,5 +1,6 @@
 ---
 title: Hammir Dev Chauhan and the Siege of Ranthambore (1301)
+seoTitle: "Hammir Dev and the Siege of Ranthambore (1301)"
 era: madhyakaal
 kab: { start: 1283, end: 1301, circa: true }
 published: 2026-11-25

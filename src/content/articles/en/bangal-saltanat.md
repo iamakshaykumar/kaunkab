@@ -1,5 +1,6 @@
 ---
 title: "The Bengal Sultanate — Two Hundred Years of Independent Rule from Gauda and Pandua"
+seoTitle: "Bengal Sultanate (1352–1576)"
 era: madhyakaal
 kab: { start: 1352, end: 1576 }
 published: 2026-11-25

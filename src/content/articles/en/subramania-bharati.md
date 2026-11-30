@@ -1,5 +1,6 @@
 ---
 title: "Subramania Bharati — Tamil's National Poet 'Mahakavi Bharathiyar'"
+seoTitle: "Subramania Bharati (1882–1921): Mahakavi"
 era: adhunik
 kab: { start: 1882, end: 1921, month: 12, day: 11, label: "11 December 1882 – 11 September 1921" }
 published: 2026-11-27

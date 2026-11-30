@@ -1,5 +1,6 @@
 ---
 title: "Mahmud Gawan — Bahmani Vizier and the Madrasa of Bidar"
+seoTitle: "Mahmud Gawan: Bahmani Vizier, Madrasa of Bidar"
 era: madhyakaal
 kab: { start: 1411, end: 1481, label: "1411–1481 CE (madrasa completed in 1472)" }
 published: 2026-11-27

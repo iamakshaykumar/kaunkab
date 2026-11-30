@@ -12,7 +12,15 @@ const EN = lang === 'en';
   <div class="container search-wrap">
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <div id="search"></div>
-    <noscript><p>{s('खोज के लिए JavaScript चालू करें।', 'Turn on JavaScript to search.')}</p></noscript>
+    <noscript>
+      <!-- without JavaScript the embedded search cannot run: send the query to Google, limited to this site -->
+      <form class="nojs-search" action="https://www.google.com/search" method="get" role="search">
+        <label for="nojs-q">{s('खोजें', 'Search')}</label>
+        <input id="nojs-q" name="q" type="search" required />
+        <input type="hidden" name="as_sitesearch" value={lang === 'en' ? 'kaunkab.com/en' : 'kaunkab.com'} />
+        <button class="btn btn-primary" type="submit">{s('Google पर खोजें', 'Search on Google')}</button>
+      </form>
+    </noscript>
 
     <section class="gsearch" aria-labelledby="gsearch-h">
       <h2 id="gsearch-h">{s("Google से खोजें", "Search with Google")}</h2>

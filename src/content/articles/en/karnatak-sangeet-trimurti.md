@@ -1,5 +1,6 @@
 ---
 title: "The Trinity of Carnatic Music: Tyagaraja, Muthuswami Dikshitar and Syama Sastri"
+seoTitle: "Trinity of Carnatic Music"
 era: adhunik
 kab: { start: 1762, end: 1847, label: "1762 – 1847" }
 published: 2026-11-27

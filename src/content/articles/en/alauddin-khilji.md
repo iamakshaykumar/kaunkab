@@ -1,5 +1,6 @@
 ---
 title: "Alauddin Khilji — Market Reforms, Defence Against the Mongols and Campaigns"
+seoTitle: "Alauddin Khilji (r. 1296–1316): Market Reforms"
 era: madhyakaal
 kab: { start: 1296, end: 1316 }
 published: 2026-11-24

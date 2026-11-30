@@ -1,5 +1,6 @@
 ---
 title: Bhimbetka — The Story of Early Humans Written on Rock
+seoTitle: "Bhimbetka Rock Shelters: Prehistoric Paintings"
 era: prachin
 kab: { start: -10000, circa: true, label: "c. 10,000 BCE (oldest paintings, Mesolithic) to the historical period; human habitation is much older still" }
 published: 2026-11-24

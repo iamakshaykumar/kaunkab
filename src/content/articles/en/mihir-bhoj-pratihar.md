@@ -1,5 +1,6 @@
 ---
 title: "Mihira Bhoja — The Peak of the Gurjara-Pratihara Empire"
+seoTitle: "Mihira Bhoja (r. 836–885): Gurjara-Pratihara"
 era: madhyakaal
 kab: { start: 836, end: 885, circa: true, label: "Reign: about 836-885 CE" }
 published: 2026-11-24

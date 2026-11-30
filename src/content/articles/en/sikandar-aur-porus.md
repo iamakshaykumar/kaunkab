@@ -1,5 +1,6 @@
 ---
 title: Alexander and Porus — The Battle of the Jhelum (Hydaspes)
+seoTitle: "Alexander and Porus: Battle of Hydaspes (326 BCE)"
 era: prachin
 kab: { start: -326 }
 published: 2026-11-24

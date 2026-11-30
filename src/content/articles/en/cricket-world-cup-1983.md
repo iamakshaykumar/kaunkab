@@ -1,5 +1,6 @@
 ---
 title: "The 1983 Cricket World Cup — The Historic Win of Kapil Dev's Team"
+seoTitle: "1983 Cricket World Cup: Kapil Dev's India Wins"
 era: adhunik
 kab: { start: 1983, end: 1983, month: 6, day: 25, label: "9 – 25 June 1983" }
 published: 2026-11-27

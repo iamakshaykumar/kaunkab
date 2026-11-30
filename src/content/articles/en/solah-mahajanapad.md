@@ -1,5 +1,6 @@
 ---
 title: The Sixteen Mahajanapadas — The Political Map of the Sixth Century BCE
+seoTitle: "Sixteen Mahajanapadas of Ancient India"
 era: prachin
 kab: { start: -600, end: -345, circa: true, label: "c. 6th–4th century BCE" }
 published: 2026-11-25

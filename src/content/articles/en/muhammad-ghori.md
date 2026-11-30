@@ -1,5 +1,6 @@
 ---
 title: "Muhammad of Ghor — The Story of the Ghurid Campaigns in India"
+seoTitle: "Muhammad of Ghor: Ghurid Invasions of India"
 era: madhyakaal
 kab: { start: 1175, end: 1206, label: "1175-1206 CE (Indian campaigns)" }
 published: 2026-11-25

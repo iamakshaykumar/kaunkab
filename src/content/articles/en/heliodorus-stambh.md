@@ -1,5 +1,6 @@
 ---
 title: The Heliodorus Pillar — A Greek Ambassador's Garuda Standard
+seoTitle: "Heliodorus Pillar: A Greek Envoy's Garuda Pillar"
 era: prachin
 kab: { start: -113, circa: true }
 published: 2026-11-25

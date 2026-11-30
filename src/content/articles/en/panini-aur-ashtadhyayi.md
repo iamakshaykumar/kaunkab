@@ -1,5 +1,6 @@
 ---
 title: Panini and the Ashtadhyayi — The Great Treatise of Sanskrit Grammar
+seoTitle: "Panini's Ashtadhyayi: Sanskrit Grammar"
 era: prachin
 kab: { start: -400, circa: true, label: "About the 5th-4th century BCE" }
 published: 2026-11-25

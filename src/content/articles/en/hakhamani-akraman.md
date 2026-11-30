@@ -1,5 +1,6 @@
 ---
 title: Achaemenid (Persian) Rule — The Provinces of Gandhara and Hindush
+seoTitle: "Achaemenid Rule in India: Gandhara and Hindush"
 era: prachin
 kab: { start: -518, end: -330, circa: true, label: "c. 518 – 330 BCE" }
 published: 2026-11-25

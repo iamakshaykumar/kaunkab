@@ -1,5 +1,6 @@
 ---
 title: The Nehru Report (1928) and Jinnah's Fourteen Points
+seoTitle: "Nehru Report (1928) and Jinnah's 14 Points"
 era: adhunik
 kab: { start: 1928, end: 1929, month: 8, day: 28 }
 published: 2026-11-25

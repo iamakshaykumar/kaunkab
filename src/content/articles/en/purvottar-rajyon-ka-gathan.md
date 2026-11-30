@@ -1,5 +1,6 @@
 ---
 title: "The Formation of the North-Eastern States (1963–1987)"
+seoTitle: "Formation of North-Eastern States (1963–87)"
 era: adhunik
 kab: { start: 1963, end: 1987, month: 12, day: 1, label: "1 December 1963 (Nagaland) – 20 February 1987 (Mizoram and Arunachal Pradesh)" }
 published: 2026-11-27

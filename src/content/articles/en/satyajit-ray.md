@@ -1,5 +1,6 @@
 ---
 title: "Satyajit Ray — From 'Pather Panchali' to an Honorary Oscar"
+seoTitle: "Satyajit Ray (1921–1992): Pather Panchali"
 era: adhunik
 kab: { start: 1921, end: 1992, month: 5, day: 2, label: "2 May 1921 – 23 April 1992" }
 published: 2026-11-27

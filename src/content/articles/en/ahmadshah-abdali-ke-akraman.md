@@ -1,5 +1,6 @@
 ---
 title: "Ahmad Shah Abdali's Invasions of India (1748–1767)"
+seoTitle: "Ahmad Shah Abdali's Invasions (1748–1767)"
 era: madhyakaal
 kab: { start: 1748, end: 1767 }
 published: 2026-11-25

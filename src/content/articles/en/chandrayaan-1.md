@@ -1,5 +1,6 @@
 ---
 title: "Chandrayaan-1 (2008) — India's First Mission to the Moon"
+seoTitle: "Chandrayaan-1 (2008): India's First Moon Mission"
 era: adhunik
 kab: { start: 2008, end: 2009, month: 10, day: 22, label: "22 October 2008 – 28 August 2009" }
 published: 2026-11-27

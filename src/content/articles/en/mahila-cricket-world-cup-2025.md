@@ -1,5 +1,6 @@
 ---
 title: "Women's Cricket World Cup 2025 — India's First Title"
+seoTitle: "Women's Cricket World Cup 2025: India's Win"
 era: adhunik
 kab: { start: 2025, end: 2025, month: 11, day: 2, label: "2 November 2025 (final)" }
 published: 2026-11-27

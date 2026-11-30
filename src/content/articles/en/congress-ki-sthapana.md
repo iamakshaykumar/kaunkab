@@ -1,5 +1,6 @@
 ---
 title: The Founding of the Indian National Congress (1885)
+seoTitle: "Founding of the Indian National Congress (1885)"
 era: adhunik
 kab: { start: 1885, month: 12, day: 28 }
 published: 2026-11-24

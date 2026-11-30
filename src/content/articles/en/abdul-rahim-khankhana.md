@@ -1,5 +1,6 @@
 ---
 title: "Abdul Rahim Khan-i-Khanan — General and Poet of 'Rahim ke Dohe'"
+seoTitle: "Abdul Rahim Khan-i-Khanan (1556–1627): Poet"
 era: madhyakaal
 kab: { start: 1556, end: 1627, label: "1556–1627 CE" }
 published: 2026-11-27

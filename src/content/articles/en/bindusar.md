@@ -1,5 +1,6 @@
 ---
 title: Bindusara — The Mauryan Emperor Between Chandragupta and Ashoka
+seoTitle: "Bindusara (r. 297–273 BCE): Mauryan Emperor"
 era: prachin
 kab: { start: -297, end: -273, circa: true, label: "Reign c. 297 – 273 BCE" }
 published: 2026-11-25

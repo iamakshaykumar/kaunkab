@@ -1,5 +1,6 @@
 ---
 title: "Ghiyas-ud-din Balban — The Theory of Kingship, Sijda-Paibos and the Defence against the Mongols"
+seoTitle: "Ghiyas-ud-din Balban (r. 1266–1287)"
 era: madhyakaal
 kab: { start: 1266, end: 1287 }
 published: 2026-11-24

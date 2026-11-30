@@ -1,5 +1,6 @@
 ---
 title: Gopal Krishna Gokhale — The Prudent Leader of the Moderates
+seoTitle: "Gopal Krishna Gokhale (1866–1915)"
 era: adhunik
 kab: { start: 1866, end: 1915, month: 5, day: 9, label: "1866–1915" }
 published: 2026-11-25

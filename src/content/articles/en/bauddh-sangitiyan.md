@@ -1,5 +1,6 @@
 ---
 title: "The Buddhist Councils — Assemblies from Rajagriha to Kashmir to Preserve the Buddha's Words"
+seoTitle: "Buddhist Councils: Rajagriha to Kashmir"
 era: prachin
 kab: { start: -480, end: 150, circa: true, label: "According to tradition: c. 5th century BCE – 2nd century CE" }
 published: 2026-11-25

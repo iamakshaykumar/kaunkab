@@ -1,5 +1,6 @@
 ---
 title: Nur Jahan — The Mughal Empress Whose Name Was on the Coins
+seoTitle: "Nur Jahan: The Mughal Empress"
 era: madhyakaal
 kab: { start: 1611, end: 1627, label: "1611–1627 CE (as Jahangir's empress)" }
 published: 2026-11-25

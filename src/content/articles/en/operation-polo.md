@@ -1,5 +1,6 @@
 ---
 title: Operation Polo — The Merger of Hyderabad with India (1948)
+seoTitle: "Operation Polo (1948): Hyderabad Merger"
 era: adhunik
 kab: { start: 1948, month: 9, day: 13, label: "13–18 September 1948" }
 published: 2026-11-25

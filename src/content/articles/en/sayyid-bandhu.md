@@ -1,5 +1,6 @@
 ---
 title: "The Sayyid Brothers — 'Kingmakers' of the Mughal Court (1713–1720)"
+seoTitle: "Sayyid Brothers: Mughal Kingmakers (1713–1720)"
 era: madhyakaal
 kab: { start: 1713, end: 1720 }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: Chandragupta Maurya and Seleucus — War, Treaty and 500 Elephants
+seoTitle: "Chandragupta Maurya and Seleucus (305–303 BCE)"
 era: prachin
 kab: { start: -305, end: -303, circa: true, label: "c. 305 – 303 BCE" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: Shyamji Krishna Varma and India House in London (1905)
+seoTitle: "Shyamji Krishna Varma and India House (1905)"
 era: adhunik
 kab: { start: 1905, end: 1910, month: 7, day: 1 }
 published: 2026-11-25

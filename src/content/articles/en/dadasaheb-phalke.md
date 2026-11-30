@@ -1,5 +1,6 @@
 ---
 title: "Dadasaheb Phalke and 'Raja Harishchandra' — the Birth of Indian Cinema"
+seoTitle: "Dadasaheb Phalke and Raja Harishchandra (1913)"
 era: adhunik
 kab: { start: 1913, month: 4, day: 21, label: "21 April 1913 (premiere); life 1870–1944" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: The India-Pakistan War (1965) and the Tashkent Declaration
+seoTitle: "India-Pakistan War 1965 and Tashkent Declaration"
 era: adhunik
 kab: { start: 1965, end: 1966, month: 8, day: 5, label: "August–September 1965" }
 published: 2026-11-25

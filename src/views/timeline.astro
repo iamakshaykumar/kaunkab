@@ -1,4 +1,5 @@
 ---
+import { pageJsonLd, siteBase } from '../lib/seo';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Timeline from '../components/Timeline.astro';
@@ -10,8 +11,9 @@ const t = ui(lang);
 const s = pick(lang);
 const L = (p: string) => localize(p, lang);
 const articles = await getArticles(lang);
+const pageDesc = s("सिंधु घाटी से इक्कीसवीं सदी तक — भारतीय इतिहास की घटनाएँ एक ही समयरेखा पर।", "From the Indus Valley to the twenty-first century — the events of Indian history on one timeline.");
 ---
-<Base title={t.timeline} description={s("सिंधु घाटी से स्वतंत्रता तक — भारतीय इतिहास की घटनाएँ एक ही समयरेखा पर।", "From the Indus Valley to independence — the events of Indian history on one timeline.")}>
+<Base title={t.timeline} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/timeline/', name: t.timeline, description: pageDesc, homeName: t.siteName })}>
   <PageHero
     kicker={s("कालक्रम", "Chronology")}
     title={t.timeline}

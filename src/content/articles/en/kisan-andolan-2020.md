@@ -1,5 +1,6 @@
 ---
 title: "The Farmers' Protest (2020–21) and the Repeal of the Three Farm Laws"
+seoTitle: "Farmers' Protest (2020–21) and Farm Laws Repeal"
 era: adhunik
 kab: { start: 2020, end: 2021, month: 9, label: "September 2020 – December 2021" }
 published: 2026-11-27

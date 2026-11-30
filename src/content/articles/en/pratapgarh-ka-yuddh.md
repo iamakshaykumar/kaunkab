@@ -1,5 +1,6 @@
 ---
 title: The Battle of Pratapgarh — Shivaji and Afzal Khan (1659)
+seoTitle: "Battle of Pratapgarh (1659): Shivaji, Afzal Khan"
 era: madhyakaal
 kab: { start: 1659, month: 11, day: 10 }
 published: 2026-11-24

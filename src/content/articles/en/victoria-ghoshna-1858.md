@@ -1,5 +1,6 @@
 ---
 title: "The Government of India Act 1858 and Queen Victoria's Proclamation"
+seoTitle: "Queen Victoria's Proclamation and 1858 Act"
 era: adhunik
 kab: { start: 1858, end: 1858, month: 11, day: 1, label: "2 August – 1 November 1858" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Kheda Satyagraha and the Ahmedabad Mill Strike (1918)"
+seoTitle: "Kheda Satyagraha (1918)"
 era: adhunik
 kab: { start: 1918, month: 3, day: 22 }
 published: 2026-11-25

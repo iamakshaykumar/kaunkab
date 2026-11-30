@@ -1,5 +1,6 @@
 ---
 title: Humayun's Exile — Chausa, Kannauj, Iran and the Return
+seoTitle: "Humayun's Exile and Return (1539–1556)"
 era: madhyakaal
 kab: { start: 1539, end: 1556 }
 published: 2026-11-24

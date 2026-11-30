@@ -1,5 +1,6 @@
 ---
 title: "Bharatendu Harishchandra and the Rise of Modern Hindi"
+seoTitle: "Bharatendu Harishchandra and Modern Hindi"
 era: adhunik
 kab: { start: 1850, end: 1885, month: 9, day: 9, label: "9 September 1850 – 6 January 1885" }
 published: 2026-11-27

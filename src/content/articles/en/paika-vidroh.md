@@ -1,5 +1,6 @@
 ---
 title: The Paika Rebellion — Odisha's Armed Struggle of 1817
+seoTitle: "Paika Rebellion (1817) of Odisha"
 era: adhunik
 kab: { start: 1817, month: 3, label: "March 1817" }
 published: 2026-11-25

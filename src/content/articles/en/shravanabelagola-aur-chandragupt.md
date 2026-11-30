@@ -1,5 +1,6 @@
 ---
 title: "Shravanabelagola — From the Tradition of Chandragupta Maurya and Bhadrabahu to Gommateshwara"
+seoTitle: "Shravanabelagola and Gommateshwara"
 era: prachin
 kab: { start: -298, end: 983, circa: true, label: "Tradition: c. 298 BCE; Gommateshwara statue: c. 981–983 CE" }
 published: 2026-11-25

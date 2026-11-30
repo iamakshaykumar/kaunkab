@@ -18,7 +18,7 @@ import { relatedArticles } from '../../lib/related';
 import { langFromUrl, pick, ui } from '../../i18n';
 import { findImage } from '../../lib/images';
 import { eraTitle } from '../../lib/eras';
-import { LICENSE, ORG_NAME, abs, breadcrumb, isoDate, siteBase } from '../../lib/seo';
+import { LICENSE, ORG_NAME, abs, breadcrumb, isoDate, isoDateTime, siteBase, websiteRef } from '../../lib/seo';
 
 interface Props {
   article: Article;
@@ -67,8 +67,10 @@ const bannerSrcset = imgPath && imgMd && imgSm ? `${imgSm} 640w, ${imgMd} 960w, 
 const bannerSizes = '(max-width: 1000px) 100vw, 840px';
 const site = siteBase(Astro.site);
 const url = `${site}${P}/lekh/${slug}/`;
-const published = isoDate(d.published);
-const modified = isoDate(d.updated ?? d.published);
+const published = isoDateTime(d.published);
+const modified = isoDateTime(d.updated ?? d.published);
+const otherLang = lang === 'en' ? 'hi' : 'en';
+const otherUrl = `${site}${otherLang === 'en' ? '/en' : ''}/lekh/${slug}/`;
 const person = (name: string) => ({ '@type': 'Person', name });
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -90,12 +92,25 @@ const jsonLd = {
       author: d.author ? person(d.author) : { '@type': 'Organization', '@id': `${site}/#organization`, name: ORG_NAME, url: `${site}/` },
       publisher: { '@type': 'Organization', '@id': `${site}/#organization`, name: ORG_NAME, logo: { '@type': 'ImageObject', url: `${site}/logo.png` } },
       isPartOf: series
-        ? [{ '@id': `${site}/#website` }, { '@type': 'CreativeWorkSeries', name: series.data.title, url: `${site}${P}/series/${d.series!.id}/` }]
-        : { '@id': `${site}/#website` },
+        ? [websiteRef(site, lang), { '@id': `${site}${P}/series/${d.series!.id}/` }]
+        : websiteRef(site, lang),
+      // the Hindi article is the original; the English one is its translation
+      ...(translated ? (lang === 'en' ? { translationOfWork: { '@id': `${otherUrl}#article` } } : { workTranslation: { '@id': `${otherUrl}#article` } }) : {}),
       ...(d.series ? { position: d.series.order } : {}),
       isAccessibleForFree: true,
       ...(story
-        ? { audio: { '@type': 'AudioObject', contentUrl: abs(story.src, site), encodingFormat: 'audio/mpeg', duration: `PT${story.seconds}S`, inLanguage: 'hi' } }
+        ? {
+            audio: {
+              '@type': 'AudioObject',
+              name: lang === 'en' ? `${d.title} (Hindi narration)` : `${d.title} — ऑडियो`,
+              description: lang === 'en' ? 'Audio narration of this article in Hindi (AI voice).' : 'इस लेख का हिंदी में ऑडियो वाचन (AI आवाज़)।',
+              contentUrl: abs(story.src, site),
+              encodingFormat: 'audio/mpeg',
+              duration: `PT${story.seconds}S`,
+              uploadDate: published,
+              inLanguage: 'hi',
+            },
+          }
         : {}),
       license: LICENSE,
       wordCount: words,
@@ -119,7 +134,7 @@ const jsonLd = {
 };
 ---
 <Base
-  title={d.title}
+  title={d.seoTitle ?? d.title}
   description={d.description ?? d.saar}
   image={imgPath}
   type="article"

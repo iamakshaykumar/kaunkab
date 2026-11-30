@@ -1,5 +1,6 @@
 ---
 title: The Brahmo Samaj — From Monotheism to Social Reform
+seoTitle: "Brahmo Samaj (1828): Monotheism, Social Reform"
 era: adhunik
 kab: { start: 1828, end: 1878, month: 8, day: 20, label: "20 August 1828 (founding of the Brahmo Sabha)" }
 published: 2026-11-25

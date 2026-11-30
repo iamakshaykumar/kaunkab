@@ -1,5 +1,6 @@
 ---
 title: The Haryanka Dynasty — Bimbisara, Ajatashatru and the Rise of Magadha
+seoTitle: "Haryanka Dynasty: Bimbisara and Ajatashatru"
 era: prachin
 kab: { start: -544, end: -413, circa: true, label: "c. 544 – 413 BCE (traditional date based on the Mahavamsa; many scholars place it about a century later)" }
 published: 2026-11-24

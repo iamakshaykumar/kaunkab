@@ -1,5 +1,6 @@
 ---
 title: "Tilka Manjhi and the Resistance of the Rajmahal Hills (1780s)"
+seoTitle: "Tilka Manjhi and the Rajmahal Hills (1780s)"
 era: adhunik
 kab: { start: 1784, end: 1785, circa: true, label: "1780s (by tradition 1784–85)" }
 published: 2026-11-27

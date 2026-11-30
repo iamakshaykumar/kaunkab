@@ -1,5 +1,6 @@
 ---
 title: "Jamsetji Tata, Tata Steel (1907) and the Beginning of Indian Industry"
+seoTitle: "Jamsetji Tata and Tata Steel (1907)"
 era: adhunik
 kab: { start: 1839, end: 1904, month: 3, day: 3, label: "3 March 1839 – 19 May 1904" }
 published: 2026-11-27

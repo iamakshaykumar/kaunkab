@@ -1,5 +1,6 @@
 ---
 title: The Government of India Act 1935 and the Provincial Elections of 1937
+seoTitle: "1937 Provincial Elections in British India"
 era: adhunik
 kab: { start: 1937, end: 1939, label: "1937–1939" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Operation Meghdoot (1984): India's Move on the Siachen Glacier"
+seoTitle: "Operation Meghdoot (1984): Siachen Glacier"
 era: adhunik
 kab: { start: 1984, month: 4, day: 13, label: "13 April 1984" }
 published: 2026-11-27

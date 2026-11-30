@@ -1,5 +1,6 @@
 ---
 title: "Kamarupa Kingdom — Bhaskaravarman, Harsha and Xuanzang"
+seoTitle: "Kamarupa Kingdom: Bhaskaravarman of Assam"
 era: prachin
 kab: { start: 350, end: 1140, circa: true, label: "c. 350 – 1140 CE" }
 published: 2026-11-25

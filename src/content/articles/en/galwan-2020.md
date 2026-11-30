@@ -1,5 +1,6 @@
 ---
 title: "The Galwan Valley Clash and the Eastern Ladakh Standoff (2020)"
+seoTitle: "Galwan Valley Clash (2020)"
 era: adhunik
 kab: { start: 2020, end: 2024, month: 6, day: 15, label: "15 June 2020 (standoff 2020–2024)" }
 published: 2026-11-27

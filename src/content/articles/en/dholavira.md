@@ -1,5 +1,6 @@
 ---
 title: "Dholavira — The Harappan Stone City in the Rann of Kutch"
+seoTitle: "Dholavira: Harappan City in the Rann of Kutch"
 era: prachin
 kab: { start: -2650, end: -1450, circa: true, label: "c. 2650 – 1450 BCE (the original excavation chronology; newer studies place the beginning earlier)" }
 published: 2026-11-24

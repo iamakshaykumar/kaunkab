@@ -1,5 +1,6 @@
 ---
 title: "The Karachi Session (1931) and the Resolution on Fundamental Rights"
+seoTitle: "Karachi Session (1931): Fundamental Rights"
 era: adhunik
 kab: { start: 1931, month: 3, label: "March 1931 (last week)" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Basavanna and the Anubhava Mantapa — The Revolution of Vachanas at Kalyana"
+seoTitle: "Basavanna and the Anubhava Mantapa"
 era: madhyakaal
 kab: { start: 1131, circa: true, label: "12th century" }
 published: 2026-11-25

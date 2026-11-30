@@ -1,5 +1,6 @@
 ---
 title: "The Lodi Dynasty — The Last Afghan Dynasty of the Delhi Sultanate"
+seoTitle: "Lodi Dynasty (1451–1526): Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1451, end: 1526 }
 published: 2026-11-24

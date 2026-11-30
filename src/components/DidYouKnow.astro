@@ -41,7 +41,15 @@ const L = (p: string) => localize(p, lang);
       body.innerHTML = `<p class="empty">${S('अभी जानकारी लोड नहीं हो सकी।', 'Could not load right now.')}</p>`;
     }
   }
-  load();
+  // fetch the JSON only when the widget is about to scroll into view (keeps it off the initial load)
+  if (root && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); load(); }
+    }, { rootMargin: '400px 0px' });
+    io.observe(root);
+  } else {
+    load();
+  }
 </script>
 
 <style>

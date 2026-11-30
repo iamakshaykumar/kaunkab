@@ -1,5 +1,6 @@
 ---
 title: Srinivasa Ramanujan — The Mathematician from Kumbakonam to Cambridge
+seoTitle: "Srinivasa Ramanujan (1887–1920): Mathematician"
 era: adhunik
 kab: { start: 1887, end: 1920, month: 12, day: 22 }
 published: 2026-11-25

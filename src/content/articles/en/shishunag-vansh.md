@@ -1,5 +1,6 @@
 ---
 title: "The Shishunaga Dynasty — The Conquest of Avanti and the Second Buddhist Council at Vaishali"
+seoTitle: "Shishunaga Dynasty of Magadha"
 era: prachin
 kab: { start: -413, end: -345, circa: true, label: "c. 413 – 345 BCE" }
 published: 2026-11-25

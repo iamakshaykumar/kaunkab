@@ -1,5 +1,6 @@
 ---
 title: Jyotirao Phule — Gulamgiri and the Satyashodhak Samaj
+seoTitle: "Jyotirao Phule: Gulamgiri, Satyashodhak Samaj"
 era: adhunik
 kab: { start: 1827, end: 1890, month: 4, day: 11, label: "1827–1890" }
 published: 2026-11-25

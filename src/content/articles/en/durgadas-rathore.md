@@ -1,5 +1,6 @@
 ---
 title: "Veer Durgadas Rathore — Marwar's Thirty-Year Struggle (1679–1707)"
+seoTitle: "Durgadas Rathore and Marwar (1679–1707)"
 era: madhyakaal
 kab: { start: 1679, end: 1707 }
 published: 2026-11-25

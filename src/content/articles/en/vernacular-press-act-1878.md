@@ -1,5 +1,6 @@
 ---
 title: "The Vernacular Press Act 1878 — Curbing Indian-Language Newspapers"
+seoTitle: "Vernacular Press Act 1878"
 era: adhunik
 kab: { start: 1878, end: 1882, month: 3, day: 14, label: "14 March 1878 – 1882" }
 published: 2026-11-27

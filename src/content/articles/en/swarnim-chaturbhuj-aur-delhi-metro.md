@@ -1,5 +1,6 @@
 ---
 title: "The Golden Quadrilateral and the Delhi Metro: New Roads and Rails for India"
+seoTitle: "Golden Quadrilateral and Delhi Metro"
 era: adhunik
 kab: { start: 2001, end: 2012, label: "2001 (Golden Quadrilateral construction begins), 24 December 2002 (Delhi Metro) – 2012" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "The India-Sri Lanka Accord (1987) and the Indian Peace Keeping Force"
+seoTitle: "India-Sri Lanka Accord (1987) and the IPKF"
 era: adhunik
 kab: { start: 1987, end: 1990, month: 7, day: 29, label: "29 July 1987 – 24 March 1990" }
 published: 2026-11-27

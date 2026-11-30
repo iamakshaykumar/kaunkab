@@ -1,5 +1,6 @@
 ---
 title: "Lingaraja Temple — The Pinnacle of Kalinga Style in Bhubaneswar"
+seoTitle: "Lingaraja Temple, Bhubaneswar"
 era: madhyakaal
 kab: { start: 1090, circa: true, label: "Latter part of the 11th century CE (approx.)" }
 published: 2026-11-25

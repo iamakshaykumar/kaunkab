@@ -1,5 +1,6 @@
 ---
 title: "Amoghavarsha I — Rashtrakuta Emperor, Poet and Patron of Scholars"
+seoTitle: "Amoghavarsha I (r. 814–878): Rashtrakuta King"
 era: madhyakaal
 kab: { start: 814, end: 878, label: "Reign c. 814–878 CE" }
 published: 2026-11-25

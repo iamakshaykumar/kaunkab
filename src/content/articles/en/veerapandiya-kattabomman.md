@@ -1,5 +1,6 @@
 ---
 title: "Veerapandiya Kattabomman and the Polygar Wars (1799)"
+seoTitle: "Veerapandiya Kattabomman and the Polygar Wars"
 era: adhunik
 kab: { start: 1799, month: 10, day: 16 }
 published: 2026-11-25

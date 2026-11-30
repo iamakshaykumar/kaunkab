@@ -1,5 +1,6 @@
 ---
 title: The Pandya Dynasty — Kings of Madurai with the Fish Banner
+seoTitle: "Pandya Dynasty: Kings of Madurai"
 era: prachin
 kab: { start: -300, end: 1335, circa: true, label: "About the 4th-3rd century BCE to the 14th century CE" }
 published: 2026-11-25

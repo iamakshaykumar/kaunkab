@@ -1,5 +1,6 @@
 ---
 title: "The Quit India Movement and the Indian National Army (1942)"
+seoTitle: "Quit India Movement and the INA (1942)"
 era: adhunik
 kab: { start: 1942, month: 8, day: 8, end: 1945 }
 published: 2026-11-24

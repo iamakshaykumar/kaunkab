@@ -1,5 +1,6 @@
 ---
 title: "The Lion Capital of Sarnath — Ashoka's Pillar, India's National Emblem"
+seoTitle: "Lion Capital of Sarnath: National Emblem"
 era: prachin
 kab: { start: -250, circa: true, label: "c. 250 BCE" }
 published: 2026-11-25

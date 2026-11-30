@@ -1,5 +1,6 @@
 ---
 title: "Muhammad Ali Jinnah — From the Congress to the Muslim League and Pakistan"
+seoTitle: "Muhammad Ali Jinnah (1876–1948)"
 era: adhunik
 kab: { start: 1876, end: 1948, label: "1876–1948" }
 published: 2026-11-27

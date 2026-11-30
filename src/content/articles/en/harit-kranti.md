@@ -1,5 +1,6 @@
 ---
 title: The Green Revolution — New Wheat Seeds and Self-Reliance in Food Grain
+seoTitle: "Green Revolution in India (1960s)"
 era: adhunik
 kab: { start: 1966, circa: true, label: "From the mid-1960s" }
 published: 2026-11-25

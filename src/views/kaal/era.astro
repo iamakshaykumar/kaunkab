@@ -8,7 +8,7 @@ import { langFromUrl, localize, pick, ui } from '../../i18n';
 import { articleUrl, getArticles, getSeriesArticles, getSeriesList, slugOf } from '../../lib/content';
 import { findImage } from '../../lib/images';
 import { getEntry, render } from 'astro:content';
-import { ORG_NAME, abs, breadcrumb, siteBase } from '../../lib/seo';
+import { ORG_NAME, abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
 
 interface Props {
   era: EraInfo;
@@ -35,7 +35,7 @@ const eraSeries = (
   .filter((x) => x.n > 0)
   .sort((a, b) => b.n - a.n || (a.s.data.order ?? 999) - (b.s.data.order ?? 999));
 
-const intro = await getEntry('kaal', era.id);
+const intro = await getEntry('kaal', `${lang}/${era.id}`);
 const Intro = intro?.body?.trim() ? (await render(intro)).Content : undefined;
 
 const SEO_TITLE: Record<string, string> = lang === 'en' ? {
@@ -63,7 +63,7 @@ const jsonLd = {
       name: SEO_TITLE[era.id] ?? eraTitle(era.id, lang),
       description: eraBlurb(era.id, lang),
       inLanguage: lang,
-      isPartOf: { '@id': `${site}/#website` },
+      isPartOf: websiteRef(site, lang),
       ...(img ? { image: abs(img, site) } : {}),
       mainEntity: {
         '@type': 'ItemList',

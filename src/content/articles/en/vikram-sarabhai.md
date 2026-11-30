@@ -1,5 +1,6 @@
 ---
 title: "Vikram Sarabhai — Father of the Indian Space Programme"
+seoTitle: "Vikram Sarabhai: Father of Indian Space Program"
 era: adhunik
 kab: { start: 1919, end: 1971, month: 8, day: 12, label: "12 August 1919 – 30 December 1971" }
 published: 2026-11-27

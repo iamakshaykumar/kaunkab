@@ -1,5 +1,6 @@
 ---
 title: "The Satavahana Dynasty — The Deccan's First Great Empire"
+seoTitle: "Satavahana Dynasty: First Deccan Empire"
 era: prachin
 kab: { start: -100, end: 225, circa: true, label: "c. 1st century BCE to early 3rd century CE" }
 published: 2026-11-24

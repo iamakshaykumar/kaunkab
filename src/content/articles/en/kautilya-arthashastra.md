@@ -1,5 +1,6 @@
 ---
 title: "Kautilya and the Arthashastra — An Ancient Treatise on Politics"
+seoTitle: "Kautilya's Arthashastra: Ancient Statecraft"
 era: prachin
 kab: { start: -320, circa: true, label: "c. 4th century BCE according to tradition; the available text was compiled in later centuries" }
 published: 2026-11-24

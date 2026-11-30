@@ -1,5 +1,6 @@
 ---
 title: "The 73rd and 74th Constitutional Amendments — Panchayati Raj and Municipalities (1992–93)"
+seoTitle: "73rd and 74th Amendments: Panchayati Raj (1992)"
 era: adhunik
 kab: { start: 1992, end: 1993, month: 12, day: 22, label: "December 1992 – June 1993" }
 published: 2026-11-27

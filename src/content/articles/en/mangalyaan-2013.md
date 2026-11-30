@@ -1,5 +1,6 @@
 ---
 title: "Mangalyaan (2013–14) — To Mars on the First Attempt"
+seoTitle: "Mangalyaan (2013–14): India's Mars Mission"
 era: adhunik
 kab: { start: 2013, end: 2014, month: 11, day: 5, label: "5 November 2013 – 24 September 2014" }
 published: 2026-11-27

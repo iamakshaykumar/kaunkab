@@ -1,5 +1,6 @@
 ---
 title: "The Qissa Khwani Bazaar Massacre (Peshawar, 1930) and Chandra Singh Garhwali"
+seoTitle: "Qissa Khwani Bazaar Massacre, Peshawar (1930)"
 era: adhunik
 kab: { start: 1930, month: 4, day: 23, label: "23 April 1930" }
 published: 2026-11-27

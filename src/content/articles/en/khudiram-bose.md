@@ -1,5 +1,6 @@
 ---
 title: "Khudiram Bose and the Muzaffarpur Bomb Case (1908)"
+seoTitle: "Khudiram Bose and the Muzaffarpur Bomb Case"
 era: adhunik
 kab: { start: 1908, month: 4, day: 30 }
 published: 2026-11-25

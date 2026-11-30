@@ -1,5 +1,6 @@
 ---
 title: "Mughal Painting — From the Hamzanama to Jahangir's Court"
+seoTitle: "Mughal Painting (c. 1550–1700)"
 era: madhyakaal
 kab: { start: 1549, end: 1707, circa: true, label: "About 1550-1700 CE" }
 published: 2026-11-25

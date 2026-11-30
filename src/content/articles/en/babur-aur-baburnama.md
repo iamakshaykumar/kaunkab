@@ -1,5 +1,6 @@
 ---
 title: "Babur and the Baburnama — A King's Frank Autobiography"
+seoTitle: "Babur and the Baburnama: Mughal Autobiography"
 era: madhyakaal
 kab: { start: 1483, end: 1530, month: 2, day: 14 }
 published: 2026-11-24

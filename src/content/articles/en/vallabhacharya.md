@@ -1,5 +1,6 @@
 ---
 title: "Vallabhacharya — Founder of Pushtimarg and Shuddhadvaita"
+seoTitle: "Vallabhacharya: Founder of Pushtimarg"
 era: madhyakaal
 kab: { start: 1479, end: 1531, label: "1479–1531 CE (traditional dates)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: Peshwa Madhavrao I — The Revival of Maratha Power after Panipat
+seoTitle: "Peshwa Madhavrao I (1761–1772)"
 era: adhunik
 kab: { start: 1761, end: 1772 }
 published: 2026-11-25

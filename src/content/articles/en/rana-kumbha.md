@@ -1,5 +1,6 @@
 ---
 title: "Rana Kumbha — The Warrior, Builder and Scholar of Mewar"
+seoTitle: "Rana Kumbha (r. 1433–1468) of Mewar"
 era: madhyakaal
 kab: { start: 1433, end: 1468 }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "General Election 2024 — Formation of the 18th Lok Sabha"
+seoTitle: "2024 Lok Sabha Election: The 18th Lok Sabha"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 4, day: 19, label: "19 April – 4 June 2024" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Yashovarman of Kannauj — Hero of the Gaudavaho and Rival of Lalitaditya"
+seoTitle: "Yashovarman of Kannauj (r. c. 725–752 CE)"
 era: madhyakaal
 kab: { start: 725, end: 752, circa: true, label: "reign c. 725–752 CE (disputed)" }
 published: 2026-11-25

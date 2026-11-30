@@ -1,5 +1,6 @@
 ---
 title: "The Sena Dynasty — Rulers of Bengal After the Palas"
+seoTitle: "Sena Dynasty of Bengal"
 era: madhyakaal
 kab: { start: 1096, end: 1230, circa: true }
 published: 2026-11-25

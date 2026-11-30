@@ -1,5 +1,6 @@
 ---
 title: "Firoz Shah Tughlaq — Canals, New Cities and the Pillars of Ashoka"
+seoTitle: "Firoz Shah Tughlaq (r. 1351–1388)"
 era: madhyakaal
 kab: { start: 1351, end: 1388 }
 published: 2026-11-25

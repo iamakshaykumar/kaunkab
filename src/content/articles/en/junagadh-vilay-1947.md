@@ -1,5 +1,6 @@
 ---
 title: The Accession of Junagadh (1947–48) — The Nawab's Decision and the Plebiscite
+seoTitle: "Accession of Junagadh (1947–48)"
 era: adhunik
 kab: { start: 1947, end: 1948, month: 8, day: 15, label: "August 1947 – February 1948" }
 published: 2026-11-25

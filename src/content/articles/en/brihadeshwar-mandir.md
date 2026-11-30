@@ -1,5 +1,6 @@
 ---
 title: Brihadeeswarar Temple — The Summit of Chola Splendour at Thanjavur
+seoTitle: "Brihadeeswarar Temple, Thanjavur (1010 CE)"
 era: madhyakaal
 kab: { start: 1010, label: "Built c. 1003–1010 CE; consecrated 1010 CE" }
 published: 2026-11-25

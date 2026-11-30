@@ -1,5 +1,6 @@
 ---
 title: "Raja Ravi Varma, His Painting and the Oleograph Press"
+seoTitle: "Raja Ravi Varma (1848–1906): Painter"
 era: adhunik
 kab: { start: 1848, end: 1906, month: 4, day: 29, label: "29 April 1848 – 2 October 1906" }
 published: 2026-11-27

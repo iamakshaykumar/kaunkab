@@ -1,5 +1,6 @@
 ---
 title: "Ramananda — The Bridge of Bhakti in North India and His Disciples"
+seoTitle: "Ramananda: Bhakti Saint of North India"
 era: madhyakaal
 kab: { start: 1400, end: 1475, circa: true }
 published: 2026-11-25

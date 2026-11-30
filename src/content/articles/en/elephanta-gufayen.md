@@ -1,5 +1,6 @@
 ---
 title: "The Elephanta Caves — Shiva's Mountain Temple in the Sea"
+seoTitle: "Elephanta Caves: Shiva Cave Temple in the Sea"
 era: prachin
 kab: { start: 550, circa: true, label: "c. 5th–6th century CE" }
 published: 2026-11-24

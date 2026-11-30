@@ -1,5 +1,6 @@
 ---
 title: "Bank Nationalisation (1969) and the End of the Privy Purses"
+seoTitle: "Bank Nationalisation (1969) and Privy Purses"
 era: adhunik
 kab: { start: 1969, end: 1971, month: 7, day: 19, label: "19 July 1969 – 1971" }
 published: 2026-11-27

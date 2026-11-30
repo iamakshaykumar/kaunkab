@@ -1,5 +1,6 @@
 ---
 title: Chandragupta II 'Vikramaditya' — Victory over the Shakas and the Peak of the Gupta Empire
+seoTitle: "Chandragupta II Vikramaditya (c. 380–415 CE)"
 era: prachin
 kab: { start: 380, end: 415, circa: true, label: "c. 380–415 CE" }
 published: 2026-11-25

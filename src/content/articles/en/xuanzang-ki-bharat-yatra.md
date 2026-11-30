@@ -1,5 +1,6 @@
 ---
 title: "Xuanzang's Journey to India — From China to Nalanda"
+seoTitle: "Xuanzang's Journey to India (629–645 CE)"
 era: prachin
 kab: { start: 629, end: 645, label: "629–645 CE" }
 published: 2026-11-24

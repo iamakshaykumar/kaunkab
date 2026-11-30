@@ -1,5 +1,6 @@
 ---
 title: Brahmagupta and Zero — When 'Nothing' Became a Number
+seoTitle: "Brahmagupta and Zero (628 CE)"
 era: prachin
 kab: { start: 628, label: "Composition of the Brahmasphutasiddhanta, 628 CE" }
 published: 2026-11-24

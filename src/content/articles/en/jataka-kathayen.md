@@ -1,5 +1,6 @@
 ---
 title: "Jataka Tales — Stories of the Buddha's Previous Births"
+seoTitle: "Jataka Tales: The Buddha's Previous Births"
 era: prachin
 kab: { start: -300, end: 500, circa: true, label: "c. 3rd century BCE to 5th century CE" }
 published: 2026-11-27

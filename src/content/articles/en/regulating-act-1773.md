@@ -1,5 +1,6 @@
 ---
 title: "Regulating Act 1773 — Parliament's First Check on the Company"
+seoTitle: "Regulating Act 1773: East India Company"
 era: adhunik
 kab: { start: 1773, end: 1784 }
 published: 2026-11-25

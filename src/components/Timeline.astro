@@ -368,7 +368,7 @@ const haystack = (a: Article) =>
   .events::before { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; transform: translateX(-50%); background: linear-gradient(var(--era), color-mix(in srgb, var(--era) 30%, transparent)); }
   .event {
     position: relative; display: grid; grid-template-columns: 1fr 64px 1fr; align-items: start; margin-bottom: 1.5rem;
-    content-visibility: auto; contain-intrinsic-size: auto 150px;
+    content-visibility: auto; contain-intrinsic-size: auto 220px;
   }
   /* desktop: interleave left/right cards so each side's card sits beside the gap of the other side */
   @media (min-width: 861px) {
@@ -440,7 +440,7 @@ const haystack = (a: Article) =>
     .chip-btn { white-space: nowrap; padding: .4rem .85rem; font-size: .92rem; }
     .find { margin-left: 0; flex: 1; min-width: 0; }
     .events::before { left: 9px; transform: none; }
-    .event { grid-template-columns: 18px 1fr; column-gap: .85rem; row-gap: .3rem; margin-bottom: 1.1rem; contain-intrinsic-size: auto 140px; }
+    .event { grid-template-columns: 18px 1fr; column-gap: .85rem; row-gap: .3rem; margin-bottom: 1.1rem; contain-intrinsic-size: auto 300px; }
     .dot { grid-column: 1; grid-row: 1; }
     .left .year, .right .year { grid-column: 2; grid-row: 1; text-align: left; font-size: 1.1rem; margin: 0; }
     .left .ev-cell, .right .ev-cell { grid-column: 2; grid-row: 2; }

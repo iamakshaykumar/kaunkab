@@ -1,5 +1,6 @@
 ---
 title: Indira Gandhi — India's First Woman Prime Minister
+seoTitle: "Indira Gandhi: India's First Woman PM"
 era: adhunik
 kab: { start: 1917, end: 1984, month: 11, day: 19, label: "1917–1984" }
 published: 2026-11-25

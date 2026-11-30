@@ -1,5 +1,6 @@
 ---
 title: "India's G20 Presidency and the New Delhi Summit (2023)"
+seoTitle: "India's G20 Presidency and Delhi Summit (2023)"
 era: adhunik
 kab: { start: 2023, end: 2023, month: 9, day: 9, label: "9–10 September 2023 (presidency: December 2022 to November 2023)" }
 published: 2026-11-27

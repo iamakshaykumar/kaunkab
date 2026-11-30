@@ -1,5 +1,6 @@
 ---
 title: The Battle of Buxar (1764) and the Grant of the Diwani
+seoTitle: "Battle of Buxar (1764) and the Diwani"
 era: adhunik
 kab: { start: 1764, end: 1765, month: 10, day: 22 }
 published: 2026-11-24

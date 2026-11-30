@@ -1,5 +1,6 @@
 ---
 title: "Nalanda Mahavihara — Ancient India's World-Famous Centre of Learning"
+seoTitle: "Nalanda Mahavihara: Ancient Indian University"
 era: prachin
 kab: { start: 450, end: 1200, circa: true, label: "From about the 5th century CE to the end of the 12th century CE" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "Nagarjuna and Shunyavada — Madhyamaka Philosophy and the Mulamadhyamakakarika"
+seoTitle: "Nagarjuna and Shunyavada: Madhyamaka"
 era: prachin
 kab: { start: 150, end: 250, circa: true, label: "About 150-250 CE" }
 published: 2026-11-25

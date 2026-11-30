@@ -1,5 +1,6 @@
 ---
 title: The Chandela Dynasty — Rulers of Jejakabhukti, Builders of Khajuraho and Kalinjar
+seoTitle: "Chandela Dynasty: Builders of Khajuraho"
 era: madhyakaal
 kab: { start: 831, end: 1315, circa: true, label: "c. 831–1315 CE" }
 published: 2026-11-25

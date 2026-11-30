@@ -1,5 +1,6 @@
 ---
 title: Humayun's Tomb — The Beginning of Mughal Garden-Tombs
+seoTitle: "Humayun's Tomb: First Mughal Garden-Tomb"
 era: madhyakaal
 kab: { start: 1565, end: 1572, circa: true }
 published: 2026-11-25

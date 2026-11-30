@@ -1,5 +1,6 @@
 ---
 title: "Yashodharman — The Conqueror of Malwa and the Defeat of the Hun Mihirakula"
+seoTitle: "Yashodharman and the Defeat of Mihirakula"
 era: prachin
 kab: { start: 528, circa: true, label: "c. 528 CE (victory over Mihirakula)" }
 published: 2026-11-25

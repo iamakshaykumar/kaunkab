@@ -1,5 +1,6 @@
 ---
 title: "Sarojini Naidu — From 'Nightingale of India' to Governor"
+seoTitle: "Sarojini Naidu (1879–1949): Nightingale of India"
 era: adhunik
 kab: { start: 1879, end: 1949, month: 2, day: 13, label: "1879–1949" }
 published: 2026-11-25

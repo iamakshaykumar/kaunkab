@@ -1,5 +1,6 @@
 ---
 title: Gandhi in South Africa — Where Satyagraha Was Born
+seoTitle: "Gandhi in South Africa (1893–1914)"
 era: adhunik
 kab: { start: 1893, end: 1914, label: "1893–1914" }
 published: 2026-11-25

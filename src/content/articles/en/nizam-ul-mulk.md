@@ -1,5 +1,6 @@
 ---
 title: Nizam-ul-Mulk Asaf Jah I — Foundation of the Hyderabad State (1724)
+seoTitle: "Nizam-ul-Mulk Asaf Jah I: Hyderabad State (1724)"
 era: madhyakaal
 kab: { start: 1724, end: 1748, month: 10, day: 11 }
 published: 2026-11-25

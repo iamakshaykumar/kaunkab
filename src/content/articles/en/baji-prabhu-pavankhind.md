@@ -1,5 +1,6 @@
 ---
 title: "Baji Prabhu Deshpande and the Battle of Pavan Khind (1660)"
+seoTitle: "Baji Prabhu and the Battle of Pavan Khind (1660)"
 era: madhyakaal
 kab: { start: 1660, month: 7, day: 13 }
 published: 2026-11-25

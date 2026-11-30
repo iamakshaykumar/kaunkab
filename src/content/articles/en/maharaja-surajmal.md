@@ -1,5 +1,6 @@
 ---
 title: "Maharaja Suraj Mal — Bharatpur and the Rise of Jat Power (1755–1763)"
+seoTitle: "Maharaja Suraj Mal of Bharatpur"
 era: madhyakaal
 kab: { start: 1755, end: 1763 }
 published: 2026-11-25

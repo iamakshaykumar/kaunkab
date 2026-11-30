@@ -1,5 +1,6 @@
 ---
 title: "Mansabdari and Jagirdari — The Backbone of the Mughal Empire"
+seoTitle: "Mansabdari and Jagirdari: Mughal System"
 era: madhyakaal
 kab: { start: 1573, end: 1707, circa: true, label: "1570s – 1707 CE" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "The Singh Sabha Movement (1873) and the Sikh Renaissance"
+seoTitle: "Singh Sabha Movement (1873)"
 era: adhunik
 kab: { start: 1873, label: "1873 — Amritsar Singh Sabha" }
 published: 2026-11-27

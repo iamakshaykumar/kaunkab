@@ -1,5 +1,6 @@
 ---
 title: "UPI (2016) and India's Digital Payments Revolution"
+seoTitle: "UPI (2016) and India's Digital Payments"
 era: adhunik
 kab: { start: 2016, month: 4, day: 11, label: "From 11 April 2016" }
 published: 2026-11-27

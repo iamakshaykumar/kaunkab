@@ -1,5 +1,6 @@
 ---
 title: "Maulana Abul Kalam Azad — Scholar, Journalist and First Education Minister"
+seoTitle: "Maulana Abul Kalam Azad (1888–1958)"
 era: adhunik
 kab: { start: 1888, end: 1958, month: 11, day: 11, label: "1888–1958" }
 published: 2026-11-25

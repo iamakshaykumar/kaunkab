@@ -1,5 +1,6 @@
 ---
 title: "India's Information Technology Revolution and Bengaluru"
+seoTitle: "India's IT Revolution and Bengaluru"
 era: adhunik
 kab: { start: 1991, end: 2000, label: "1991 (Software Technology Parks) – 2000 (the post-Y2K boom)" }
 published: 2026-11-27

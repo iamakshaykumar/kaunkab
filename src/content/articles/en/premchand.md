@@ -1,5 +1,6 @@
 ---
 title: "Munshi Premchand — The Summit of Hindi-Urdu Fiction"
+seoTitle: "Munshi Premchand (1880–1936): Hindi-Urdu Writer"
 era: adhunik
 kab: { start: 1880, end: 1936, month: 7, day: 31, label: "31 July 1880 – 8 October 1936" }
 published: 2026-11-27

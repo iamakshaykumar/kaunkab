@@ -1,5 +1,6 @@
 ---
 title: The Panchsheel Agreement (1954) — Five Principles of India-China Friendship
+seoTitle: "Panchsheel Agreement (1954): India-China"
 era: adhunik
 kab: { start: 1954, end: 1962, month: 4, day: 29, label: "29 April 1954 (in force until 1962)" }
 published: 2026-11-25

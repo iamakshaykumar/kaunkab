@@ -1,5 +1,6 @@
 ---
 title: "Lata Mangeshkar — The Nightingale of Seven Decades"
+seoTitle: "Lata Mangeshkar (1929–2022): Nightingale"
 era: adhunik
 kab: { start: 1929, end: 2022, month: 9, day: 28, label: "1929–2022" }
 published: 2026-11-27

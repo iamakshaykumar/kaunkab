@@ -1,5 +1,6 @@
 ---
 title: Tirukkural — Thiruvalluvar's Book of Ethics in 1330 Kurals
+seoTitle: "Tirukkural: Thiruvalluvar's Book of Ethics"
 era: prachin
 kab: { start: 300, end: 500, circa: true, label: "Date of composition disputed — c. 300–500 CE" }
 published: 2026-11-25

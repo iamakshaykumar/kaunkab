@@ -1,5 +1,6 @@
 ---
 title: "The Sannyasi-Fakir Rebellion — The First Long Resistance to the Company in Bengal"
+seoTitle: "Sannyasi-Fakir Rebellion in Bengal"
 era: adhunik
 kab: { start: 1763, end: 1800, circa: true }
 published: 2026-11-25

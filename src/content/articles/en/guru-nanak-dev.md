@@ -1,5 +1,6 @@
 ---
 title: Guru Nanak Dev — The Message of One Ik Onkar and Equality
+seoTitle: "Guru Nanak Dev (1469–1539): Founder of Sikhism"
 era: madhyakaal
 kab: { start: 1469, end: 1539 }
 published: 2026-11-24

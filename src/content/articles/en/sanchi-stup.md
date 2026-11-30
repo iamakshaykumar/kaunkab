@@ -1,5 +1,6 @@
 ---
 title: "The Great Stupa of Sanchi — From Ashoka to the Satavahanas"
+seoTitle: "Great Stupa of Sanchi"
 era: prachin
 kab: { start: -250, end: -50, circa: true, label: "3rd century BCE (Ashoka) to about the 1st century BCE (gateways)" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "Guru Ravidas — The Saint Who Dreamed of 'Begumpura'"
+seoTitle: "Guru Ravidas: The Saint of Begumpura"
 era: madhyakaal
 kab: { start: 1450, end: 1520, circa: true, label: "15th–16th century CE (dates uncertain)" }
 published: 2026-11-25

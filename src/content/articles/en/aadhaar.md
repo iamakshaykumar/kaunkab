@@ -1,5 +1,6 @@
 ---
 title: "Aadhaar — The World's Largest Digital Identity System"
+seoTitle: "Aadhaar: India's Digital Identity System"
 era: adhunik
 kab: { start: 2009, end: 2018, month: 1, day: 28, label: "2009–2018" }
 published: 2026-11-27

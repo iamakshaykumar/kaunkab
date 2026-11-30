@@ -1,5 +1,6 @@
 ---
 title: Battle of Talikota (1565) — The Fall of Vijayanagara's Capital
+seoTitle: "Battle of Talikota (1565): Fall of Vijayanagara"
 era: madhyakaal
 kab: { start: 1565, month: 1, day: 23, label: "23 January 1565 (the date is debated)" }
 published: 2026-11-25

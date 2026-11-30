@@ -1,5 +1,6 @@
 ---
 title: Charaka and Sushruta — Medicine and Surgery in Ancient India
+seoTitle: "Charaka and Sushruta: Ancient Indian Medicine"
 era: prachin
 kab: { start: -200, end: 500, circa: true, label: "c. last centuries BCE to the 5th-6th century CE (period of the texts' development)" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: Golconda and the Charminar — The Story of the Qutb Shahi Sultanate
+seoTitle: "Golconda, Charminar and the Qutb Shahis"
 era: madhyakaal
 kab: { start: 1518, end: 1687 }
 published: 2026-11-25

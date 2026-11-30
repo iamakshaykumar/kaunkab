@@ -1,5 +1,6 @@
 ---
 title: "Avantivarman — The King of Kashmir and the Water Works of the Engineer Suyya"
+seoTitle: "Avantivarman of Kashmir and Engineer Suyya"
 era: madhyakaal
 kab: { start: 855, end: 883 }
 published: 2026-11-25

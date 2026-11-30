@@ -1,5 +1,6 @@
 ---
 title: Gol Gumbaz — The Wonder Dome of the Adil Shahis of Bijapur
+seoTitle: "Gol Gumbaz, Bijapur: Adil Shahi Dome"
 era: madhyakaal
 kab: { start: 1627, end: 1656, label: "c. 1627–1656 CE" }
 published: 2026-11-25

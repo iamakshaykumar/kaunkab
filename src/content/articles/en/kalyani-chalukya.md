@@ -1,5 +1,6 @@
 ---
 title: The Chalukyas of Kalyani — Vikramaditya VI, Bilhana and the Mitakshara
+seoTitle: "Chalukyas of Kalyani: Vikramaditya VI"
 era: madhyakaal
 kab: { start: 973, end: 1189, circa: true }
 published: 2026-11-25

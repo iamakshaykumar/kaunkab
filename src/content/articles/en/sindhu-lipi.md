@@ -1,5 +1,6 @@
 ---
 title: The Indus Script — Signs on Seals That Remain Undeciphered
+seoTitle: "Indus Script: Undeciphered Harappan Signs"
 era: prachin
 kab: { start: -2600, end: -1900, circa: true, label: "Mature Harappan period, c. 2600–1900 BCE" }
 published: 2026-11-25

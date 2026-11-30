@@ -1,5 +1,6 @@
 ---
 title: "The Bahmani Sultanate — The First Independent Sultanate of the Deccan"
+seoTitle: "Bahmani Sultanate (1347–1527) of the Deccan"
 era: madhyakaal
 kab: { start: 1347, end: 1527, month: 8, day: 3 }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: "Raja Bhoj — The Scholar Emperor of the Paramaras of Malwa"
+seoTitle: "Raja Bhoj (r. 1010–1055): Paramara King"
 era: madhyakaal
 kab: { start: 1010, end: 1055, circa: true, label: "Reign: c. 1010–1055 CE" }
 published: 2026-11-24

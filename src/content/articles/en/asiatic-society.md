@@ -1,11 +1,14 @@
 ---
 title: "The Asiatic Society — The Beginning of Oriental Studies in Calcutta (1784)"
+seoTitle: "Who Founded the Asiatic Society? William Jones, Calcutta 1784"
 era: adhunik
 kab: { start: 1784, month: 1, day: 15 }
 published: 2026-11-25
+updated: 2026-11-30
 kaun: ["Sir William Jones", "Robert Chambers", "Warren Hastings", "James Prinsep", "H. H. Wilson", "Rajendralal Mitra"]
 kahan: ["Calcutta (Kolkata)", "Park Street"]
-saar: "On 15 January 1784 in Calcutta, the judge and linguist Sir William Jones founded the 'Asiatic Society' for the study of the history, languages and culture of Asia. Its journals and collections gave new direction to the study of Indian history — its secretary James Prinsep deciphered the Brahmi script in the 1830s and opened the way to Ashoka's inscriptions. Despite criticism of the colonial politics of knowledge, the institution is still active in Kolkata today."
+saar: "The Asiatic Society was founded in Calcutta (Kolkata) on 15 January 1784 by the judge and linguist Sir William Jones, for the study of the history, languages and culture of Asia. Its journals and collections gave new direction to the study of Indian history — its secretary James Prinsep deciphered the Brahmi script in the 1830s and opened the way to Ashoka's inscriptions. Despite criticism of the colonial politics of knowledge, the institution is still active in Kolkata today."
+description: "Sir William Jones founded the Asiatic Society in Calcutta on 15 January 1784. Its aims, its journals, and how James Prinsep deciphered the Brahmi script."
 tags: ["education", "revival", "archaeology", "east-india-company", "bengal", "scripts"]
 series: { id: company-raj, order: 11 }
 sources:

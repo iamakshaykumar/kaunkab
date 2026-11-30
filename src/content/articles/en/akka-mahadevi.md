@@ -1,5 +1,6 @@
 ---
 title: "Akka Mahadevi — The Vachana Poet of Chennamallikarjuna"
+seoTitle: "Akka Mahadevi: 12th-Century Vachana Poet"
 era: madhyakaal
 kab: { start: 1130, end: 1160, circa: true, label: "c. 1130–1160 CE (12th century)" }
 published: 2026-11-27

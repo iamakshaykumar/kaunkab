@@ -230,6 +230,16 @@ const isCurrent = (href: string) => (path.startsWith(href) ? 'page' : undefined)
     .menu-btn { display: inline-grid; }
     .word { font-size: 1.45rem; }
   }
+  /* small phones: the English wordmark is wider than the Hindi one; keep the header inside the viewport */
+  @media (max-width: 430px) {
+    .site-header { overflow-x: clip; }
+    .bar { gap: .5rem; }
+    .logo { gap: .4rem; min-width: 0; flex: 0 1 auto; }
+    .mark svg { width: 28px; height: 28px; }
+    .word { font-size: 1.15rem; white-space: nowrap; overflow: hidden; }
+    .tools { gap: .25rem; flex: none; }
+    .lang-btn { padding: 0 .5rem; }
+  }
 
   /* ---------- mobile drawer ---------- */
   .menu {
@@ -282,7 +292,7 @@ const isCurrent = (href: string) => (path.startsWith(href) ? 'page' : undefined)
   .menu .jaali { margin-top: 1.25rem; }
   :global(html.menu-open) { overflow: hidden; }
   .lang-btn {
-    display: inline-flex; align-items: center; gap: .35rem; height: 40px; padding: 0 .7rem; font-weight: 700; font-size: .9rem;
+    display: inline-flex; align-items: center; gap: .35rem; height: 44px; padding: 0 .7rem; font-weight: 700; font-size: .9rem;
     color: var(--fg); text-decoration: none; border: 1px solid var(--border); background: var(--card); transition: border-color .15s, color .15s;
   }
   .lang-btn:hover { border-color: var(--accent); color: var(--accent); }

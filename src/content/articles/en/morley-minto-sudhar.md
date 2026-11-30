@@ -1,5 +1,6 @@
 ---
 title: "The Morley-Minto Reforms (1909) and Separate Electorates"
+seoTitle: "Morley-Minto Reforms (1909)"
 era: adhunik
 kab: { start: 1909, month: 5, day: 25 }
 published: 2026-11-25

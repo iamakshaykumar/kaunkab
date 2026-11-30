@@ -1,5 +1,6 @@
 ---
 title: "Lothal — The Port City of the Harappan Civilisation"
+seoTitle: "Lothal: Harappan Port City"
 era: prachin
 kab: { start: -2400, end: -1900, circa: true, label: "c. 2400 – 1900 BCE (Harappan phase)" }
 published: 2026-11-24

@@ -1,5 +1,6 @@
 ---
 title: Harappa — The City That Gave Its Name to a Whole Civilisation
+seoTitle: "Harappa: The City of the Indus Civilisation"
 era: prachin
 kab: { start: -2600, end: -1900, circa: true, label: "Mature phase c. 2600 – 1900 BCE (settlement began centuries earlier)" }
 published: 2026-11-25

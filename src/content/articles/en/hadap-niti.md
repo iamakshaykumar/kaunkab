@@ -1,5 +1,6 @@
 ---
 title: The Doctrine of Lapse — Dalhousie and the Annexation of Princely States (1848–1856)
+seoTitle: "Doctrine of Lapse: Dalhousie (1848–1856)"
 era: adhunik
 kab: { start: 1848, end: 1856 }
 published: 2026-11-25

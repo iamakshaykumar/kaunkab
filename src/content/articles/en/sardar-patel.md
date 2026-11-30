@@ -1,5 +1,6 @@
 ---
 title: "Sardar Vallabhbhai Patel — Leader of the Peasants, the 'Iron Man' of India"
+seoTitle: "Sardar Patel (1875–1950): Iron Man of India"
 era: adhunik
 kab: { start: 1875, end: 1950, month: 10, day: 31, label: "1875–1950" }
 published: 2026-11-25

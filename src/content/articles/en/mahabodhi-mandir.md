@@ -1,5 +1,6 @@
 ---
 title: "Mahabodhi Temple, Bodh Gaya — Where Siddhartha Became the Buddha"
+seoTitle: "Mahabodhi Temple, Bodh Gaya"
 era: prachin
 kab: { start: -250, end: 600, circa: true, label: "From the 3rd century BCE (Ashoka's temple) to about the 5th–6th century CE (present temple)" }
 published: 2026-11-24

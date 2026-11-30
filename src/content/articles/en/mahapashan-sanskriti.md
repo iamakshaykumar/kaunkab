@@ -1,5 +1,6 @@
 ---
 title: "Megalithic Culture — The Stone Graves of South India"
+seoTitle: "Megalithic Culture of South India"
 era: prachin
 kab: { start: -1200, end: 300, circa: true, label: "c. 1200 BCE – 300 CE (the start date is debated)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Guru Gobind Singh and the Founding of the Khalsa Panth (1699)"
+seoTitle: "Founding of the Khalsa (1699)"
 era: madhyakaal
 kab: { start: 1699, month: 4, day: 13 }
 published: 2026-11-24

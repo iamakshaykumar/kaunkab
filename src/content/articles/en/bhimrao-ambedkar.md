@@ -1,5 +1,6 @@
 ---
 title: Dr. Bhimrao Ambedkar — Warrior for Equality and Architect of the Constitution
+seoTitle: "B. R. Ambedkar (1891–1956): Constitution Maker"
 era: adhunik
 kab: { start: 1891, end: 1956, month: 4, day: 14, label: "1891–1956" }
 published: 2026-11-25

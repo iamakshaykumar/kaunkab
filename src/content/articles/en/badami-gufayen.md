@@ -1,5 +1,6 @@
 ---
 title: "The Badami Caves — The Rock-Cut Temples of the Chalukyas"
+seoTitle: "Badami Caves: Chalukya Rock-Cut Temples"
 era: prachin
 kab: { start: 578, circa: true }
 published: 2026-11-25

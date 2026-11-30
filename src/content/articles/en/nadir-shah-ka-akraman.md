@@ -1,5 +1,6 @@
 ---
 title: "Nadir Shah's Invasion and the Battle of Karnal (1739)"
+seoTitle: "Nadir Shah's Invasion and Battle of Karnal (1739)"
 era: madhyakaal
 kab: { start: 1739, month: 2, day: 24 }
 published: 2026-11-24

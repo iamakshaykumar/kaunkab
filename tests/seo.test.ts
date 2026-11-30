@@ -71,4 +71,30 @@ describe('remark autolink', () => {
     linkTree(tree, 'x', index());
     expect(tree.children[0].children).toEqual([{ type: 'text', value: 'अशोकवाटिका' }]);
   });
+
+  // regressions found on the live site (audit run 3, 2026-11-30)
+  const links = (text: string, titles: [string, string][]) => {
+    const map = buildTermMap(titles);
+    const terms = [...map.keys()].sort((a, b) => b.length - a.length);
+    const re = new RegExp(`(?<![\\p{L}\\p{M}])(${terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\p{L}\\p{M}])`, 'gu');
+    const tree: any = para({ type: 'text', value: text });
+    linkTree(tree, 'self', { map, re });
+    return tree.children[0].children.filter((n: any) => n.type === 'link').map((n: any) => n.url);
+  };
+
+  it('never turns common words, regions or bare years into links', () => {
+    for (const t of ['आधार', 'सूचना', 'दक्कन', 'कलकत्ता', 'ओडिशा', 'केरल', 'सिकंदर']) {
+      expect(termsForTitle(t)).toEqual([]);
+    }
+    expect(termsForTitle('1991')).toEqual([]);
+    expect(termsForTitle('आधार (2009–2016) — डिजिटल पहचान')).toEqual([]);
+    expect(links('इसी आधार पर 1991 में सूचना मिली।', [['aadhaar', 'आधार (2009–2016)'], ['rti', 'सूचना का अधिकार (2005)'], ['sudhar', '1991']])).toEqual([]);
+  });
+
+  it('skips a name when the next word continues it', () => {
+    const titles: [string, string][] = [['shivaji', 'शिवाजी'], ['tukaram', 'संत तुकाराम']];
+    expect(links('शिवाजी द्वितीय गद्दी पर बैठे।', titles)).toEqual([]);
+    expect(links('तुकाराम ओंबले ने उसे पकड़ा।', titles)).toEqual([]);
+    expect(links('शिवाजी ने किला जीता और तुकाराम ने अभंग लिखे।', titles)).toEqual(['/lekh/shivaji/', '/lekh/tukaram/']);
+  });
 });

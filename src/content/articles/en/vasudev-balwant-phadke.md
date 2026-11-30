@@ -1,5 +1,6 @@
 ---
 title: "The Armed Rebellion of Vasudev Balwant Phadke (1879)"
+seoTitle: "Vasudev Balwant Phadke's Rebellion (1879)"
 era: adhunik
 kab: { start: 1879, end: 1883 }
 published: 2026-11-25

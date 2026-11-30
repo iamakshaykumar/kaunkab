@@ -1,5 +1,6 @@
 ---
 title: "Mehrgarh — The Village of South Asia's Earliest Farmers"
+seoTitle: "Mehrgarh: South Asia's Earliest Farming Village"
 era: prachin
 kab: { start: -7000, circa: true, label: "From about 7000 BCE (traditional date; new radiocarbon dates debated) to about 2600 BCE" }
 published: 2026-11-24

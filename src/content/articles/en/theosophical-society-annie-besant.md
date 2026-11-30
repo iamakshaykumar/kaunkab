@@ -1,5 +1,6 @@
 ---
 title: "The Theosophical Society (Adyar, 1882) and Annie Besant"
+seoTitle: "Theosophical Society and Annie Besant"
 era: adhunik
 kab: { start: 1882, month: 12, label: "December 1882 — headquarters at Adyar" }
 published: 2026-11-27

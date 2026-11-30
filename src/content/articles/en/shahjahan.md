@@ -1,5 +1,6 @@
 ---
 title: "Shah Jahan — The Peak of Mughal Splendour and Imprisonment in Agra Fort"
+seoTitle: "Shah Jahan (r. 1628–1658): Mughal Emperor"
 era: madhyakaal
 kab: { start: 1628, end: 1658, month: 2, day: 14 }
 published: 2026-11-25

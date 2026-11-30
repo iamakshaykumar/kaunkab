@@ -1,5 +1,6 @@
 ---
 title: "Qutb-ud-din Aibak — From Slave to First Sultan of Delhi"
+seoTitle: "Qutb-ud-din Aibak: First Sultan of Delhi"
 era: madhyakaal
 kab: { start: 1206, end: 1210, label: "1206 – 1210 CE" }
 published: 2026-11-25

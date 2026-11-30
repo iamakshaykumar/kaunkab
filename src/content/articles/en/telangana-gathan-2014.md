@@ -1,5 +1,6 @@
 ---
 title: "Formation of Telangana State (2014) and the Telangana Movement"
+seoTitle: "Formation of Telangana (2014)"
 era: adhunik
 kab: { start: 2014, end: 2014, month: 6, day: 2, label: "2 June 2014" }
 published: 2026-11-27

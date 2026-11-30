@@ -1,5 +1,6 @@
 ---
 title: "The Pulse Polio Campaign and a Polio-Free India (2014)"
+seoTitle: "Pulse Polio and Polio-Free India (2014)"
 era: adhunik
 kab: { start: 2014, end: 2014, month: 3, day: 27, label: "27 March 2014" }
 published: 2026-11-27

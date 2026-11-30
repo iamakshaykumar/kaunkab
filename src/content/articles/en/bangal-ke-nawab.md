@@ -1,5 +1,6 @@
 ---
 title: "The Nawabs of Bengal — From Murshid Quli Khan to Siraj-ud-Daulah (1717–1757)"
+seoTitle: "Nawabs of Bengal (1717–1757)"
 era: madhyakaal
 kab: { start: 1717, end: 1757 }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Amir Khusrau — 'Parrot of India', Hindavi and Sufi Music"
+seoTitle: "Amir Khusrau (1253–1325): 'Parrot of India'"
 era: madhyakaal
 kab: { start: 1253, end: 1325 }
 published: 2026-11-24

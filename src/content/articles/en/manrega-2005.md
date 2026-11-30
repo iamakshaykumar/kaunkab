@@ -1,5 +1,6 @@
 ---
 title: "The National Rural Employment Guarantee Act (MGNREGA) 2005"
+seoTitle: "MGNREGA 2005: Rural Employment Guarantee Act"
 era: adhunik
 kab: { start: 2005, end: 2025, month: 9, day: 5, label: "5 September 2005 (Act); 2 February 2006 (launch); December 2025 (replaced by a new law)" }
 published: 2026-11-27

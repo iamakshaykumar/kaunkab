@@ -1,5 +1,6 @@
 ---
 title: "Madan Lal Dhingra and the Curzon Wyllie Case in London (1909)"
+seoTitle: "Madan Lal Dhingra and Curzon Wyllie (1909)"
 era: adhunik
 kab: { start: 1909, month: 7, day: 1 }
 published: 2026-11-25

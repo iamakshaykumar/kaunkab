@@ -1,5 +1,6 @@
 ---
 title: Patanjali and the Yoga Sutras — An Ancient Text on Mastering the Mind
+seoTitle: "Patanjali's Yoga Sutras"
 era: prachin
 kab: { start: 325, end: 425, circa: true, label: "Date of composition disputed — most scholars say about 325–425 CE" }
 published: 2026-11-25

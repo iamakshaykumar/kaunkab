@@ -1,5 +1,6 @@
 ---
 title: Jayadeva and the Gita Govinda — The Immortal Lyric of Radha and Krishna
+seoTitle: "Jayadeva and the Gita Govinda"
 era: madhyakaal
 kab: { start: 1170, end: 1245, circa: true }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: Prithviraj Chauhan — The King of Ajmer between History and Legend
+seoTitle: "Prithviraj Chauhan: King of Ajmer"
 era: madhyakaal
 kab: { start: 1177, end: 1192 }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "End of Article 370 and the Reorganisation of Jammu and Kashmir (2019)"
+seoTitle: "Article 370 Abrogation (2019): Jammu and Kashmir"
 era: adhunik
 kab: { start: 2019, end: 2023, month: 8, day: 5, label: "5 August 2019 – 11 December 2023" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Reorganisation of States on Linguistic Lines (1952–1956)"
+seoTitle: "Linguistic Reorganisation of States (1952–56)"
 era: adhunik
 kab: { start: 1952, end: 1956, label: "1952–1956" }
 published: 2026-11-25

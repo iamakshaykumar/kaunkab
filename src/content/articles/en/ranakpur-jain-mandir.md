@@ -1,5 +1,6 @@
 ---
 title: "Ranakpur Jain Temple — The Four-Faced Marble Wonder of the Aravallis"
+seoTitle: "Ranakpur Jain Temple: Marble Wonder"
 era: madhyakaal
 kab: { start: 1437, circa: true, label: "Construction began c. 1437 CE (sources differ)" }
 published: 2026-11-25

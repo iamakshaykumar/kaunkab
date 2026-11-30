@@ -1,5 +1,6 @@
 ---
 title: "Rash Behari Bose — From the Delhi Bomb Case to the Indian National Army"
+seoTitle: "Rash Behari Bose (1886–1945)"
 era: adhunik
 kab: { start: 1886, end: 1945, month: 5, day: 25, label: "1886–1945" }
 published: 2026-11-25

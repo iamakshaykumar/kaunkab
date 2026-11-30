@@ -1,5 +1,6 @@
 ---
 title: "The Dasarajna Battle — The War of Ten Kings in the Rigveda"
+seoTitle: "Dasarajna: Battle of Ten Kings in the Rigveda"
 era: prachin
 kab: { start: -1400, circa: true, label: "Estimated, c. 14th century BCE (known only from the hymns of the Rigveda)" }
 published: 2026-11-25

@@ -17,7 +17,24 @@ const STOP = new Set([
   'स्वतंत्रता', 'उपनिषद', 'भारत', 'पंचतंत्र', 'बौद्ध', 'पुरी', 'मदुरै', 'मैसूर', 'जहाँगीर', 'लाल क़िले',
   'देशी रियासतों', 'भाषाई राज्यों', 'स्त्री शिक्षा', 'जोधपुर-मेहरानगढ़', 'शून्य', 'लंदन', 'दीवानी', 'पंजाब',
   'मालवा', 'गोंडवाना', 'महाजनपदों', 'संस्कृत साहित्य', 'अर्थशास्त्र', 'उनके प्रशासनिक सुधार',
+  // common words that a title happens to start with ("आधार" = "basis", "सूचना" = "information")
+  'आधार', 'सूचना', 'पुनर्निर्माण', 'बैंकों', 'आपातकाल',
+  // regions, cities and peoples: far broader than the one event/article that names them
+  'दक्कन', 'कलकत्ता', 'ओडिशा', 'केरल', 'राजपूत', 'गांधार', 'बांग्लादेश', 'बेंगलुरु', 'सिक्किम', 'जूनागढ़',
+  'मलेरकोटला', 'राष्ट्रकूट', 'विक्टोरिया',
+  // names shared by several people, or used for someone other than the article's subject
+  'सिकंदर', 'जिन्ना', 'हरिश्चंद्र', 'कल्याणी', 'पेरियार', 'सोमनाथ',
 ]);
+/**
+ * A match is skipped when the next word continues the name ("सिकंदर लोदी", "शिवाजी द्वितीय",
+ * "तुकाराम ओंबले", "नागार्जुन सागर"): the shorter term would point at the wrong person or place.
+ */
+const NEXT_BLOCK = new Set([
+  'लोदी', 'शाह', 'सूरी', 'हयात', 'मीरी', 'द्वितीय', 'तृतीय', 'चतुर्थ', 'राय', 'ओंबले', 'सागर', 'कॉलेज', 'विश्वविद्यालय',
+  'अभिलेख', 'नगर', 'मार्ग', 'स्टेशन', 'हवाई',
+]);
+/** Bare years ("1857", "1991") are dates in a sentence, not references to one article. */
+const BARE_NUMBER = /^[\d०-९]+$/;
 /** Hand-added names that the titles do not yield on their own: term -> article slug. */
 const ALIASES = {
   'शिवाजी': 'shivaji-ka-rajyabhishek',
@@ -59,7 +76,7 @@ export function termsForTitle(title) {
     const bare = t.replace(HONORIFIC, '');
     if (bare !== t && [...bare].length >= 4) add(bare);
   }
-  return out.filter((t) => [...t].length >= MIN_LEN && !STOP.has(t));
+  return out.filter((t) => [...t].length >= MIN_LEN && !STOP.has(t) && !BARE_NUMBER.test(t));
 }
 
 /** Entries are [slug, title, firstPerson?]. term -> slug. A term claimed by several articles goes to the one whose whole title it is, else it is dropped. */
@@ -144,6 +161,8 @@ export function linkTree(tree, selfSlug, index = getIndex()) {
       while (count < MAX_LINKS && (m = re.exec(child.value))) {
         const slug = map.get(m[1]);
         if (!slug || used.has(slug)) continue;
+        const nextWord = child.value.slice(m.index + m[1].length).match(/^\s+([^\s,.;:!?।()"'*]+)/u)?.[1];
+        if (nextWord && NEXT_BLOCK.has(nextWord)) continue;
         used.add(slug);
         count++;
         if (m.index > last) parts.push({ type: 'text', value: child.value.slice(last, m.index) });

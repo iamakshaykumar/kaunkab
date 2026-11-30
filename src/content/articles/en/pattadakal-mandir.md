@@ -1,5 +1,6 @@
 ---
 title: The Temples of Pattadakal — Where the Northern and Southern Styles Met
+seoTitle: "Pattadakal Temples: Chalukya Architecture"
 era: madhyakaal
 kab: { start: 740, circa: true, label: "7th–8th century CE (Virupaksha Temple about 740–745 CE)" }
 published: 2026-11-25

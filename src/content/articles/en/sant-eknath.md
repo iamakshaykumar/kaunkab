@@ -1,5 +1,6 @@
 ---
 title: "Sant Eknath — Bhagavat Commentator of Paithan and Poet of the Bharud"
+seoTitle: "Sant Eknath (c. 1533–1599) of Paithan"
 era: madhyakaal
 kab: { start: 1533, end: 1599, circa: true, label: "c. 1533–1599 CE" }
 published: 2026-11-25

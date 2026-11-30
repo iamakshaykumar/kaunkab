@@ -1,5 +1,6 @@
 ---
 title: "Atal Bihari Vajpayee — Prime Minister, Poet and Advocate of Peace"
+seoTitle: "Atal Bihari Vajpayee (1924–2018): PM and Poet"
 era: adhunik
 kab: { start: 1924, end: 2018, month: 12, day: 25, label: "1924–2018" }
 published: 2026-11-27

@@ -1,5 +1,6 @@
 ---
 title: "Bhaskaracharya and the Lilavati — Siddhanta Shiromani (1150 CE)"
+seoTitle: "Bhaskaracharya and the Lilavati (1150 CE)"
 era: madhyakaal
 kab: { start: 1150, label: "Composition of the Siddhanta Shiromani, 1150 CE" }
 published: 2026-11-27

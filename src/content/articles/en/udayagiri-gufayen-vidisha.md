@@ -1,5 +1,6 @@
 ---
 title: The Udayagiri Caves — Gupta Art Written in Stone at Vidisha
+seoTitle: "Udayagiri Caves, Vidisha: Gupta Art"
 era: prachin
 kab: { start: 401, end: 425, circa: true }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Khwaja Moinuddin Chishti — Ajmer and the Chishti Order in India"
+seoTitle: "Khwaja Moinuddin Chishti of Ajmer"
 era: madhyakaal
 kab: { start: 1192, end: 1236, circa: true }
 published: 2026-11-24

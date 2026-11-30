@@ -1,5 +1,6 @@
 ---
 title: "The Anglo-Sikh Wars and the Annexation of Punjab (1845–1849)"
+seoTitle: "Anglo-Sikh Wars (1845–1849)"
 era: adhunik
 kab: { start: 1845, end: 1849 }
 published: 2026-11-25

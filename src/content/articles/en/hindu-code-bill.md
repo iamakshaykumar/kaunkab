@@ -1,5 +1,6 @@
 ---
 title: "The Hindu Code Bill — New Laws on Marriage and Succession"
+seoTitle: "Hindu Code Bill (1955–56)"
 era: adhunik
 kab: { start: 1955, end: 1956, label: "1955–56" }
 published: 2026-11-27

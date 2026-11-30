@@ -1,5 +1,6 @@
 ---
 title: "Swami Dayananda and the Founding of the Arya Samaj (1875)"
+seoTitle: "Arya Samaj (1875): Founded by Swami Dayananda"
 era: adhunik
 kab: { start: 1875, month: 4, day: 10 }
 published: 2026-11-24

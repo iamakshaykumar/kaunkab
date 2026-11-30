@@ -1,5 +1,6 @@
 ---
 title: "Dhyan Chand and Olympic Hockey — The Golds of 1928, 1932 and 1936"
+seoTitle: "Dhyan Chand: Olympic Hockey Golds (1928–1936)"
 era: adhunik
 kab: { start: 1928, end: 1936, month: 5, day: 26 }
 published: 2026-11-25

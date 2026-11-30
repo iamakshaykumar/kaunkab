@@ -1,5 +1,6 @@
 ---
 title: Pataliputra — The Capital of Magadha at the Confluence of the Ganga and Son
+seoTitle: "Pataliputra: Ancient Capital of Magadha"
 era: prachin
 kab: { start: -490, circa: true, label: "About the 5th century BCE (from Ajatashatru's fort; traditional date, many scholars place it somewhat later)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "M. Visvesvaraya — Builder of Krishna Raja Sagara and Engineers' Day"
+seoTitle: "M. Visvesvaraya (1861–1962): Engineers' Day"
 era: adhunik
 kab: { start: 1861, end: 1962, month: 9, day: 15, label: "15 September 1861 – 14 April 1962" }
 published: 2026-11-27

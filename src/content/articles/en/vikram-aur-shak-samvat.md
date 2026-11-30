@@ -1,5 +1,6 @@
 ---
 title: "Vikram Samvat and Shaka Samvat — India's Ancient Eras of Time-Reckoning"
+seoTitle: "Vikram Samvat and Shaka Samvat"
 era: prachin
 kab: { start: -57, label: "57 BCE (the starting year of the Vikram Samvat)" }
 published: 2026-11-25

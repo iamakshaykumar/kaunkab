@@ -1,5 +1,6 @@
 ---
 title: "Khajuraho Temples — Architectural Heritage of the Chandelas"
+seoTitle: "Khajuraho Temples of the Chandelas"
 era: madhyakaal
 kab: { start: 950, end: 1050, circa: true, label: "Main period of construction: c. 950–1050 CE" }
 published: 2026-11-24

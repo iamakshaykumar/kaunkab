@@ -1,5 +1,6 @@
 ---
 title: "Accession of Jammu and Kashmir and the First India-Pakistan War (1947–1949)"
+seoTitle: "Kashmir Accession and India-Pak War (1947–49)"
 era: adhunik
 kab: { start: 1947, end: 1949, month: 10, day: 26, label: "October 1947 – January 1949" }
 published: 2026-11-25

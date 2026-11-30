@@ -1,5 +1,6 @@
 ---
 title: The Kalachuris of Tripuri — Gangeyadeva and Lakshmikarna of Chedi
+seoTitle: "Kalachuris of Tripuri (Chedi)"
 era: madhyakaal
 kab: { start: 850, end: 1212, circa: true }
 published: 2026-11-25

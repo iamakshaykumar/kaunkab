@@ -1,5 +1,6 @@
 ---
 title: "Peshwa Balaji Vishwanath — The New Architect of Maratha Power (1713–1720)"
+seoTitle: "Peshwa Balaji Vishwanath (1713–1720)"
 era: madhyakaal
 kab: { start: 1713, end: 1720, month: 11, day: 16 }
 published: 2026-11-25

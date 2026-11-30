@@ -1,5 +1,6 @@
 ---
 title: Kalidasa and the Golden Age of Sanskrit Literature
+seoTitle: "Kalidasa and Classical Sanskrit Literature"
 era: prachin
 kab: { start: 400, circa: true, label: "c. 4th–5th century CE" }
 published: 2026-11-24

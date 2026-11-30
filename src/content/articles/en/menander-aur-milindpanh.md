@@ -1,5 +1,6 @@
 ---
 title: "Menander and the Milindapanha — A Dialogue Between a Greek King and a Buddhist Monk"
+seoTitle: "Menander and the Milindapanha"
 era: prachin
 kab: { start: -165, end: -130, circa: true, label: "About 165/155-130 BCE" }
 published: 2026-11-24

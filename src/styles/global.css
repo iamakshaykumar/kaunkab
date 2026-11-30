@@ -108,7 +108,7 @@ h3 { font-size: 1.2rem; }
 .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
 .btn-primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .btn-primary:hover { box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 35%, transparent); }
-.btn-ghost-light { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .4); backdrop-filter: blur(6px); }
+.btn-ghost-light { background: rgba(20, 14, 10, .35); color: #fff; border-color: rgba(255, 255, 255, .4); }
 .btn-ghost-light:hover { border-color: #fff; background: rgba(255, 255, 255, .2); }
 
 .section { padding: 4rem 0 0; }
@@ -153,8 +153,9 @@ main:focus { outline: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
 
 /* gentle scroll-reveal where supported (CSS scroll-driven animations) */
+/* desktop only: on phones the per-card scroll timelines cost seconds of style/layout work on long pages */
 @supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
     .reveal, .article-card, .series-card, .row, .step, .ev-card, .tile {
       animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 28%;
     }
@@ -234,4 +235,12 @@ body {
     linear-gradient(var(--c), var(--c)) bottom left / var(--w) var(--l) no-repeat,
     linear-gradient(var(--c), var(--c)) bottom right / var(--l) var(--w) no-repeat,
     linear-gradient(var(--c), var(--c)) bottom right / var(--w) var(--l) no-repeat;
+}
+
+/* touch screens: give small text links and controls a 44px hit area (WCAG 2.5.5 / Lighthouse tap targets) */
+@media (pointer: coarse) {
+  .crumbs a { min-width: 44px; justify-content: center; }
+  .link-arrow, .st-read, .site-footer .bottom a, .aside .edit, .share { display: inline-flex; align-items: center; min-height: 44px; }
+  .aside .toc summary { min-height: 44px; display: flex; align-items: center; }
+  .sources li a { display: inline-block; padding-block: .6rem; }
 }

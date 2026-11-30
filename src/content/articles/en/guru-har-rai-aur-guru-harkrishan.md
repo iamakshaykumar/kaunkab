@@ -1,5 +1,6 @@
 ---
 title: "Guru Har Rai and Guru Har Krishan — the Seventh and Eighth Sikh Gurus"
+seoTitle: "Guru Har Rai and Guru Har Krishan"
 era: madhyakaal
 kab: { start: 1644, end: 1664, label: "1644–1664 CE (the guruships of both Gurus)" }
 published: 2026-11-27

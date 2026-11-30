@@ -1,5 +1,6 @@
 ---
 title: "Sant Namdev — The Voice of Devotion from Pandharpur to Punjab"
+seoTitle: "Sant Namdev: Pandharpur to Punjab"
 era: madhyakaal
 kab: { start: 1270, end: 1350, circa: true, label: "1270–1350 CE according to tradition" }
 published: 2026-11-25

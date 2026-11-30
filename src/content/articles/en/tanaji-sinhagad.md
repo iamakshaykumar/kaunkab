@@ -1,5 +1,6 @@
 ---
 title: Tanaji Malusare and the Conquest of Sinhagad (1670)
+seoTitle: "Tanaji Malusare and Sinhagad (1670)"
 era: madhyakaal
 kab: { start: 1670, month: 2, day: 4 }
 published: 2026-11-25

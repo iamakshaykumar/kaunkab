@@ -1,5 +1,6 @@
 ---
 title: Jagadish Chandra Bose — From Radio Waves to the Pulse of Plants
+seoTitle: "Jagadish Chandra Bose: Radio Waves and Plants"
 era: adhunik
 kab: { start: 1858, end: 1937, month: 11, day: 30 }
 published: 2026-11-25

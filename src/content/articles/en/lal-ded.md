@@ -1,5 +1,6 @@
 ---
 title: "Lal Ded (Lalleshwari) — The Vakh Poetess of Kashmir"
+seoTitle: "Lal Ded (Lalleshwari): Kashmiri Mystic Poet"
 era: madhyakaal
 kab: { start: 1320, end: 1392, circa: true, label: "c. 14th century" }
 published: 2026-11-25

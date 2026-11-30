@@ -1,5 +1,6 @@
 ---
 title: Jahangir — The Chain of Justice, the Tuzuk and the Nature-Loving Emperor
+seoTitle: "Jahangir (r. 1605–1627): Mughal Emperor"
 era: madhyakaal
 kab: { start: 1605, end: 1627, month: 11, day: 3 }
 published: 2026-11-25

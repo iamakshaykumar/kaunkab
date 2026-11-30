@@ -1,5 +1,6 @@
 ---
 title: "Rabindranath Tagore — Gitanjali, the Nobel Prize and Santiniketan"
+seoTitle: "Rabindranath Tagore: Gitanjali and Nobel Prize"
 era: adhunik
 kab: { start: 1861, end: 1941, month: 5, day: 7 }
 published: 2026-11-25

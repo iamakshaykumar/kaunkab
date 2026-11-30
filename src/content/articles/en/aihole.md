@@ -1,5 +1,6 @@
 ---
 title: "Aihole — Cradle of Temple Architecture and Ravikirti's Inscription"
+seoTitle: "Aihole: Cradle of Indian Temple Architecture"
 era: prachin
 kab: { start: 634, label: "634–635 CE (Ravikirti's Aihole inscription)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "From Uri to Balakot — the Surgical Strike and the Air Strike (2016–2019)"
+seoTitle: "Uri Surgical Strike and Balakot (2016–2019)"
 era: adhunik
 kab: { start: 2016, end: 2019, month: 9, day: 18, label: "18 September 2016 – 1 March 2019" }
 published: 2026-11-27

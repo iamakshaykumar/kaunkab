@@ -1,5 +1,6 @@
 ---
 title: C. V. Raman and the Raman Effect — The Discovery of the Scattering of Light
+seoTitle: "C. V. Raman and the Raman Effect (1928)"
 era: adhunik
 kab: { start: 1928, end: 1930, month: 2, day: 28 }
 published: 2026-11-25

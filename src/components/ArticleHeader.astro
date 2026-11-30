@@ -54,13 +54,14 @@ const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
     <span>{s("प्रकाशित", "Published")}: <time datetime={isoDate(d.published)}>{formatDate(d.published, lang)}</time></span>
     {updated && <span>{s("अद्यतन", "Updated")}: <time datetime={isoDate(updated)}>{formatDate(updated, lang)}</time></span>}
   </p>
-  <slot />
   {img && (
     <figure class="banner">
       <img src={img} srcset={srcset} sizes={sizes} alt={d.image?.alt ?? d.title} width="1600" height="900" fetchpriority="high" />
       {d.image?.credit && <figcaption>{d.image.credit}</figcaption>}
     </figure>
   )}
+  <!-- the audio player comes after the lead and banner, so the summary stays one extractable answer block -->
+  <slot />
 </header>
 
 <script>

@@ -1,5 +1,6 @@
 ---
 title: "The Merger of the French Settlements with India — From Chandannagar to Puducherry"
+seoTitle: "Merger of French India with India (1954–1962)"
 era: adhunik
 kab: { start: 1954, end: 1962, month: 11, day: 1 }
 published: 2026-11-25

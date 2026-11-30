@@ -1,5 +1,6 @@
 ---
 title: "The Nirbhaya Case (2012) — Public Outrage and Change in the Law"
+seoTitle: "Nirbhaya Case (2012) and the Change in Law"
 era: adhunik
 kab: { start: 2012, end: 2013, month: 12, day: 16, label: "16 December 2012 – 2 April 2013" }
 published: 2026-11-27

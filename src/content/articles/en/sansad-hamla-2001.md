@@ -1,5 +1,6 @@
 ---
 title: "The Terrorist Attack on Parliament (2001) and Operation Parakram"
+seoTitle: "2001 Parliament Attack and Operation Parakram"
 era: adhunik
 kab: { start: 2001, end: 2002, month: 12, day: 13, label: "13 December 2001 (attack); December 2001 – October 2002 (military standoff)" }
 published: 2026-11-27

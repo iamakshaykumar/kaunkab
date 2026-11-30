@@ -1,5 +1,6 @@
 ---
 title: The Red Fort Trials of the Indian National Army (1945–46)
+seoTitle: "INA Red Fort Trials (1945–46)"
 era: adhunik
 kab: { start: 1945, end: 1946, month: 11, day: 5 }
 published: 2026-11-25

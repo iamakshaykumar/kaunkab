@@ -1,5 +1,6 @@
 ---
 title: "The Abolition of Sati — Bengal Regulation XVII (1829)"
+seoTitle: "Abolition of Sati (1829): Regulation XVII"
 era: adhunik
 kab: { start: 1829, month: 12, day: 4 }
 published: 2026-11-25

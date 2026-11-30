@@ -1,5 +1,6 @@
 ---
 title: "The Mongol Invasions and the Defence of the Delhi Sultanate (1221–1306)"
+seoTitle: "Mongol Invasions of India (1221–1306)"
 era: madhyakaal
 kab: { start: 1221, end: 1306 }
 published: 2026-11-25

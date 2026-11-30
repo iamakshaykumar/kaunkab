@@ -1,11 +1,14 @@
 ---
 title: "The Malabar Rebellion (1921)"
+seoTitle: "Malabar Rebellion 1921 (Moplah Revolt): Causes and Debate"
 era: adhunik
 kab: { start: 1921, end: 1922, month: 8, day: 20, label: "1921–1922" }
 published: 2026-11-25
+updated: 2026-11-30
 kaun: ["Ali Musliyar", "Variyankunnath Kunhahammed Haji", "Chembrasseri Thangal", "Seethi Koya Thangal", "K. P. Kesava Menon"]
 kahan: ["Tirurangadi", "Pookkottur", "Ernad and Valluvanad taluks (Malappuram, Kerala)", "Tirur", "Podanur"]
-saar: "In August 1921 a revolt of Mappila (Moplah) peasants broke out in the Malabar district of the Madras Presidency, with roots both in the exploitation of the landlord-tenant system and in the Khilafat-Non-Cooperation movement. There was violence against British officials, landlords and, in many places, ordinary Hindus, and thousands of rebels were killed in British repression. Historians are still divided over how to interpret it."
+saar: "The Malabar Rebellion (Moplah Rebellion) was a revolt of Mappila peasants that broke out in August 1921 in the Malabar district of the Madras Presidency (today northern Kerala), with roots both in the exploitation of the landlord-tenant system and in the Khilafat-Non-Cooperation movement. There was violence against British officials, landlords and, in many places, ordinary Hindus, and thousands of rebels were killed in British repression under martial law; the revolt was suppressed by early 1922. Historians are still divided over how to interpret it."
+description: "In August 1921 Mappila tenants in Malabar rose against landlords and British rule. Martial law, the Wagon Tragedy of 19 Nov 1921 and the historians' debate."
 tags: ["malabar-rebellion", "mappila", "khilafat", "peasant-movement", "kerala", "british-rule", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 9 }
 sources:

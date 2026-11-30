@@ -1,5 +1,6 @@
 ---
 title: "Anushilan Samiti, Jugantar and the Alipore Bomb Case"
+seoTitle: "Anushilan Samiti and the Alipore Bomb Case"
 era: adhunik
 kab: { start: 1902, end: 1909, label: "1902–1909" }
 published: 2026-11-25

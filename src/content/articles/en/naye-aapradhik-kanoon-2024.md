@@ -1,5 +1,6 @@
 ---
 title: "New Criminal Laws (2024) — Bharatiya Nyaya Sanhita, Nagarik Suraksha Sanhita and Sakshya Adhiniyam"
+seoTitle: "New Criminal Laws 2024: BNS, BNSS, BSA"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 7, day: 1, label: "1 July 2024 (date of commencement)" }
 published: 2026-11-27

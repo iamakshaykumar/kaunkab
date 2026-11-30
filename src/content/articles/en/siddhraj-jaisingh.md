@@ -1,5 +1,6 @@
 ---
 title: Siddharaja Jayasimha — The Mighty King of the Chaulukya Dynasty of Gujarat
+seoTitle: "Siddharaja Jayasimha (r. 1092–1142) of Gujarat"
 era: madhyakaal
 kab: { start: 1092, end: 1142, circa: true, label: "Reign c. 1092–1142 CE" }
 published: 2026-11-25

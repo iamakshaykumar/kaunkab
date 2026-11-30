@@ -1,5 +1,6 @@
 ---
 title: "Lord Ripon and the Resolution on Local Self-Government (1882)"
+seoTitle: "Lord Ripon and Local Self-Government (1882)"
 era: adhunik
 kab: { start: 1882, month: 5, day: 18, label: "18 May 1882" }
 published: 2026-11-27

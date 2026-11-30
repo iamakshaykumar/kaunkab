@@ -1,5 +1,6 @@
 ---
 title: "The Mountbatten Plan and the Indian Independence Act (1947)"
+seoTitle: "Mountbatten Plan and Independence Act (1947)"
 era: adhunik
 kab: { start: 1947, end: 1947, month: 6, day: 3, label: "3 June – 17 August 1947" }
 published: 2026-11-27

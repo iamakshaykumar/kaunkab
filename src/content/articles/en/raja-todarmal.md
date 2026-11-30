@@ -1,5 +1,6 @@
 ---
 title: "Raja Todar Mal — Architect of Akbar's Land Revenue System"
+seoTitle: "Raja Todar Mal: Akbar's Revenue System"
 era: madhyakaal
 kab: { start: 1580, label: "Dahsala system, 1580 CE" }
 published: 2026-11-25

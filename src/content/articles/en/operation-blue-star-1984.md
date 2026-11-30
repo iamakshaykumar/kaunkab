@@ -1,5 +1,6 @@
 ---
 title: "Operation Blue Star (1984) and the Events That Followed"
+seoTitle: "Operation Blue Star (1984)"
 era: adhunik
 kab: { start: 1984, end: 1984, month: 6, day: 1, label: "1–10 June 1984" }
 published: 2026-11-27

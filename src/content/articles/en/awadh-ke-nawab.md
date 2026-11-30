@@ -1,5 +1,6 @@
 ---
 title: "The Nawabs of Awadh — From Saadat Khan to the Culture of Lucknow (1722–1856)"
+seoTitle: "Nawabs of Awadh (1722–1856)"
 era: madhyakaal
 kab: { start: 1722, end: 1856 }
 published: 2026-11-25

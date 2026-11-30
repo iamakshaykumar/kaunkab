@@ -1,5 +1,6 @@
 ---
 title: "Faxian's Journey to India — A Chinese Witness to the Gupta Age"
+seoTitle: "Faxian's Journey to India (399–412 CE)"
 era: prachin
 kab: { start: 399, end: 412 }
 published: 2026-11-24

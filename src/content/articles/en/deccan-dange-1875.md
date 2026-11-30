@@ -1,5 +1,6 @@
 ---
 title: "The Deccan Peasant Riots (1875) and the Deccan Agriculturists' Relief Act"
+seoTitle: "Deccan Riots (1875) and the Relief Act"
 era: adhunik
 kab: { start: 1875, end: 1879, month: 5, day: 12, label: "12 May 1875 – 1879" }
 published: 2026-11-27

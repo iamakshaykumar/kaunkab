@@ -1,5 +1,6 @@
 ---
 title: The Chera Dynasty — Kings of the Bow Banner and the Pepper Trade of Muziris
+seoTitle: "Chera Dynasty: Muziris and the Pepper Trade"
 era: prachin
 kab: { start: -300, end: 1124, circa: true, label: "c. 3rd century BCE to the early 12th century CE" }
 published: 2026-11-25

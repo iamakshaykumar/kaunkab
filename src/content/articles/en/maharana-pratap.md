@@ -1,5 +1,6 @@
 ---
 title: "Maharana Pratap — The Proud Ruler of Mewar (1572–1597)"
+seoTitle: "Maharana Pratap (r. 1572–1597): Ruler of Mewar"
 era: madhyakaal
 kab: { start: 1572, end: 1597 }
 published: 2026-11-25

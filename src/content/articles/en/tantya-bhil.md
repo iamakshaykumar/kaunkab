@@ -1,5 +1,6 @@
 ---
 title: "Tantya Bhil (Tantya Mama), the People's Hero of Nimar"
+seoTitle: "Tantya Bhil (Tantya Mama) of Nimar"
 era: adhunik
 kab: { start: 1878, end: 1889, label: "1878 – 4 December 1889" }
 published: 2026-11-27

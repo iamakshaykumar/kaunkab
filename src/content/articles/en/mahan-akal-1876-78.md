@@ -1,5 +1,6 @@
 ---
 title: "The Great Famine of 1876–78 (Madras Famine) and the Famine Commission"
+seoTitle: "Great Famine of 1876–78 (Madras Famine)"
 era: adhunik
 kab: { start: 1876, end: 1878, label: "1876 – 1878" }
 published: 2026-11-27

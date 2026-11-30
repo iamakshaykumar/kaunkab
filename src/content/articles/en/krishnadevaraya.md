@@ -1,5 +1,6 @@
 ---
 title: "Krishnadevaraya — The Most Famous Emperor of Vijayanagara"
+seoTitle: "Krishnadevaraya (r. 1509–1529): Vijayanagara"
 era: madhyakaal
 kab: { start: 1509, end: 1529 }
 published: 2026-11-25

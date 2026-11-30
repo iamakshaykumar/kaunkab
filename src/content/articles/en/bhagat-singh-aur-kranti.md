@@ -1,5 +1,6 @@
 ---
 title: "Bhagat Singh and the Revolutionary Movement (1928–1931)"
+seoTitle: "Bhagat Singh and the Revolutionaries (1928–31)"
 era: adhunik
 kab: { start: 1928, end: 1931, month: 3, day: 23 }
 published: 2026-11-24

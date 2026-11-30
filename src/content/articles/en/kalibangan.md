@@ -1,5 +1,6 @@
 ---
 title: Kalibangan — A Settlement on the Ghaggar Older Than Harappa
+seoTitle: "Kalibangan: Indus Valley Site on the Ghaggar"
 era: prachin
 kab: { start: -3500, end: -1750, circa: true, label: "c. 3500 – 1750 BCE (approximate; scholars differ on the chronology)" }
 published: 2026-11-25

@@ -1,5 +1,6 @@
 ---
 title: "Vardhamana Mahavira — The Twenty-Fourth Tirthankara of Jainism"
+seoTitle: "Mahavira: 24th Tirthankara of Jainism"
 era: prachin
 kab: { start: -599, end: -527, circa: true, label: "Traditional dates 599 – 527 BCE (many scholars place him about a century later)" }
 published: 2026-11-25

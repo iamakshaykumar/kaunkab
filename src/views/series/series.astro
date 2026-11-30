@@ -6,7 +6,7 @@ import { articleUrl, getSeriesArticles, getSeriesList, slugOf, type Article, typ
 import { formatKab } from '../../lib/dates';
 import { findImage } from '../../lib/images';
 import { render } from 'astro:content';
-import { ORG_NAME, abs, breadcrumb, siteBase } from '../../lib/seo';
+import { ORG_NAME, abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
 
 interface Props {
@@ -37,7 +37,7 @@ const jsonLd = {
       name: series.data.title,
       description: series.data.description,
       inLanguage: lang,
-      isPartOf: { '@id': `${site}/#website` },
+      isPartOf: websiteRef(site, lang),
       ...(img ? { image: abs(img, site) } : {}),
       mainEntity: {
         '@type': 'ItemList',

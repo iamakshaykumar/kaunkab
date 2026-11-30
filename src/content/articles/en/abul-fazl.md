@@ -1,5 +1,6 @@
 ---
 title: "Abul Fazl — Author of the Akbarnama and the Ain-i-Akbari"
+seoTitle: "Abul Fazl: Author of the Akbarnama"
 era: madhyakaal
 kab: { start: 1551, end: 1602 }
 published: 2026-11-25

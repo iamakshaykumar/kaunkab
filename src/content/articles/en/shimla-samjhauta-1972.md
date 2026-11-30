@@ -1,5 +1,6 @@
 ---
 title: "The Simla Agreement (1972) — India-Pakistan Peace After the 1971 War"
+seoTitle: "Simla Agreement (1972): India-Pakistan"
 era: adhunik
 kab: { start: 1972, month: 7, day: 2, label: "2 July 1972" }
 published: 2026-11-25

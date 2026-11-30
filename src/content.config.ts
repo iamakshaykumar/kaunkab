@@ -26,6 +26,8 @@ const articles = defineCollection({
   schema: z
     .object({
       title: z.string().min(1),
+      /** shorter, query-shaped title for the <title> tag (site name is appended); falls back to `title` */
+      seoTitle: z.string().max(70).optional(),
       era: z.enum(ERA_IDS),
       kab,
       published: z.coerce.date(),
@@ -74,9 +76,9 @@ const series = defineCollection({
   schema: z.object({ title: z.string(), description: z.string(), order: z.number().int().optional() }),
 });
 
-/** Optional long intro for each era page (src/content/kaal/<era>.md, body only). */
+/** Optional long intro for each era page (src/content/kaal/<lang>/<era>.md, body only). */
 const kaal = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/kaal' }),
+  loader: glob({ pattern: '*/*.md', base: './src/content/kaal' }),
   schema: z.object({ title: z.string().optional() }),
 });
 

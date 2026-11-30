@@ -1,5 +1,6 @@
 ---
 title: The Andhra Ikshvaku Dynasty — Kings of Vijayapuri (Nagarjunakonda)
+seoTitle: "Andhra Ikshvaku Dynasty of Nagarjunakonda"
 era: prachin
 kab: { start: 225, end: 340, circa: true, label: "c. 225 – 340 CE" }
 published: 2026-11-25
