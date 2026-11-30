@@ -1,0 +1,147 @@
+---
+import Base from '../../layouts/Base.astro';
+import Ornament from '../../components/Ornament.astro';
+import { render, getEntry } from 'astro:content';
+import { bookSlug, bookUrl, chapterSlug, chapterUrl, wordCount, type Book, type Chapter } from '../../lib/books';
+import { abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
+import { langFromUrl, localize, pick, ui } from '../../i18n';
+
+interface Props {
+  book: Book;
+  chapter: Chapter;
+  chapters: Chapter[];
+}
+const { book, chapter, chapters } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const L = (p: string) => localize(p, lang);
+const P = lang === 'en' ? '/en' : '';
+const d = chapter.data;
+const slug = chapterSlug(chapter);
+const { Content } = await render(chapter);
+const translated = !!(await getEntry('chapters', `${lang === 'en' ? 'hi' : 'en'}/${d.book}/${slug}`));
+
+const i = chapters.findIndex((c) => c.id === chapter.id);
+const prev = chapters[i - 1];
+const next = chapters[i + 1];
+const label = (c: Chapter) => (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
+const minutes = Math.max(1, Math.round(wordCount(chapter.body) / 180));
+const img = d.image?.src;
+const small = img?.replace(/\.webp$/, '-sm.webp');
+
+const site = siteBase(Astro.site);
+const url = `${site}${P}/pustak/${bookSlug(book)}/${slug}/`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': `${url}#article`,
+      url,
+      headline: d.title,
+      description: d.description ?? d.saar,
+      inLanguage: lang,
+      isPartOf: websiteRef(site, lang),
+      ...(img ? { image: abs(img, site) } : {}),
+      about: { '@type': 'Chapter', name: d.originalTitle, isPartOf: { '@type': 'Book', name: book.data.originalTitle, author: { '@type': 'Person', name: 'Jim Corbett' } } },
+    },
+    breadcrumb([
+      { name: t.siteName, url: `${site}${P}/` },
+      { name: t.books, url: `${site}${P}/pustak/` },
+      { name: book.data.title, url: `${site}${bookUrl(book)}` },
+      { name: d.title, url },
+    ]),
+  ],
+};
+---
+<Base title={`${d.title} — ${book.data.title}`} description={d.description ?? d.saar} image={img} type="article" translated={translated} jsonLd={jsonLd}
+  preload={img ? { src: img, srcset: `${small} 640w, ${img} 1600w`, sizes: '(max-width: 1240px) 100vw, 1200px' } : undefined}>
+  <div class="progress-bar" aria-hidden="true"><span></span></div>
+  <article class="container" data-pagefind-body>
+    <header class="ch-header">
+      <nav class="crumbs" aria-label={s('ब्रेडक्रम्ब', 'Breadcrumb')}>
+        <a href={L('/')}>{s('मुखपृष्ठ', 'Home')}</a><span aria-hidden="true">/</span>
+        <a href={L('/pustak/')}>{t.books}</a><span aria-hidden="true">/</span>
+        <a href={bookUrl(book)}>{book.data.title}</a>
+      </nav>
+      <p class="kicker">{book.data.title} · {label(chapter)}</p>
+      <h1>{d.title}</h1>
+      {d.originalTitle !== d.title && <p class="orig">{d.originalTitle}</p>}
+      <Ornament align="left" />
+      <p class="saar">{d.saar}</p>
+      <p class="meta">
+        <span>{book.data.author}, {book.data.year}</span>
+        <span aria-hidden="true">·</span>
+        <span>{s(`${minutes} मिनट में पढ़ें`, `${minutes} min read`)}</span>
+      </p>
+      {img && (
+        <figure class="banner">
+          <img src={img} srcset={`${small} 640w, ${img} 1600w`} sizes="(max-width: 1240px) 100vw, 1200px" alt={d.image!.alt} width="1600" height="900" fetchpriority="high" />
+          <figcaption>{d.image!.credit}</figcaption>
+        </figure>
+      )}
+    </header>
+
+    <div class="prose chapter"><Content /></div>
+    <Ornament />
+
+    <nav class="pager" aria-label={s('अध्याय', 'Chapters')} data-pagefind-ignore>
+      {prev ? (
+        <a class="pg prev" href={chapterUrl(prev)}><span>← {label(prev)}</span><strong>{prev.data.title}</strong></a>
+      ) : <span />}
+      {next ? (
+        <a class="pg next" href={chapterUrl(next)}><span>{label(next)} →</span><strong>{next.data.title}</strong></a>
+      ) : (
+        <a class="pg next" href={bookUrl(book)}><span>{s('पुस्तक समाप्त', 'End of the book')}</span><strong>{s('विषय-सूची पर लौटें', 'Back to contents')}</strong></a>
+      )}
+    </nav>
+    <p class="back" data-pagefind-ignore><a href={bookUrl(book)}>← {book.data.title}: {s('विषय-सूची', 'contents')}</a></p>
+  </article>
+</Base>
+
+<script>
+  const bar = document.querySelector<HTMLElement>('.progress-bar span');
+  if (bar) {
+    let ticking = false;
+    const update = () => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - innerHeight;
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, h.scrollTop / max) : 0})`;
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  }
+</script>
+
+<style>
+  .progress-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 30; }
+  .progress-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--accent)); transform: scaleX(0); transform-origin: 0 50%; }
+  .ch-header { padding: 2.5rem 0 0; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .5rem; font-size: .9rem; color: var(--muted); margin-bottom: .5rem; }
+  .crumbs a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .crumbs a:hover { color: var(--accent); }
+  h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.2; margin: 0 0 .25rem; max-width: 22ch; }
+  .orig { margin: .25rem 0 0; font-style: italic; color: var(--muted); font-size: 1.1rem; }
+  .saar { font-family: var(--font-body); font-size: clamp(1.1rem, 1.8vw, 1.35rem); line-height: 1.8; color: var(--muted); max-width: 60ch; margin: 1.25rem 0; }
+  .meta { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
+  .banner { margin: 0 0 3rem; }
+  .banner img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius); display: block; box-shadow: var(--shadow-lg); }
+  .banner figcaption { font-size: .875rem; color: var(--muted); margin-top: .6rem; }
+  .chapter { margin: 0 auto; }
+  .chapter :global(figure) { margin: 2.25rem 0; }
+  .chapter :global(figure img) { width: 100%; height: auto; margin: 0; border-radius: var(--radius-sm); }
+  .chapter :global(figcaption) { font-family: var(--font-ui); font-size: .9rem; line-height: 1.6; color: var(--muted); margin-top: .6rem; }
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 1rem; }
+  .pg { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.2rem; text-decoration: none; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s; }
+  .pg:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .pg span { font-size: .85rem; font-weight: 700; color: var(--accent); }
+  .pg strong { font-family: var(--font-display); font-size: 1.15rem; }
+  .next { text-align: right; }
+  .back { margin: 1rem 0 3rem; }
+  @media (max-width: 700px) {
+    .banner img { aspect-ratio: 16 / 10; }
+    .pager { grid-template-columns: 1fr; }
+  }
+</style>

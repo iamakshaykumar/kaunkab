@@ -82,4 +82,36 @@ const kaal = defineCollection({
   schema: z.object({ title: z.string().optional() }),
 });
 
-export const collections = { articles, series, kaal };
+const image = z.object({ src: z.string(), alt: z.string(), credit: z.string() });
+
+/** Books (src/content/books/<lang>/<book>.md): the body is the book's introduction page. */
+const books = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/books' }),
+  schema: z.object({
+    title: z.string().min(1),
+    originalTitle: z.string(),
+    author: z.string(),
+    year: z.number().int(),
+    saar: z.string().min(10),
+    description: z.string().max(170).optional(),
+    order: z.number().int().optional(),
+    image: image.optional(),
+    sources: z.array(z.object({ title: z.string().min(1), url: z.string().url().optional() })).optional(),
+  }),
+});
+
+/** Chapters, retold in our own words (src/content/chapters/<lang>/<book>/<slug>.md). */
+const chapters = defineCollection({
+  loader: glob({ pattern: '*/*/*.md', base: './src/content/chapters' }),
+  schema: z.object({
+    book: z.string(),
+    order: z.number().int().min(0),
+    title: z.string().min(1),
+    originalTitle: z.string(),
+    saar: z.string().min(10),
+    description: z.string().max(170).optional(),
+    image: image.optional(),
+  }),
+});
+
+export const collections = { articles, series, kaal, books, chapters };

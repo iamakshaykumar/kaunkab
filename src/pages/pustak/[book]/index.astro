@@ -1,0 +1,6 @@
+---
+import View from '../../../views/pustak/book.astro';
+import { bookPaths } from '../../../lib/books';
+export const getStaticPaths = () => bookPaths('hi');
+---
+<View {...Astro.props} />

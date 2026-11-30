@@ -33,6 +33,7 @@ export const t = {
   backHome: 'मुखपृष्ठ पर जाएँ',
   readMore: 'पूरा पढ़ें',
   allSeries: 'सभी शृंखलाएँ',
+  books: 'पुस्तकें',
   articles: 'लेख',
   theme: 'थीम बदलें',
 } as const;

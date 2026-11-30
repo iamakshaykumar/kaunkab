@@ -36,6 +36,7 @@ export const t: Record<UIKey, string> = {
   backHome: 'Go to the home page',
   readMore: 'Read more',
   allSeries: 'All series',
+  books: 'Books',
   articles: 'articles',
   theme: 'Change theme',
 };

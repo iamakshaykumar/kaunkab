@@ -1,0 +1,64 @@
+---
+import { pageJsonLd, siteBase } from '../../lib/seo';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import { bookSlug, bookUrl, getBooks, getChapters } from '../../lib/books';
+import { langFromUrl, pick, ui } from '../../i18n';
+
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const list = await Promise.all(
+  (await getBooks(lang)).map(async (b) => ({ b, chapters: await getChapters(bookSlug(b), lang) })),
+);
+const pageDesc = s(
+  'भारत पर लिखी गई पुरानी और यादगार किताबें, अध्याय-दर-अध्याय सरल हिंदी में, चित्रों के साथ।',
+  'Classic and memorable books about India, retold chapter by chapter in simple language, with pictures.',
+);
+---
+<Base title={t.books} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/pustak/', name: t.books, description: pageDesc, homeName: t.siteName })}>
+  <PageHero kicker={s('पढ़ने के लिए', 'To read')} title={t.books} lead={s('भारत के लोगों, जगहों और दौर को समझाने वाली किताबें। हर अध्याय हमने अपने शब्दों में फिर से लिखा है, ताकि आप पूरी कहानी आसानी से पढ़ सकें।', 'Books that bring alive the people, places and times of India. We have retold every chapter in our own words, so you can follow the whole story with ease.')} />
+  <div class="container list">
+    {list.map(({ b, chapters }) => (
+      <a class="row" href={bookUrl(b)}>
+        <div class="media">{b.data.image && <img src={b.data.image.src} alt="" width="1600" height="900" loading="lazy" />}</div>
+        <div class="body">
+          <p class="kicker">{b.data.author} · {b.data.year} · {chapters.length} {s('अध्याय', 'chapters')}</p>
+          <h2>{b.data.title}</h2>
+          {b.data.originalTitle !== b.data.title && <p class="orig">{b.data.originalTitle}</p>}
+          <p class="muted">{b.data.saar}</p>
+          <ol>
+            {chapters.slice(0, 5).map((c) => <li>{c.data.title}</li>)}
+            {chapters.length > 5 && <li class="more">{s(`और ${chapters.length - 5} अध्याय…`, `and ${chapters.length - 5} more…`)}</li>}
+          </ol>
+          <span class="foot"><span class="link-arrow">{s('पढ़ना शुरू करें →', 'Start reading →')}</span></span>
+        </div>
+      </a>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .list { display: grid; gap: 1.5rem; }
+  .row {
+    display: grid; grid-template-columns: 1fr 1.1fr; overflow: hidden; text-decoration: none; color: var(--fg);
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s;
+  }
+  .row:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+  .media { background: var(--bg-alt); min-height: 260px; overflow: hidden; }
+  .media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease-out); }
+  .row:hover .media img { transform: scale(1.04); }
+  .body { padding: 2rem; display: flex; flex-direction: column; gap: .4rem; }
+  h2 { margin: 0; transition: color .2s; }
+  .row:hover h2 { color: var(--accent); }
+  .orig { margin: 0; font-style: italic; color: var(--muted); }
+  .muted { margin: 0; }
+  ol { margin: .75rem 0 0; padding-left: 1.2rem; font-weight: 500; display: grid; gap: .2rem; }
+  .more { list-style: none; margin-left: -1.2rem; color: var(--muted); font-weight: 400; }
+  .foot { display: flex; justify-content: flex-end; margin-top: auto; padding-top: 1.25rem; }
+  @media (max-width: 800px) {
+    .row { grid-template-columns: 1fr; }
+    .media { min-height: 0; aspect-ratio: 16 / 9; }
+    .body { padding: 1.25rem 1.3rem 1.4rem; }
+  }
+</style>
