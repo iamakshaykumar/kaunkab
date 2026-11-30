@@ -1,4 +1,5 @@
 ---
+import LogoMark from './LogoMark.astro';
 import { langFromUrl, localize, pick, ui } from '../i18n';
 const lang = langFromUrl(Astro.url);
 const t = ui(lang);
@@ -11,7 +12,10 @@ const year = new Date().getFullYear();
   <div class="jaali"></div>
   <div class="container cols">
     <div class="brand">
-      <p class="word">{s('कौन', 'Kaun ')}<b>{s('कब', 'Kab')}</b></p>
+      <a class="logo" href={L('/')} aria-label={`${t.siteName} — ${s('मुखपृष्ठ', 'home')}`}>
+        <LogoMark size={48} bg="#9a3412" fg="#fff7ed" />
+        <span class="word">{s('कौन', 'Kaun ')}<b>{s('कब', 'Kab')}</b></span>
+      </a>
       <p class="tag">{s(`${t.tagline}। एक मुफ़्त, ओपन सोर्स परियोजना — कोई भी सुधार सुझा सकता है।`, `${t.tagline}. A free, open-source project — anyone can suggest a correction.`)}</p>
       <p class="initiative">An initiative of <strong>AMGR Foundation</strong></p>
       <a class="gh" href={repo}>
@@ -64,7 +68,8 @@ const year = new Date().getFullYear();
   .site-footer a:hover { opacity: 1; text-decoration: underline; }
   .jaali { margin-bottom: 3.5rem; }
   .cols { display: grid; gap: 2.5rem; grid-template-columns: 1.6fr 1fr 1fr 1fr; }
-  .word { font-family: var(--font-display); font-weight: 700; font-size: 1.8rem; margin: 0 0 .5rem; }
+  .site-footer a.logo { display: inline-flex; align-items: center; gap: .75rem; margin: 0 0 .75rem; opacity: 1; text-decoration: none; }
+  .word { font-family: var(--font-display); font-weight: 700; font-size: 1.8rem; line-height: 1; }
   .word b { color: #fb923c; }
   .tag { opacity: .7; max-width: 36ch; margin: 0 0 .75rem; }
   .initiative { margin: 0 0 1.25rem; font-size: .95rem; opacity: .85; }
