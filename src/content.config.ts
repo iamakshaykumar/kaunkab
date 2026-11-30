@@ -91,7 +91,13 @@ const books = defineCollection({
     title: z.string().min(1),
     originalTitle: z.string(),
     author: z.string(),
+    /** author name for schema.org (Latin script); falls back to `author` */
+    authorEn: z.string().optional(),
+    /** 'Organization' for a body such as the Constituent Assembly */
+    authorType: z.enum(['Person', 'Organization']).optional(),
     year: z.number().int(),
+    /** short note shown under the contents list (how this edition was made) */
+    note: z.string().optional(),
     saar: z.string().min(10),
     description: z.string().max(170).optional(),
     order: z.number().int().optional(),
@@ -108,10 +114,18 @@ const chapters = defineCollection({
     order: z.number().int().min(0),
     title: z.string().min(1),
     originalTitle: z.string(),
+    /** label shown before the title, e.g. "भाग III" / "Part III"; defaults to "अध्याय N" */
+    label: z.string().optional(),
     saar: z.string().min(10),
     description: z.string().max(170).optional(),
     image: image.optional(),
   }),
 });
 
-export const collections = { articles, series, kaal, books, chapters };
+/** Full original text of a chapter (src/content/booktext/<book>/<chapter>.md), shown below the explanation in both languages. */
+const booktext = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/booktext' }),
+  schema: z.object({}).passthrough(),
+});
+
+export const collections = { articles, series, kaal, books, chapters, booktext };

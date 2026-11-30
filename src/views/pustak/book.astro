@@ -40,7 +40,7 @@ const jsonLd = {
       about: {
         '@type': 'Book',
         name: d.originalTitle,
-        author: { '@type': 'Person', name: 'Jim Corbett' },
+        author: { '@type': d.authorType ?? 'Person', name: d.authorEn ?? d.author },
         datePublished: String(d.year),
       },
       mainEntity: {
@@ -57,7 +57,7 @@ const jsonLd = {
     ]),
   ],
 };
-const label = (c: Chapter) => (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
+const label = (c: Chapter) => c.data.label ?? (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
 ---
 <Base title={d.title} description={d.description ?? d.saar} image={img} translated={translated} jsonLd={jsonLd}>
   <PageHero kicker={`${s('पुस्तक', 'Book')} · ${d.author} · ${d.year}`} title={d.title} lead={d.saar} image={img}>
@@ -72,12 +72,12 @@ const label = (c: Chapter) => (c.data.order === 0 ? s('भूमिका', 'Int
 
     <h2 class="toc-h">{s('विषय-सूची', 'Contents')}</h2>
     <ol class="steps">
-      {chapters.map((c) => {
+      {chapters.map((c, i) => {
         const thumb = c.data.image?.src.replace(/\.webp$/, '-sm.webp');
         const has = thumb && findImage(thumb.replace(/^\/images\//, '').replace(/\.webp$/, ''));
         return (
           <li data-slug={chapterSlug(c)}>
-            <span class="num diamond">{c.data.order}</span>
+            <span class="num diamond">{i + 1}</span>
             <a class="step" href={chapterUrl(c)}>
               {has ? <img src={thumb} alt="" width="640" height="360" loading="lazy" /> : c.data.image && <img src={c.data.image.src} alt="" width="640" height="360" loading="lazy" />}
               <span class="txt">
@@ -91,12 +91,7 @@ const label = (c: Chapter) => (c.data.order === 0 ? s('भूमिका', 'Int
         );
       })}
     </ol>
-    <p class="note">
-      {s(
-        'यह मूल किताब का शब्दशः अनुवाद नहीं है। हर अध्याय की कहानी कौन कब ने अपने शब्दों में फिर से लिखी है; छोटे उद्धरण मूल पुस्तक से लिए गए हैं। सभी चित्र Wikimedia Commons से मुक्त लाइसेंस के तहत हैं।',
-        'This is not a word-for-word copy of the original book. Kaun Kab has retold the story of every chapter in its own words; short quotations are from the original book. All pictures are from Wikimedia Commons under free licences.',
-      )}
-    </p>
+    {d.note && <p class="note">{d.note}</p>}
     <p><a href={L('/pustak/')}>← {s('सभी पुस्तकें', 'All books')}</a></p>
   </div>
 </Base>

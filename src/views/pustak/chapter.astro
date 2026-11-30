@@ -25,7 +25,10 @@ const translated = !!(await getEntry('chapters', `${lang === 'en' ? 'hi' : 'en'}
 const i = chapters.findIndex((c) => c.id === chapter.id);
 const prev = chapters[i - 1];
 const next = chapters[i + 1];
-const label = (c: Chapter) => (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
+const label = (c: Chapter) => c.data.label ?? (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
+/** full original text, if this book has one for the chapter */
+const text = await getEntry('booktext', `${d.book}/${slug}`);
+const { Content: FullText } = text ? await render(text) : { Content: null };
 const minutes = Math.max(1, Math.round(wordCount(chapter.body) / 180));
 const img = d.image?.src;
 const small = img?.replace(/\.webp$/, '-sm.webp');
@@ -44,7 +47,7 @@ const jsonLd = {
       inLanguage: lang,
       isPartOf: websiteRef(site, lang),
       ...(img ? { image: abs(img, site) } : {}),
-      about: { '@type': 'Chapter', name: d.originalTitle, isPartOf: { '@type': 'Book', name: book.data.originalTitle, author: { '@type': 'Person', name: 'Jim Corbett' } } },
+      about: { '@type': 'Chapter', name: d.originalTitle, isPartOf: { '@type': 'Book', name: book.data.originalTitle, author: { '@type': book.data.authorType ?? 'Person', name: book.data.authorEn ?? book.data.author } } },
     },
     breadcrumb([
       { name: t.siteName, url: `${site}${P}/` },
@@ -74,6 +77,7 @@ const jsonLd = {
         <span>{book.data.author}, {book.data.year}</span>
         <span aria-hidden="true">·</span>
         <span>{s(`${minutes} मिनट में पढ़ें`, `${minutes} min read`)}</span>
+        {FullText && <><span aria-hidden="true">·</span><a href="#mool-path">{s('पूरा मूल पाठ नीचे', 'Full original text below')} ↓</a></>}
       </p>
       {img && (
         <figure class="banner">
@@ -85,6 +89,21 @@ const jsonLd = {
 
     <div class="prose chapter"><Content /></div>
     <Ornament />
+
+    {FullText && (
+      <section class="fulltext" id="mool-path" lang="en">
+        <p class="kicker" lang={lang}>{s('मूल पाठ', 'Original text')}</p>
+        <h2 lang={lang}>{s(`${d.title}: पूरा पाठ`, `${d.title}: full text`)}</h2>
+        <p class="ft-note" lang={lang}>
+          {s('नीचे भारत सरकार (विधि और न्याय मंत्रालय, विधायी विभाग) के संस्करण "भारत का संविधान [1 मई, 2026 को यथाविद्यमान]" से लिया गया आधिकारिक अंग्रेज़ी पाठ है। वर्गाकार कोष्ठक [ ] वह पाठ दिखाते हैं जो बाद के संशोधनों से जोड़ा या बदला गया; संशोधनों वाले फ़ुटनोट यहाँ नहीं दिए गए हैं। ',
+             'Below is the official English text from the Government of India edition "The Constitution of India [As on 1st May, 2026]" (Ministry of Law and Justice, Legislative Department). Square brackets [ ] mark text inserted or substituted by later amendments; the amendment footnotes are not reproduced here. ')}
+          {lang === 'hi'
+            ? <>आधिकारिक हिंदी पाठ <a href="https://www.legislative.gov.in/constitution-of-india" rel="noopener">legislative.gov.in</a> पर उपलब्ध है।</>
+            : <>The official edition is available at <a href="https://www.legislative.gov.in/constitution-of-india" rel="noopener">legislative.gov.in</a>.</>}
+        </p>
+        <div class="prose ft-body"><FullText /></div>
+      </section>
+    )}
 
     <nav class="pager" aria-label={s('अध्याय', 'Chapters')} data-pagefind-ignore>
       {prev ? (
@@ -133,6 +152,14 @@ const jsonLd = {
   .chapter :global(figure) { margin: 2.25rem 0; }
   .chapter :global(figure img) { width: 100%; height: auto; margin: 0; border-radius: var(--radius-sm); }
   .chapter :global(figcaption) { font-family: var(--font-ui); font-size: .9rem; line-height: 1.6; color: var(--muted); margin-top: .6rem; }
+  .fulltext { margin: 3rem 0 2rem; padding: 2rem 0 0; border-top: 1px solid var(--border); }
+  .fulltext h2 { margin: .25rem 0 1rem; }
+  .ft-note { font-size: .95rem; color: var(--muted); background: var(--bg-alt); border-left: 3px solid var(--gold); padding: .9rem 1.2rem; max-width: 75ch; }
+  .ft-body { font-family: var(--font-body); font-size: 1.02rem; line-height: 1.75; }
+  .ft-body :global(h3) { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+  .ft-body :global(h4) { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  .ft-body :global(h3::before), .ft-body :global(h4::before) { display: none; }
+  .ft-body :global(p) { margin: 0 0 .8rem; }
   .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 1rem; }
   .pg { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.2rem; text-decoration: none; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s; }
   .pg:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
