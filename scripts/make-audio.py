@@ -98,6 +98,9 @@ def main():
     wanted = sys.argv[1:] or sorted(f[:-4] for f in os.listdir(SCRIPTS) if f.endswith('.txt'))
     todo = []
     for slug in wanted:
+        if manifest.get(slug, {}).get('manual'):
+            print(f'skip {slug}: supplied recording (manual)', flush=True)
+            continue
         text = open(os.path.join(SCRIPTS, slug + '.txt'), encoding='utf8').read()
         h = hashlib.md5(f'{VERSION}|{VOICE}|{text}'.encode()).hexdigest()[:12]
         if manifest.get(slug, {}).get('hash') != h or not os.path.exists(os.path.join(OUT, slug + '.mp3')):

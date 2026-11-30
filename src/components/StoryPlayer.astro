@@ -25,7 +25,7 @@ const credit = lang === 'en' ? MUSIC_CREDIT_EN : MUSIC_CREDIT;
       <button type="button" class="speed" data-speed aria-label={s("गति बदलें", "Change speed")}>1×</button>
     </p>
     <input type="range" class="seek" data-seek min="0" max={audio.seconds} value="0" step="1" aria-label={s("कहानी में आगे-पीछे जाएँ", "Seek within the story")} />
-    <p class="credit"><a class="ab" href={L(`/suno/?k=${audio.src.slice(7, -4)}`)}>{s("ऑडियोबुक में लगातार सुनें →", "Keep listening in the audiobook →")}</a> · {s("आवाज़: कंप्यूटर-जनित (AI)", "Narration in Hindi, computer-generated (AI)")} · <a href={credit.url} rel="noopener">{credit.text}</a></p>
+    <p class="credit"><a class="ab" href={L(`/suno/?k=${audio.src.slice(7, -4)}`)}>{s("ऑडियोबुक में लगातार सुनें →", "Keep listening in the audiobook →")}</a> {!audio.manual && <> · {s("आवाज़: कंप्यूटर-जनित (AI)", "Narration in Hindi, computer-generated (AI)")} · <a href={credit.url} rel="noopener">{credit.text}</a></>}</p>
   </div>
   <audio preload="none" src={audio.src} data-audio></audio>
 </section>

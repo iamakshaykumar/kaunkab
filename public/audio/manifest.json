@@ -3,6 +3,11 @@
 "sec": 220,
 "hash": "3f130a2ce6d0"
 },
+"aadhaar": {
+"sec": 501,
+"hash": "manual",
+"manual": true
+},
 "aapatkal-1975": {
 "sec": 245,
 "hash": "e87fd8e95df6"

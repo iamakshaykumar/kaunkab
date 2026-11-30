@@ -63,6 +63,8 @@ const articles = defineCollection({
         .optional(),
       didYouKnow: z.array(z.string()).optional(),
       image: z.object({ src: z.string(), alt: z.string(), credit: z.string() }).optional(),
+      /** YouTube video ID of a video made from this article, shown on the article page */
+      youtube: z.string().regex(/^[\w-]{11}$/).optional(),
     })
     .superRefine((d, ctx) => {
       for (const issue of articleIssues(d, seriesIds)) {

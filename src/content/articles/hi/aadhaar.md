@@ -9,6 +9,7 @@ saar: जनवरी 2009 में योजना आयोग के अध�
 description: आधार की कहानी — UIDAI (2009), पहला आधार नंबर (2010), आधार अधिनियम 2016 और सुप्रीम कोर्ट के निजता (2017) व आधार (2018) फ़ैसले।
 tags: [aadhaar, uidai, digital-bharat, nijta-ka-adhikar, supreme-court, nandan-nilekani, swatantra-bharat]
 series: { id: ikkisvi-sadi-ka-bharat, order: 10 }
+youtube: eVvI2RIRioI
 sources:
   - title: "Aadhaar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aadhaar
