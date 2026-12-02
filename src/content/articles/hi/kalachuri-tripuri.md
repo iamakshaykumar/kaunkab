@@ -7,7 +7,7 @@ kaun: [कोक्कल प्रथम, युवराजदेव प्र
 kahan: ["त्रिपुरी (तेवर, जबलपुर)", डाहल (चेदि), वाराणसी, प्रयाग, मालवा, बुंदेलखंड, रतनपुर]
 saar: त्रिपुरी के कलचुरि, जिन्हें चेदि या डाहल के कलचुरि भी कहते हैं, जबलपुर के पास त्रिपुरी से मध्य भारत पर राज करते थे। पहले प्रतिहारों और राष्ट्रकूटों के अधीन रहे इस वंश को गांगेयदेव (लगभग 1015–1041) ने साम्राज्य का रूप दिया और उनके पुत्र लक्ष्मीकर्ण (लगभग 1041–1073) ने बंगाल से मालवा तक अभियान चलाकर 'चक्रवर्ती' की उपाधि ली। बारहवीं सदी में वंश कमज़ोर होता गया।
 tags: [kalachuri-vansh, madhyapradesh, rajvansh, madhyakalin-bharat, sikke]
-series: { id: harsh-se-tarain, order: 15 }
+series: { id: harsh-se-tarain, order: 15 }
 sources:
   - title: "Kalachuris of Tripuri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri
