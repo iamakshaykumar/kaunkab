@@ -1,0 +1,49 @@
+name: लेख में गलती (Article correction)
+description: किसी लेख में तथ्य, तारीख़, वर्तनी या स्रोत की गलती बताएँ
+title: "[गलती] "
+labels: ["content", "correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        धन्यवाद! छोटी गलती आप ख़ुद भी सुधार सकते हैं — लेख के नीचे "इस पेज को सुधारें" लिंक दबाएँ। तरीका [CONTRIBUTING.md](https://github.com/iamakshaykumar/kaunkab/blob/master/CONTRIBUTING.md) में है।
+  - type: input
+    id: url
+    attributes:
+      label: लेख का पता (Article URL)
+      placeholder: https://kaunkab.com/lekh/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: गलती किस तरह की है?
+      options:
+        - तथ्य या तारीख़ (Fact or date)
+        - वर्तनी या भाषा (Spelling or language)
+        - स्रोत (Source missing or wrong)
+        - चित्र या श्रेय (Image or credit)
+        - अनुवाद (Translation)
+        - अन्य (Other)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: अभी क्या लिखा है?
+      description: वह वाक्य या हिस्सा जो गलत है
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: सही क्या होना चाहिए?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: स्रोत (Source)
+      description: तथ्य की गलती के लिए कोई भरोसेमंद स्रोत ज़रूर दें — किताब, NCERT, सरकारी या विश्वविद्यालय की सामग्री
+    validations:
+      required: false

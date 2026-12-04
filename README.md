@@ -25,7 +25,7 @@
 
 ## Development
 
-Requires Node 20+.
+Requires Node 22.23.4 or newer.
 
 ```bash
 npm install

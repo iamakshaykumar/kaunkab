@@ -1,0 +1,43 @@
+name: वेबसाइट की समस्या (Website bug)
+description: साइट पर कुछ टूटा है या ठीक से नहीं चल रहा — खोज, क्विज़, टाइमलाइन, डिज़ाइन आदि
+title: "[बग] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        सुरक्षा से जुड़ी समस्या यहाँ न लिखें — उसके लिए [SECURITY.md](https://github.com/iamakshaykumar/kaunkab/blob/master/SECURITY.md) देखें।
+  - type: input
+    id: url
+    attributes:
+      label: किस पेज पर? (Page URL)
+      placeholder: https://kaunkab.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: क्या हुआ? (What happened)
+      description: आपने क्या किया और क्या दिखा
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: क्या होना चाहिए था? (Expected)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: डिवाइस और ब्राउज़र (Device and browser)
+      placeholder: जैसे — Android फ़ोन, Chrome
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: स्क्रीनशॉट या और जानकारी
+      description: स्क्रीनशॉट यहाँ खींचकर छोड़ सकते हैं
+    validations:
+      required: false

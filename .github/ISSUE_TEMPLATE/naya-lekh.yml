@@ -1,0 +1,47 @@
+name: नए लेख का सुझाव (Article suggestion)
+description: कोई विषय सुझाएँ जिस पर लेख होना चाहिए
+title: "[लेख] "
+labels: ["content", "new-article"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        सुझाव देने से पहले [kaunkab.com/khoj](https://kaunkab.com/khoj/) पर खोजकर देख लें कि लेख पहले से तो नहीं है। ख़ुद लिखना चाहें तो [CONTRIBUTING.md](https://github.com/iamakshaykumar/kaunkab/blob/master/CONTRIBUTING.md) का भाग (ख) देखें।
+  - type: input
+    id: topic
+    attributes:
+      label: विषय (Topic)
+      placeholder: जैसे — विजयनगर साम्राज्य
+    validations:
+      required: true
+  - type: dropdown
+    id: era
+    attributes:
+      label: काल (Era)
+      options:
+        - प्राचीन — 700 ई. से पहले
+        - मध्यकाल — 700 से 1756 ई.
+        - आधुनिक — 1757 ई. से आज तक
+        - पता नहीं
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: यह लेख क्यों ज़रूरी है?
+      description: दो-तीन लाइन में बताएँ कि इसमें क्या-क्या आना चाहिए
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: संभावित स्रोत (Possible sources)
+      description: कोई किताब या भरोसेमंद सामग्री जानते हों तो लिखें
+    validations:
+      required: false
+  - type: checkboxes
+    id: write
+    attributes:
+      label: क्या आप ख़ुद लिखना चाहेंगे?
+      options:
+        - label: हाँ, मैं इस पर लेख लिखकर pull request भेजूँगा/भेजूँगी
