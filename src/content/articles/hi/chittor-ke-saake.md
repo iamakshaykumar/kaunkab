@@ -7,7 +7,7 @@ kaun: [रत्नसिंह, अलाउद्दीन ख़िलजी,
 kahan: [चित्तौड़गढ़, मेवाड़, दिल्ली, गुजरात, उदयपुर, आगरा]
 saar: मेवाड़ की राजधानी चित्तौड़गढ़ ने तीन बड़े घेरे झेले — 1303 में अलाउद्दीन ख़िलजी, 1535 में गुजरात के बहादुर शाह और 1567–68 में अकबर का। तीनों बार क़िला गिरा, और परंपरा के अनुसार हर बार स्त्रियों ने जौहर और पुरुषों ने केसरिया पहनकर अंतिम युद्ध (साका) किया। रानी पद्मिनी की प्रसिद्ध कथा 1540 के काव्य 'पद्मावत' से आती है, जिसे अधिकतर इतिहासकार ऐतिहासिक तथ्य नहीं मानते।
 tags: [chittorgarh, mewar, rajput, jauhar, alauddin-khilji, akbar, rajasthan]
-series: { id: kshetriya-shaktiyan, order: 3 }
+series: { id: kshetriya-shaktiyan, order: 4 }
 sources:
   - title: "Siege of Chittorgarh (1303) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)

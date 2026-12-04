@@ -8,7 +8,7 @@ kahan: ["क़िस्सा ख़्वानी बाज़ार (पे�
 saar: 23 अप्रैल 1930 को ख़ान अब्दुल ग़फ़्फ़ार ख़ान और अन्य नेताओं की गिरफ़्तारी के विरोध में पेशावर के क़िस्सा ख़्वानी बाज़ार में जमा निहत्थी भीड़ पर ब्रिटिश सेना ने गोलियाँ चलाईं। सरकारी आँकड़ों में लगभग 20 मौतें बताई गईं, जबकि स्थानीय और राष्ट्रवादी स्रोत यह संख्या सैकड़ों में बताते हैं। इसी दिन हवलदार चंद्र सिंह गढ़वाली के नेतृत्व में गढ़वाल राइफ़ल्स के सैनिकों ने निहत्थों पर गोली चलाने से इनकार कर दिया।
 description: 23 अप्रैल 1930 का पेशावर क़िस्सा ख़्वानी बाज़ार गोलीकांड, गढ़वाली सैनिकों का गोली चलाने से इनकार और चंद्र सिंह गढ़वाली की कहानी।
 tags: [qissa-khwani-bazaar, peshawar, chandra-singh-garhwali, garhwal-rifles, khudai-khidmatgar, savinay-avagya, "1930"]
-series: { id: azadi-ki-raah, order: 25 }
+series: { id: azadi-ki-raah, order: 26 }
 sources:
   - title: "Qissa Khwani massacre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Qissa_Khwani_massacre

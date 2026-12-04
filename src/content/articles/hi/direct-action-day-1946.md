@@ -8,7 +8,7 @@ kahan: [कलकत्ता, "ऑक्टरलोनी मॉन्यू�
 saar: कैबिनेट मिशन योजना पर टकराव के बाद मुस्लिम लीग ने 16 अगस्त 1946 को 'प्रत्यक्ष कार्रवाई दिवस' मनाने का आह्वान किया। उसी दिन कलकत्ता में शुरू हुई सांप्रदायिक हिंसा में तीन दिन के भीतर 4,000 से अधिक लोग मारे गए और लगभग एक लाख बेघर हुए। इसके बाद नोआखाली, बिहार और गढ़मुक्तेश्वर में भी हिंसा फैली, जिसने विभाजन की राह को और पक्का कर दिया।
 description: "16 अगस्त 1946 का प्रत्यक्ष कार्रवाई दिवस, कलकत्ता के दंगे, नोआखाली और बिहार की हिंसा, गांधीजी का शांति-मिशन और इन घटनाओं का विभाजन पर असर।"
 tags: [pratyaksh-karrawai-diwas, kalkatta-dange, noakhali, muslim-league, vibhajan, sampradayik-hinsa, "1946"]
-series: { id: azadi-ki-raah, order: 39 }
+series: { id: azadi-ki-raah, order: 50 }
 sources:
   - title: "Direct Action Day — Wikipedia"
     url: https://en.wikipedia.org/wiki/Direct_Action_Day

@@ -8,7 +8,7 @@ kahan: [नागपट्टिनम, कडलूर, चेन्नई, क
 saar: 26 दिसंबर 2004 की सुबह इंडोनेशिया के सुमात्रा द्वीप के पास समुद्र के नीचे लगभग 9.1 से 9.3 तीव्रता का भूकंप आया, जिससे उठी विशाल सुनामी लहरों ने हिंद महासागर के 14 देशों में लगभग 2.3 लाख लोगों की जान ले ली। भारत में सरकारी आँकड़ों के अनुसार लगभग 10,700 लोग मारे गए और लगभग 5,600 लापता हुए; तमिलनाडु का नागपट्टिनम ज़िला और अंडमान-निकोबार द्वीपसमूह सबसे अधिक प्रभावित हुए। इस त्रासदी के बाद भारत ने 2007 में हैदराबाद में अपना सुनामी चेतावनी केंद्र शुरू किया।
 description: 26 दिसंबर 2004 की हिंद महासागर सुनामी का तमिलनाडु और अंडमान-निकोबार पर असर, राहत अभियान और भारत के सुनामी चेतावनी केंद्र की स्थापना।
 tags: [sunami, hind-mahasagar, tamilnadu, andaman-nicobar, aapda-prabandhan, "2004", swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 4 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 5 }
 sources:
   - title: "2004 Indian Ocean earthquake and tsunami — Wikipedia"
     url: https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami

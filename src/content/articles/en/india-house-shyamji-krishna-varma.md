@@ -8,7 +8,7 @@ kaun: ["Shyamji Krishna Varma", "Henry Hyndman", "Dadabhai Naoroji", "Bhikaiji C
 kahan: ["Mandvi (Kutch, Gujarat)", "Balliol College (Oxford)", "65 Cromwell Avenue (Highgate, London)", "Paris", "Geneva"]
 saar: "Shyamji Krishna Varma, a Sanskrit scholar and lawyer born in Mandvi in Kutch, started the Indian Home Rule Society and the journal 'The Indian Sociologist' in London in 1905, and on 1 July 1905 the 'India House' hostel in Highgate. This lodging for Indian students soon became the biggest centre of revolutionary nationalism abroad."
 tags: ["freedom-struggle", "india-house", "revolution-abroad", "revolution", "gujarat"]
-series: { id: krantikari-andolan, order: 5 }
+series: { id: krantikari-andolan, order: 6 }
 sources:
   - title: "Shyamji Krishna Varma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shyamji_Krishna_Varma

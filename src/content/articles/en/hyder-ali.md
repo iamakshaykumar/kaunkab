@@ -7,7 +7,7 @@ kaun: ["Hyder Ali", "Tipu Sultan", "Nanjaraja", "Krishnaraja Wodeyar II", "Peshw
 kahan: ["Budikote", "Dindigul", "Srirangapatna", "Bednur", "Madras", "Pollilur", "Porto Novo", "Chittoor"]
 saar: Rising from an ordinary soldier, Hyder Ali became the real ruler of the Kingdom of Mysore by 1761. He built an army and artillery in the European manner, forced the British into the Treaty of Madras of 1769 in the First Anglo-Mysore War, and died in 1782 in the middle of the second war.
 tags: ["mysore", "south-india", "british-rule", "east-india-company", "war"]
-series: { id: company-raj, order: 7 }
+series: { id: company-raj, order: 13 }
 sources:
   - title: "Hyder Ali — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hyder_Ali

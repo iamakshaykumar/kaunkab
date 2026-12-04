@@ -8,7 +8,7 @@ kahan: [ल्हासा, नोरबुलिंगका, खेनज़�
 saar: मार्च 1959 में ल्हासा में चीनी शासन के विरुद्ध विद्रोह के बीच 14वें दलाई लामा 17 मार्च की रात चुपचाप नोरबुलिंगका महल से निकले और हिमालय पार कर 31 मार्च को आज के अरुणाचल प्रदेश के खेनज़िमाने में भारत पहुँचे। नेहरू सरकार ने उन्हें शरण दी। अप्रैल 1959 में मसूरी में निर्वासित तिब्बती सरकार बनी, जो 1960 में धर्मशाला आ गई। तब से हिमाचल प्रदेश का मैक्लोडगंज निर्वासित तिब्बती समुदाय का केंद्र है।
 description: 1959 में दलाई लामा का ल्हासा से पलायन, तवांग के रास्ते भारत आगमन, और धर्मशाला में बसा निर्वासित तिब्बती समुदाय।
 tags: [dalai-lama, tibbat, tibbati-sharnarthi, dharamshala, mcleodganj, bharat-china-sambandh, swatantra-bharat]
-series: { id: naye-bharat-ka-nirman, order: 14 }
+series: { id: naye-bharat-ka-nirman, order: 25 }
 sources:
   - title: "14th Dalai Lama — Wikipedia"
     url: https://en.wikipedia.org/wiki/14th_Dalai_Lama

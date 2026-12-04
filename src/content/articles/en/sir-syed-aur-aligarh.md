@@ -7,7 +7,7 @@ kaun: ["Sir Syed Ahmad Khan", "Lord Lytton", "Altaf Hussain Hali", "Mohsin-ul-Mu
 kahan: ["Delhi", "Bijnor", "Ghazipur", "Aligarh"]
 saar: "To spread modern education among Indian Muslims after 1857, Sir Syed Ahmad Khan founded the Scientific Society (1864) and on 24 May 1875 started the Muhammadan Anglo-Oriental School at Aligarh, which became a college in 1877 and Aligarh Muslim University in 1920. His educational reforms were praised, while his views on the Congress and politics are still debated today."
 tags: ["education", "social-reform", "renaissance", "uttar-pradesh", "british-rule"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 10 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 11 }
 sources:
   - title: "Syed Ahmad Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syed_Ahmad_Khan

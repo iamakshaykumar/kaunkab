@@ -8,7 +8,7 @@ kahan: [दिल्ली, मुंबई, चेन्नई, कोलका
 saar: अटल बिहारी वाजपेयी की सरकार के समय भारत में बुनियादी ढाँचे की दो बड़ी परियोजनाएँ आगे बढ़ीं। स्वर्णिम चतुर्भुज ने दिल्ली, मुंबई, चेन्नई और कोलकाता को लगभग 5,846 किलोमीटर लंबे चार-छह लेन वाले राजमार्गों से जोड़ा; इसका निर्माण 2001 के आसपास तेज़ी से शुरू हुआ और 2012 में पूरा घोषित हुआ। 24 दिसंबर 2002 को ई. श्रीधरन के नेतृत्व में बनी दिल्ली मेट्रो की पहली लाइन का उद्घाटन हुआ, जिसने भारत में शहरी परिवहन का नया दौर शुरू किया।
 description: "दिल्ली-मुंबई-चेन्नई-कोलकाता को जोड़ने वाला स्वर्णिम चतुर्भुज राजमार्ग और 2002 में शुरू हुई दिल्ली मेट्रो — भारत के बुनियादी ढाँचे की नई शुरुआत।"
 tags: [swarnim-chaturbhuj, delhi-metro, rajmarg, buniyadi-dhancha, vajpayee, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 1 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 2 }
 sources:
   - title: "Golden Quadrilateral — Wikipedia"
     url: https://en.wikipedia.org/wiki/Golden_Quadrilateral

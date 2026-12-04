@@ -8,7 +8,7 @@ kaun: ["Skandagupta", "Kumaragupta I", "Parnadatta", "Chakrapalita", "Purugupta"
 kahan: ["Bhitari (Ghazipur)", "Junagadh", "Eran", "Gwalior", "Sakala (Sialkot)", "Sondani (Mandsaur)", "Gandhara"]
 saar: In the middle of the fifth century the Huns from Central Asia attacked North-West India. The Gupta emperor Skandagupta (c. 455–467 CE) pushed them back, and his glory is sung in the Bhitari pillar inscription. But in the early sixth century the Alchon Hun kings Toramana and Mihirakula reached central India, until Yashodharman defeated Mihirakula in about 528 CE.
 tags: ["gupta", "huns", "skandagupta", "inscription", "invasion", "north-india"]
-series: { id: maurya-se-gupta, order: 21 }
+series: { id: maurya-se-gupta, order: 29 }
 sources:
   - title: "Skandagupta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Skandagupta

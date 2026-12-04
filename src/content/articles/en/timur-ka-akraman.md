@@ -7,7 +7,7 @@ kaun: ["Timur", "Nasir-ud-din Mahmud Shah Tughlaq", "Mallu Iqbal", "Pir Muhammad
 kahan: ["Delhi", "Multan", "Tulamba", "Bhatner", "Samarkand"]
 saar: "In December 1398, Timur, the conqueror of Central Asia, defeated the army of the weakened Tughlaq Sultanate near Delhi and plundered the city for several days. This invasion laid Delhi waste and hastened the disintegration of the Delhi Sultanate."
 tags: ["delhi-sultanate", "tughlaq-dynasty", "invasion", "battle", "central-asia"]
-series: { id: dilli-saltanat-ki-kahani, order: 14 }
+series: { id: dilli-saltanat-ki-kahani, order: 20 }
 sources:
   - title: "Sharaf al-Din Ali Yazdi — Zafarnama (the court history of Timur's campaigns)"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 1"

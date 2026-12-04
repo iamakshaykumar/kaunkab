@@ -7,7 +7,7 @@ kaun: ["Rani Velu Nachiyar", "Muthu Vaduganatha Thevar", "Hyder Ali", "Marudu Br
 kahan: ["Sivaganga (Tamil Nadu)", "Ramanathapuram", "Kalaiyarkoil", "Virupakshi (near Dindigul)"]
 saar: "Velu Nachiyar, princess of Ramanathapuram and queen of Sivaganga, prepared for about eight years in exile after her husband's death and the loss of her kingdom in 1772. With the help of Hyder Ali and the Marudu brothers she won back Sivaganga around 1780. In Tamil memory she is counted among the earliest queens to fight the British."
 tags: ["heroine", "tamil-nadu", "british-rule", "east-india-company", "resistance"]
-series: { id: company-raj, order: 8 }
+series: { id: company-raj, order: 15 }
 sources:
   - title: "Velu Nachiyar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Velu_Nachiyar

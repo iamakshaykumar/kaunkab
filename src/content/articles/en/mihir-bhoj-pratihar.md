@@ -8,7 +8,7 @@ kaun: ["Mihira Bhoja", "Ramabhadra", "Mahendrapala I", "Sulaiman", "Krishna II"]
 kahan: ["Kannauj", "Gwalior", "Rajasthan", "Malwa"]
 saar: "The Gurjara-Pratihara king Mihira Bhoja ruled from Kannauj from about 836 to 885 CE. He turned a weak inheritance into one of the largest empires of northern India. His coins bearing the title 'Adivaraha' circulated far and wide, and the Arab merchant Sulaiman mentioned his powerful cavalry."
 tags: ["pratihara", "kannauj", "rashtrakuta", "pala-dynasty", "war", "empire"]
-series: { id: harsh-se-tarain, order: 10 }
+series: { id: harsh-se-tarain, order: 15 }
 sources:
   - title: "Mihira Bhoja — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mihira_Bhoja

@@ -8,7 +8,7 @@ kahan: ["Bombay (today Mumbai)", "Sea View building, Chowpatty", "Saras (near Su
 saar: "During the Quit India Movement, when newspapers were under strict censorship, 22-year-old student Usha Mehta and her companions ran a secret radio station from Bombay. 'Congress Radio' broadcast news of the movement and messages from leaders from August to November 1942, and repeatedly changed location to escape the police. On 12 November 1942 the police seized the station, and Usha Mehta was sentenced to imprisonment."
 description: "How Usha Mehta's secret Congress Radio was set up during the Quit India Movement, what it broadcast, how it was caught, and what her legacy is."
 tags: ["usha-mehta", "congress-radio", "quit-india-movement", "freedom-struggle", "women-freedom-fighters", "mumbai"]
-series: { id: azadi-ki-raah, order: 32 }
+series: { id: azadi-ki-raah, order: 38 }
 sources:
   - title: "Congress Radio — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Radio

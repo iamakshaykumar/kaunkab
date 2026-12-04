@@ -8,7 +8,7 @@ kahan: ["लमही (वाराणसी)", बनारस, गोरखप
 saar: धनपत राय श्रीवास्तव, जिन्हें दुनिया प्रेमचंद के नाम से जानती है, हिंदी और उर्दू के सबसे बड़े कथाकारों में गिने जाते हैं। उन्होंने तीन सौ से अधिक कहानियाँ और लगभग एक दर्जन से अधिक उपन्यास लिखे, जिनमें 'गोदान', 'गबन', 'निर्मला' और 'रंगभूमि' प्रमुख हैं। उनकी रचनाओं में किसान, स्त्री, दलित और आम आदमी का जीवन पहली बार इतनी सच्चाई से उभरा।
 description: मुंशी प्रेमचंद (1880–1936) का जीवन, 'सोज़-ए-वतन' पर प्रतिबंध, 'गोदान' जैसे उपन्यास, 'कफ़न' व 'ईदगाह' जैसी कहानियाँ और उनकी विरासत।
 tags: [premchand, hindi-sahitya, urdu-sahitya, kahani, upanyas, godaan, varanasi]
-series: { id: vigyan-kala-aur-khel, order: 10 }
+series: { id: vigyan-kala-aur-khel, order: 13 }
 sources:
   - title: "Premchand — Wikipedia"
     url: https://en.wikipedia.org/wiki/Premchand

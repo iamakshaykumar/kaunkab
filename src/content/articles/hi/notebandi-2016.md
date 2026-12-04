@@ -8,7 +8,7 @@ kahan: [भारत, नई दिल्ली, "भारतीय रिज�
 saar: 8 नवंबर 2016 की रात प्रधानमंत्री नरेंद्र मोदी ने घोषणा की कि आधी रात से 500 और 1000 रुपये के पुराने नोट वैध मुद्रा नहीं रहेंगे। सरकार ने इसका उद्देश्य काला धन, नक़ली नोट और आतंकवाद की फ़ंडिंग पर चोट बताया। चलन की लगभग 86 प्रतिशत मुद्रा अचानक हट जाने से हफ़्तों तक बैंकों और एटीएम के आगे लंबी क़तारें लगीं। रिज़र्व बैंक के अनुसार बंद किए गए नोटों का लगभग 99.3 प्रतिशत बैंकों में लौट आया; 2023 में सुप्रीम कोर्ट ने 4:1 के बहुमत से इस निर्णय को वैध ठहराया।
 description: 8 नवंबर 2016 की नोटबंदी — घोषणा, सरकार के बताए उद्देश्य, नकदी संकट, रिज़र्व बैंक के आँकड़े, आर्थिक बहस और सुप्रीम कोर्ट का फ़ैसला।
 tags: [notebandi, vimudrikaran, bhartiya-arthvyavastha, reserve-bank, kala-dhan, digital-bhugtan, swatantra-bharat, "2016"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 20 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 28 }
 sources:
   - title: "2016 Indian banknote demonetisation — Wikipedia"
     url: https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation

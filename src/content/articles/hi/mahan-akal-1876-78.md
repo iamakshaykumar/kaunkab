@@ -8,7 +8,7 @@ kahan: ["मद्रास प्रेसीडेंसी", "बंबई �
 saar: 1876 में मानसून की विफलता से दक्कन के पठार पर फ़सलें नष्ट हो गईं और मद्रास, बंबई, मैसूर व हैदराबाद में भयंकर अकाल पड़ा, जो 1877 में उत्तर भारत तक फैल गया। अनुमान है कि 56 लाख से 96 लाख तक लोग मारे गए। वायसराय लॉर्ड लिटन की सरकार ने अनाज का निर्यात जारी रखा और राहत में कटौती की, जिसकी तीखी आलोचना हुई। इसके बाद बने अकाल आयोग (1880) की सिफ़ारिशों से अकाल संहिता बनी।
 description: 1876–78 का महान अकाल — मद्रास, बंबई, मैसूर में करोड़ों प्रभावित, लिटन की नीति, टेम्पल वेतन, अकाल आयोग 1880 और अकाल संहिता।
 tags: [mahan-akal, madras-akal, lord-lytton, akal-ayog, akal-sanhita, british-raj, dakshin-bharat, "1876"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 24 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 27 }
 sources:
   - title: "Great Famine of 1876–1878 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878

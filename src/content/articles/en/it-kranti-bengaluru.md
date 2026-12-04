@@ -9,7 +9,7 @@ kahan: ["Bengaluru", "Mumbai", "Pune", "Hyderabad", "Chennai"]
 saar: "India's software industry began with the founding of Tata Consultancy Services (TCS) in 1968, and companies such as Infosys were formed in 1981. In 1991 the government set up Software Technology Parks of India (STPI), giving exporters fast satellite links and other facilities, and the economic reforms of the same year opened the way. In the late 1990s the Y2K problem brought Indian companies worldwide recognition, and Bengaluru came to be called 'India's Silicon Valley'."
 description: "From TCS (1968), Infosys (1981), the Software Technology Parks (1991) and Y2K to Bengaluru becoming 'India's Silicon Valley'."
 tags: ["information-technology", "software", "bengaluru", "infosys", "tcs", "liberalisation", "independent-india"]
-series: { id: badalta-bharat, order: 27 }
+series: { id: badalta-bharat, order: 29 }
 sources:
   - title: "Information technology in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Information_technology_in_India

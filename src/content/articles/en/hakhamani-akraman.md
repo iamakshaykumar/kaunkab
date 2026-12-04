@@ -8,7 +8,7 @@ kaun: ["Cyrus the Great", "Darius I", "Xerxes I", "Scylax of Caryanda", "Herodot
 kahan: ["Gandhara", "Hindush (Indus Valley)", "Behistun (Iran)", "Naqsh-e Rustam (Iran)", "Persepolis (Iran)", "Taxila"]
 saar: "In the latter half of the sixth century BCE the Achaemenid Empire of Iran took control of the north-west of the Indian subcontinent. In the inscriptions of Darius I, Gandhara and Hindush (the Indus region) are counted among his provinces. This contact of about two centuries brought the Aramaic script, administrative methods and new ideas to the region, whose mark can be seen in the Kharoshthi script."
 tags: ["achaemenid", "iran", "gandhara", "sindh", "inscription", "foreign-invasion", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 15 }
+series: { id: vaidik-se-magadh, order: 26 }
 sources:
   - title: "Achaemenid conquest of the Indus Valley — Wikipedia"
     url: https://en.wikipedia.org/wiki/Achaemenid_conquest_of_the_Indus_Valley

@@ -8,7 +8,7 @@ kahan: ["नागौर (राजस्थान)", नई दिल्ली,
 saar: दिसंबर 1992 में संसद ने 73वाँ और 74वाँ संविधान संशोधन पारित किए, जिनसे गाँवों की पंचायतों और शहरों की नगरपालिकाओं को पहली बार संवैधानिक दर्जा मिला। 73वाँ संशोधन 24 अप्रैल 1993 और 74वाँ संशोधन 1 जून 1993 को लागू हुआ। इनके तहत हर पाँच साल में नियमित चुनाव, अनुसूचित जाति-जनजाति के लिए आरक्षण, महिलाओं के लिए कम से कम एक-तिहाई सीटें, राज्य निर्वाचन आयोग और राज्य वित्त आयोग की व्यवस्था की गई।
 description: "73वें और 74वें संविधान संशोधन (1992–93) से पंचायतों और नगरपालिकाओं को संवैधानिक दर्जा, महिला आरक्षण और नियमित चुनाव की व्यवस्था मिली।"
 tags: [panchayati-raj, nagarpalika, samvidhan-sanshodhan, sthaniya-swashasan, mahila-aarakshan, swatantra-bharat]
-series: { id: badalta-bharat, order: 30 }
+series: { id: badalta-bharat, order: 32 }
 sources:
   - title: "Panchayati raj in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Panchayati_raj_in_India

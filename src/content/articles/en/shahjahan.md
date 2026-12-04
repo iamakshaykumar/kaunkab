@@ -8,7 +8,7 @@ kaun: ["Shah Jahan", "Jahangir", "Nur Jahan", "Mumtaz Mahal", "Dara Shikoh", "Au
 kahan: ["Lahore", "Agra", "Burhanpur", "Daulatabad", "Kandahar", "Balkh", "Shahjahanabad (Delhi)"]
 saar: "Shah Jahan, who ascended the throne at Agra on 14 February 1628, ruled for thirty years that are regarded as the peak of Mughal splendour; the Peacock Throne, the Taj Mahal and Shahjahanabad are products of this age. But the Deccan famine and the costly campaigns in Central Asia and Kandahar also fell in this period, and in 1658 his son Aurangzeb imprisoned him in Agra Fort."
 tags: ["mughal-empire", "shah-jahan", "agra", "architecture", "war-of-succession"]
-series: { id: mughal-shikhar-aur-patan, order: 5 }
+series: { id: mughal-shikhar-aur-patan, order: 6 }
 sources:
   - title: "Shah Jahan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shah_Jahan

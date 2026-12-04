@@ -8,7 +8,7 @@ kaun: ["Dadabhai Naoroji", "Lord Salisbury", "Gopal Krishna Gokhale", "Mahatma G
 kahan: ["Navsari (Gujarat)", "Bombay", "London", "Finsbury Central (London)", "Calcutta"]
 saar: "Dadabhai Naoroji, called the \"Grand Old Man of India\", showed with figures that British rule was continuously taking India's wealth to England. In 1892 he became the first Indian to reach the British Parliament (House of Commons), and in 1906, as Congress president, he declared swaraj to be the goal."
 tags: ["dadabhai-naoroji", "drain-of-wealth", "congress", "moderates", "economic-nationalism", "freedom-struggle"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 12 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 13 }
 sources:
   - title: "Bipan Chandra — The Rise and Growth of Economic Nationalism in India"
   - title: "Dadabhai Naoroji — Poverty and Un-British Rule in India (London, 1901)"

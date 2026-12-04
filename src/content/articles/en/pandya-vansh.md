@@ -8,7 +8,7 @@ kaun: ["Nedunjeliyan", "Kadungon", "Arikesari Maravarman", "Jatavarman Sundara P
 kahan: ["Madurai", "Korkai", "Tamiraparani River", "Kalugumalai", "Tirunelveli"]
 saar: "The Pandya dynasty, which ruled from Madurai in southern Tamil Nadu, is one of the longest-lasting dynasties of India. Evidence for it comes from Megasthenes and Ashoka's inscriptions to Sangam poems. It revived in the 6th century and became the greatest power of South India in the 13th century."
 tags: ["south-india", "tamil-nadu", "sangam", "madurai", "trade", "chola"]
-series: { id: prachin-dakshin-bharat, order: 4 }
+series: { id: prachin-dakshin-bharat, order: 5 }
 sources:
   - title: "Pandya dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pandya_dynasty

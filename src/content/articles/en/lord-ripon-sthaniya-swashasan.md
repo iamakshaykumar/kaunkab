@@ -9,7 +9,7 @@ kahan: ["Calcutta", "Simla", "British India"]
 saar: "On 18 May 1882 the government of Viceroy Lord Ripon issued a resolution on local self-government, which called for local boards at the district and taluka level, a majority of non-official members on them, elections wherever possible, and less government control. Ripon saw it as a means of 'political and popular education' for Indians. In 1883–85 local board and municipal laws followed in several provinces, and Ripon came to be called the 'father of local self-government in India'."
 description: "Lord Ripon's resolution of 18 May 1882 on local self-government: district and local boards, non-official majority, elections, aims, limits and legacy."
 tags: ["lord-ripon", "local-self-government", "district-board", "municipality", "decentralisation", "british-raj", "1882"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 26 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 29 }
 sources:
   - title: "Ripon's Resolution of 1882 — Indianetzone"
     url: https://www.indianetzone.com/ripons_resolution_1882

@@ -9,7 +9,7 @@ kahan: ["Calcutta", "Bengal", "British India"]
 saar: "On 14 March 1878 the council of Viceroy Lord Lytton passed the Vernacular Press Act, which applied only to newspapers in Indian languages. Under it a district magistrate could demand a bond from publishers, forfeit their security for objectionable content, and no appeal against his decision could be made in a court. English newspapers were exempt, so it was called a discriminatory 'Gagging Act'. The law was repealed in 1882 under Lord Ripon."
 description: "Lord Lytton's Vernacular Press Act 1878: its provisions, the Amrita Bazar Patrika turning English overnight, the protests, and its repeal by Ripon in 1882."
 tags: ["vernacular-press-act", "lord-lytton", "press-freedom", "amrita-bazar-patrika", "lord-ripon", "british-raj", "1878"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 25 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 28 }
 sources:
   - title: "Vernacular Press Act — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vernacular_Press_Act

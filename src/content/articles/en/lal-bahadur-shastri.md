@@ -8,7 +8,7 @@ kaun: ["Lal Bahadur Shastri", "Jawaharlal Nehru", "Ayub Khan", "Alexei Kosygin",
 kahan: ["Mughalsarai", "Varanasi (Kashi Vidyapith)", "Allahabad", "New Delhi", "Tashkent (Uzbekistan)"]
 saar: "Lal Bahadur Shastri (1904–1966), famous for his simplicity, became India's Prime Minister after Nehru on 9 June 1964. In the hard times of food shortage and the 1965 India-Pakistan war, he gave the slogan \"Jai Jawan, Jai Kisan\". On 10 January 1966 he signed the Tashkent Declaration, and the very next day, 11 January 1966, he died in Tashkent."
 tags: ["independent-india", "prime-minister", "indo-pak-war-1965", "green-revolution", "uttar-pradesh"]
-series: { id: badalta-bharat, order: 3 }
+series: { id: badalta-bharat, order: 4 }
 sources:
   - title: "Lal Bahadur Shastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri

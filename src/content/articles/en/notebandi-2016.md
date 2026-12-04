@@ -8,7 +8,7 @@ kahan: ["India", "New Delhi", "Reserve Bank of India (Mumbai)"]
 saar: "On the night of 8 November 2016 Prime Minister Narendra Modi announced that from midnight the old 500 and 1000 rupee notes would no longer be legal tender. The government said its aim was to strike at black money, counterfeit notes and terror financing. With about 86 per cent of the currency in circulation suddenly withdrawn, long queues formed outside banks and ATMs for weeks. According to the Reserve Bank, about 99.3 per cent of the demonetised notes came back to the banks; in 2023 the Supreme Court upheld the decision by a 4:1 majority."
 description: "The demonetisation of 8 November 2016: the announcement, the government's stated aims, the cash crunch, RBI data, the economic debate and the Supreme Court verdict."
 tags: ["demonetisation", "indian-economy", "reserve-bank", "black-money", "digital-payments", "independent-india", "2016"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 20 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 28 }
 sources:
   - title: "2016 Indian banknote demonetisation — Wikipedia"
     url: https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation

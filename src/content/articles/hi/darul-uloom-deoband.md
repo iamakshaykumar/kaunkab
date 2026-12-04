@@ -8,7 +8,7 @@ kahan: [देवबंद, छत्ता मस्जिद, "सहारन
 saar: 1857 के विद्रोह के बाद, 31 मई 1866 को सहारनपुर ज़िले के क़स्बे देवबंद की छत्ता मस्जिद में एक छोटे अरबी मदरसे की शुरुआत हुई, जो आगे चलकर दारुल उलूम देवबंद बना। मौलाना मुहम्मद क़ासिम नानौतवी और हाजी सैयद मुहम्मद आबिद जैसे विद्वानों ने इसे सरकारी सहायता के बजाय जनता के चंदे से चलाया। यह दक्षिण एशिया के सबसे प्रभावशाली इस्लामी शिक्षा-केंद्रों में गिना जाता है और इसके कई विद्वानों ने स्वतंत्रता आंदोलन में भाग लिया।
 description: 1866 में देवबंद की छत्ता मस्जिद से शुरू हुए दारुल उलूम देवबंद का इतिहास — संस्थापक, उद्देश्य, रेशमी रूमाल आंदोलन और विरासत।
 tags: [darul-uloom-deoband, deoband, islami-shiksha, qasim-nanautavi, reshmi-rumal-andolan, british-raj, "1866"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 21 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 23 }
 sources:
   - title: "Darul Uloom Deoband — Wikipedia"
     url: https://en.wikipedia.org/wiki/Darul_Uloom_Deoband

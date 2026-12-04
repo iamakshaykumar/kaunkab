@@ -8,7 +8,7 @@ kahan: ["करनाल (हरियाणा)", "चंडीगढ़", "ट
 saar: हरियाणा के करनाल में जन्मी कल्पना चावला अंतरिक्ष में जाने वाली भारतीय मूल की पहली महिला थीं। 19 नवंबर 1997 को वे अमेरिकी अंतरिक्ष शटल कोलंबिया (STS-87) से पहली बार अंतरिक्ष गईं। अपनी दूसरी उड़ान STS-107 से लौटते समय 1 फ़रवरी 2003 को कोलंबिया शटल पृथ्वी के वायुमंडल में प्रवेश करते हुए टूट गया और कल्पना समेत सातों यात्रियों की मृत्यु हो गई।
 description: "करनाल की कल्पना चावला, अंतरिक्ष जाने वाली भारतीय मूल की पहली महिला — 1997 की पहली उड़ान से 2003 की कोलंबिया दुर्घटना तक।"
 tags: [kalpana-chawla, antriksh, nasa, columbia-shuttle, mahila, haryana]
-series: { id: vigyan-kala-aur-khel, order: 23 }
+series: { id: vigyan-kala-aur-khel, order: 43 }
 sources:
   - title: "Kalpana Chawla — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kalpana_Chawla

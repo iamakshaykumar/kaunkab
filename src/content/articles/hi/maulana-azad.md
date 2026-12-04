@@ -7,7 +7,7 @@ kaun: [मौलाना अबुल कलाम आज़ाद, महा�
 kahan: [मक्का, कलकत्ता, रांची, दिल्ली, रामगढ़, अहमदनगर क़िला]
 saar: 11 नवंबर 1888 को मक्का में जन्मे मौलाना अबुल कलाम आज़ाद ने 1912 में कलकत्ता से उर्दू साप्ताहिक 'अल-हिलाल' निकालकर मुसलमानों में राष्ट्रवादी चेतना जगाई। 1923 में वे सबसे कम उम्र के कांग्रेस अध्यक्ष बने और 1940 से 1946 तक फिर अध्यक्ष रहे। विभाजन के कट्टर विरोधी आज़ाद 1947 से 1958 तक स्वतंत्र भारत के पहले शिक्षा मंत्री रहे।
 tags: [maulana-azad, swatantrata-sangram, congress, shiksha, hindu-muslim-ekta, jeevani]
-series: { id: aazadi-ke-nayak, order: 5 }
+series: { id: aazadi-ke-nayak, order: 9 }
 sources:
   - title: "Abul Kalam Azad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abul_Kalam_Azad

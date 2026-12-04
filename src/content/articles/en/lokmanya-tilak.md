@@ -7,7 +7,7 @@ kaun: ["Bal Gangadhar Tilak", "Gopal Ganesh Agarkar", "Vishnushastri Chiplunkar"
 kahan: ["Ratnagiri", "Pune", "Bombay", "Mandalay (Burma)", "Surat"]
 saar: "Bal Gangadhar Tilak (1856–1920) was the most influential leader of the extremist wing of the Congress, whom the people gave the title 'Lokmanya'. Through the newspapers 'Kesari' and 'Mahratta', the public Ganesh festival and the Shivaji festival, he took nationalism to ordinary people. He went to jail twice in sedition cases; during his six-year imprisonment at Mandalay he wrote 'Gita Rahasya'. The slogan 'Swaraj is my birthright' is immortal in his name."
 tags: ["freedom-struggle", "congress", "extremists", "maharashtra", "british-rule"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 18 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 20 }
 sources:
   - title: "Stanley Wolpert — Tilak and Gokhale: Revolution and Reform in the Making of Modern India (1962)"
   - title: "Bal Gangadhar Tilak — Wikipedia"

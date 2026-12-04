@@ -8,7 +8,7 @@ kaun: ["Dilawar Khan Ghuri", "Hoshang Shah", "Mahmud Khalji", "Ghiyasuddin Khalj
 kahan: ["Mandu (Dhar district)", "Dhar", "Sarangpur", "Ujjain", "Malwa, Madhya Pradesh"]
 saar: "In 1401 Dilawar Khan Ghuri made Malwa a sultanate independent of Delhi, and his son Hoshang Shah set up the capital at Mandu, on a plateau of the Vindhya mountains. The Ghuri and Khalji sultans built structures here such as the Jahaz Mahal, Hoshang Shah's tomb and the Jami Masjid. By 1562 Malwa had become fully part of the Mughal Empire."
 tags: ["sultanate-period", "malwa", "mandu", "madhya-pradesh", "architecture", "regional-sultanate"]
-series: { id: kshetriya-shaktiyan, order: 6 }
+series: { id: kshetriya-shaktiyan, order: 7 }
 sources:
   - title: "Malwa Sultanate — Wikipedia"
     url: https://en.wikipedia.org/wiki/Malwa_Sultanate

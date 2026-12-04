@@ -8,7 +8,7 @@ kaun: ["Pushyamitra Shunga", "Brihadratha", "Agnimitra", "Vasumitra", "Bhagabhad
 kahan: ["Pataliputra", "Vidisha (Besnagar)", "Bharhut (Satna district, Madhya Pradesh)", "Ayodhya"]
 saar: "In about 185 BCE the Mauryan commander Pushyamitra Shunga killed the last Mauryan king Brihadratha and founded the Shunga dynasty. During this dynasty's rule of about 112 years Vedic sacrifices were revived, Buddhist art flourished at sites such as Bharhut and Sanchi, and at Vidisha a Greek ambassador set up a Garuda pillar in honour of Vasudeva."
 tags: ["shunga", "maurya", "magadha", "madhya-pradesh", "architecture", "inscription"]
-series: { id: maurya-se-gupta, order: 1 }
+series: { id: maurya-se-gupta, order: 2 }
 sources:
   - title: "Shunga Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shunga_Empire

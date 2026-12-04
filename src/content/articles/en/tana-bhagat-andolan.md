@@ -9,7 +9,7 @@ kahan: ["Chingri Nawatoli (Gumla)", "Ranchi district", "Chhotanagpur", "Palamau"
 saar: "In April 1914 Jatra Bhagat, a young Oraon from the Gumla area of Chhotanagpur (today's Jharkhand), announced that the supreme god Dharmesh had sent him a message. He called on people to give up the worship of ghosts and spirits, sacrifices, liquor and meat, and to stop forced labour and rent payments for the zamindars. This religious reform soon became a 'no-rent' movement. The movement continued even after Jatra's arrest, and in the 1920s the Tana Bhagats became followers of Gandhi and took up khadi, the spinning wheel and the tricolour."
 description: "The Tana Bhagat movement (1914) — religious reform, no-rent campaign and Gandhian satyagraha of the Oraon Adivasis under Jatra Bhagat."
 tags: ["freedom-struggle", "tribal-movements", "tana-bhagat", "oraon", "jharkhand", "chhotanagpur", "gandhi"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 26 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 37 }
 sources:
   - title: "Oraon Tana Vagat Movement — Banglapedia"
     url: https://en.banglapedia.org/index.php/Oraon_Tana_Vagat_Movement

@@ -7,7 +7,7 @@ kaun: [श्यामजी कृष्ण वर्मा, हेनरी �
 kahan: ["मांडवी (कच्छ, गुजरात)", "बेलियल कॉलेज (ऑक्सफ़र्ड)", "65 क्रॉमवेल एवेन्यू (हाईगेट, लंदन)", पेरिस, जिनेवा]
 saar: कच्छ के मांडवी में जन्मे संस्कृत विद्वान और वकील श्यामजी कृष्ण वर्मा ने 1905 में लंदन में इंडियन होम रूल सोसाइटी, 'द इंडियन सोशियोलॉजिस्ट' पत्र और 1 जुलाई 1905 को हाईगेट में 'इंडिया हाउस' छात्रावास शुरू किया। यह भारतीय छात्रों का ठिकाना जल्द ही विदेश में क्रांतिकारी राष्ट्रवाद का सबसे बड़ा केंद्र बन गया।
 tags: [swatantrata-sangram, india-house, videsh-mein-kranti, kranti, gujarat]
-series: { id: krantikari-andolan, order: 5 }
+series: { id: krantikari-andolan, order: 6 }
 sources:
   - title: "Shyamji Krishna Varma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shyamji_Krishna_Varma

@@ -8,7 +8,7 @@ kaun: ["Jean-Francois Jarrige", "Catherine Jarrige"]
 kahan: ["Mehrgarh (Kachi Plain, Balochistan, Pakistan)", "Bolan Pass", "Nausharo"]
 saar: Mehrgarh, located near the Bolan Pass on the Kachi Plain of Balochistan, is among the oldest known sites of farming and animal herding in South Asia. Its people grew barley and wheat, kept sheep, goats and cattle, and lived in mud-brick houses. It is counted among the roots of the Indus Valley Civilisation that later flourished.
 tags: ["neolithic", "farming", "archaeology", "balochistan", "civilisation"]
-series: { id: sabhyata-ki-shuruaat, order: 2 }
+series: { id: sabhyata-ki-shuruaat, order: 4 }
 sources:
   - title: "Mehrgarh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mehrgarh

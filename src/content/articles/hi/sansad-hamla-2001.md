@@ -8,7 +8,7 @@ kahan: ["संसद भवन, नई दिल्ली", "नियंत्
 saar: 13 दिसंबर 2001 को पाँच हथियारबंद आतंकवादियों ने नई दिल्ली में संसद भवन परिसर पर हमला किया। सुरक्षाकर्मियों ने सभी हमलावरों को परिसर में ही मार गिराया, पर नौ लोग — ज़्यादातर सुरक्षाकर्मी — शहीद हुए। भारत ने हमले के लिए पाकिस्तान स्थित संगठनों जैश-ए-मोहम्मद और लश्कर-ए-तैयबा को ज़िम्मेदार ठहराया और 'ऑपरेशन पराक्रम' के तहत सीमा पर लाखों सैनिक तैनात किए। लगभग दस महीने चला यह गतिरोध अक्टूबर 2002 में सेनाएँ हटाने की घोषणा के साथ समाप्त हुआ।
 description: 13 दिसंबर 2001 को संसद पर हुआ आतंकी हमला, शहीद सुरक्षाकर्मी, अदालती मुक़दमा और उसके बाद भारत-पाक सीमा पर चला ऑपरेशन पराक्रम।
 tags: [sansad-hamla, operation-parakram, aatankvad, bharat-pak-sambandh, "2001", swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 3 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 4 }
 sources:
   - title: "2001 Indian Parliament attack — Wikipedia"
     url: https://en.wikipedia.org/wiki/2001_Indian_Parliament_attack

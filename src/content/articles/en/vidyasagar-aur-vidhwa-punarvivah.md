@@ -7,7 +7,7 @@ kaun: ["Ishwar Chandra Vidyasagar", "Lord Dalhousie", "Lord Canning", "Radhakant
 kahan: ["Calcutta (Kolkata)", "Birsingha (Medinipur, Bengal)"]
 saar: "Ishwar Chandra Vidyasagar, a great scholar of Sanskrit, led a movement for the right of Hindu widows to remarry, using the arguments of the scriptures and the support of public opinion. Through his efforts the Hindu Widows' Remarriage Act came into force on 26 July 1856, the biggest social reform law after the ban on sati (1829)."
 tags: ["social-reform", "womens-history", "bengal", "renaissance", "law"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 6 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 7 }
 sources:
   - title: "Hindu Widows' Remarriage Act, 1856 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hindu_Widows%27_Remarriage_Act,_1856

@@ -8,7 +8,7 @@ kaun: ["Shivaji", "Sambhaji", "Aurangzeb", "Mirza Raja Jai Singh", "Ram Singh", 
 kahan: ["Purandar Fort", "Agra", "Mathura", "Rajgad"]
 saar: "In 1665, under pressure from Mirza Raja Jai Singh, Shivaji had to sign the Treaty of Purandar, hand over 23 forts to the Mughals and present himself at Aurangzeb's court in Agra. Feeling humiliated at the court of 12 May 1666, he flared up and was placed under house arrest. In August 1666 he slipped out of the guard; this escape is among the most talked-about events of Maratha history."
 tags: ["maratha", "shivaji", "mughal-empire", "aurangzeb", "agra", "treaty"]
-series: { id: maratha-shakti, order: 5 }
+series: { id: maratha-shakti, order: 8 }
 sources:
   - title: "Treaty of Purandar (1665) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Treaty_of_Purandar_(1665)

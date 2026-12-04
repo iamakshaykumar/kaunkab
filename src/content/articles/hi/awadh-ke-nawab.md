@@ -7,7 +7,7 @@ kaun: [सआदत ख़ान बुरहान-उल-मुल्क, स�
 kahan: [अवध, फ़ैज़ाबाद, लखनऊ, दिल्ली, करनाल, बक्सर]
 saar: 1722 में ईरान के निशापुर से आए सआदत ख़ान अवध के सूबेदार बने और धीरे-धीरे यह सूबा एक वंशानुगत नवाबी में बदल गया। सफ़दरजंग और शुजाउद्दौला मुग़ल राजनीति के बड़े खिलाड़ी रहे, जबकि आसफ़उद्दौला ने राजधानी लखनऊ लाकर उसे संस्कृति का केंद्र बनाया। 1856 में अंग्रेज़ों ने अवध का विलय कर लिया।
 tags: [avadh, lucknow, uttar-pradesh, mughal-patan, nawab, east-india-company]
-series: { id: mughal-shikhar-aur-patan, order: 13 }
+series: { id: mughal-shikhar-aur-patan, order: 22 }
 sources:
   - title: "Nawab of Awadh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nawab_of_Awadh

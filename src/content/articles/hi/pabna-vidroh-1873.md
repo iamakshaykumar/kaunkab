@@ -8,7 +8,7 @@ kahan: [पबना, यूसुफ़शाही परगना, सिर�
 saar: 1873 में पूर्वी बंगाल के पबना ज़िले के यूसुफ़शाही परगना (सिराजगंज) के किसानों ने ज़मींदारों द्वारा मनमाना लगान बढ़ाने और अवैध कर वसूलने के ख़िलाफ़ 'कृषक संघ' बनाया। आंदोलन ने मुख्य रूप से क़ानूनी लड़ाई, लगान रोकने और संगठित एकजुटता का रास्ता अपनाया और आसपास के ज़िलों में फैल गया। इसके दबाव ने आगे चलकर 1885 के बंगाल काश्तकारी अधिनियम की ज़मीन तैयार की।
 description: "1873 में पबना के किसानों ने 'कृषक संघ' बनाकर ज़मींदारों के मनमाने लगान का विरोध किया; इसी से 1885 के बंगाल काश्तकारी क़ानून की राह बनी।"
 tags: [kisan-andolan, pabna, bangal, zamindari, bengal-tenancy-act, "1873"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 22 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 31 }
 sources:
   - title: "Pabna Peasant Uprising — Banglapedia"
     url: https://en.banglapedia.org/index.php/Pabna_Peasant_Uprising

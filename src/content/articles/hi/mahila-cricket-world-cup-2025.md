@@ -8,7 +8,7 @@ kahan: ["डी. वाई. पाटिल स्टेडियम, नवी 
 saar: 2 नवंबर 2025 को नवी मुंबई के डी. वाई. पाटिल स्टेडियम में हरमनप्रीत कौर की कप्तानी में भारतीय महिला क्रिकेट टीम ने दक्षिण अफ़्रीका को 52 रनों से हराकर पहली बार एकदिवसीय विश्व कप जीता। फ़ाइनल में शेफ़ाली वर्मा ने 87 रन बनाए और दीप्ति शर्मा ने अर्धशतक के साथ 5 विकेट लिए। इससे पहले सेमीफ़ाइनल में भारत ने जेमिमा रॉड्रिग्स के नाबाद 127 रनों की बदौलत ऑस्ट्रेलिया के विरुद्ध 339 रनों का रिकॉर्ड लक्ष्य हासिल किया था।
 description: 2 नवंबर 2025 को नवी मुंबई में दक्षिण अफ़्रीका को 52 रनों से हराकर भारतीय महिला टीम ने पहला एकदिवसीय विश्व कप जीता।
 tags: [mahila-cricket, cricket-world-cup, "2025", harmanpreet-kaur, khel, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 37 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 53 }
 sources:
   - title: "2025 Women's Cricket World Cup final — Wikipedia"
     url: https://en.wikipedia.org/wiki/2025_Women%27s_Cricket_World_Cup_final

@@ -8,7 +8,7 @@ kahan: ["Bithur", "Kanpur", "Satichaura Ghat", "Bibighar", "Nepal"]
 saar: "Nana Saheb (Dhondu Pant) was the adopted son of the last Peshwa, Baji Rao II. After Baji Rao's death in 1851 the Company stopped his pension. Following the rising of the sepoys at Kanpur in June 1857, Nana Saheb became its leader, besieged the British entrenchment and declared himself Peshwa. The events at Satichaura Ghat and Bibighar turned this struggle into one of the most controversial chapters of 1857. After losing Kanpur in July 1857 he went underground and finally vanished in the Terai of Nepal."
 description: "Nana Saheb, adopted son of the last Peshwa, led the 1857 rising at Kanpur; from the siege of Wheeler's entrenchment to his disappearance in Nepal."
 tags: ["revolt-of-1857", "nana-saheb", "kanpur", "peshwa", "british-rule", "doctrine-of-lapse"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 18 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 25 }
 sources:
   - title: "Nana Saheb Peshwa II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II

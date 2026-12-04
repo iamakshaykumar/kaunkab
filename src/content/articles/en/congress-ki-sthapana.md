@@ -8,7 +8,7 @@ kaun: ["A. O. Hume", "Womesh Chunder Bonnerjee", "Dadabhai Naoroji", "Pherozesha
 kahan: ["Bombay (Mumbai)", "Gokuldas Tejpal Sanskrit College"]
 saar: On 28 December 1885, 72 delegates laid the foundation of the Indian National Congress at the Gokuldas Tejpal Sanskrit College in Bombay. Womesh Chunder Bonnerjee became its first president, and this organisation later became the biggest platform of India's freedom movement.
 tags: ["national-movement", "british-rule", "congress", "mumbai"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 11 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 12 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter 9: The Making of the National Movement — 1870s to 1947"
   - title: "Bipan Chandra — India's Struggle for Independence"

@@ -7,7 +7,7 @@ kaun: [पुलकेशिन प्रथम, कीर्तिवर्म�
 kahan: ["बादामी (वातापी, बागलकोट ज़िला, कर्नाटक)", अगस्त्य तीर्थ झील, ऐहोल, पट्टदकल]
 saar: कर्नाटक के बादामी (प्राचीन वातापी) में बलुआ पत्थर की चट्टान काटकर बनाए गए चार गुफा-मंदिर प्रारंभिक चालुक्य कला की पहचान हैं। गुफा 3 के अभिलेख के अनुसार इसे मंगलेश ने शक संवत 500 (578–79 ई.) में समर्पित किया। इनमें एक शिव, दो विष्णु और एक जैन तीर्थंकरों की गुफा है।
 tags: [chalukya, gufa-mandir, murtikala, karnataka, dakshin-bharat]
-series: { id: prachin-dakshin-bharat, order: 12 }
+series: { id: prachin-dakshin-bharat, order: 16 }
 sources:
   - title: "Badami cave temples — Wikipedia"
     url: https://en.wikipedia.org/wiki/Badami_cave_temples

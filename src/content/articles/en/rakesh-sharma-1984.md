@@ -8,7 +8,7 @@ kahan: ["Patiala", "Baikonur (Kazakhstan, then the Soviet Union)", "Salyut 7 spa
 saar: "On 3 April 1984, Squadron Leader Rakesh Sharma of the Indian Air Force became the first Indian to go into space, aboard the Soviet spacecraft Soyuz T-11. He spent about 7 days and 21 hours on the Salyut 7 space station and carried out remote-sensing and medical experiments related to India. His answer to Prime Minister Indira Gandhi's question about how India looked from space, 'Saare Jahan Se Achha', is still remembered today."
 description: "The story of Rakesh Sharma, the first Indian in space aboard Soyuz T-11 on 3 April 1984, and his famous answer 'Saare Jahan Se Achha'."
 tags: ["rakesh-sharma", "space", "isro", "interkosmos", "soviet-union", "indian-air-force", "1984"]
-series: { id: vigyan-kala-aur-khel, order: 22 }
+series: { id: vigyan-kala-aur-khel, order: 42 }
 sources:
   - title: "Rakesh Sharma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rakesh_Sharma

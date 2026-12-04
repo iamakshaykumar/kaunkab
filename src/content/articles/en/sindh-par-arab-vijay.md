@@ -8,7 +8,7 @@ kaun: ["King Dahir", "Muhammad bin Qasim", "Al-Hajjaj ibn Yusuf", "Jaisiya"]
 kahan: ["Debal", "Aror (near Rohri)", "Brahmanabad", "Multan", "Sindh"]
 saar: "In 711–713 CE Muhammad bin Qasim, a commander of the Umayyad Caliphate, defeated King Dahir of Sindh and took control of Sindh and Multan. This was the first lasting Arab state in the Indian subcontinent, but further Arab expansion was stopped by Indian kingdoms such as the Pratiharas and the Chalukyas."
 tags: ["sindh", "arab", "war", "umayyad", "raja-dahir"]
-series: { id: harsh-se-tarain, order: 5 }
+series: { id: harsh-se-tarain, order: 6 }
 sources:
   - title: "Muhammad ibn al-Qasim — Wikipedia"
     url: https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim

@@ -9,7 +9,7 @@ kahan: ["Kohima", "Shillong", "Imphal", "Agartala", "Aizawl", "Itanagar", "Assam
 saar: "At independence most of the North-East lay within the province of Assam, while Manipur and Tripura were princely states. Amid demands for a separate identity and self-rule, Nagaland became India's 16th state on 1 December 1963. On 21 January 1972 Meghalaya, Manipur and Tripura became full states, and Mizoram and Arunachal Pradesh union territories. After the Mizo Peace Accord of 30 June 1986, Mizoram became a full state on 20 February 1987, and Arunachal Pradesh did too on the same day."
 description: "Nagaland (1963), Meghalaya-Manipur-Tripura (1972), the Mizo Accord (1986) and Mizoram-Arunachal (1987): how the north-eastern states were formed."
 tags: ["north-east-india", "nagaland", "meghalaya", "mizoram", "arunachal-pradesh", "reorganisation-of-states", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 16 }
+series: { id: naye-bharat-ka-nirman, order: 28 }
 sources:
   - title: "North-Eastern Areas (Reorganisation) Act, 1971 — Wikipedia"
     url: https://en.wikipedia.org/wiki/North-Eastern_Areas_(Reorganisation)_Act,_1971

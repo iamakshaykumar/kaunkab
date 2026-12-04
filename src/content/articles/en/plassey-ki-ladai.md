@@ -7,7 +7,7 @@ kaun: ["Siraj-ud-Daula", "Robert Clive", "Mir Jafar", "Mir Madan", "Mohan Lal"]
 kahan: ["Plassey (Palashi, West Bengal)", "Murshidabad", "Kolkata"]
 saar: "The Battle of Plassey, fought on 23 June 1757, became the most decisive turning point in the modern history of India. Mir Jafar's betrayal turned the East India Company from a trading company into a political power in India."
 tags: ["war", "british-rule", "bengal"]
-series: { id: company-raj, order: 4 }
+series: { id: company-raj, order: 10 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter 2: From Trade to Territory"
     url: https://ncert.nic.in/textbook/pdf/hess102.pdf

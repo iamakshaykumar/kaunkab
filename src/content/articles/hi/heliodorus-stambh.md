@@ -7,7 +7,7 @@ kaun: [हेलियोडोरस, अंतलिखित (एंटिय
 kahan: ["बेसनगर (विदिशा, मध्य प्रदेश)", तक्षशिला, विदिशा, उदयगिरि, साँची]
 saar: विदिशा के पास बेसनगर में खड़ा पत्थर का स्तंभ लगभग 113 ई.पू. में तक्षशिला के यूनानी हेलियोडोरस ने वासुदेव के सम्मान में गरुड़-ध्वज के रूप में खड़ा करवाया था। वह हिंद-यूनानी राजा अंतलिखित का राजदूत था और अभिलेख में स्वयं को 'भागवत' कहता है। स्थानीय लोग इसे 'खंभ बाबा' कहकर पूजते रहे हैं।
 tags: [shunga-kaal, hind-yunani, abhilekh, bhagavat-dharm, madhyapradesh]
-series: { id: maurya-se-gupta, order: 4 }
+series: { id: maurya-se-gupta, order: 5 }
 sources:
   - title: "Heliodorus pillar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Heliodorus_pillar

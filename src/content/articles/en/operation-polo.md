@@ -8,7 +8,7 @@ kaun: ["Mir Osman Ali Khan (Nizam)", "Qasim Razvi", "Mir Laiq Ali", "Sardar Vall
 kahan: ["Hyderabad", "Secunderabad", "Solapur", "Vijayawada", "Telangana", "Marathwada"]
 saar: The Nizam of Hyderabad refused to join India in 1947. After the violence of the Razakars, the peasant revolt in Telangana and long failed negotiations, the Indian Army launched 'Operation Polo' on 13 September 1948, which the government called a 'police action'. On 17 September the Nizam declared a ceasefire and on 18 September the Hyderabad army surrendered.
 tags: ["operation-polo", "hyderabad", "integration-of-princely-states", "sardar-patel", "nizam", "razakar", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 6 }
+series: { id: naye-bharat-ka-nirman, order: 7 }
 sources:
   - title: "V. P. Menon — The Story of the Integration of the Indian States (1956)"
   - title: "Operation Polo — Wikipedia"

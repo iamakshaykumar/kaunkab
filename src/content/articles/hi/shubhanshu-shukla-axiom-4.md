@@ -8,7 +8,7 @@ kahan: [अंतरराष्ट्रीय अंतरिक्ष स्�
 saar: 25 जून 2025 को भारतीय वायुसेना के ग्रुप कैप्टन शुभांशु शुक्ला अमेरिका की निजी कंपनी एक्सिओम स्पेस के 'एक्सिओम-4' मिशन के पायलट के रूप में अंतरिक्ष गए और अगले दिन अंतरराष्ट्रीय अंतरिक्ष स्टेशन पहुँचने वाले पहले भारतीय बने। 1984 में राकेश शर्मा के बाद वे अंतरिक्ष जाने वाले दूसरे भारतीय हैं। लगभग 18 दिन स्टेशन पर रहकर इसरो के प्रयोग करने के बाद वे 15 जुलाई 2025 को पृथ्वी पर लौटे।
 description: 2025 के एक्सिओम-4 मिशन से शुभांशु शुक्ला अंतरराष्ट्रीय अंतरिक्ष स्टेशन जाने वाले पहले और अंतरिक्ष जाने वाले दूसरे भारतीय बने।
 tags: [shubhanshu-shukla, axiom-4, antariksh, isro, gaganyaan, bhartiya-vayusena, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 36 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 52 }
 sources:
   - title: "Axiom Mission 4 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Axiom_Mission_4

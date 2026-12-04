@@ -7,7 +7,7 @@ kaun: [चंद्रगुप्त द्वितीय, वीरसेन,
 kahan: ["उदयगिरि (विदिशा, मध्य प्रदेश)", विदिशा, साँची, बेतवा नदी, बेस नदी]
 saar: मध्य प्रदेश में विदिशा के पास बलुआ पत्थर की एक पहाड़ी में काटी गई लगभग 20 गुफाएँ गुप्त काल के सबसे पुराने तिथि वाले हिंदू गुफा-मंदिरों में गिनी जाती हैं। गुफा 6 के पास गुप्त संवत 82 (लगभग 401 ई.) का अभिलेख है और गुफा 5 की विशाल वराह प्रतिमा भारतीय मूर्तिकला की श्रेष्ठ कृतियों में मानी जाती है।
 tags: [gupta-kaal, gufa-mandir, murtikala, abhilekh, madhyapradesh]
-series: { id: maurya-se-gupta, order: 17 }
+series: { id: maurya-se-gupta, order: 24 }
 sources:
   - title: "Udayagiri Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Udayagiri_Caves

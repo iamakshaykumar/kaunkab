@@ -8,7 +8,7 @@ kahan: ["Pabna", "Yusufshahi pargana", "Sirajganj", "East Bengal (present-day Ba
 saar: "In 1873 the peasants of Yusufshahi pargana (Sirajganj) in Pabna district of East Bengal formed an 'Agrarian League' against zamindars arbitrarily raising rents and collecting illegal levies. The movement relied mainly on legal battles, withholding rent and organised solidarity, and spread to neighbouring districts. Its pressure later prepared the ground for the Bengal Tenancy Act of 1885."
 description: "In 1873 Pabna's peasants formed an 'Agrarian League' against arbitrary rents; it paved the way for the Bengal Tenancy Act of 1885."
 tags: ["peasant-movement", "pabna", "bengal", "zamindari", "bengal-tenancy-act", "1873"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 22 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 31 }
 sources:
   - title: "Pabna Peasant Uprising — Banglapedia"
     url: https://en.banglapedia.org/index.php/Pabna_Peasant_Uprising

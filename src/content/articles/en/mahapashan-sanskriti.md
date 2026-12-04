@@ -8,7 +8,7 @@ kaun: ["Mortimer Wheeler", "Alexander Rea", "T. Sathyamurthy"]
 kahan: ["Brahmagiri (Chitradurga, Karnataka)", "Adichanallur (Thoothukudi, Tamil Nadu)", "Hire Benakal (Koppal, Karnataka)", "Hallur (Karnataka)"]
 saar: "In the Iron Age of South India, people buried their dead in large graves made of huge stones — dolmens, cists, stone circles and urns. These are called megaliths. Brahmagiri, Adichanallur and Hire Benakal are famous sites of this culture."
 tags: ["megalith", "iron-age", "south-india", "archaeology", "karnataka", "tamil-nadu", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 12 }
+series: { id: sabhyata-ki-shuruaat, order: 18 }
 sources:
   - title: "Brahmagiri archaeological site — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brahmagiri_archaeological_site

@@ -8,7 +8,7 @@ kaun: ["Nagarjuna", "Aryadeva", "Chandrakirti", "Kumarajiva"]
 kahan: ["South India", "Sriparvata (Andhra Pradesh, according to tradition)"]
 saar: "The Buddhist philosopher Nagarjuna of South India (about 150-250 CE) laid the foundation of Madhyamaka philosophy. His 'Mulamadhyamakakarika' teaches that nothing exists in itself, with an independent nature — everything arises depending on other things, and this is 'emptiness' (shunyata). Tibetan tradition calls him the 'second Buddha'."
 tags: ["buddhism", "mahayana", "philosophy", "nagarjuna", "south-india", "ancient-india"]
-series: { id: maurya-se-gupta, order: 11 }
+series: { id: maurya-se-gupta, order: 15 }
 sources:
   - title: "Nagarjuna — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nagarjuna

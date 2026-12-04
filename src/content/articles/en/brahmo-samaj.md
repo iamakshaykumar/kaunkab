@@ -8,7 +8,7 @@ kaun: ["Raja Ram Mohan Roy", "Dwarkanath Tagore", "Debendranath Tagore", "Keshub
 kahan: ["Calcutta", "Dhaka", "Cooch Behar", "Bombay"]
 saar: "On 20 August 1828 in Calcutta, Raja Ram Mohan Roy and Dwarkanath Tagore began the 'Brahmo Sabha', which later came to be called the Brahmo Samaj. This movement, which opposed idol worship and caste distinctions and stressed worship of one formless God, was organised by Debendranath Tagore, and Keshub Chunder Sen made it a platform for social reform. Despite the splits of 1866 and 1878, it deeply influenced the Bengal Renaissance."
 tags: ["social-reform", "renaissance", "bengal", "religion", "british-rule"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 2 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 3 }
 sources:
   - title: "David Kopf — The Brahmo Samaj and the Shaping of the Modern Indian Mind (Princeton, 1979)"
   - title: "Brahmo Samaj — Wikipedia"

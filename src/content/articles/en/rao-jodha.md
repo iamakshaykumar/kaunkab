@@ -8,7 +8,7 @@ kaun: ["Rao Jodha", "Rao Ranmal", "Rana Kumbha", "Rawat Chunda", "Karni Mata", "
 kahan: ["Mandore", "Jodhpur", "Mehrangarh", "Chittorgarh", "Marwar (Rajasthan)"]
 saar: "After his father's murder and exile, the Rathore ruler Rao Jodha won back Mandore and on 12 May 1459 laid the foundation of Mehrangarh Fort on a high hill. The city that grew up below it was named Jodhpur after him and became the capital of Marwar."
 tags: ["marwar", "rathore", "rajput", "rajasthan", "jodhpur", "fort", "rao-jodha"]
-series: { id: kshetriya-shaktiyan, order: 12 }
+series: { id: kshetriya-shaktiyan, order: 15 }
 sources:
   - title: "Rao Jodha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rao_Jodha

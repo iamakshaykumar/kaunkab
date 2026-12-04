@@ -7,7 +7,7 @@ kaun: [ज्योतिराव फुले, सावित्रीबा�
 kahan: [पुणे, "सातारा (महाराष्ट्र)"]
 saar: ज्योतिराव फुले (1827–1890) उन्नीसवीं सदी के महाराष्ट्र के प्रमुख समाज-सुधारक थे, जिन्होंने जाति-व्यवस्था और ब्राह्मण पुरोहितवाद को सीधी चुनौती दी। 1873 में उन्होंने 'गुलामगिरी' पुस्तक लिखी और सत्यशोधक समाज की स्थापना की। शूद्र-अतिशूद्रों, किसानों और स्त्रियों की शिक्षा व अधिकार उनके चिंतन के केंद्र में थे।
 tags: [samaj-sudhar, phule, satyashodhak-samaj, jati-virodh, shiksha, maharashtra, punarjagaran]
-series: { id: sudhar-aur-rashtriya-chetna, order: 5 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 6 }
 sources:
   - title: "Jyotirao Phule — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jyotirao_Phule

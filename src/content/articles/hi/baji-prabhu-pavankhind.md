@@ -7,7 +7,7 @@ kaun: [बाजी प्रभु देशपांडे, फुलाजी
 kahan: ["पन्हाला (कोल्हापुर)", "घोडखिंड / पावनखिंड", विशालगढ़, बीजापुर]
 saar: 1660 में बीजापुर के सेनापति सिद्दी जौहर ने शिवाजी को पन्हाला क़िले में घेर लिया। एक बरसाती रात शिवाजी घेरा तोड़कर विशालगढ़ की ओर निकले। पीछा करती आदिलशाही सेना को रोकने के लिए बाजी प्रभु देशपांडे ने घोडखिंड नाम के सँकरे दर्रे में मोर्चा सँभाला और शिवाजी के सुरक्षित पहुँचने तक लड़ते हुए वीरगति पाई। यही दर्रा आगे चलकर पावनखिंड कहलाया।
 tags: [maratha, shivaji, adilshahi, bijapur, maharashtra, yuddh]
-series: { id: maratha-shakti, order: 3 }
+series: { id: maratha-shakti, order: 4 }
 sources:
   - title: "Battle of Pavan Khind — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Pavan_Khind

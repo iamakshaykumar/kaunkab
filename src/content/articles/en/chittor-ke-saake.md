@@ -7,7 +7,7 @@ kaun: ["Ratnasimha", "Alauddin Khalji", "Amir Khusrau", "Vikramaditya (Mewar)", 
 kahan: ["Chittorgarh", "Mewar", "Delhi", "Gujarat", "Udaipur", "Agra"]
 saar: "Chittorgarh, the capital of Mewar, endured three great sieges — by Alauddin Khalji in 1303, by Bahadur Shah of Gujarat in 1535 and by Akbar in 1567–68. Each time the fort fell, and according to tradition each time the women performed jauhar and the men wore saffron and fought a last battle (saka). The famous tale of Rani Padmini comes from the poem 'Padmavat' of 1540, which most historians do not regard as historical fact."
 tags: ["chittorgarh", "mewar", "rajput", "jauhar", "alauddin-khilji", "akbar", "rajasthan"]
-series: { id: kshetriya-shaktiyan, order: 3 }
+series: { id: kshetriya-shaktiyan, order: 4 }
 sources:
   - title: "Siege of Chittorgarh (1303) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)

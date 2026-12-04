@@ -8,7 +8,7 @@ kaun: ["Ilango Adigal", "Kannagi", "Kovalan", "Madhavi", "Nedunjeliyan", "Sengut
 kahan: ["Puhar (Kaveripattinam)", "Madurai", "Vanji", "Tamil Nadu", "Kerala", "Sri Lanka"]
 saar: "The Silappatikaram (the story of the anklet) is regarded as the oldest epic of the Tamil language. Tradition attributes it to Ilango Adigal. It tells the story of Kovalan and Kannagi, which travels from Puhar to Madurai and then to the Chera country, and paints a picture of life in all three Tamil kingdoms. The date of its composition is disputed."
 tags: ["literature", "tamil", "sangam", "epic", "south-india", "kannagi"]
-series: { id: prachin-dakshin-bharat, order: 5 }
+series: { id: prachin-dakshin-bharat, order: 6 }
 sources:
   - title: "Silappatikaram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Silappatikaram

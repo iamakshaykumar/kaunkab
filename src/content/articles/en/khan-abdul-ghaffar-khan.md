@@ -9,7 +9,7 @@ kahan: ["Utmanzai (Charsadda)", "Peshawar", "North-West Frontier Province", "Jal
 saar: "Khan Abdul Ghaffar Khan, called Badshah Khan, Bacha Khan and the 'Frontier Gandhi', was a Pathan leader of the North-West Frontier Province. In 1929 he founded the non-violent 'Khudai Khidmatgar' (Red Shirts) movement, opposed the partition of India, and spent about three decades of his life in prisons. In 1987 he was honoured with the Bharat Ratna."
 description: "The life of Khan Abdul Ghaffar Khan, the Frontier Gandhi: the non-violent Khudai Khidmatgar, opposition to Partition, long imprisonment and the Bharat Ratna."
 tags: ["khan-abdul-ghaffar-khan", "khudai-khidmatgar", "frontier-gandhi", "non-violence", "pashtun", "freedom-struggle", "bharat-ratna"]
-series: { id: aazadi-ke-nayak, order: 9 }
+series: { id: aazadi-ke-nayak, order: 13 }
 sources:
   - title: "Abdul Ghaffar Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan

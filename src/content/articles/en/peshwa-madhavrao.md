@@ -8,7 +8,7 @@ kaun: ["Peshwa Madhavrao I", "Raghunathrao (Raghoba)", "Gopikabai", "Nizam Ali K
 kahan: ["Pune", "Rakshasbhuvan", "Dharwad", "Delhi", "Theur"]
 saar: "Madhavrao I, who became Peshwa at the age of sixteen after the crushing defeat at the Third Battle of Panipat (1761), revived Maratha power on all three fronts — the ambition of his uncle Raghunathrao, the Nizam, and Hyder Ali of Mysore. In his time Maratha armies returned to Delhi, but in 1772 he died of tuberculosis at the age of only twenty-seven."
 tags: ["maratha-empire", "peshwa", "panipat", "nizam", "hyder-ali", "pune"]
-series: { id: maratha-shakti, order: 17 }
+series: { id: maratha-shakti, order: 26 }
 sources:
   - title: "Madhavrao I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Madhavrao_I

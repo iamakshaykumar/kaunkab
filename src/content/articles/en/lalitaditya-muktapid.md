@@ -8,7 +8,7 @@ kaun: ["Lalitaditya Muktapida", "Yashovarman (Kannauj)", "Mitrasharman", "Chanku
 kahan: ["Kashmir", "Parihasapura", "Martand (Mattan, Anantnag)", "Kannauj"]
 saar: "Lalitaditya Muktapida of the Karkota dynasty made Kashmir a major power of northern India in the eighth century. He defeated Yashovarman of Kannauj, kept relations with the Tang court of China and built the famous Sun Temple of Martand. Many of his tales of conquest come from Kalhana's Rajatarangini, in which history and legend are mixed."
 tags: ["kashmir", "karkota-dynasty", "temple", "sun-worship", "rajatarangini"]
-series: { id: harsh-se-tarain, order: 7 }
+series: { id: harsh-se-tarain, order: 8 }
 sources:
   - title: "Lalitaditya Muktapida — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lalitaditya_Muktapida

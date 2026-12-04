@@ -8,7 +8,7 @@ kahan: [लाहौर, पाटन, "सरखेज (अहमदाबा�
 saar: "अब्दुर्रहीम ख़ानख़ाना (1556–1627) अकबर के संरक्षक बैरम ख़ाँ के पुत्र थे। पिता की हत्या के बाद अकबर के दरबार में पले रहीम ने 1584 में गुजरात विजय के बाद 'ख़ान-ए-ख़ानाँ' यानी प्रधान सेनापति की उपाधि पाई और सिंध व दक्कन में मुग़ल अभियानों का नेतृत्व किया। तुर्की, फ़ारसी, संस्कृत और हिंदी के ज्ञाता रहीम ने बाबरनामा का फ़ारसी अनुवाद किया, पर आज वे सबसे अधिक अपने सरल और नीतिपूर्ण 'रहीम के दोहों' के लिए याद किए जाते हैं।"
 description: "बैरम ख़ाँ के पुत्र, अकबर के सेनापति और कवि अब्दुर्रहीम ख़ानख़ाना — गुजरात-सिंध-दक्कन अभियान, बाबरनामा अनुवाद, दोहे और दिल्ली का मक़बरा।"
 tags: [rahim, abdul-rahim-khankhana, mughal-kaal, akbar, hindi-sahitya, dohe, navratna]
-series: { id: mughal-samrajya-ka-uday, order: 18 }
+series: { id: mughal-samrajya-ka-uday, order: 21 }
 sources:
   - title: "Abdul Rahim Khan-i-Khanan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan

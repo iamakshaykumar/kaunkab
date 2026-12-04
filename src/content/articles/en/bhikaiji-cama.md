@@ -8,7 +8,7 @@ kaun: ["Bhikaiji Rustom Cama", "Rustomji Cama", "Dadabhai Naoroji", "Shyamji Kri
 kahan: ["Bombay (Mumbai)", "London", "Paris", "Stuttgart (Germany)", "Vichy (France)", "Pune (Maratha and Kesari Library)"]
 saar: On 22 August 1907, on the platform of the International Socialist Congress at Stuttgart in Germany, Madame Bhikaiji Cama unfurled a flag of India's freedom and placed India's demand for independence before the world. This woman from a wealthy Parsi family of Bombay lived in exile in Europe for about three decades, sending revolutionary papers and ideas to India.
 tags: ["freedom-struggle", "revolution-abroad", "national-flag", "india-house", "women-freedom-fighters", "parsi"]
-series: { id: krantikari-andolan, order: 6 }
+series: { id: krantikari-andolan, order: 7 }
 sources:
   - title: "Bhikaiji Cama — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhikaiji_Cama

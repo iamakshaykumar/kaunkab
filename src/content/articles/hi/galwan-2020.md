@@ -8,7 +8,7 @@ kahan: [गलवान घाटी, पूर्वी लद्दाख, "�
 saar: अप्रैल–मई 2020 में पूर्वी लद्दाख में वास्तविक नियंत्रण रेखा (LAC) के कई स्थानों पर भारतीय और चीनी सैनिक आमने-सामने आ गए। 15 जून 2020 की रात गलवान घाटी में हुई हिंसक झड़प में कर्नल बी. संतोष बाबू सहित 20 भारतीय सैनिक शहीद हुए; चीन ने बाद में अपने 4 सैनिकों की मृत्यु स्वीकार की। लगभग 45 वर्षों में यह भारत-चीन सीमा पर पहली घातक झड़प थी। लंबी सैन्य और कूटनीतिक वार्ताओं के बाद चरणबद्ध ढंग से सेनाएँ पीछे हटीं और अक्टूबर 2024 में देपसांग और डेमचोक पर गश्त का समझौता हुआ।
 description: 15 जून 2020 की गलवान घाटी झड़प, पूर्वी लद्दाख में भारत-चीन सैन्य गतिरोध, दोनों पक्षों के दावे, वार्ताएँ और 2024 का गश्त समझौता।
 tags: [galwan, bharat-china-sambandh, ladakh, vastavik-niyantran-rekha, bhartiya-sena, seema-vivad, swatantra-bharat, "2020"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 25 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 40 }
 sources:
   - title: "2020 Galwan Valley clash — Wikipedia"
     url: https://en.wikipedia.org/wiki/2020_Galwan_Valley_clash

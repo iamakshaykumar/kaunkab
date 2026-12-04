@@ -7,7 +7,7 @@ kaun: [जवाहरलाल नेहरू, गमाल अब्दुल
 kahan: ["बांडुंग, इंडोनेशिया", "ब्रियोनी (ब्रियूनी) द्वीप, यूगोस्लाविया", "बेलग्रेड, यूगोस्लाविया", नई दिल्ली]
 saar: शीत युद्ध के दौर में जब दुनिया अमेरिका और सोवियत संघ के गुटों में बँट रही थी, नव-स्वतंत्र एशियाई-अफ़्रीकी देशों ने किसी सैनिक गुट में न जुड़ने की नीति अपनाई। 1955 के बांडुंग सम्मेलन और 1956 की ब्रियोनी बैठक से होते हुए यह विचार 1–6 सितंबर 1961 के बेलग्रेड शिखर सम्मेलन में गुटनिरपेक्ष आंदोलन के रूप में औपचारिक हुआ, जिसके प्रमुख प्रणेता नेहरू, नासिर और टीटो थे।
 tags: [gutnirpeksh-andolan, nehru, videsh-niti, sheet-yuddh, bandung, panchsheel, swatantra-bharat]
-series: { id: badalta-bharat, order: 1 }
+series: { id: badalta-bharat, order: 2 }
 sources:
   - title: "Non-Aligned Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Non-Aligned_Movement

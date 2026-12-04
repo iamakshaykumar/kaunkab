@@ -8,7 +8,7 @@ kaun: ["Nizam-ul-Mulk Asaf Jah I", "Mubariz Khan", "Muhammad Shah", "Farrukhsiya
 kahan: ["Deccan", "Shakar Kheda (Berar)", "Aurangabad", "Palkhed", "Bhopal", "Burhanpur", "Khuldabad"]
 saar: The Mughal noble Mir Qamar-ud-din Khan, who had received the title Nizam-ul-Mulk, secured his hold over the Deccan on 11 October 1724 by defeating the emperor-backed governor Mubariz Khan in the Battle of Shakar Kheda. Though formally accepting Mughal suzerainty, the autonomous Asaf Jahi state whose foundation he laid later became the Hyderabad state and lasted until 1948.
 tags: ["hyderabad", "deccan", "nizam", "mughal-decline", "maratha", "war"]
-series: { id: mughal-shikhar-aur-patan, order: 11 }
+series: { id: mughal-shikhar-aur-patan, order: 20 }
 sources:
   - title: "Asaf Jah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Asaf_Jah_I

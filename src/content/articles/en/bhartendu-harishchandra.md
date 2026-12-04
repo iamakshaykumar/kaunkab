@@ -9,7 +9,7 @@ kahan: ["Varanasi (Kashi)", "Uttar Pradesh"]
 saar: "Bharatendu Harishchandra (1850–1885) of Kashi is regarded as the father of modern Hindi literature and Hindi theatre. In a life of only 34 years he gave a new shape to Khari Boli Hindi prose through drama, poetry, essays and journalism. Through magazines such as 'Kavivachan Sudha', 'Harishchandra Magazine' and 'Balabodhini', and plays such as 'Andher Nagari' and 'Bharat Durdasha', he wrote about the country's plight, social evils and the pride of one's own language. The period from about 1850 to 1900 is called the 'Bharatendu Age' after him."
 description: "Bharatendu Harishchandra's life, his magazines and plays, the message of 'nij bhasha unnati' and his role in the rise of modern Hindi prose and theatre."
 tags: ["bharatendu-harishchandra", "hindi-literature", "hindi-language", "drama", "journalism", "kashi", "indian-renaissance"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 23 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 25 }
 sources:
   - title: "Bharatendu Harishchandra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bharatendu_Harishchandra

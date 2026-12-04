@@ -8,7 +8,7 @@ kaun: ["Shamsuddin Iltutmish", "Qutb-ud-din Aibak", "Aram Shah", "Taj-ud-din Yil
 kahan: ["Delhi", "Badaun", "Tarain", "Uch and Multan", "Lakhnauti (Bengal)", "Ranthambore", "Gwalior"]
 saar: "Iltutmish ruled Delhi from 1211 to 1236. This Turk, who had been sold as a slave, defeated his rivals and made Delhi the permanent capital of the Sultanate, saved the state from the Mongol crisis, organised the iqta system, and introduced the silver tanka and the copper jital. He chose his daughter Razia as his successor."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "administration", "coins"]
-series: { id: dilli-saltanat-ki-kahani, order: 5 }
+series: { id: dilli-saltanat-ki-kahani, order: 6 }
 sources:
   - title: "Iltutmish — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iltutmish

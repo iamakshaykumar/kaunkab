@@ -9,7 +9,7 @@ kahan: ["Devdungri (Rajsamand, Rajasthan)", "Beawar (Rajasthan)", "New Delhi"]
 saar: "The Right to Information Act 2005 gave every citizen of India the legal right to seek information from government offices. Its roots lay in the 1990s movement of the Mazdoor Kisan Shakti Sangathan (MKSS) in the villages of Rajasthan, which demanded an account of government spending through public hearings. Parliament passed the law in May 2005, it received Presidential assent on 15 June, and it came fully into force on 12 October 2005. It generally requires a reply within 30 days."
 description: "How the Right to Information law of 2005 grew out of Rajasthan's MKSS movement and public hearings, with its main provisions and impact."
 tags: ["right-to-information", "rti", "mkss", "democracy", "transparency", "2005", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 5 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 6 }
 sources:
   - title: "Right to Information Act, 2005 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Right_to_Information_Act,_2005

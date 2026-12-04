@@ -9,7 +9,7 @@ kahan: ["Amritsar", "Harmandir Sahib (Golden Temple)", "Akal Takht", "Punjab", "
 saar: "In June 1984 the Indian Army carried out 'Operation Blue Star' to remove Jarnail Singh Bhindranwale and his armed followers from the Golden Temple complex in Amritsar. According to the government White Paper, 83 soldiers and 493 civilians and militants were killed, while independent estimates are much higher. The Akal Takht was heavily damaged. On 31 October 1984 Prime Minister Indira Gandhi was assassinated by two of her Sikh bodyguards, after which anti-Sikh riots broke out in which, by the government's estimate, about 3,350 people were killed."
 description: "Operation Blue Star (June 1984), Indira Gandhi's assassination and the 1984 anti-Sikh riots: background, official figures, inquiry commissions and court verdicts."
 tags: ["operation-blue-star", "punjab", "golden-temple", "indira-gandhi", "1984-riots", "inquiry-commissions", "independent-india", "1984"]
-series: { id: badalta-bharat, order: 21 }
+series: { id: badalta-bharat, order: 23 }
 sources:
   - title: "Operation Blue Star — Wikipedia"
     url: https://en.wikipedia.org/wiki/Operation_Blue_Star

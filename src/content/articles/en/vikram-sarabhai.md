@@ -9,7 +9,7 @@ kahan: ["Ahmedabad", "Cambridge", "Bangalore", "Thumba", "Thiruvananthapuram"]
 saar: "Born in Ahmedabad on 12 August 1919, Vikram Sarabhai researched cosmic rays and in 1947 founded the Physical Research Laboratory (PRL) in Ahmedabad. On his initiative the Indian National Committee for Space Research was formed in 1962, the first rocket was launched from Thumba in 1963, and ISRO came into being in 1969. He also played a major role in building several institutions, including the Indian Institute of Management Ahmedabad. He died on 30 December 1971, at the age of only 52."
 description: "The life of Vikram Sarabhai: cosmic ray research, founding PRL and IIM Ahmedabad, Thumba, ISRO and his work at the Atomic Energy Commission."
 tags: ["vikram-sarabhai", "isro", "space", "science", "ahmedabad", "independent-india", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 19 }
+series: { id: vigyan-kala-aur-khel, order: 30 }
 sources:
   - title: "Vikram Sarabhai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vikram_Sarabhai

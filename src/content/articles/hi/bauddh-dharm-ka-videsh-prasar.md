@@ -7,7 +7,7 @@ kaun: [अशोक, मोग्गलिपुत्त तिस्स, म�
 kahan: [पाटलिपुत्र, "अनुराधपुर और मिहिंतले (श्रीलंका)", गांधार, "लुओयांग (चीन)", "साम्ये (तिब्बत)", सुवर्णभूमि]
 saar: "बुद्ध की शिक्षाएँ भारत की सीमाओं से निकलकर एशिया के बड़े हिस्से में फैलीं। अशोक के समय (तीसरी शताब्दी ई.पू.) महिंद श्रीलंका गए, ईसा की पहली-दूसरी शताब्दी में रेशम मार्ग से बौद्ध धर्म चीन पहुँचा, आठवीं शताब्दी में शांतरक्षित और पद्मसंभव तिब्बत गए, और समुद्री रास्तों से यह दक्षिण-पूर्व एशिया में फैला।"
 tags: [bauddh-dharm, ashok, maurya, resham-marg, china, tibbat, shrilanka, vyapar, prachin-bharat]
-series: { id: maurya-samrajya-ki-kahani, order: 12 }
+series: { id: maurya-samrajya-ki-kahani, order: 15 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)

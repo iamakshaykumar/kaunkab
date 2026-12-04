@@ -7,7 +7,7 @@ kaun: ["Lala Har Dayal", "Sohan Singh Bhakna", "Kartar Singh Sarabha", "Rash Beh
 kahan: ["San Francisco (USA)", "Astoria (Oregon)", "Vancouver (Canada)", "Budge Budge (Bengal)", "Lahore", "Punjab"]
 saar: "In 1913 Indians settled in the United States and Canada, especially Punjabi farmers and labourers, formed the Ghadar Party, whose aim was to overthrow British rule by armed revolution. Its plan of 1915 failed, but martyrs such as Kartar Singh Sarabha inspired the next generation of revolutionaries."
 tags: ["freedom-struggle", "revolution", "overseas-indians", "punjab", "ghadar"]
-series: { id: krantikari-andolan, order: 8 }
+series: { id: krantikari-andolan, order: 9 }
 sources:
   - title: "Bipan Chandra — India's Struggle for Independence, Chapter: The Ghadar Movement"
   - title: "Ghadar Movement — Wikipedia"

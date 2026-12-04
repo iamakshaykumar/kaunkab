@@ -8,7 +8,7 @@ kaun: ["Genghis Khan", "Jalaluddin Mangburni", "Iltutmish", "Balban", "Prince Mu
 kahan: ["Indus River", "Lahore", "Multan", "Delhi", "Siri", "Amroha", "Ravi River"]
 saar: "In 1221 Genghis Khan's army reached the Indus, and for the next roughly 85 years the Mongols remained the biggest external threat to north-western India. Lahore was plundered in 1241, and in 1299 and 1303 the Mongols reached Delhi. Iltutmish's careful diplomacy, Balban's frontier defence and Alauddin Khalji's huge standing army finally stopped this threat by 1306."
 tags: ["mongol", "delhi-sultanate", "war", "border-defence", "khalji-dynasty"]
-series: { id: dilli-saltanat-ki-kahani, order: 8 }
+series: { id: dilli-saltanat-ki-kahani, order: 10 }
 sources:
   - title: "Mongol invasions of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mongol_invasions_of_India

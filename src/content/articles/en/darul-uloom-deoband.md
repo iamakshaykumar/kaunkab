@@ -8,7 +8,7 @@ kahan: ["Deoband", "Chhatta Masjid", "Saharanpur district (Uttar Pradesh)", "Mal
 saar: "After the revolt of 1857, on 31 May 1866, a small Arabic madrasa began in the Chhatta Masjid of Deoband, a town in Saharanpur district, which later grew into Darul Uloom Deoband. Scholars such as Maulana Muhammad Qasim Nanautavi and Haji Sayyid Muhammad Abid ran it on public donations instead of government aid. It is counted among the most influential centres of Islamic learning in South Asia, and many of its scholars took part in the freedom movement."
 description: "The history of Darul Uloom Deoband, begun in 1866 in Deoband's Chhatta Masjid: founders, aims, the Silk Letter Movement and its legacy."
 tags: ["darul-uloom-deoband", "deoband", "islamic-education", "qasim-nanautavi", "silk-letter-movement", "british-raj", "1866"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 21 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 23 }
 sources:
   - title: "Darul Uloom Deoband — Wikipedia"
     url: https://en.wikipedia.org/wiki/Darul_Uloom_Deoband

@@ -9,7 +9,7 @@ kahan: ["New Delhi", "Bharat Mandapam (Pragati Maidan)", "Rajghat", "Srinagar", 
 saar: "India held the G20 presidency from 1 December 2022 to 30 November 2023 and made 'Vasudhaiva Kutumbakam — One Earth, One Family, One Future' its theme. More than 200 meetings were held in about 60 cities of the country. At the summit held at Bharat Mandapam in New Delhi on 9–10 September 2023, the African Union was made a permanent member of the G20 and the New Delhi Leaders' Declaration was adopted by consensus."
 description: "India's G20 presidency (2022–23), the New Delhi summit of 9–10 September 2023, the African Union's membership and the New Delhi Declaration."
 tags: ["g20", "foreign-policy", "new-delhi", "african-union", "vasudhaiva-kutumbakam", "independent-india", "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 31 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 47 }
 sources:
   - title: "2023 G20 New Delhi summit — Wikipedia"
     url: https://en.wikipedia.org/wiki/2023_G20_New_Delhi_summit

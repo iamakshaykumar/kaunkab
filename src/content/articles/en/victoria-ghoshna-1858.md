@@ -9,7 +9,7 @@ kahan: ["Allahabad", "London", "Calcutta"]
 saar: "After the revolt of 1857, the British Parliament passed the Government of India Act on 2 August 1858, which ended the rule of the East India Company and placed the government of India directly in the hands of the British Crown. On 1 November 1858, at a durbar in Allahabad, Lord Canning read out Queen Victoria's Proclamation, which promised not to annex the princely states, not to interfere in religious matters and not to discriminate in appointments to office."
 description: "The Government of India Act 1858 and Queen Victoria's Proclamation: end of Company rule, the Secretary of State, the Viceroy and the main promises."
 tags: ["government-of-india-act-1858", "queen-victoria", "end-of-company-rule", "lord-canning", "british-raj", "1858"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 19 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 21 }
 sources:
   - title: "Government of India Act 1858 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Government_of_India_Act_1858

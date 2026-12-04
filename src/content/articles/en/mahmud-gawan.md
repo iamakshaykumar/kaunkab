@@ -9,7 +9,7 @@ kahan: ["Gawan (Gilan, Iran)", "Dabhol", "Bidar", "Goa", "Belgaum"]
 saar: "Mahmud Gawan (1411–1481) was a merchant-scholar from Gilan in Iran who became vizier of the Bahmani Sultanate and was the real power behind the government from about 1466 to 1481. In his time the sultanate expanded as far as Goa, the provinces were reorganised, and the grand madrasa he built at Bidar, with a library of about 3,000 manuscripts, was completed in 1472. Because of court factionalism and a forged letter, the sultan had him executed on 5 April 1481."
 description: "The Bahmani vizier Mahmud Gawan — from Iran to Bidar, the conquest of Goa, provincial reforms, the madrasa of 1472 and his death in 1481 over a forged letter."
 tags: ["mahmud-gawan", "bahmani-sultanate", "bidar", "madrasa", "deccan", "deccani-afaqi", "medieval-education"]
-series: { id: dakshin-ke-rajvansh, order: 12 }
+series: { id: dakshin-ke-rajvansh, order: 19 }
 sources:
   - title: "Mahmud Gawan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahmud_Gawan

@@ -9,7 +9,7 @@ kahan: ["Udutadi (Shivamogga, Karnataka)", "Kalyana (Basavakalyan)", "Anubhava M
 saar: "Akka Mahadevi (c. 1130–1160) was a 12th-century Kannada poet and a leading 'vachanakara' of the Veerashaiva (Lingayat) bhakti movement. Born at Udutadi in Shivamogga, Mahadevi took Shiva, whom she called 'Chennamallikarjuna' (the beautiful lord, white as jasmine), as her husband, gave up royal life, met Allama Prabhu and Basavanna at the Anubhava Mantapa in Kalyana, and finally gave up her body while practising austerities in the Kadali forest of Srisailam. About 350–430 of her vachanas survive."
 description: "The 12th-century Veerashaiva poet Akka Mahadevi: her devotion to Chennamallikarjuna, the Anubhava Mantapa, her vachanas and her place in Kannada literature."
 tags: ["akka-mahadevi", "vachana-literature", "veerashaiva", "lingayat", "bhakti", "kannada-literature", "karnataka"]
-series: { id: bhakti-aur-sufi, order: 6 }
+series: { id: bhakti-aur-sufi, order: 7 }
 sources:
   - title: "Akka Mahadevi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Akka_Mahadevi

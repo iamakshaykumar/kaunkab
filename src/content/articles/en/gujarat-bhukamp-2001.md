@@ -9,7 +9,7 @@ kahan: ["Bhuj", "Bhachau", "Anjar", "Gandhidham", "Ahmedabad", "Kutch (Gujarat)"
 saar: "On the morning of 26 January 2001, Republic Day, a devastating earthquake of magnitude about 7.7 struck Kutch district in Gujarat. Towns such as Bhuj, Bhachau, Anjar and Gandhidham were reduced almost to rubble, and buildings collapsed as far away as Ahmedabad. According to official figures more than about 13,800 people were killed (some estimates go up to 20,000) and about 1.67 lakh were injured. The reconstruction that followed became the basis of a new approach to disaster management in India."
 description: "The story of the great Kutch earthquake of 26 January 2001, the devastation of Bhuj, Bhachau and Anjar, and the reconstruction and disaster-management laws that followed."
 tags: ["kutch-earthquake", "bhuj", "gujarat", "disaster-management", "reconstruction", "2001", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 2 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 3 }
 sources:
   - title: "2001 Gujarat earthquake — Wikipedia"
     url: https://en.wikipedia.org/wiki/2001_Gujarat_earthquake

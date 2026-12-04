@@ -8,7 +8,7 @@ kaun: ["Siddharaja Jayasimha", "Karna", "Mayanalla Devi", "Hemachandra", "Khenga
 kahan: ["Anahilavada Patan (Gujarat)", "Siddhapur", "Dhara", "Saurashtra"]
 saar: "The Chaulukya (Solanki) king Siddharaja Jayasimha ruled Gujarat from about 1092 to 1142 CE. He conquered Dhara, the capital of the Paramaras of Malwa, defeated Khengar, the king of Saurashtra, and had grand structures built, such as the Sahasralinga Lake at Patan and the Rudra Mahalaya at Siddhapur. The Jain scholar Hemachandra composed the famous grammar 'Siddha-Hema-Shabdanushasana' in his name."
 tags: ["dynasty", "chaulukya", "solanki", "gujarat", "rajput", "jainism"]
-series: { id: harsh-se-tarain, order: 18 }
+series: { id: harsh-se-tarain, order: 26 }
 sources:
   - title: "Jayasimha Siddharaja — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jayasimha_Siddharaja

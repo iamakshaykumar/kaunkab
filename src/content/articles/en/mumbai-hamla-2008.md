@@ -8,7 +8,7 @@ kahan: ["Chhatrapati Shivaji Maharaj Terminus (Mumbai)", "Taj Mahal Palace Hotel
 saar: "On the night of 26 November 2008, ten armed terrorists of the Pakistan-based terrorist organisation Lashkar-e-Taiba reached Mumbai by sea and attacked several places, including a railway station, two large hotels, a cafe, a hospital and a Jewish centre. In this siege, which lasted about 60 hours, 166 innocent people and security personnel were killed. Nine terrorists were killed, and Ajmal Kasab, the only one captured alive, was hanged in 2012."
 description: "The Mumbai terror attack of 26–29 November 2008: ten terrorists, a 60-hour siege, Operation Black Tornado, fallen police officers and India's changed security system."
 tags: ["mumbai", "terrorism", "26-11", "nsg", "lashkar-e-taiba", "india-pakistan-relations", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 9 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 10 }
 sources:
   - title: "2008 Mumbai attacks — Wikipedia"
     url: https://en.wikipedia.org/wiki/2008_Mumbai_attacks

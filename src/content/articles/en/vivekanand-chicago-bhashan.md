@@ -7,7 +7,7 @@ kaun: ["Swami Vivekananda", "Ramakrishna Paramahamsa", "John Henry Wright", "Raj
 kahan: ["Chicago (USA)", "Art Institute of Chicago", "Calcutta"]
 saar: "At the opening session of the World's Parliament of Religions held in Chicago on 11 September 1893, Swami Vivekananda began his speech with \"Sisters and Brothers of America\". His message of tolerance and acceptance of all religions created a new image of India and Vedanta in the West."
 tags: ["religion", "renaissance", "vivekananda", "abroad"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 14 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 16 }
 sources:
   - title: "Swami Vivekananda — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swami_Vivekananda

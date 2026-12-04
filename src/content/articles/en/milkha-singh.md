@@ -8,7 +8,7 @@ kahan: ["Govindpura", "Delhi", "Cardiff", "Rome", "Lahore", "Chandigarh"]
 saar: "Having lost his family in the violence of Partition, the refugee Milkha Singh began running after joining the army and became India's most famous sprinter. In 1958 he won two golds at the Asian Games and the 440-yard gold at the Cardiff Commonwealth Games, independent India's first Commonwealth Games gold. At the 1960 Rome Olympics he finished fourth in the 400-metre final by a very narrow margin, but his time of 45.73 seconds remained the national record for nearly 40 years. The 'Flying Sikh' died in Chandigarh on 18 June 2021."
 description: "The story of Milkha Singh: the pain of Partition, 1958 Cardiff Commonwealth gold, the historic 1960 Rome Olympic race and the name 'Flying Sikh'."
 tags: ["milkha-singh", "sports", "athletics", "olympics", "commonwealth-games", "partition", "independent-india", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 18 }
+series: { id: vigyan-kala-aur-khel, order: 29 }
 sources:
   - title: "Milkha Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Milkha_Singh

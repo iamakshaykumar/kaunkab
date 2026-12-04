@@ -8,7 +8,7 @@ kaun: ["Jawaharlal Nehru", "Gamal Abdel Nasser", "Josip Broz Tito", "Sukarno", "
 kahan: ["Bandung, Indonesia", "Brioni Island, Yugoslavia", "Belgrade, Yugoslavia", "New Delhi"]
 saar: "In the Cold War, when the world was dividing into the blocs of the United States and the Soviet Union, newly independent Asian and African countries adopted a policy of not joining any military bloc. Through the Bandung Conference of 1955 and the Brioni meeting of 1956, this idea became formalised as the Non-Aligned Movement at the Belgrade Summit of 1–6 September 1961, whose chief pioneers were Nehru, Nasser and Tito."
 tags: ["non-aligned-movement", "nehru", "foreign-policy", "cold-war", "bandung", "panchsheel", "independent-india"]
-series: { id: badalta-bharat, order: 1 }
+series: { id: badalta-bharat, order: 2 }
 sources:
   - title: "Non-Aligned Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Non-Aligned_Movement

@@ -8,7 +8,7 @@ kaun: ["Hammir Dev Chauhan", "Jaitra Singh", "Alauddin Khalji", "Jalaluddin Khal
 kahan: ["Ranthambore (Sawai Madhopur, Rajasthan)", "Jhain", "Malwa", "Delhi", "Hindowat Valley"]
 saar: Hammir Dev, the Chauhan king of Ranthambore (c. 1283–1301), stood firm against the Khalji sultans of Delhi. Jalaluddin Khalji's attacks failed, but after Hammir gave shelter to rebel Mongol soldiers in 1299, Alauddin Khalji besieged Ranthambore. After months of siege, famine and the desertion of his own commanders, Hammir died in a last battle in July 1301 and the fort passed to the Sultanate.
 tags: ["hammir-dev", "ranthambore", "chauhan-dynasty", "alauddin-khilji", "delhi-sultanate", "rajasthan", "rajput"]
-series: { id: kshetriya-shaktiyan, order: 2 }
+series: { id: kshetriya-shaktiyan, order: 3 }
 sources:
   - title: "Hammiradeva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hammiradeva

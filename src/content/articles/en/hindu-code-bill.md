@@ -9,7 +9,7 @@ kahan: ["New Delhi", "Parliament House"]
 saar: "The Hindu Code Bill was an effort to bring the personal laws of Hindus on marriage, divorce, succession, adoption and guardianship into a written and reformed form. Law Minister B. R. Ambedkar's comprehensive bill stalled in 1951 amid fierce opposition, and he resigned. After the first general election, the Nehru government split it into four separate laws and passed them in 1955–56, the most important being the Hindu Marriage Act 1955 and the Hindu Succession Act 1956."
 description: "The story of the Hindu Code Bill — Ambedkar's bill, the 1951 opposition and resignation, and the Hindu Marriage and Succession Acts of 1955–56."
 tags: ["hindu-code-bill", "hindu-marriage-act", "hindu-succession-act", "bhimrao-ambedkar", "jawaharlal-nehru", "womens-rights", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 13 }
+series: { id: naye-bharat-ka-nirman, order: 22 }
 sources:
   - title: "Hindu code bills — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hindu_code_bills

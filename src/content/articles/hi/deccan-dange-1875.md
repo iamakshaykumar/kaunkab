@@ -8,7 +8,7 @@ kahan: [सुपा, "पुणे ज़िला", "अहमदनगर ज
 saar: 12 मई 1875 को पुणे ज़िले के सुपा गाँव से दक्कन के किसानों का विद्रोह शुरू हुआ। क़र्ज़ में डूबे किसानों ने साहूकारों का सामाजिक बहिष्कार किया और उनके घरों-दुकानों पर हमला कर क़र्ज़ के बॉन्ड और बही-खाते जला दिए। अमेरिकी गृहयुद्ध के बाद कपास की क़ीमतों का गिरना, ऊँचा भू-राजस्व और साहूकारों की ऊँची ब्याज दरें इसके प्रमुख कारण थे। जाँच के लिए बने दक्कन दंगा आयोग के बाद 1879 में दक्कन कृषक राहत अधिनियम बना।
 description: 1875 के दक्कन किसान दंगे — सुपा गाँव से शुरुआत, कपास संकट, साहूकारों के बॉन्ड जलाना, दंगा आयोग और 1879 का दक्कन कृषक राहत अधिनियम।
 tags: [deccan-dange, kisan-andolan, sahukar, kapas-sankat, deccan-krishak-rahat-adhiniyam, maharashtra, british-raj, "1875"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 23 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 32 }
 sources:
   - title: "Deccan Riots — Wikipedia"
     url: https://en.wikipedia.org/wiki/Deccan_Riots

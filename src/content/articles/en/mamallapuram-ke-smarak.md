@@ -8,7 +8,7 @@ kaun: ["Mahendravarman I", "Narasimhavarman I 'Mamalla'", "Narasimhavarman II 'R
 kahan: ["Mamallapuram (Mahabalipuram)", "Chengalpattu district", "Tamil Nadu", "Coromandel Coast"]
 saar: "At Mamallapuram, on the Bay of Bengal about 60 kilometres south of Chennai, the Pallava kings in the seventh-eighth century had rathas, cave mandapas and huge relief sculptures cut out of granite rock, and then raised the Shore Temple by joining stones. In 1984 this group of monuments became a UNESCO World Heritage Site."
 tags: ["south-india", "pallava", "temple-art", "dravidian-style", "world-heritage", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 11 }
+series: { id: prachin-dakshin-bharat, order: 15 }
 sources:
   - title: "Group of Monuments at Mahabalipuram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram

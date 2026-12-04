@@ -9,7 +9,7 @@ kahan: ["Karachi (Sindh, now in Pakistan)", "Delhi", "Lahore", "London"]
 saar: "The Karachi session of the Congress, held in March 1931 under the presidency of Sardar Vallabhbhai Patel, endorsed the Gandhi-Irwin Pact and for the first time passed a resolution on 'Fundamental Rights and the National Economic Programme'. Drafted by Jawaharlal Nehru, this resolution explained what swaraj would mean for ordinary people in a free India, and many of its ideas later appeared in the Constitution of India."
 description: "The Karachi Congress session of March 1931: endorsing the Gandhi-Irwin Pact, the shadow of Bhagat Singh's hanging, and the Fundamental Rights resolution."
 tags: ["karachi-session", "congress", "fundamental-rights", "sardar-patel", "jawaharlal-nehru", "freedom-struggle", "1931"]
-series: { id: azadi-ki-raah, order: 26 }
+series: { id: azadi-ki-raah, order: 28 }
 sources:
   - title: "Karachi Resolution, 1931 — Constitution of India (constitutionofindia.net)"
     url: https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/

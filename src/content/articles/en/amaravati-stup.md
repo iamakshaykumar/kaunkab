@@ -8,7 +8,7 @@ kaun: ["Colin Mackenzie", "Vasireddy Venkatadri Naidu", "Walter Elliot"]
 kahan: ["Amaravati (Palnadu district, Andhra Pradesh)", "Dharanikota (ancient Dhanyakataka)", "Krishna river"]
 saar: "The great stupa at Amaravati, on the Krishna river in Andhra Pradesh, was the most famous Buddhist monument of South India, built and decorated in several phases from the 3rd century BCE to about 250 CE. In the 18th-19th centuries it was almost completely destroyed, and its carved slabs are today mainly in the Government Museum in Chennai and the British Museum in London."
 tags: ["buddhism", "andhra-pradesh", "satavahana", "art", "sculpture", "stupa"]
-series: { id: prachin-dakshin-bharat, order: 8 }
+series: { id: prachin-dakshin-bharat, order: 9 }
 sources:
   - title: "Amaravati Stupa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Amaravati_Stupa

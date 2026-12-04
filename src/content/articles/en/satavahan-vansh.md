@@ -8,7 +8,7 @@ kaun: ["Simuka", "Satakarni I", "Nayanika", "Gautamiputra Satakarni", "Gautami B
 kahan: ["Pratishthana (Paithan)", "Nashik", "Naneghat", "Amaravati", "Karla"]
 saar: "The Satavahanas were the first major dynasty to build an empire in the Deccan (the plateau of southern India). Rulers such as Gautamiputra Satakarni defeated the Shakas, and trade, Buddhist cave monasteries and Prakrit literature flourished in this age."
 tags: ["empire", "south-india", "deccan", "satavahana"]
-series: { id: maurya-se-gupta, order: 5 }
+series: { id: maurya-se-gupta, order: 6 }
 sources:
   - title: "Gautamiputra Shatakarni — Encyclopaedia Britannica"
     url: https://www.britannica.com/biography/Gautamiputra-Shatakarni

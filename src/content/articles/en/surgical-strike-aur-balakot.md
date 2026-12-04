@@ -9,7 +9,7 @@ kahan: ["Uri", "Line of Control", "Pulwama", "Lethpora", "Balakot (Khyber Pakhtu
 saar: "In September 2016, 19 Indian soldiers were killed in an attack on an army camp at Uri, after which India announced a \"surgical strike\" across the Line of Control. In February 2019, 40 personnel were killed in a suicide attack on a CRPF convoy at Pulwama; after this the Indian Air Force carried out an air strike at Balakot in Pakistan. India's and Pakistan's claims about the results of both events differed, and Wing Commander Abhinandan, captured after the aerial clash of 27 February, was returned on 1 March 2019."
 description: "The Uri attack and the 2016 surgical strike, the 2019 Pulwama attack and the Balakot air strike — events, the claims of both countries and the consequences."
 tags: ["surgical-strike", "balakot", "pulwama", "uri-attack", "india-pakistan-relations", "indian-air-force", "line-of-control", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 27 }
 sources:
   - title: "2016 Indian Line of Control strike — Wikipedia"
     url: https://en.wikipedia.org/wiki/2016_Indian_Line_of_Control_strike

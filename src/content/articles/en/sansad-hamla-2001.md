@@ -9,7 +9,7 @@ kahan: ["Parliament House, New Delhi", "Line of Control", "India-Pakistan border
 saar: "On 13 December 2001 five armed terrorists attacked the Parliament House complex in New Delhi. Security personnel killed all the attackers inside the complex, but nine people, most of them security personnel, lost their lives. India held the Pakistan-based groups Jaish-e-Mohammed and Lashkar-e-Taiba responsible and deployed lakhs of soldiers on the border under 'Operation Parakram'. The standoff, which lasted about ten months, ended in October 2002 with the announcement of troop withdrawals."
 description: "The terrorist attack on Parliament on 13 December 2001, the security personnel who fell, the court case, and the Operation Parakram border standoff that followed."
 tags: ["parliament-attack", "operation-parakram", "terrorism", "india-pakistan-relations", "2001", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 3 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 4 }
 sources:
   - title: "2001 Indian Parliament attack — Wikipedia"
     url: https://en.wikipedia.org/wiki/2001_Indian_Parliament_attack

@@ -7,7 +7,7 @@ kaun: [सरोजिनी नायडू, अघोरनाथ चट्ट
 kahan: [हैदराबाद, लंदन, कैम्ब्रिज, कानपुर, दांडी, धरासना, लखनऊ]
 saar: 13 फ़रवरी 1879 को हैदराबाद में जन्मी सरोजिनी नायडू अंग्रेज़ी की प्रसिद्ध कवयित्री थीं, जिन्हें 'भारत कोकिला' कहा गया। गांधीजी के साथ स्वतंत्रता संग्राम में उतरकर वे 1925 में कांग्रेस की अध्यक्षता करने वाली पहली भारतीय महिला बनीं और 15 अगस्त 1947 को संयुक्त प्रांत (उत्तर प्रदेश) की राज्यपाल बनकर देश की पहली महिला राज्यपाल।
 tags: [sarojini-naidu, swatantrata-sangram, congress, mahila, sahitya, jeevani]
-series: { id: aazadi-ke-nayak, order: 3 }
+series: { id: aazadi-ke-nayak, order: 7 }
 sources:
   - title: "Sarojini Naidu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sarojini_Naidu

@@ -8,7 +8,7 @@ kaun: ["Mahadji Shinde", "Shah Alam II", "Nana Phadnavis", "Peshwa Madhavrao II"
 kahan: ["Ujjain", "Gwalior", "Delhi", "Salbai", "Wanawadi (Pune)"]
 saar: "Mahadji Shinde, who survived Panipat (1761) wounded, re-established Maratha dominance in North India over the next three decades. In 1771–72 he brought the Mughal emperor Shah Alam II back to Delhi, in 1782 he was the mediator in the Treaty of Salbai, and by raising a European-style army he became the most powerful figure in North India."
 tags: ["maratha", "peshwa", "mughal-empire", "delhi", "gwalior", "madhya-pradesh"]
-series: { id: maratha-shakti, order: 19 }
+series: { id: maratha-shakti, order: 28 }
 sources:
   - title: "Mahadaji Shinde — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahadaji_Shinde

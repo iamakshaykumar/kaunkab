@@ -8,7 +8,7 @@ kaun: ["Joseph-François Dupleix", "La Bourdonnais", "Robert Clive", "Chanda Sah
 kahan: ["Madras (Chennai)", "Pondicherry (Puducherry)", "Arcot", "Ambur", "Trichinopoly", "Wandiwash (Vandavasi)"]
 saar: "Between 1746 and 1763, three wars were fought in the Carnatic region of South India between the English and French East India Companies. The French governor Dupleix gained an advantage by interfering in Indian succession disputes, but Clive's defence of Arcot in 1751 turned the balance, and the Battle of Wandiwash on 22 January 1760 ended French ambitions in India."
 tags: ["east-india-company", "french", "south-india", "tamil-nadu", "war", "british-rule"]
-series: { id: company-raj, order: 3 }
+series: { id: company-raj, order: 9 }
 sources:
   - title: "Carnatic Wars — Wikipedia"
     url: https://en.wikipedia.org/wiki/Carnatic_Wars

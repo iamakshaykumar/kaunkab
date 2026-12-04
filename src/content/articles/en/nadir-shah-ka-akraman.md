@@ -8,7 +8,7 @@ kaun: ["Nadir Shah", "Muhammad Shah", "Saadat Khan", "Khan-i-Dauran", "Nizam-ul-
 kahan: ["Karnal", "Delhi", "Lahore", "Kabul"]
 saar: On 24 February 1739 the ruler of Iran, Nadir Shah, defeated the huge army of the Mughal emperor Muhammad Shah at Karnal in less than three hours. The massacre in Delhi that followed, and the plunder of the Peacock Throne and the Koh-i-Noor, exposed the weakness of the Mughal Empire to the whole world.
 tags: ["mughal-empire", "foreign-invasion", "delhi", "iran", "war"]
-series: { id: mughal-shikhar-aur-patan, order: 16 }
+series: { id: mughal-shikhar-aur-patan, order: 26 }
 sources:
   - title: "Battle of Karnal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Karnal

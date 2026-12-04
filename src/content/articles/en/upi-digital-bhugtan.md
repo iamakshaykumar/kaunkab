@@ -9,7 +9,7 @@ kahan: ["India", "Mumbai", "New Delhi", "Singapore", "France", "United Arab Emir
 saar: "The Unified Payments Interface (UPI) is a system built by the National Payments Corporation of India (NPCI), whose pilot was launched on 11 April 2016 by Reserve Bank Governor Raghuram Rajan. It lets anyone send money instantly from any bank account on a mobile phone, round the clock and free of charge. Its use grew rapidly after demonetisation, and by 2026 it was handling more than 20 billion transactions a month, making it one of the largest real-time payment systems in the world."
 description: "The story of UPI: NPCI, the 2016 launch, the BHIM app, QR codes, the surge after demonetisation, expansion abroad and its challenges."
 tags: ["upi", "npci", "digital-payments", "fintech", "reserve-bank", "digital-india", "independent-india", "2016"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 18 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 26 }
 sources:
   - title: "Unified Payments Interface — Wikipedia"
     url: https://en.wikipedia.org/wiki/Unified_Payments_Interface

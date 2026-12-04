@@ -7,7 +7,7 @@ kaun: ["Gopala", "Dharmapala", "Devapala", "Atisha Dipankara"]
 kahan: ["Bengal", "Bihar", "Vikramashila (Bhagalpur)", "Nalanda", "Somapura (Paharpur, Bangladesh)"]
 saar: "The Pala dynasty began in the middle of the eighth century with the rise of Gopala amid the chaos in Bengal. Rulers such as Dharmapala established centres of learning like the Vikramashila Mahavihara, whose influence reached as far as Tibet."
 tags: ["pala-dynasty", "buddhism", "education", "bihar", "bengal", "empire"]
-series: { id: harsh-se-tarain, order: 8 }
+series: { id: harsh-se-tarain, order: 11 }
 sources:
   - title: "Pala dynasty — Encyclopaedia Britannica"
     url: https://www.britannica.com/topic/Pala-dynasty

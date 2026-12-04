@@ -7,7 +7,7 @@ kaun: ["Ram Prasad Bismil", "Ashfaqulla Khan", "Rajendra Lahiri", "Thakur Roshan
 kahan: ["Kakori (Lucknow)", "Shahjahanpur", "Gorakhpur", "Faizabad", "Gonda", "Allahabad (Naini)"]
 saar: "On 9 August 1925 revolutionaries of the Hindustan Republican Association stopped a train at Kakori near Lucknow and seized the government treasury. After the trial, Bismil, Ashfaqulla, Lahiri and Roshan Singh were hanged in December 1927."
 tags: ["freedom-struggle", "revolution", "hra", "bismil"]
-series: { id: krantikari-andolan, order: 13 }
+series: { id: krantikari-andolan, order: 14 }
 sources:
   - title: "Ram Prasad Bismil — Autobiography (written in Gorakhpur Jail)"
   - title: "Bipan Chandra — India's Struggle for Independence, Chapter: The Revolutionary Movement"

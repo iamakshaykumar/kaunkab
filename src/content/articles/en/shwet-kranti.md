@@ -7,7 +7,7 @@ kaun: ["Verghese Kurien", "Tribhuvandas Patel", "H. M. Dalaya", "Lal Bahadur Sha
 kahan: ["Anand (Kheda district, Gujarat)", "Delhi", "Mumbai", "Kolkata", "Chennai"]
 saar: "In 1970 the National Dairy Development Board (NDDB) launched 'Operation Flood', which became the world's largest dairy development programme. By spreading the cooperative model of Amul at Anand in Gujarat across the whole country, it turned India from a milk-deficient country into the world's largest milk producer."
 tags: ["independent-india", "white-revolution", "operation-flood", "amul", "verghese-kurien", "cooperatives", "agriculture"]
-series: { id: badalta-bharat, order: 7 }
+series: { id: badalta-bharat, order: 8 }
 sources:
   - title: "Bipan Chandra, Mridula Mukherjee, Aditya Mukherjee — India Since Independence, Chapter: Agricultural Development"
   - title: "Verghese Kurien — I Too Had a Dream (autobiography, as told to Gouri Salvi), Roli Books, 2005"

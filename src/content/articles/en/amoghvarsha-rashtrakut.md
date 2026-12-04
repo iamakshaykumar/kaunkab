@@ -8,7 +8,7 @@ kaun: ["Amoghavarsha I (Nripatunga)", "Govinda III", "Karka Suvarnavarsha", "Sri
 kahan: ["Manyakheta (Malkhed, Kalaburagi district, Karnataka)", "Vengi", "Vinguvalli"]
 saar: "The Rashtrakuta emperor Amoghavarsha I ruled the Deccan from about 814 to 878 CE, that is, for more than 60 years. He founded his capital at Manyakheta, is associated with the 'Kavirajamarga', the oldest available literary work in Kannada, and patronised Jain scholars and the mathematician Mahaviracharya. The Arab merchant Sulaiman counted the Rashtrakuta kingdom among the four great empires of the world."
 tags: ["rashtrakuta", "south-india", "kannada-literature", "jainism", "dynasty"]
-series: { id: dakshin-ke-rajvansh, order: 1 }
+series: { id: dakshin-ke-rajvansh, order: 3 }
 sources:
   - title: "Amoghavarsha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Amoghavarsha

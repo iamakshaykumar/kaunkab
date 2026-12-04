@@ -8,7 +8,7 @@ kaun: ["Ghiyas-ud-din Balban", "Iltutmish", "Nasir-ud-din Mahmud", "Prince Muham
 kahan: ["Delhi", "Mewat", "Bengal (Lakhnauti)", "Multan", "Mehrauli"]
 saar: "Ghiyas-ud-din Balban, who ruled the Delhi Sultanate from 1266 to 1287, adopted a strict theory of kingship that described the sultan as the 'shadow of God'. He broke the power of the strong Turkish nobles, introduced court rituals such as sijda and paibos, and defended the north-western frontier against Mongol invasions."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "mongol", "administration"]
-series: { id: dilli-saltanat-ki-kahani, order: 7 }
+series: { id: dilli-saltanat-ki-kahani, order: 9 }
 sources:
   - title: "Ziauddin Barani — Tarikh-i-Firuz Shahi (the main account of Balban's rule and ideas)"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 1"

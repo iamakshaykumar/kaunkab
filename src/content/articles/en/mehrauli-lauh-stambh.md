@@ -8,7 +8,7 @@ kaun: ["Chandra (probably Chandragupta II)", "Anangpal Tomar", "Iltutmish", "Jam
 kahan: ["Qutb complex (Mehrauli, Delhi)", "Vishnupada hill (probably Udayagiri, Vidisha)", "Vanga", "Indus River"]
 saar: "The iron pillar standing in Delhi's Qutb complex, about 7.2 metres tall and weighing more than six tons, is a wonderful example of Gupta-period metalwork. It bears a eulogy of a king named 'Chandra', whom most scholars identify as Chandragupta II. Because of its high phosphorus content and a protective layer formed on its surface, it has hardly rusted even after about 1,600 years."
 tags: ["gupta-period", "metallurgy", "inscription", "delhi", "science-and-technology"]
-series: { id: maurya-se-gupta, order: 18 }
+series: { id: maurya-se-gupta, order: 25 }
 sources:
   - title: "Iron pillar of Delhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi

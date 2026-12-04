@@ -7,7 +7,7 @@ kaun: ["Aurangzeb", "Shah Jahan", "Dara Shikoh", "Prince Akbar", "Chhatrapati Sa
 kahan: ["Dharmat", "Samugarh", "Agra", "Delhi", "Aurangabad", "Bijapur", "Golconda", "Khuldabad"]
 saar: "After defeating his brothers in a bloody war of succession, Aurangzeb became Mughal emperor in 1658 and ruled for about fifty years. Under him the empire reached its greatest extent, but the long Deccan wars, rebellions and controversial religious policies also weakened its foundations."
 tags: ["mughal-empire", "aurangzeb", "deccan", "maratha", "war-of-succession"]
-series: { id: mughal-shikhar-aur-patan, order: 9 }
+series: { id: mughal-shikhar-aur-patan, order: 14 }
 sources:
   - title: "Aurangzeb — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aurangzeb

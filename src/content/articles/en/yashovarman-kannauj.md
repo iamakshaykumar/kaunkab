@@ -8,7 +8,7 @@ kaun: ["Yashovarman", "Vakpatiraja", "Bhavabhuti", "Lalitaditya Muktapida", "Kal
 kahan: ["Kannauj", "Magadha and Gauda (Bengal)", "Kashmir"]
 saar: "After the death of Harshavardhana, no major power arose at Kannauj for several decades. In the first half of the 8th century Yashovarman again brought Kannauj to the centre of North Indian politics. His conquests are described in Vakpati's Prakrit poem 'Gaudavaho', but after his defeat by Lalitaditya of Kashmir his power collapsed."
 tags: ["kannauj", "dynasty", "prakrit-literature", "kashmir", "north-india"]
-series: { id: harsh-se-tarain, order: 6 }
+series: { id: harsh-se-tarain, order: 7 }
 sources:
   - title: "Yashovarman — Wikipedia"
     url: https://en.wikipedia.org/wiki/Yashovarman

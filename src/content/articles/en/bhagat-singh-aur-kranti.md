@@ -8,7 +8,7 @@ kaun: ["Bhagat Singh", "Chandrashekhar Azad", "Sukhdev Thapar", "Shivaram Rajgur
 kahan: ["Lahore", "Delhi (Central Assembly)", "Feroz Shah Kotla", "Kanpur"]
 saar: "The HSRA, formed in 1928 under the leadership of Chandrashekhar Azad and Bhagat Singh, gave the freedom struggle the immortal slogan 'Inquilab Zindabad' and a socialist ideology. On 23 March 1931 Bhagat Singh, Sukhdev and Rajguru made history by cheerfully kissing the hangman's noose."
 tags: ["freedom-struggle", "bhagat-singh", "revolution", "hsra"]
-series: { id: krantikari-andolan, order: 14 }
+series: { id: krantikari-andolan, order: 15 }
 sources:
   - title: "Bhagat Singh's prison documents and essays — 'Why I Am an Atheist'"
     url: https://archive.org/details/whyiamanatheist_201912

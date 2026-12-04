@@ -8,7 +8,7 @@ kahan: [कलकत्ता, शिमला, "ब्रिटिश भार
 saar: वायसराय लॉर्ड रिपन की सरकार ने 18 मई 1882 को स्थानीय स्वशासन पर एक प्रस्ताव जारी किया, जिसमें ज़िला और तालुका स्तर पर स्थानीय बोर्ड बनाने, उनमें ग़ैर-सरकारी सदस्यों का बहुमत रखने, जहाँ संभव हो चुनाव कराने और सरकारी नियंत्रण घटाने की बात थी। रिपन इसे भारतीयों के लिए 'राजनीतिक और लोक-शिक्षा' का साधन मानते थे। इसके बाद 1883–85 में कई प्रांतों में स्थानीय बोर्ड और नगरपालिका क़ानून बने, और रिपन को 'भारत में स्थानीय स्वशासन का जनक' कहा जाने लगा।
 description: 18 मई 1882 का लॉर्ड रिपन का स्थानीय स्वशासन प्रस्ताव — ज़िला व स्थानीय बोर्ड, ग़ैर-सरकारी बहुमत, चुनाव, उद्देश्य, सीमाएँ और विरासत।
 tags: [lord-ripon, sthaniya-swashasan, district-board, nagarpalika, local-self-government, british-raj, "1882"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 26 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 29 }
 sources:
   - title: "Ripon's Resolution of 1882 — Indianetzone"
     url: https://www.indianetzone.com/ripons_resolution_1882

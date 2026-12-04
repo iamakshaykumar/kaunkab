@@ -8,7 +8,7 @@ kahan: ["Bhopal", "Madhya Pradesh", "Pithampur (Dhar district)"]
 saar: "On the night of 2–3 December 1984, about 40 tonnes of poisonous methyl isocyanate (MIC) gas leaked from tank E610 of Union Carbide India Limited's pesticide factory in Bhopal. The Madhya Pradesh government later confirmed 3,787 deaths linked to the gas, while other estimates are much higher, and lakhs of people were affected. It is regarded as the world's worst industrial disaster. The fight over compensation, punishment of those responsible and disposal of the toxic waste went on for decades."
 description: "The Bhopal gas tragedy of 2–3 December 1984: the MIC leak from the Union Carbide plant, the deaths, the 470 million dollar settlement and the long fight for justice."
 tags: ["bhopal-gas-tragedy", "union-carbide", "industrial-disaster", "madhya-pradesh", "environment", "independent-india", "1984"]
-series: { id: badalta-bharat, order: 22 }
+series: { id: badalta-bharat, order: 24 }
 sources:
   - title: "Bhopal disaster — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhopal_disaster

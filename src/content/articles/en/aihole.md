@@ -8,7 +8,7 @@ kaun: ["Pulakeshin II", "Ravikirti", "Harshavardhana", "Chalukyas of Badami"]
 kahan: ["Aihole (Bagalkot district, Karnataka)", "Malaprabha river", "Badami", "Pattadakal"]
 saar: "Aihole, on the banks of the Malaprabha river in Karnataka, has more than 120 stone and cave temples, where new styles of temple building were tried out in the Chalukya period. Here, on the wall of the Meguti Jain temple, is Ravikirti's Sanskrit inscription of 634–635 CE, which praises Pulakeshin II."
 tags: ["chalukya", "karnataka", "architecture", "temple", "inscription", "south-india", "jainism"]
-series: { id: prachin-dakshin-bharat, order: 14 }
+series: { id: prachin-dakshin-bharat, order: 20 }
 sources:
   - title: "Aihole — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aihole

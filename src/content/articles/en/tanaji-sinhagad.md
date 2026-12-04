@@ -8,7 +8,7 @@ kaun: ["Tanaji Malusare", "Chhatrapati Shivaji Maharaj", "Suryaji Malusare", "Sh
 kahan: ["Sinhagad (Kondhana, Pune)", "Pune", "Purandar", "Sahyadri mountain range"]
 saar: "To recapture the Kondhana fort, handed over to the Mughals under the Treaty of Purandar (1665), Shivaji's subedar Tanaji Malusare attacked on the night of 4 February 1670 by climbing a sheer cliff. The fort was won, but Tanaji died a hero's death. According to tradition, Shivaji said, \"Gad aala, pan Sinh gela\" (the fort is won, but the lion is gone), and the fort came to be called Sinhagad."
 tags: ["maratha", "shivaji", "mughal", "fort", "maharashtra", "battle"]
-series: { id: maratha-shakti, order: 6 }
+series: { id: maratha-shakti, order: 9 }
 sources:
   - title: "Battle of Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Sinhagad

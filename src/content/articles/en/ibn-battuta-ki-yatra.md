@@ -7,7 +7,7 @@ kaun: ["Ibn Battuta", "Muhammad bin Tughluq", "Ibn Juzayy"]
 kahan: ["Indus River", "Multan", "Delhi", "Calicut (Kozhikode)", "Maldives"]
 saar: The traveller Ibn Battuta, who set out from Tangier in Morocco, reached the Indus river on 12 September 1333 and became the qazi of Delhi at the court of Muhammad bin Tughluq. In about 1342 the Sultan made him head of an embassy sent to China. His travel account, the 'Rihla', is a vivid picture of fourteenth-century India.
 tags: ["travel-account", "ibn-battuta", "delhi-sultanate", "tughlaq-dynasty", "trade"]
-series: { id: dilli-saltanat-ki-kahani, order: 12 }
+series: { id: dilli-saltanat-ki-kahani, order: 18 }
 sources:
   - title: "NCERT, Themes in Indian History Part II (Class 12), Chapter 5: Through the Eyes of Travellers"
   - title: "Ibn Battuta — Rihla (dictated to Ibn Juzayy, 1355)"

@@ -9,7 +9,7 @@ kahan: ["Indore", "Mumbai", "National Stadium (New Delhi)", "Breach Candy Hospit
 saar: "Born in Indore on 28 September 1929, Lata Mangeshkar took on the burden of her family after her father's death when she was 13, and with the songs of 'Majboor' and 'Mahal' in 1948–49 became the most beloved voice of Hindi film music. In January 1963, her rendition of 'Ae Mere Watan Ke Logon' at the National Stadium in Delhi moved the whole country, including Prime Minister Nehru. Lata, who sang in more than 36 languages, received the Bharat Ratna in 2001; she died in Mumbai on 6 February 2022."
 description: "The life of Lata Mangeshkar: Indore to Mumbai, 'Aayega Aanewala', 'Ae Mere Watan Ke Logon' (1963), the Dadasaheb Phalke Award and Bharat Ratna (2001)."
 tags: ["lata-mangeshkar", "film-music", "playback-singing", "ae-mere-watan-ke-logon", "bharat-ratna", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 20 }
+series: { id: vigyan-kala-aur-khel, order: 35 }
 sources:
   - title: "Lata Mangeshkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lata_Mangeshkar

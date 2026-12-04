@@ -8,7 +8,7 @@ kahan: [हैदराबाद, वारंगल, आंध्र प्र�
 saar: 1956 में हैदराबाद राज्य का तेलंगाना क्षेत्र आंध्र राज्य से मिलाकर आंध्र प्रदेश बनाया गया था। अलग राज्य की माँग 1969 के बड़े आंदोलन से लेकर 2001 में बनी तेलंगाना राष्ट्र समिति और 2009–2013 के जन-आंदोलन तक चलती रही। फ़रवरी 2014 में संसद ने आंध्र प्रदेश पुनर्गठन अधिनियम पारित किया और 2 जून 2014 को तेलंगाना भारत का 29वाँ राज्य बना, जिसके पहले मुख्यमंत्री के. चंद्रशेखर राव हुए।
 description: 2 जून 2014 को बना तेलंगाना राज्य — 1956 के विलय, 1969 के आंदोलन, टीआरएस, श्रीकृष्ण समिति और संसद में पुनर्गठन विधेयक की पूरी कहानी।
 tags: [telangana, rajya-gathan, andhra-pradesh, hyderabad, kcr, trs, swatantra-bharat, "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 24 }
 sources:
   - title: "Telangana movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Telangana_movement

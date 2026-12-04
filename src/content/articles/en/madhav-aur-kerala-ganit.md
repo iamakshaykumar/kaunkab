@@ -8,7 +8,7 @@ kaun: ["Madhava of Sangamagrama", "Parameshvara", "Nilakantha Somayaji", "Jyesht
 kahan: ["Sangamagrama (near Irinjalakuda, Kerala)", "Tirur and Thrissur region (Kerala)"]
 saar: "In the fourteenth-fifteenth century the Kerala mathematician-astronomer Madhava gave infinite series for the sine, the cosine and pi — such series appeared in Europe about two hundred and fifty years later. His line of disciples, called the 'Kerala school', included Nilakantha Somayaji and Jyeshthadeva, whose Malayalam work 'Yuktibhasha' contains the proofs of these series."
 tags: ["mathematics", "astronomy", "kerala", "science", "infinite-series"]
-series: { id: dakshin-ke-rajvansh, order: 10 }
+series: { id: dakshin-ke-rajvansh, order: 17 }
 sources:
   - title: "Madhava of Sangamagrama — Wikipedia"
     url: https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama

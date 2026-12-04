@@ -8,7 +8,7 @@ kaun: ["Abul Fazl", "Shaikh Mubarak", "Faizi", "Akbar", "Prince Salim (Jahangir)
 kahan: ["Agra", "Fatehpur Sikri", "Deccan", "Narwar", "Antri (Madhya Pradesh)"]
 saar: "Abul Fazl, Akbar's court historian and adviser, wrote the 'Akbarnama' and its third volume the 'Ain-i-Akbari', the most detailed contemporary account of Mughal administration. In 1602, while returning from the Deccan, he was murdered at the instigation of Prince Salim."
 tags: ["mughal-empire", "akbar", "historiography", "persian-literature", "navratna", "abul-fazl"]
-series: { id: mughal-samrajya-ka-uday, order: 17 }
+series: { id: mughal-samrajya-ka-uday, order: 20 }
 sources:
   - title: "Abu'l-Fazl ibn Mubarak — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abu%27l-Fazl_ibn_Mubarak

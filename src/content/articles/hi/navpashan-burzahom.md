@@ -7,7 +7,7 @@ kaun: [हेल्मुट डी टेरा, टी. एन. खज़ा�
 kahan: ["बुर्जहोम (श्रीनगर, कश्मीर)", "चिरांद (सारण, बिहार)", "कोल्डिहवा (प्रयागराज, उत्तर प्रदेश)", "उत्नूर (तेलंगाना)", "संगनकल्लु-कुपगल (कर्नाटक)", "मेहरगढ़ (बलूचिस्तान)"]
 saar: नवपाषाण काल वह दौर था जब लोग घिसे-चमकाए पत्थर के औज़ार बनाने, खेती करने, पशु पालने और एक जगह बसकर रहने लगे। भारतीय उपमहाद्वीप में यह बदलाव एक साथ नहीं आया — मेहरगढ़ में यह लगभग 7000 ई.पू. से दिखता है, जबकि कश्मीर के बुर्जहोम, बिहार के चिरांद और दक्षिण भारत के राख के टीलों में यह तीसरी और दूसरी सहस्राब्दी ई.पू. में अपने-अपने रूप में उभरा।
 tags: [navpashan, puratatva, kheti, kashmir, bihar, dakshin-bharat, prachin-bharat]
-series: { id: sabhyata-ki-shuruaat, order: 3 }
+series: { id: sabhyata-ki-shuruaat, order: 5 }
 sources:
   - title: "Burzahom archaeological site — Wikipedia"
     url: https://en.wikipedia.org/wiki/Burzahom_archaeological_site

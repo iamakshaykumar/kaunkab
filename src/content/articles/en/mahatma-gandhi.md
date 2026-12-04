@@ -8,7 +8,7 @@ kaun: ["Mohandas Karamchand Gandhi", "Kasturba Gandhi", "Gopal Krishna Gokhale",
 kahan: ["Porbandar", "London", "South Africa", "Champaran", "Ahmedabad", "Dandi", "Wardha (Sevagram)", "Delhi"]
 saar: "Born at Porbandar on 2 October 1869, Mohandas Karamchand Gandhi tried out 'satyagraha' in South Africa and, on returning to India, turned the freedom struggle into a mass movement. Non-cooperation, the Salt Satyagraha and Quit India were major milestones of his leadership; khadi, village industries and the fight against untouchability were his 'constructive programme'. He was assassinated in Delhi on 30 January 1948."
 tags: ["mahatma-gandhi", "freedom-struggle", "satyagraha", "ahimsa", "congress", "biography"]
-series: { id: aazadi-ke-nayak, order: 2 }
+series: { id: aazadi-ke-nayak, order: 3 }
 sources:
   - title: "Mahatma Gandhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi

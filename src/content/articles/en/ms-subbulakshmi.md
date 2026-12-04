@@ -8,7 +8,7 @@ kahan: ["Madurai", "Madras (Chennai)", "UN General Assembly (New York)", "Edinbu
 saar: "Born in Madurai on 16 September 1916, Madurai Shanmukhavadivu Subbulakshmi is among the most celebrated singers of Carnatic music. After her first performance at the Madras Music Academy in 1929, she became known across the country through the film 'Meera' (1945). In October 1966 she became the first Indian to sing at the UN General Assembly. In 1998 she became the first musician to receive the Bharat Ratna; she died in Chennai on 11 December 2004."
 description: "The life of M. S. Subbulakshmi: from Madurai to the United Nations (1966), the film 'Meera', the Suprabhatam and the first musician to get the Bharat Ratna (1998)."
 tags: ["ms-subbulakshmi", "carnatic-music", "music", "bharat-ratna", "united-nations", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 16 }
+series: { id: vigyan-kala-aur-khel, order: 25 }
 sources:
   - title: "M. S. Subbulakshmi — Wikipedia"
     url: https://en.wikipedia.org/wiki/M._S._Subbulakshmi

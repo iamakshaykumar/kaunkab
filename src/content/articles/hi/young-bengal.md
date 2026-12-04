@@ -7,7 +7,7 @@ kaun: [हेनरी लुई विवियन डेरोज़ियो,
 kahan: [कलकत्ता, "हिंदू कॉलेज (कलकत्ता)"]
 saar: 1826 में सत्रह वर्ष के हेनरी लुई विवियन डेरोज़ियो कलकत्ता के हिंदू कॉलेज में अध्यापक बने। उनके खुले प्रश्न पूछने वाले शिष्य 'यंग बंगाल' या 'डेरोज़ियन' कहलाए, जिन्होंने अंधविश्वास, जाति-बंधन और रूढ़ियों को खुली चुनौती दी। रूढ़िवादी अभिभावकों के विरोध पर अप्रैल 1831 में डेरोज़ियो को कॉलेज से हटा दिया गया और उसी वर्ष दिसंबर में केवल 22 वर्ष की आयु में उनकी मृत्यु हो गई।
 tags: [punarjagaran, samaj-sudhar, bangal, shiksha, young-bengal, derozio, adhunik-bharat]
-series: { id: sudhar-aur-rashtriya-chetna, order: 3 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 4 }
 sources:
   - title: "Henry Louis Vivian Derozio — Wikipedia"
     url: https://en.wikipedia.org/wiki/Henry_Louis_Vivian_Derozio

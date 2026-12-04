@@ -8,7 +8,7 @@ kahan: ["वाराणसी (काशी)", उत्तर प्रदे�
 saar: काशी के भारतेंदु हरिश्चंद्र (1850–1885) को आधुनिक हिंदी साहित्य और हिंदी रंगमंच का जनक माना जाता है। केवल 34 वर्ष के जीवन में उन्होंने नाटक, कविता, निबंध और पत्रकारिता के ज़रिए खड़ी बोली हिंदी गद्य को नया रूप दिया। 'कविवचनसुधा', 'हरिश्चंद्र मैगज़ीन' और 'बालाबोधिनी' जैसी पत्रिकाओं तथा 'अंधेर नगरी' और 'भारत दुर्दशा' जैसे नाटकों से उन्होंने देश की दुर्दशा, सामाजिक कुरीतियों और अपनी भाषा के गौरव की बात की। उनके नाम पर 1850 से 1900 के आसपास के काल को 'भारतेंदु युग' कहा जाता है।
 description: "भारतेंदु हरिश्चंद्र का जीवन, उनकी पत्रिकाएँ और नाटक, 'निज भाषा उन्नति' का संदेश और आधुनिक हिंदी गद्य व रंगमंच के उदय में उनकी भूमिका।"
 tags: [bhartendu-harishchandra, hindi-sahitya, hindi-bhasha, natak, patrakarita, kashi, bhartiya-punarjagaran]
-series: { id: sudhar-aur-rashtriya-chetna, order: 23 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 25 }
 sources:
   - title: "Bharatendu Harishchandra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bharatendu_Harishchandra

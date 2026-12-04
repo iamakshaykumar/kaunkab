@@ -7,7 +7,7 @@ kaun: ["Maharana Pratap", "Raja Man Singh", "Hakim Khan Sur", "Rana Punja Bhil",
 kahan: ["Haldighati Pass", "Khamnor", "Gogunda", "Chavand"]
 saar: On 18 June 1576, a historic battle was fought in the Haldighati pass of Rajasthan between Maharana Pratap and the army of the Mughal emperor Akbar. With limited resources, but with the help of the Bhils and the valour of Chetak, the Maharana raised a banner of self-respect and freedom that became immortal.
 tags: ["mewar", "rajput", "war", "freedom"]
-series: { id: mughal-samrajya-ka-uday, order: 15 }
+series: { id: mughal-samrajya-ka-uday, order: 18 }
 sources:
   - title: "Abdul Qadir Badayuni — Muntakhab-ut-Tawarikh (16th-century eyewitness historian)"
     url: https://archive.org/details/muntakhabuttw02badauoft

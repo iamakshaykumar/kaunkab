@@ -7,7 +7,7 @@ kaun: [बंकिमचंद्र चट्टोपाध्याय, र�
 kahan: ["कांठालपाड़ा (नैहाटी, पश्चिम बंगाल)", कलकत्ता (कोलकाता), बंगाल]
 saar: बंगाली उपन्यासकार बंकिमचंद्र चट्टोपाध्याय ने 1870 के दशक में 'वंदे मातरम्' गीत लिखा और 1882 के अपने उपन्यास 'आनंदमठ' में उसे शामिल किया। स्वदेशी आंदोलन में यह गीत आज़ादी का नारा बन गया, और 24 जनवरी 1950 को संविधान सभा ने इसके पहले दो पदों को राष्ट्रगान 'जन गण मन' के बराबर सम्मान दिया।
 tags: [vande-mataram, bangla-sahitya, bangal-punarjagaran, rashtravad, swatantrata-sangram, bangal]
-series: { id: sudhar-aur-rashtriya-chetna, order: 8 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 9 }
 sources:
   - title: "Bankim Chandra Chatterjee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bankim_Chandra_Chatterjee

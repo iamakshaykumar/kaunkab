@@ -8,7 +8,7 @@ kaun: ["Menander I (Milinda)", "Nagasena"]
 kahan: ["Sagala (Sialkot)", "Gandhara", "Bajaur", "Punjab"]
 saar: Menander I was the most famous Indo-Greek king, who ruled from Sagala (today's Sialkot) from about 165/155 to 130 BCE. The Pali text 'Milindapanha' records his philosophical dialogue with the Buddhist monk Nagasena, a unique example of the meeting of Greek and Indian ideas.
 tags: ["indo-greek", "buddhism", "philosophy", "coins", "gandhara"]
-series: { id: maurya-se-gupta, order: 3 }
+series: { id: maurya-se-gupta, order: 4 }
 sources:
   - title: "Menander I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Menander_I

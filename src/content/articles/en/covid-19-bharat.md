@@ -8,7 +8,7 @@ kahan: ["Thrissur", "Kerala", "New Delhi", "Mumbai", "Maharashtra", "Pune", "Hyd
 saar: "India's first case of COVID-19 was found in Kerala on 30 January 2020. A nationwide lockdown was imposed in March 2020, which slowed the spread of infection but hit migrant workers and the economy hard. In the second wave of April–May 2021 more than four lakh cases a day were recorded and hospitals faced a severe shortage of oxygen. In the vaccination drive that began on 16 January 2021, more than 200 crore doses had been given by July 2022."
 description: "COVID-19 in India — first case, lockdown, migrant crisis, second wave and oxygen shortage, the vaccination drive and the debate over death figures."
 tags: ["covid-19", "pandemic", "lockdown", "vaccination", "public-health", "migrant-workers", "independent-india", "2020"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 24 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 39 }
 sources:
   - title: "COVID-19 pandemic in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India

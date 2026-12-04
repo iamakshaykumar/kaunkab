@@ -7,7 +7,7 @@ kaun: [तानाजी मालुसरे, छत्रपति शिव
 kahan: ["सिंहगढ़ (कोंढाणा, पुणे)", पुणे, पुरंदर, सह्याद्रि पर्वतमाला]
 saar: पुरंदर की संधि (1665) में मुग़लों को सौंपे गए कोंढाणा क़िले को वापस लेने के लिए शिवाजी के सूबेदार तानाजी मालुसरे ने 4 फ़रवरी 1670 की रात खड़ी चट्टान पर चढ़कर हमला किया। क़िला जीत लिया गया, पर तानाजी वीरगति को प्राप्त हुए। परंपरा के अनुसार शिवाजी ने कहा — "गड आला, पण सिंह गेला" — और क़िला सिंहगढ़ कहलाया।
 tags: [maratha, shivaji, mughal, kila, maharashtra, yuddh]
-series: { id: maratha-shakti, order: 6 }
+series: { id: maratha-shakti, order: 9 }
 sources:
   - title: "Battle of Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Sinhagad

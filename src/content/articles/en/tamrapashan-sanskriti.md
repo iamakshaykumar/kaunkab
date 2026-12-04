@@ -8,7 +8,7 @@ kaun: ["H. D. Sankalia", "M. K. Dhavalikar", "Z. D. Ansari"]
 kahan: ["Ahar and Gilund (Rajasthan)", "Navdatoli and Kayatha (Madhya Pradesh)", "Inamgaon and Daimabad (Maharashtra)"]
 saar: "Alongside and after the Harappan cities, farming communities that used copper as well as stone tools flourished in western and central India. The Ahar-Banas culture of Rajasthan, the Malwa culture of Madhya Pradesh and the Jorwe culture of Maharashtra are leading examples of these 'Chalcolithic' cultures."
 tags: ["chalcolithic", "archaeology", "agriculture", "rajasthan", "maharashtra", "madhya-pradesh", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 11 }
+series: { id: sabhyata-ki-shuruaat, order: 15 }
 sources:
   - title: "Ahar–Banas culture — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahar–Banas_culture

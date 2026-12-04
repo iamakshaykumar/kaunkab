@@ -8,7 +8,7 @@ kaun: ["Gondophares (Gudavhara)", "Abdagases", "St Thomas (tradition)"]
 kahan: ["Taxila (Pakistan)", "Gandhara", "Arachosia (Kandahar region)", "Sistan (Drangiana)", "Takht-i-Bahi (Mardan, Pakistan)"]
 saar: "Gondophares I was the most famous king of the Indo-Parthian kingdom, who in the first century CE ruled from Sistan to Gandhara and Punjab and made Taxila his capital. His name appears on coins and in a Kharoshthi inscription from Takht-i-Bahi. The Christian text 'Acts of Thomas' describes St Thomas as arriving at the court of an Indian king 'Gudnaphar' — but this is tradition, for which no independent proof is found."
 tags: ["indo-parthian", "gandhara", "taxila", "coins", "inscription", "foreign-rulers", "ancient-india"]
-series: { id: maurya-se-gupta, order: 8 }
+series: { id: maurya-se-gupta, order: 9 }
 sources:
   - title: "Gondophares I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gondophares

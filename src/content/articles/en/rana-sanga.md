@@ -8,7 +8,7 @@ kaun: ["Rana Sanga (Sangram Singh I)", "Rana Raimal", "Prithviraj", "Ibrahim Lod
 kahan: ["Chittorgarh", "Khatoli, Kota", "Gagron (Jhalawar)", "Bayana", "Khanwa", "Kalpi"]
 saar: "Born in 1482, Rana Sanga took the throne of Mewar around 1508 and became the most powerful Rajput ruler of north India of his time. He defeated Ibrahim Lodi at Khatoli and the sultan of Malwa at Gagron. He died in 1528, a few months after his defeat by Babur at Khanwa in 1527."
 tags: ["rajput", "mewar", "sisodia-dynasty", "rajasthan", "war", "chittorgarh"]
-series: { id: kshetriya-shaktiyan, order: 13 }
+series: { id: kshetriya-shaktiyan, order: 17 }
 sources:
   - title: "Rana Sanga — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rana_Sanga

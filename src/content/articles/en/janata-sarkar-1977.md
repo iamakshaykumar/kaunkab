@@ -8,7 +8,7 @@ kahan: ["New Delhi", "Rae Bareli", "Amethi", "Uttar Pradesh", "Bihar"]
 saar: "In the middle of the Emergency, elections were announced in January 1977 and the opposition parties came together to form the Janata Party. In the Lok Sabha election of 16–20 March 1977 the Congress lost at the Centre for the first time; Indira Gandhi herself lost from Rae Bareli. On 24 March 1977 the 81-year-old Morarji Desai became independent India's first non-Congress Prime Minister. The government curbed emergency powers through the 44th Constitutional Amendment, but because of internal strife Desai had to resign in July 1979, and the Congress returned to power in 1980."
 description: "The historic 1977 election, the formation of the Janata Party, and the work and fall of Morarji Desai's first non-Congress central government."
 tags: ["janata-party", "morarji-desai", "elections", "1977", "emergency", "democracy", "independent-india"]
-series: { id: badalta-bharat, order: 18 }
+series: { id: badalta-bharat, order: 20 }
 sources:
   - title: "1977 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/1977_Indian_general_election

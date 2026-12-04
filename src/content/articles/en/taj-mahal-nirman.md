@@ -7,7 +7,7 @@ kaun: ["Shah Jahan", "Mumtaz Mahal", "Ustad Ahmad Lahori"]
 kahan: ["Agra (bank of the Yamuna)", "Burhanpur", "Makrana"]
 saar: "The Mughal emperor Shah Jahan had the Taj Mahal built at Agra on the bank of the Yamuna in memory of his wife Mumtaz Mahal. In this construction, which began around 1632 and continued into the 1650s, thousands of craftsmen created the most famous building of Mughal architecture out of white marble, inlaid stones and beautiful calligraphy."
 tags: ["mughal-empire", "architecture", "agra", "world-heritage", "shah-jahan"]
-series: { id: mughal-shikhar-aur-patan, order: 6 }
+series: { id: mughal-shikhar-aur-patan, order: 7 }
 sources:
   - title: "NCERT, Our Pasts-II (Class 7), Chapter: Rulers and Buildings"
   - title: "Ebba Koch — The Complete Taj Mahal and the Riverfront Gardens of Agra (Thames & Hudson, 2006)"

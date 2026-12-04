@@ -10,7 +10,7 @@ kahan: ["Calcutta (Kolkata)", "Park Street"]
 saar: "The Asiatic Society was founded in Calcutta (Kolkata) on 15 January 1784 by the judge and linguist Sir William Jones, for the study of the history, languages and culture of Asia. Its journals and collections gave new direction to the study of Indian history — its secretary James Prinsep deciphered the Brahmi script in the 1830s and opened the way to Ashoka's inscriptions. Despite criticism of the colonial politics of knowledge, the institution is still active in Kolkata today."
 description: "Sir William Jones founded the Asiatic Society in Calcutta on 15 January 1784. Its aims, its journals, and how James Prinsep deciphered the Brahmi script."
 tags: ["education", "revival", "archaeology", "east-india-company", "bengal", "scripts"]
-series: { id: company-raj, order: 11 }
+series: { id: company-raj, order: 18 }
 sources:
   - title: "The Asiatic Society — Wikipedia"
     url: https://en.wikipedia.org/wiki/The_Asiatic_Society

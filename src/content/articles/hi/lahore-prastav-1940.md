@@ -8,7 +8,7 @@ kahan: ["मिंटो पार्क (आज ग्रेटर इक़ब
 saar: 22 से 24 मार्च 1940 तक लाहौर के मिंटो पार्क में हुए मुस्लिम लीग के अधिवेशन में एक प्रस्ताव पारित हुआ, जिसमें माँग की गई कि भारत के उत्तर-पश्चिमी और पूर्वी मुस्लिम-बहुल क्षेत्रों को मिलाकर 'स्वतंत्र राज्य' बनाए जाएँ। प्रस्ताव में 'पाकिस्तान' शब्द नहीं था, फिर भी इसे 'पाकिस्तान प्रस्ताव' कहा जाने लगा और यह आगे चलकर भारत के विभाजन की माँग का आधार बना।
 description: "23 मार्च 1940 का लाहौर प्रस्ताव क्या था, उसमें क्या लिखा था, किसने रखा, उस पर क्या प्रतिक्रियाएँ हुईं और उसने विभाजन की राह कैसे बनाई।"
 tags: [muslim-league, lahore-prastav, jinnah, vibhajan, swatantrata-sangram, angrezi-shasan]
-series: { id: azadi-ki-raah, order: 28 }
+series: { id: azadi-ki-raah, order: 34 }
 sources:
   - title: "Lahore Resolution — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lahore_Resolution

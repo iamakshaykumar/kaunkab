@@ -7,7 +7,7 @@ kaun: ["Rani Gaidinliu", "Haipou Jadonang", "Jawaharlal Nehru"]
 kahan: ["Longkao (Nungkao), Tamenglong (Manipur)", "Pulomi", "Imphal", "Shillong", "Naga Hills (Nagaland, Manipur, Assam)"]
 saar: "Gaidinliu, a young Rongmei Naga woman of Manipur, joined the Heraka movement of her cousin Haipou Jadonang at only 13 and became the leader of the struggle against the British after his hanging. After her arrest in 1932 she was given life imprisonment and spent about 14 years in jail. Nehru, who visited her in jail in 1937, called her 'Rani'."
 tags: ["rani-gaidinliu", "heraka", "naga", "manipur", "northeast-india", "tribal-movement", "freedom-struggle"]
-series: { id: krantikari-andolan, order: 11 }
+series: { id: krantikari-andolan, order: 12 }
 sources:
   - title: "Rani Gaidinliu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rani_Gaidinliu

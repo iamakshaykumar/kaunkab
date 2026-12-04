@@ -11,7 +11,7 @@ saar: "Under the Peshwas, Maratha power spread in three phases between 1713 and 
 description: "How Maratha power spread under Balaji Vishwanath, Baji Rao I and Balaji Baji Rao (Nanasaheb): chauth, Malwa, Delhi 1737, Attock 1758, Panipat 1761."
 wikidata: Q83618
 tags: ["maratha", "peshwa", "empire-expansion"]
-series: { id: maratha-shakti, order: 12 }
+series: { id: maratha-shakti, order: 18 }
 sources:
   - title: "G. S. Sardesai — New History of the Marathas, Volume 2"
     url: https://archive.org/details/in.ernet.dli.2015.42468

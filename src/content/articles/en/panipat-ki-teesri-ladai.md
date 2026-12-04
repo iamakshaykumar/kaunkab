@@ -7,7 +7,7 @@ kaun: ["Sadashivrao Bhau", "Vishwasrao", "Ibrahim Khan Gardi", "Malharrao Holkar
 kahan: ["Panipat (Haryana)", "Kunjpura", "Delhi", "Pune"]
 saar: "On 14 January 1761 a fierce battle was fought on the field of Panipat between the Maratha army and the Afghan-Rohilla army of Ahmad Shah Abdali (Durrani). In this battle, which followed a siege of about two months, the Marathas suffered a heavy defeat and their expansion in North India was halted for some years."
 tags: ["war", "maratha", "panipat", "abdali", "north-india"]
-series: { id: maratha-shakti, order: 16 }
+series: { id: maratha-shakti, order: 25 }
 sources:
   - title: "Jadunath Sarkar — Fall of the Mughal Empire, Vol. 2 (the Panipat campaign)"
   - title: "T. S. Shejwalkar — Panipat: 1761 (Deccan College, Pune)"

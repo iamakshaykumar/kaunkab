@@ -9,7 +9,7 @@ kahan: ["Gerusoppa (Nagire)", "Bhatkal", "Honnavar", "Mirjan Fort", "Sharavathi 
 saar: "Rani Chennabhairadevi ruled the coastal kingdom of Nagire (Gerusoppa) in Karnataka from 1552 to 1606, for about 54 years. This Jain queen of the Saluva dynasty was a 'Mahamandaleshwari' of the Vijayanagara Empire. Because of the huge export of pepper through the ports of Bhatkal and Honnavar, the Portuguese called her 'Raina da Pimenta', the 'Pepper Queen'. She faced the Portuguese in 1559 and 1570, but was finally defeated by the combined armies of Keladi and Bilgi and taken prisoner."
 description: "The 54-year reign of Gerusoppa's Jain queen Chennabhairadevi, the pepper trade, her conflict with the Portuguese, Mirjan Fort and her legacy."
 tags: ["chennabhairadevi", "gerusoppa", "pepper-trade", "portuguese", "vijayanagara", "jainism", "women-rulers", "karnataka"]
-series: { id: kshetriya-shaktiyan, order: 21 }
+series: { id: kshetriya-shaktiyan, order: 28 }
 sources:
   - title: "Rani Chennabhairadevi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rani_Chennabhairadevi

@@ -9,7 +9,7 @@ kahan: ["Ottapidaram (Tirunelveli)", "Tuticorin (Thoothukudi)", "Colombo", "Tiru
 saar: "Born on 5 September 1872 at Ottapidaram in Tamil Nadu, the lawyer V. O. Chidambaram Pillai founded the 'Swadeshi Steam Navigation Company' in October 1906 and challenged the British shipping company's monopoly between Tuticorin and Colombo. After the Coral Mill strike of 1908 he was tried for sedition and sentenced to two life terms, which were reduced on appeal. In jail he was made to pull an oil press. He is remembered as 'Kappalottiya Thamizhan' — the Tamil who sailed the ship."
 description: "V. O. Chidambaram Pillai founded a swadeshi shipping company in 1906 to challenge the British monopoly, and paid with a long sedition sentence."
 tags: ["freedom-struggle", "swadeshi-movement", "vo-chidambaram-pillai", "tamil-nadu", "tuticorin", "extremists"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 43 }
 sources:
   - title: "V. O. Chidambaram Pillai — Wikipedia"
     url: https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai

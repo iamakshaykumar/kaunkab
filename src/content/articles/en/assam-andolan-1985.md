@@ -9,7 +9,7 @@ kahan: ["Assam", "Guwahati", "Mangaldoi", "Nellie", "New Delhi"]
 saar: "In the Assam Movement, which ran from 1979 to 1985, the All Assam Students Union (AASU) and the All Assam Gana Sangram Parishad demanded the detection, removal from electoral rolls and deportation of alleged illegal foreigners. After six years of agitation, violence and political deadlock, the Assam Accord was signed on 15 August 1985 in the presence of Prime Minister Rajiv Gandhi, with 25 March 1971 taken as the main cut-off date for identifying foreigners."
 description: "The Assam Movement (1979–85) and the Assam Accord of 15 August 1985: AASU's demands, the Nellie violence, the 1966 and 1971 cut-off dates, the AGP and Section 6A."
 tags: ["assam-movement", "assam-accord", "aasu", "citizenship", "northeast-india", "rajiv-gandhi", "independent-india", "1985"]
-series: { id: badalta-bharat, order: 19 }
+series: { id: badalta-bharat, order: 21 }
 sources:
   - title: "Assam Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Assam_Movement

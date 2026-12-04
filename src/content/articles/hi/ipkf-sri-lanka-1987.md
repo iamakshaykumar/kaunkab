@@ -8,7 +8,7 @@ kahan: [श्रीलंका, कोलंबो, जाफ़ना, त्
 saar: 29 जुलाई 1987 को कोलंबो में प्रधानमंत्री राजीव गांधी और श्रीलंका के राष्ट्रपति जे. आर. जयवर्धने ने भारत-श्रीलंका समझौते पर हस्ताक्षर किए, जिसका उद्देश्य तमिल उग्रवादी संगठनों के हथियार डलवाकर श्रीलंका के जातीय संघर्ष का राजनीतिक हल निकालना था। इसके तहत गई भारतीय शांति सेना (IPKF) को जल्द ही लिट्टे से युद्ध लड़ना पड़ा। लगभग ढाई साल में 1,165 भारतीय सैनिक मारे गए और मार्च 1990 में सेना लौट आई।
 description: "भारत-श्रीलंका समझौता (29 जुलाई 1987) और भारतीय शांति सेना (IPKF): ऑपरेशन पूमलाई, ऑपरेशन पवन, लिट्टे से युद्ध और 1990 में वापसी।"
 tags: [ipkf, shanti-sena, shrilanka, ltte, rajiv-gandhi, bhartiya-sena, videsh-niti, swatantra-bharat, "1987"]
-series: { id: badalta-bharat, order: 24 }
+series: { id: badalta-bharat, order: 26 }
 sources:
   - title: "Indian Peace Keeping Force — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force

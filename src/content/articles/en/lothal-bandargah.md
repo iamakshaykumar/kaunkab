@@ -8,7 +8,7 @@ kaun: ["S. R. Rao"]
 kahan: ["Lothal (near Sargwala village, Dholka taluka, Ahmedabad district, Gujarat)", "Sabarmati", "Bhogavo river", "Gulf of Khambhat"]
 saar: "Lothal, in Ahmedabad district of Gujarat, was a small but very busy city of the Harappan civilisation. At this site, discovered in 1954 under the leadership of S. R. Rao, a huge basin of baked bricks was found, which many archaeologists consider one of the oldest dockyards in the world. Evidence of a bead factory and of trade with the Persian Gulf was also found here."
 tags: ["indus-valley", "harappa", "gujarat", "trade", "archaeology", "port"]
-series: { id: sabhyata-ki-shuruaat, order: 10 }
+series: { id: sabhyata-ki-shuruaat, order: 14 }
 sources:
   - title: "Lothal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lothal

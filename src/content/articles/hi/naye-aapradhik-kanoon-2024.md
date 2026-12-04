@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, संसद भवन, पूरा भा�
 saar: 1 जुलाई 2024 से भारत में तीन नए आपराधिक क़ानून लागू हुए। भारतीय न्याय संहिता ने 1860 की भारतीय दंड संहिता की, भारतीय नागरिक सुरक्षा संहिता ने दंड प्रक्रिया संहिता की और भारतीय साक्ष्य अधिनियम ने 1872 के भारतीय साक्ष्य अधिनियम की जगह ली। सरकार ने इन्हें औपनिवेशिक क़ानूनों से मुक्ति और 'दंड से न्याय' की ओर बदलाव बताया, जबकि आलोचकों ने पुलिस शक्तियों और संसद में बहस की कमी पर सवाल उठाए।
 description: 1 जुलाई 2024 से लागू भारतीय न्याय संहिता, नागरिक सुरक्षा संहिता और साक्ष्य अधिनियम ने IPC, CrPC और एविडेंस एक्ट की जगह ली — मुख्य बदलाव और बहस।
 tags: [naye-aapradhik-kanoon, bhartiya-nyaya-sanhita, bnss, sakshya-adhiniyam, kanoon-sudhar, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 33 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 49 }
 sources:
   - title: "Bharatiya Nyaya Sanhita — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bharatiya_Nyaya_Sanhita

@@ -7,7 +7,7 @@ kaun: [चंद्र (संभवतः चंद्रगुप्त द्
 kahan: ["क़ुतुब परिसर (मेहरौली, दिल्ली)", "विष्णुपद पर्वत (संभवतः उदयगिरि, विदिशा)", वंग, सिंधु नदी]
 saar: दिल्ली के क़ुतुब परिसर में खड़ा लगभग 7.2 मीटर ऊँचा और छह टन से भारी लौह स्तंभ गुप्त काल की धातु-कला का अद्भुत नमूना है। उस पर 'चंद्र' नाम के राजा की प्रशस्ति खुदी है, जिन्हें अधिकतर विद्वान चंद्रगुप्त द्वितीय मानते हैं। फ़ॉस्फ़ोरस की अधिक मात्रा और सतह पर बनी सुरक्षात्मक परत के कारण इसमें लगभग 1,600 साल बाद भी ख़ास जंग नहीं लगी।
 tags: [gupta-kaal, dhatu-vigyan, abhilekh, dilli, vigyan-takniki]
-series: { id: maurya-se-gupta, order: 18 }
+series: { id: maurya-se-gupta, order: 25 }
 sources:
   - title: "Iron pillar of Delhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi

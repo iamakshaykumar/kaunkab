@@ -8,7 +8,7 @@ kaun: ["Vasishthiputra Chantamula", "Chantisiri", "Virapurushadatta", "Ehuvala C
 kahan: ["Vijayapuri (Nagarjunakonda, Andhra Pradesh)", "Krishna River Valley", "Amaravati (Andhra Pradesh)"]
 saar: After the decline of the Satavahanas, in about the third century CE the Andhra Ikshvaku dynasty emerged in the valley of the Krishna river, with its capital at Vijayapuri (today's Nagarjunakonda). The kings performed Vedic sacrifices, but through the donations of the women of the royal family Vijayapuri became one of the largest Buddhist centres of South India. Its remains are today preserved on an island in the middle of the lake of the Nagarjuna Sagar dam.
 tags: ["ikshvaku", "andhra-pradesh", "south-india", "buddhism", "dynasty", "archaeology", "ancient-india"]
-series: { id: maurya-se-gupta, order: 12 }
+series: { id: maurya-se-gupta, order: 16 }
 sources:
   - title: "Andhra Ikshvaku — Wikipedia"
     url: https://en.wikipedia.org/wiki/Andhra_Ikshvaku

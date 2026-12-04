@@ -8,7 +8,7 @@ kaun: ["Luigi Pio Tessitori", "Amalananda Ghosh", "B. B. Lal", "B. K. Thapar"]
 kahan: ["Kalibangan (Hanumangarh district, Rajasthan)", "Ghaggar river"]
 saar: "Kalibangan, on the Ghaggar river in Hanumangarh district of Rajasthan, is among the few sites where settlements of both the pre-Harappan and the Harappan periods are found one above the other. The world's oldest known ploughed field and fire altars built in a row have been found here."
 tags: ["indus-valley", "harappa", "rajasthan", "archaeology", "agriculture", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 7 }
+series: { id: sabhyata-ki-shuruaat, order: 9 }
 sources:
   - title: "Kalibangan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kalibangan

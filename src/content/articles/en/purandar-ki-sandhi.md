@@ -11,7 +11,7 @@ saar: "The Treaty of Purandar was signed in June 1665 (on 11 June, according to 
 description: "Signed in June 1665 (most sources say 11 June), the Treaty of Purandar made Shivaji hand 23 forts to Mirza Raja Jai Singh and keep 12. Terms and aftermath."
 wikidata: Q7837197
 tags: ["maratha", "shivaji", "mughal", "aurangzeb", "treaty", "maharashtra"]
-series: { id: maratha-shakti, order: 4 }
+series: { id: maratha-shakti, order: 7 }
 sources:
   - title: "Treaty of Purandar (1665) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Treaty_of_Purandar_(1665)

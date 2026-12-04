@@ -8,7 +8,7 @@ kahan: ["गेरसोप्पा (नगिरे)", भटकल, होन
 saar: रानी चेन्नभैरादेवी ने 1552 से 1606 तक, लगभग 54 वर्ष, कर्नाटक के तटीय नगिरे (गेरसोप्पा) राज्य पर शासन किया। सालुव वंश की यह जैन रानी विजयनगर साम्राज्य की 'महामंडलेश्वरी' थीं। भटकल और होन्नावर बंदरगाहों से काली मिर्च के भारी निर्यात के कारण पुर्तगाली उन्हें 'राइन्या दा पिमेंता' यानी 'काली मिर्च की रानी' कहते थे। उन्होंने 1559 और 1570 में पुर्तगालियों का सामना किया, पर अंत में केलदि और बिलगी की संयुक्त सेनाओं से हारकर बंदी बनीं।
 description: गेरसोप्पा की जैन रानी चेन्नभैरादेवी का 54 वर्ष का शासन, काली मिर्च का व्यापार, पुर्तगालियों से संघर्ष, मिर्जान क़िला और उनकी विरासत।
 tags: [chennabhairadevi, gerusoppa, kali-mirch-vyapar, portugali, vijayanagar, jain-dharm, mahila-shasak, karnataka]
-series: { id: kshetriya-shaktiyan, order: 21 }
+series: { id: kshetriya-shaktiyan, order: 28 }
 sources:
   - title: "Rani Chennabhairadevi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rani_Chennabhairadevi

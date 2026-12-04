@@ -7,7 +7,7 @@ kaun: ["Dara Shikoh", "Shah Jahan", "Aurangzeb", "Mian Mir", "Mulla Shah Badakhs
 kahan: ["Ajmer", "Agra", "Lahore", "Samugarh", "Deorai", "Delhi"]
 saar: "Dara Shikoh, the eldest son of Shah Jahan, was the declared heir to the Mughal throne and also a Sufi thinker and scholar. In 'Majma-ul-Bahrain' he compared Islam and Vedanta, and in 1657 he had the Upanishads translated into Persian as 'Sirr-i-Akbar'. After losing the war of succession to Aurangzeb, he was put to death in 1659."
 tags: ["mughal-empire", "dara-shikoh", "sufi", "upanishad", "war-of-succession", "aurangzeb"]
-series: { id: mughal-shikhar-aur-patan, order: 8 }
+series: { id: mughal-shikhar-aur-patan, order: 9 }
 sources:
   - title: "Dara Shikoh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dara_Shikoh

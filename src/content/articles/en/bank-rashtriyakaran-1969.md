@@ -9,7 +9,7 @@ kahan: ["New Delhi", "Bombay", "Calcutta", "India's villages and small towns"]
 saar: "On the night of 19 July 1969, Indira Gandhi's government issued an ordinance nationalising the country's 14 largest private commercial banks, each of which held deposits of more than 50 crore rupees. The stated aim was that bank money should not stay confined to big industrialists but should reach farmers, small traders and villages. In the same period a battle was fought to abolish the 'privy purses' paid to former rulers, which was completed in 1971 by the 26th Constitutional Amendment."
 description: "Why and how 14 big banks were nationalised in 1969, the R. C. Cooper case, and the full context of the abolition of privy purses in 1971."
 tags: ["bank-nationalisation", "indira-gandhi", "privy-purse", "economy", "constitutional-amendment", "independent-india", "1969"]
-series: { id: badalta-bharat, order: 10 }
+series: { id: badalta-bharat, order: 12 }
 sources:
   - title: "Nationalisation of banks in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nationalisation_of_banks_in_India

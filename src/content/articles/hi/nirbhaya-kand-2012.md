@@ -8,7 +8,7 @@ kahan: ["मुनिरका (नई दिल्ली)", सफ़दरज�
 saar: 16 दिसंबर 2012 की रात दिल्ली में एक चलती निजी बस में एक युवा फ़िज़ियोथेरेपी प्रशिक्षु युवती के साथ सामूहिक बलात्कार और बर्बर मारपीट की गई; 29 दिसंबर को सिंगापुर के एक अस्पताल में उसकी मृत्यु हो गई। इस घटना के विरोध में देश भर में अभूतपूर्व प्रदर्शन हुए। न्यायमूर्ति जे. एस. वर्मा समिति की सिफ़ारिशों के बाद आपराधिक क़ानून (संशोधन) अधिनियम, 2013 बना, जिसने यौन अपराधों से जुड़े क़ानूनों को काफ़ी सख़्त किया।
 description: दिसंबर 2012 का दिल्ली सामूहिक बलात्कार कांड, देशव्यापी जन आंदोलन, न्यायमूर्ति वर्मा समिति और आपराधिक क़ानून (संशोधन) अधिनियम 2013।
 tags: [nirbhaya, mahila-suraksha, jan-andolan, kanoon-sudhar, verma-samiti, delhi, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 12 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 18 }
 sources:
   - title: "2012 Delhi gang rape and murder — Wikipedia"
     url: https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder

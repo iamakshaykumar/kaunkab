@@ -7,7 +7,7 @@ kaun: ["Mahmud of Ghazni", "Bhima I (Chaulukya)", "Al-Biruni", "Jayapala", "Anan
 kahan: ["Ghazni (Afghanistan)", "Somnath (Prabhas Patan, Gujarat)", "Mathura", "Kannauj", "Thanesar"]
 saar: "In the early eleventh century, Mahmud, the Sultan of Ghazni, repeatedly raided north-western and northern India. His attack on the Somnath temple in Gujarat in 1025–26 CE is one of the most discussed events in Indian history."
 tags: ["invasion", "somnath", "gujarat", "temple", "ghaznavid"]
-series: { id: harsh-se-tarain, order: 16 }
+series: { id: harsh-se-tarain, order: 23 }
 sources:
   - title: "Maḥmūd (king of Ghazna) — Encyclopaedia Britannica"
     url: https://www.britannica.com/biography/Mahmud-king-of-Ghazna

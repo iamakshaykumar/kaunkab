@@ -8,7 +8,7 @@ kaun: ["Lal Bahadur Shastri", "Ayub Khan", "Alexei Kosygin", "General J. N. Chau
 kahan: ["Rann of Kutch", "Haji Pir Pass", "Chhamb", "Akhnoor", "Lahore", "Khem Karan", "Asal Uttar", "Sialkot", "Chawinda", "Tashkent (Uzbekistan, then in the Soviet Union)"]
 saar: In August 1965 Pakistan sent infiltrators into Kashmir under 'Operation Gibraltar', after which a full-scale war broke out between the two countries. Fierce tank battles were fought on the Kashmir, Punjab and Sialkot fronts. A ceasefire followed on 23 September at the United Nations' appeal, and on 10 January 1966, under Soviet mediation, Shastri and Ayub Khan signed the Tashkent Declaration.
 tags: ["india-pakistan-war", "kashmir", "lal-bahadur-shastri", "tashkent", "operation-gibraltar", "independent-india"]
-series: { id: badalta-bharat, order: 5 }
+series: { id: badalta-bharat, order: 6 }
 sources:
   - title: "Indo-Pakistani war of 1965 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1965

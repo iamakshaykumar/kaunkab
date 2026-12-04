@@ -8,7 +8,7 @@ kahan: [जम्मू-कश्मीर, लद्दाख, श्रीन�
 saar: 5 अगस्त 2019 को केंद्र सरकार ने राष्ट्रपति के आदेश और संसद के प्रस्ताव के ज़रिए अनुच्छेद 370 के तहत जम्मू-कश्मीर को मिला विशेष दर्जा समाप्त कर दिया और अनुच्छेद 35A भी निष्प्रभावी हो गया। जम्मू-कश्मीर पुनर्गठन अधिनियम के तहत 31 अक्टूबर 2019 से राज्य को दो केंद्रशासित प्रदेशों — जम्मू-कश्मीर और लद्दाख — में बाँट दिया गया। 11 दिसंबर 2023 को सर्वोच्च न्यायालय की पाँच न्यायाधीशों की पीठ ने इस फ़ैसले को सर्वसम्मति से वैध ठहराया।
 description: 5 अगस्त 2019 को अनुच्छेद 370 हटाने, जम्मू-कश्मीर के पुनर्गठन, विभिन्न पक्षों की प्रतिक्रियाओं और सुप्रीम कोर्ट के 2023 के फ़ैसले का विवरण।
 tags: [anuchchhed-370, jammu-kashmir, ladakh, samvidhan, sarvochch-nyayalay, kendrashasit-pradesh, swatantra-bharat, "2019"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 35 }
 sources:
   - title: "Revocation of the special status of Jammu and Kashmir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir

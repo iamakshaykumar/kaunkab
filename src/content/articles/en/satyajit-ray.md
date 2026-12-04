@@ -9,7 +9,7 @@ kahan: ["Calcutta", "Santiniketan", "London", "Cannes", "Los Angeles"]
 saar: "Born in Calcutta on 2 May 1921, Satyajit Ray is counted among India's most celebrated filmmakers. His first film, 'Pather Panchali', released in 1955, won an award at the 1956 Cannes Film Festival and put Indian cinema on the world map. He made 36 films, composed music, and created characters such as Feluda and Professor Shonku. In 1992 he received an honorary Oscar and the Bharat Ratna, and he died on 23 April that year."
 description: "Satyajit Ray's life and cinema: 'Pather Panchali' (1955), the Apu Trilogy, 'Charulata', Feluda, and the 1992 honorary Oscar and Bharat Ratna."
 tags: ["satyajit-ray", "cinema", "pather-panchali", "bengali-literature", "kolkata", "independent-india", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 17 }
+series: { id: vigyan-kala-aur-khel, order: 28 }
 sources:
   - title: "Satyajit Ray — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyajit_Ray

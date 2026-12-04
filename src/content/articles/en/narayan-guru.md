@@ -7,7 +7,7 @@ kaun: ["Sree Narayana Guru", "Dr. Padmanabhan Palpu", "Kumaran Asan", "Sahodaran
 kahan: ["Chempazhanthy (Thiruvananthapuram, Kerala)", "Aruvippuram (Neyyar river, Kerala)", "Sivagiri (Varkala, Kerala)", "Aluva (Alwaye, Kerala)", "Travancore princely state"]
 saar: On the night of Shivaratri in 1888, Sree Narayana Guru consecrated a stone taken from the Neyyar river at Aruvippuram in Kerala as a Shivalinga. At that time this right was considered to belong only to Brahmins. The Guru, who gave the message "One caste, one religion, one God for man", laid the foundation of the SNDP Yogam in 1903 and gave direction to the anti-caste reform movement in Kerala.
 tags: ["social-reform", "anti-untouchability", "kerala", "travancore", "bhakti-and-philosophy"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 15 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 17 }
 sources:
   - title: "Narayana Guru — Wikipedia"
     url: https://en.wikipedia.org/wiki/Narayana_Guru

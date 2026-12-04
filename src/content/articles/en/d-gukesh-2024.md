@@ -9,7 +9,7 @@ kahan: ["Singapore", "Sentosa Island (Singapore)", "Chennai", "Toronto"]
 saar: "On 12 December 2024 in Singapore, 18-year-old D. Gukesh of Chennai defeated China's Ding Liren 7½–6½ to win the World Chess Championship. He became the youngest undisputed world champion in history and the second Indian after Viswanathan Anand to win the title. In the decisive 14th game, Gukesh sealed victory after a mistake by Ding."
 description: "On 12 December 2024 in Singapore, D. Gukesh beat Ding Liren to make history as the youngest-ever World Chess Champion."
 tags: ["d-gukesh", "chess", "world-chess-championship", "sports", "chennai", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 34 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 50 }
 sources:
   - title: "World Chess Championship 2024 — Wikipedia"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2024

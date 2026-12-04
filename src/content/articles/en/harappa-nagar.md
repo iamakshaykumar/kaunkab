@@ -8,7 +8,7 @@ kaun: ["Daya Ram Sahni", "John Marshall", "Madho Sarup Vats", "Mortimer Wheeler"
 kahan: ["Harappa (Sahiwal District, Punjab, Pakistan)", "Ravi River"]
 saar: Harappa, on the old course of the Ravi river in Pakistan's Punjab, is the first city whose excavation revealed the Indus Valley Civilisation to the world. After Daya Ram Sahni's excavation in 1921, the whole civilisation came to be called the "Harappan Civilisation" after this city.
 tags: ["indus-valley", "harappa", "archaeology", "town-planning", "pakistan", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 5 }
+series: { id: sabhyata-ki-shuruaat, order: 7 }
 sources:
   - title: "Harappa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Harappa

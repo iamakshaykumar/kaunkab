@@ -8,7 +8,7 @@ kaun: ["Maulana Abul Kalam Azad", "Mahatma Gandhi", "Jawaharlal Nehru", "Vallabh
 kahan: ["Mecca", "Calcutta", "Ranchi", "Delhi", "Ramgarh", "Ahmednagar Fort"]
 saar: "Born at Mecca on 11 November 1888, Maulana Abul Kalam Azad brought out the Urdu weekly 'Al-Hilal' from Calcutta in 1912 and awakened nationalist consciousness among Muslims. In 1923 he became the youngest Congress president, and was president again from 1940 to 1946. A staunch opponent of Partition, Azad was the first education minister of independent India from 1947 to 1958."
 tags: ["maulana-azad", "freedom-struggle", "congress", "education", "hindu-muslim-unity", "biography"]
-series: { id: aazadi-ke-nayak, order: 5 }
+series: { id: aazadi-ke-nayak, order: 9 }
 sources:
   - title: "Abul Kalam Azad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abul_Kalam_Azad

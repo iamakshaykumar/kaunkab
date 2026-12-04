@@ -7,7 +7,7 @@ kaun: ["Chhatrapati Sambhaji", "Chhatrapati Shivaji", "Aurangzeb", "Kavi Kalash"
 kahan: ["Purandar", "Raigad", "Panhala", "Ramsej", "Goa", "Sangameshwar", "Tulapur"]
 saar: "Sambhaji, the elder son of Chhatrapati Shivaji, became Chhatrapati at Raigad on 16 January 1681. For nine years he fought on many fronts at once: against the Mughals, the Siddis, the Portuguese and Mysore. After being captured at Sangameshwar in February 1689, he was executed at Tulapur on 11 March 1689."
 tags: ["maratha", "chhatrapati", "mughal-empire", "aurangzeb", "deccan"]
-series: { id: maratha-shakti, order: 8 }
+series: { id: maratha-shakti, order: 12 }
 sources:
   - title: "Sambhaji — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sambhaji

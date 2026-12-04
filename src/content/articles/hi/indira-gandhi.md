@@ -7,7 +7,7 @@ kaun: [इंदिरा गांधी, जवाहरलाल नेहर
 kahan: [इलाहाबाद (प्रयागराज), शांतिनिकेतन, ऑक्सफ़ोर्ड, नई दिल्ली, रायबरेली, पोखरण, अमृतसर, शक्ति स्थल]
 saar: 19 नवंबर 1917 को इलाहाबाद में जन्मी इंदिरा गांधी 1966–1977 और 1980–1984 तक भारत की प्रधानमंत्री रहीं — इस पद पर पहुँचने वाली अब तक की एकमात्र महिला। बैंकों का राष्ट्रीयकरण, 'ग़रीबी हटाओ', 1971 के युद्ध में जीत और बांग्लादेश का उदय, तथा 1974 का पोखरण परीक्षण उनके कार्यकाल की बड़ी घटनाएँ थीं, जबकि 1975–77 का आपातकाल उनके शासन का सबसे विवादित अध्याय रहा। 31 अक्टूबर 1984 को उनके अंगरक्षकों ने उनकी हत्या कर दी।
 tags: [indira-gandhi, pradhanmantri, congress, aapatkal, bangladesh, bank-rashtriyakaran, swatantra-bharat, jeevani]
-series: { id: badalta-bharat, order: 8 }
+series: { id: badalta-bharat, order: 9 }
 sources:
   - title: "Indira Gandhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indira_Gandhi

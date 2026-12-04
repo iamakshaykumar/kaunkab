@@ -8,7 +8,7 @@ kahan: [रायबरेली, पटना, पेशावर घाटी,
 saar: सैयद अहमद बरेलवी ने उन्नीसवीं सदी की शुरुआत में 'तरीक़ा-ए-मुहम्मदिया' नाम का धार्मिक सुधार आंदोलन चलाया, जिसे अंग्रेज़ों ने 'वहाबी आंदोलन' कहा। उनसे प्रभावित बंगाल के तीतू मीर ने ज़मींदारों और नील बागान मालिकों के ख़िलाफ़ किसानों को संगठित किया और नारकेलबेरिया में बाँस का क़िला बनाया, जिसे 19 नवंबर 1831 को अंग्रेज़ी सेना ने तोपों से ढहा दिया।
 description: "सैयद अहमद बरेलवी का तरीक़ा-ए-मुहम्मदिया (वहाबी) आंदोलन और 1831 में नारकेलबेरिया में तीतू मीर के बाँस के क़िले की कहानी।"
 tags: [wahabi-andolan, titu-mir, kisan-andolan, bangal, angrezi-shasan, "1831"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 6 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 9 }
 sources:
   - title: "Syed Ahmad Barelvi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syed_Ahmad_Barelvi

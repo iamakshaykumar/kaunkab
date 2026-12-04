@@ -10,7 +10,7 @@ kahan: ["Meerut", "Delhi", "Jhansi", "Kanpur", "Lucknow", "Jagdishpur", "Gwalior
 saar: "The Revolt of 1857 was a widespread uprising of Indian sepoys, rulers, landholders and peasants against East India Company rule; it began at Meerut on 10 May 1857, spread to Delhi, Kanpur, Lucknow, Jhansi and Bihar, and was largely crushed with the fall of Gwalior in June 1858. As a result, Company rule ended in 1858 and India came directly under the British Crown."
 description: "Revolt of 1857: causes from Enfield cartridges to Company policy, main centres and leaders from Meerut to Gwalior, a dated timeline and the results."
 tags: ["freedom-struggle", "british-rule", "war"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 12 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 17 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter 5: When People Rebel — 1857 and After"
   - title: "NCERT, Themes in Indian History Part III (Class 12), Chapter: Rebels and the Raj — The Revolt of 1857 and its Representations (Chapter 10 in the rationalised 2023-24 edition, Chapter 11 earlier)"

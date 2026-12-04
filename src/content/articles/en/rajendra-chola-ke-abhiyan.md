@@ -8,7 +8,7 @@ kaun: ["Rajendra I", "Mahipala (Pala)", "Sangrama Vijayottungavarman", "Mahinda 
 kahan: ["Gangaikonda Cholapuram", "Bengal", "Kadaram (Kedah, Malaysia)", "Srivijaya (Sumatra)", "Sri Lanka"]
 saar: "In the time of the Chola emperor Rajendra I (reigned 1014–1044), Chola armies reached the Ganga in the north, and in 1025 CE the Chola navy attacked the Srivijaya kingdom of South-East Asia across the sea. In memory of the Ganga victory he founded a new capital named 'Gangaikonda Cholapuram'."
 tags: ["chola", "south-india", "war", "navy", "empire", "trade"]
-series: { id: dakshin-ke-rajvansh, order: 3 }
+series: { id: dakshin-ke-rajvansh, order: 6 }
 sources:
   - title: "Rajendra I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajendra_I

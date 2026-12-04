@@ -8,7 +8,7 @@ kahan: [असम, गुवाहाटी, मंगलदोई, नेल्
 saar: 1979 से 1985 तक चले असम आंदोलन में ऑल असम स्टूडेंट्स यूनियन (आसू) और ऑल असम गण संग्राम परिषद ने मतदाता सूचियों में कथित अवैध विदेशियों की पहचान, नाम हटाने और निष्कासन की माँग की। छह वर्षों के आंदोलन, हिंसा और राजनीतिक गतिरोध के बाद 15 अगस्त 1985 को प्रधानमंत्री राजीव गांधी की उपस्थिति में असम समझौता हुआ, जिसमें 25 मार्च 1971 को विदेशियों की पहचान की मुख्य कट-ऑफ़ तारीख़ माना गया।
 description: "असम आंदोलन (1979–85) और 15 अगस्त 1985 का असम समझौता: आसू की माँगें, नेल्ली हिंसा, 1966 व 1971 की कट-ऑफ़ तारीख़ें, अगप का उदय और धारा 6A।"
 tags: [assam-andolan, assam-samjhauta, aasu, nagrikta, purvottar-bharat, rajiv-gandhi, swatantra-bharat, "1985"]
-series: { id: badalta-bharat, order: 19 }
+series: { id: badalta-bharat, order: 21 }
 sources:
   - title: "Assam Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Assam_Movement

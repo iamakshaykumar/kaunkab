@@ -8,7 +8,7 @@ kahan: ["उतमानज़ई (चारसद्दा)", पेशाव�
 saar: ख़ान अब्दुल ग़फ़्फ़ार ख़ान, जिन्हें बादशाह ख़ान, बाचा ख़ान और 'सीमांत गांधी' कहा जाता है, पश्चिमोत्तर सीमांत प्रांत के पठान नेता थे। उन्होंने 1929 में अहिंसक 'ख़ुदाई ख़िदमतगार' (लाल कुर्ती) आंदोलन शुरू किया, भारत के विभाजन का विरोध किया और अपने जीवन के लगभग तीन दशक जेलों में बिताए। 1987 में उन्हें भारत रत्न से सम्मानित किया गया।
 description: "'सीमांत गांधी' ख़ान अब्दुल ग़फ़्फ़ार ख़ान का जीवन, अहिंसक ख़ुदाई ख़िदमतगार आंदोलन, विभाजन का विरोध, लंबा कारावास और भारत रत्न।"
 tags: [khan-abdul-ghaffar-khan, khudai-khidmatgar, seemant-gandhi, ahinsa, pathan, swatantrata-sangram, bharat-ratna]
-series: { id: aazadi-ke-nayak, order: 9 }
+series: { id: aazadi-ke-nayak, order: 13 }
 sources:
   - title: "Abdul Ghaffar Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan

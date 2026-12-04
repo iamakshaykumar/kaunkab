@@ -9,7 +9,7 @@ kahan: ["Supa", "Poona district", "Ahmednagar district", "Satara district", "Bom
 saar: "On 12 May 1875 a revolt of Deccan peasants began in the village of Supa in Poona district. Debt-ridden peasants socially boycotted the moneylenders and attacked their houses and shops, burning their debt bonds and account books. The fall in cotton prices after the American Civil War, high land revenue and the moneylenders' high interest rates were the main causes. After the Deccan Riots Commission set up to investigate, the Deccan Agriculturists' Relief Act was passed in 1879."
 description: "The Deccan peasant riots of 1875: the outbreak at Supa, the cotton crisis, burning of moneylenders' bonds, the Riots Commission and the 1879 Relief Act."
 tags: ["deccan-riots", "peasant-movement", "moneylenders", "cotton-crisis", "deccan-agriculturists-relief-act", "maharashtra", "british-raj", "1875"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 23 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 32 }
 sources:
   - title: "Deccan Riots — Wikipedia"
     url: https://en.wikipedia.org/wiki/Deccan_Riots

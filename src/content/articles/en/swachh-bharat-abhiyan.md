@@ -8,7 +8,7 @@ kahan: ["India", "Valmiki Basti (New Delhi)", "Ahmedabad", "Indore"]
 saar: "The Swachh Bharat Mission, launched on Gandhi Jayanti, 2 October 2014, aimed to make India free of open defecation by Gandhi's 150th birth anniversary (2 October 2019). According to the government, more than 100 million household toilets were built in rural areas, and by 2019 the villages of all states had declared themselves open-defecation free. Independent surveys acknowledged a big improvement in access to toilets, but also raised questions about usage and the data."
 description: "The Swachh Bharat Mission (2014): its goals, toilet construction, the ODF declaration, government claims and the findings of independent NSS and NFHS surveys."
 tags: ["swachh-bharat", "sanitation", "toilets", "odf", "rural-development", "public-health", "independent-india", "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 17 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 25 }
 sources:
   - title: "Swachh Bharat Mission — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swachh_Bharat_Mission

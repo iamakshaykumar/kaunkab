@@ -10,7 +10,7 @@ kahan: ["Fort of Prayagraj (Allahabad)", "Kaushambi", "Aryavarta", "Dakshinapath
 saar: "The Prayag Prashasti (Allahabad Pillar inscription) belongs to the Gupta emperor Samudragupta (c. 335–375 CE); his court poet Harishena composed it in Sanskrit and had it engraved on an ancient pillar of Ashoka that stands in the fort of Prayagraj. The inscription is the most important source for Samudragupta's campaigns, his policies and the political map of India in his time."
 description: "The Prayag Prashasti (Allahabad Pillar inscription) praises the Gupta emperor Samudragupta; his court poet Harishena wrote it in Sanskrit on an Ashokan pillar."
 tags: ["gupta", "inscription", "prashasti", "samudragupta", "prayagraj", "sanskrit"]
-series: { id: maurya-se-gupta, order: 15 }
+series: { id: maurya-se-gupta, order: 21 }
 sources:
   - title: "Allahabad Pillar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Allahabad_Pillar

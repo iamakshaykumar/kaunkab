@@ -7,7 +7,7 @@ kaun: [आदिनाथ (शिव), मत्स्येंद्रना�
 kahan: [गोरखपुर (उत्तर प्रदेश), महाराष्ट्र, नेपाल, पंजाब, राजस्थान]
 saar: नाथ पंथ शैव योगियों की एक प्राचीन परंपरा है, जो शिव को 'आदिनाथ' और मत्स्येंद्रनाथ तथा गोरखनाथ को अपने आरंभिक गुरु मानती है। लगभग 11वीं से 13वीं सदी के बीच संगठित हुई इस परंपरा ने हठयोग, जनभाषा की 'बानी' और भक्ति-आंदोलन के संतों पर गहरी छाप छोड़ी।
 tags: [nath-panth, gorakhnath, hathayog, shaiv, yog, bhakti-andolan, sant-parampara]
-series: { id: bhakti-aur-sufi, order: 5 }
+series: { id: bhakti-aur-sufi, order: 6 }
 sources:
   - title: "Natha Sampradaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Natha_Sampradaya

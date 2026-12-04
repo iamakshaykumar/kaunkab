@@ -8,7 +8,7 @@ kahan: [भारत, दिल्ली, "हावड़ा (पश्चि�
 saar: कभी दुनिया के आधे से अधिक पोलियो मामले भारत में होते थे। 1994–95 में शुरू हुए पल्स पोलियो अभियान में लाखों टीकाकर्मियों ने हर बार करोड़ों बच्चों को घर-घर, स्टेशनों और बस अड्डों पर 'दो बूँद' दवा पिलाई। 13 जनवरी 2011 को हावड़ा में आख़िरी मामला मिला, और 27 मार्च 2014 को विश्व स्वास्थ्य संगठन ने भारत सहित पूरे दक्षिण-पूर्व एशिया क्षेत्र को पोलियो-मुक्त प्रमाणित किया।
 description: पल्स पोलियो अभियान की कहानी — 2009 के 741 मामलों से 2011 के आख़िरी मामले तक, और 27 मार्च 2014 को भारत का पोलियो-मुक्त प्रमाणन।
 tags: [polio, pulse-polio, swasthya, teekakaran, vishwa-swasthya-sangathan, swatantra-bharat, "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 14 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
 sources:
   - title: "A push to vaccinate every child, everywhere, ended polio in India — WHO India"
     url: https://www.who.int/india/news/feature-stories/detail/a-push-to-vaccinate-every-child-everywhere-ended-polio-in-india

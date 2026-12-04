@@ -9,7 +9,7 @@ kahan: ["Munirka (New Delhi)", "Safdarjung Hospital", "Mount Elizabeth Hospital 
 saar: "On the night of 16 December 2012 in Delhi, a young physiotherapy intern was gang-raped and brutally beaten in a moving private bus; on 29 December she died in a hospital in Singapore. Unprecedented protests against this incident took place across the country. Following the recommendations of the Justice J. S. Verma Committee, the Criminal Law (Amendment) Act, 2013 was enacted, which made the laws on sexual offences considerably stricter."
 description: "The Delhi gang-rape case of December 2012, the nationwide public movement, the Justice Verma Committee and the Criminal Law (Amendment) Act 2013."
 tags: ["nirbhaya", "women-safety", "mass-movement", "legal-reform", "verma-committee", "delhi", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 12 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 18 }
 sources:
   - title: "2012 Delhi gang rape and murder — Wikipedia"
     url: https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder

@@ -7,7 +7,7 @@ kaun: ["Rani Durgavati", "Dalpat Shah", "Vir Narayan", "Asaf Khan"]
 kahan: ["Garha-Mandla", "Jabalpur", "Singorgarh", "Narai Nala"]
 saar: "In the 16th century, Rani Durgavati, regent of Garha-Mandla (Gondwana), gave her kingdom an ideal rule of justice, prosperity and water conservation. On 24 June 1564, instead of bowing before the invading Mughal army, she made the immortal sacrifice of her life on the battlefield in defence of her motherland."
 tags: ["heroine", "gondwana", "madhya-pradesh", "war"]
-series: { id: kshetriya-shaktiyan, order: 17 }
+series: { id: kshetriya-shaktiyan, order: 24 }
 sources:
   - title: "Abul Fazl — Akbarnama: the kingdom of Garha and the military account of Rani Durgavati"
     url: https://archive.org/details/akbarnamavol200abluoft

@@ -8,7 +8,7 @@ kaun: ["Vikramaditya (tradition)", "Kalakacharya", "Chashtana", "Rudrasimha I", 
 kahan: ["Ujjain", "Malwa", "India", "Nepal"]
 saar: "Many eras were used to count years in India. The Vikram Samvat counts from 57 BCE and is still used in festivals and the panchang; the Shaka Samvat begins in 78 CE and has been the basis of India's national calendar since 1957. Other eras such as the Gupta era (319–320 CE) also help in understanding the dates of inscriptions."
 tags: ["chronology", "samvat", "panchang", "inscriptions", "gupta", "malwa", "ancient-india"]
-series: { id: maurya-se-gupta, order: 7 }
+series: { id: maurya-se-gupta, order: 8 }
 sources:
   - title: "Vikram Samvat — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vikram_Samvat

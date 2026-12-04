@@ -7,7 +7,7 @@ kaun: ["Guru Hargobind", "Guru Arjan Dev", "Baba Buddha", "Bhai Gurdas", "Jahang
 kahan: ["Guru ki Wadali", "Amritsar", "Gwalior Fort", "Kartarpur", "Kiratpur Sahib"]
 saar: "Becoming the sixth Guru at the age of eleven after the martyrdom of his father Guru Arjan Dev in 1606, Hargobind took up the two swords of 'Miri' and 'Piri' and founded the Akal Takht at Amritsar. He organised the Sikh community for self-defence and fought several battles against Mughal forces in the time of Shah Jahan."
 tags: ["sikh-history", "sikh-gurus", "amritsar", "akal-takht", "mughal-empire", "guru-hargobind"]
-series: { id: sikh-itihas, order: 5 }
+series: { id: sikh-itihas, order: 7 }
 sources:
   - title: "Guru Hargobind — Wikipedia"
     url: https://en.wikipedia.org/wiki/Guru_Hargobind

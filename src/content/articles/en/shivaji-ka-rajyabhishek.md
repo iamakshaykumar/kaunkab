@@ -7,7 +7,7 @@ kaun: ["Chhatrapati Shivaji Maharaj", "Jijabai", "Gaga Bhatt"]
 kahan: ["Raigad Fort (Maharashtra)"]
 saar: "On 6 June 1674 Shivaji Maharaj was crowned at Raigad Fort and took the title \"Chhatrapati\". It was the formal declaration of an independent Maratha kingdom."
 tags: ["maratha", "swarajya", "fort"]
-series: { id: maratha-shakti, order: 7 }
+series: { id: maratha-shakti, order: 10 }
 sources:
   - title: "NCERT, Our Pasts-II (Class 7), Chapter: Eighteenth-Century Political Formations"
   - title: "Shivaji — Wikipedia"

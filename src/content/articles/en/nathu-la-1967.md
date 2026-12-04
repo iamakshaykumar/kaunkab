@@ -8,7 +8,7 @@ kahan: ["Nathu La", "Cho La", "Sebu La", "Camel's Back", "Sikkim", "Chumbi Valle
 saar: "Five years after the 1962 defeat, the Indian Army began laying a wire fence along the border at the Nathu La pass on the Sikkim-Tibet frontier; in protest, Chinese soldiers opened fire on 11 September 1967. In the artillery battle that lasted several days, the Indian Army, holding the heights, inflicted heavy damage on Chinese positions. On 1 October a clash also took place at nearby Cho La, where Chinese troops had to fall back. These clashes are seen as a symbol of the Indian Army's renewed confidence after 1962."
 description: "The 1967 India-China military clashes at the Nathu La and Cho La passes in Sikkim — background, fighting, casualties and their significance."
 tags: ["nathu-la", "cho-la", "india-china-relations", "sikkim", "indian-army", "1967", "independent-india"]
-series: { id: badalta-bharat, order: 9 }
+series: { id: badalta-bharat, order: 11 }
 sources:
   - title: "Nathu La and Cho La clashes — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nathu_La_and_Cho_La_clashes

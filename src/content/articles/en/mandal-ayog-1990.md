@@ -8,7 +8,7 @@ kahan: ["New Delhi", "Parliament House", "Supreme Court"]
 saar: "The Second Backward Classes Commission, set up in 1979 and popularly called the 'Mandal Commission' after its chairman B. P. Mandal, recommended in its December 1980 report 27 per cent reservation in central government jobs for the Other Backward Classes (OBCs). On 7 August 1990 Prime Minister V. P. Singh announced that it would be implemented, setting off fierce protests and strong support across the country. On 16 November 1992, in the Indra Sawhney case, the Supreme Court upheld the 27 per cent reservation, but excluded the 'creamy layer' and fixed a 50 per cent ceiling on total reservation."
 description: "The Mandal Commission report (1980), V. P. Singh's 1990 decision to implement 27% OBC reservation, and the 1992 Indra Sawhney judgment."
 tags: ["mandal-commission", "reservation", "obc", "social-justice", "supreme-court", "independent-india"]
-series: { id: badalta-bharat, order: 25 }
+series: { id: badalta-bharat, order: 27 }
 sources:
   - title: "Mandal Commission — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mandal_Commission

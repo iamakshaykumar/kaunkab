@@ -7,7 +7,7 @@ kaun: [मोहनदास करमचंद गांधी, कस्तू
 kahan: [पोरबंदर, लंदन, दक्षिण अफ़्रीका, चंपारण, अहमदाबाद, दांडी, वर्धा (सेवाग्राम), दिल्ली]
 saar: 2 अक्टूबर 1869 को पोरबंदर में जन्मे मोहनदास करमचंद गांधी ने दक्षिण अफ़्रीका में 'सत्याग्रह' का प्रयोग किया और भारत लौटकर स्वतंत्रता संग्राम को एक जन-आंदोलन बना दिया। असहयोग, नमक सत्याग्रह और भारत छोड़ो उनके नेतृत्व के बड़े पड़ाव थे; खादी, ग्राम-उद्योग और छुआछूत-विरोध उनका 'रचनात्मक कार्यक्रम' था। 30 जनवरी 1948 को दिल्ली में उनकी हत्या कर दी गई।
 tags: [mahatma-gandhi, swatantrata-sangram, satyagraha, ahinsa, congress, jeevani]
-series: { id: aazadi-ke-nayak, order: 2 }
+series: { id: aazadi-ke-nayak, order: 3 }
 sources:
   - title: "Mahatma Gandhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi

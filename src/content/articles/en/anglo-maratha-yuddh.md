@@ -7,7 +7,7 @@ kaun: ["Raghunathrao", "Nana Phadnavis", "Mahadji Shinde", "Peshwa Baji Rao II",
 kahan: ["Pune", "Wadgaon", "Salbai", "Bassein (Vasai)", "Assaye", "Khadki", "Koregaon", "Bithur"]
 saar: "Three wars were fought in the late eighteenth century between the Maratha Confederacy, India's greatest indigenous power, and the East India Company. The first war ended in a draw, but after the second and third wars the Peshwa's rule ended in 1818 and the Company became India's supreme power."
 tags: ["maratha", "peshwa", "british-rule", "east-india-company", "war", "maharashtra"]
-series: { id: maratha-shakti, order: 21 }
+series: { id: maratha-shakti, order: 30 }
 sources:
   - title: "First Anglo-Maratha War — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Anglo-Maratha_War

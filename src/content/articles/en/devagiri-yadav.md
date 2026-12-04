@@ -8,7 +8,7 @@ kaun: ["Bhillama V", "Singhana II", "Mahadeva", "Ramachandra", "Hemadri", "Sharn
 kahan: ["Devagiri (today's Daulatabad, Maharashtra)", "Kalyani", "The Deccan from the Narmada to the Tungabhadra"]
 saar: "From about 1187 to 1317, the Yadava (Seuna) kings of Devagiri ruled a large part of the Deccan. Their period saw learned ministers such as Hemadri, gave the Marathi language official importance, and produced the Dnyaneshwari. Alauddin Khilji's raid in 1296 was the beginning of the end of this kingdom."
 tags: ["yadava-dynasty", "devagiri", "deccan", "maharashtra", "dynasty"]
-series: { id: dakshin-ke-rajvansh, order: 7 }
+series: { id: dakshin-ke-rajvansh, order: 12 }
 sources:
   - title: "Seuna (Yadava) dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Seuna_(Yadava)_dynasty

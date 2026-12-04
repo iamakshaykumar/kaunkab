@@ -8,7 +8,7 @@ kahan: ["Sitab Diara", "Patna", "Gandhi Maidan", "Ahmedabad", "Ramlila Maidan, D
 saar: "Freedom fighter and socialist leader Jayaprakash Narayan (JP) took over the leadership of the Bihar student movement in 1974 and, on 5 June 1974, called for 'Total Revolution' (Sampoorna Kranti) from Patna's Gandhi Maidan. Begun against corruption, inflation and unemployment, the movement soon became the national centre of opposition to the Indira Gandhi government. The Emergency was imposed in June 1975 and JP was arrested; in 1977 the Janata Party, formed under his inspiration, established the first non-Congress government at the Centre."
 description: "The story of Jayaprakash Narayan (JP) and his call for 'Total Revolution' in the 1974 Bihar movement — from Gandhi Maidan to the Emergency and the Janata Party."
 tags: ["jayaprakash-narayan", "total-revolution", "bihar-movement", "jp-movement", "emergency", "janata-party", "independent-india"]
-series: { id: badalta-bharat, order: 15 }
+series: { id: badalta-bharat, order: 17 }
 sources:
   - title: "Jayaprakash Narayan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jayaprakash_Narayan

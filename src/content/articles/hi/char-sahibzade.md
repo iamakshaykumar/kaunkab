@@ -8,7 +8,7 @@ kahan: [आनंदपुर साहिब, सरसा नदी, चमक
 saar: "चार साहिबज़ादे गुरु गोबिंद सिंह के चार पुत्र थे। दिसंबर 1704 में आनंदपुर छोड़ने के बाद बड़े साहिबज़ादे अजीत सिंह और जुझार सिंह चमकौर की लड़ाई में मुग़ल सेना से लड़ते हुए शहीद हुए। छोटे साहिबज़ादे ज़ोरावर सिंह और फ़तेह सिंह, लगभग नौ और छह वर्ष के, सरहिंद के फ़ौजदार वज़ीर ख़ान के आदेश पर धर्म न छोड़ने के कारण मार दिए गए। भारत सरकार 2022 से 26 दिसंबर को 'वीर बाल दिवस' के रूप में मनाती है।"
 description: "गुरु गोबिंद सिंह के चार पुत्रों की शहादत — चमकौर की लड़ाई, सरहिंद में छोटे साहिबज़ादों का बलिदान, फ़तेहगढ़ साहिब और वीर बाल दिवस।"
 tags: [char-sahibzade, guru-gobind-singh, chamkaur, sirhind, fatehgarh-sahib, veer-bal-diwas, sikh-itihas]
-series: { id: sikh-itihas, order: 10 }
+series: { id: sikh-itihas, order: 12 }
 sources:
   - title: "Battle of Chamkaur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Chamkaur

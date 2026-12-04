@@ -7,7 +7,7 @@ kaun: ["Lord Ripon", "Sir Courtenay Ilbert", "Behari Lal Gupta", "European and A
 kahan: ["Calcutta", "Bengal", "Bombay", "Madras", "London"]
 saar: In 1883 the government of the Viceroy Lord Ripon introduced a bill by the law member Courtenay Ilbert that would let senior Indian judges hear cases against European accused even in rural districts. Because of fierce opposition from the British living in India, a compromise had to be made in January 1884 — a European accused got the right to demand a jury with at least half European members. The controversy awakened among educated Indians the need for organised national politics.
 tags: ["british-rule", "freedom-struggle", "law", "bengal", "administration", "nationalism"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 9 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 10 }
 sources:
   - title: "Ilbert Bill — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ilbert_Bill

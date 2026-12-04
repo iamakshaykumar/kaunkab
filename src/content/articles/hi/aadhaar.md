@@ -8,7 +8,7 @@ kahan: ["टेंभली (नंदुरबार, महाराष्ट�
 saar: जनवरी 2009 में योजना आयोग के अधीन भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) बना, जिसके पहले अध्यक्ष नंदन नीलेकणि थे। 29 सितंबर 2010 को महाराष्ट्र के टेंभली गाँव की रंजना सोनवणे को पहला आधार नंबर मिला। 12 अंकों का यह नंबर उंगलियों के निशान, आँखों की पुतली और चेहरे की तस्वीर पर आधारित है। 2016 में आधार अधिनियम बना; 2017 में सुप्रीम कोर्ट ने निजता को मौलिक अधिकार माना और 2018 में आधार को कुछ शर्तों के साथ वैध ठहराया।
 description: आधार की कहानी — UIDAI (2009), पहला आधार नंबर (2010), आधार अधिनियम 2016 और सुप्रीम कोर्ट के निजता (2017) व आधार (2018) फ़ैसले।
 tags: [aadhaar, uidai, digital-bharat, nijta-ka-adhikar, supreme-court, nandan-nilekani, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 10 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 12 }
 youtube: eVvI2RIRioI
 sources:
   - title: "Aadhaar — Wikipedia"

@@ -8,7 +8,7 @@ kaun: ["Vatsaraja", "Nagabhata II", "Mihira Bhoja", "Dharmapala", "Devapala", "D
 kahan: ["Kannauj", "Bengal-Bihar", "Malwa", "Deccan", "Munger"]
 saar: "After Harshavardhana, Kannauj became the symbol of prestige in northern India. For about a hundred and fifty years from the end of the eighth century, the Gurjara-Pratihara, Pala and Rashtrakuta dynasties kept fighting for control of this city. In history this is called the 'Tripartite Struggle'."
 tags: ["kannauj", "pratihara", "pala-dynasty", "rashtrakuta", "battle"]
-series: { id: harsh-se-tarain, order: 9 }
+series: { id: harsh-se-tarain, order: 13 }
 sources:
   - title: "Tripartite Struggle — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tripartite_Struggle

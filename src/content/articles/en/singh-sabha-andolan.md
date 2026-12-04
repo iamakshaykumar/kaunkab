@@ -9,7 +9,7 @@ kahan: ["Amritsar", "Lahore", "Punjab"]
 saar: "The first Singh Sabha, formed in Amritsar in 1873, began a movement for the religious, educational and cultural renaissance of the Sikhs. Worried by the preaching of Christian missionaries, incidents of conversion and the decline in the gurdwaras, Sikh leaders worked to return to the original teachings of the Gurus, to print Punjabi literature in Gurmukhi and to open schools and colleges for modern education. The 'Tat Khalsa' stream of the Lahore Singh Sabha, formed in 1879, placed special emphasis on a distinct Sikh identity."
 description: "The Singh Sabha movement that began in Amritsar in 1873, Lahore's Tat Khalsa stream, Khalsa College and the Sikh renaissance through Gurmukhi literature."
 tags: ["singh-sabha", "sikh-history", "punjab", "social-reform", "indian-renaissance", "british-rule"]
-series: { id: sikh-itihas, order: 16 }
+series: { id: sikh-itihas, order: 23 }
 sources:
   - title: "Singh Sabha movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Singh_Sabha_movement

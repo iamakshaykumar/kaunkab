@@ -8,7 +8,7 @@ kaun: ["Maharana Pratap", "Udai Singh II", "Jaiwanta Bai", "Jagmal", "Akbar", "B
 kahan: ["Kumbhalgarh", "Gogunda", "Haldighati", "Chavand", "Mewar (Rajasthan)"]
 saar: "Maharana Pratap, who ascended the throne of Mewar at Gogunda in 1572, refused to accept Akbar's overlordship. Even after Haldighati he kept up the struggle from the Aravalli hills, won back a large part of Mewar, and died at Chavand in 1597."
 tags: ["mewar", "rajput", "rajasthan", "maharana-pratap", "mughal-empire", "akbar"]
-series: { id: kshetriya-shaktiyan, order: 18 }
+series: { id: kshetriya-shaktiyan, order: 25 }
 sources:
   - title: "Maharana Pratap — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maharana_Pratap

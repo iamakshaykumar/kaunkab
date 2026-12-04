@@ -7,7 +7,7 @@ kaun: ["Kapilendra Deva", "Hambira Deva", "Purushottama Deva", "Prataparudra Dev
 kahan: ["Cuttack (Odisha)", "Puri", "Rajahmundry", "Kondavidu", "Udayagiri", "Kanchi"]
 saar: "In 1434 Kapilendra Deva replaced the Eastern Ganga dynasty in Odisha and founded the Suryavamsi Gajapati dynasty. At its height the kingdom extended from near the Ganga to the Kaveri. Under Purushottama Deva and Prataparudra Deva the Jagannath temple at Puri, Odia literature and Vaishnava devotion flourished, but by 1541 the dynasty had come to an end."
 tags: ["gajapati", "odisha", "dynasty", "east-india", "jagannath", "vaishnava"]
-series: { id: kshetriya-shaktiyan, order: 8 }
+series: { id: kshetriya-shaktiyan, order: 9 }
 sources:
   - title: "Gajapati Kingdom — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gajapati_Kingdom

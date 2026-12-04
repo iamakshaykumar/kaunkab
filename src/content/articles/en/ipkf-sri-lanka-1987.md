@@ -9,7 +9,7 @@ kahan: ["Sri Lanka", "Colombo", "Jaffna", "Trincomalee", "Palaly", "Northern and
 saar: "On 29 July 1987 in Colombo, Prime Minister Rajiv Gandhi and Sri Lankan President J. R. Jayewardene signed the India-Sri Lanka Accord, which aimed to find a political solution to Sri Lanka's ethnic conflict by getting Tamil militant groups to lay down their arms. The Indian Peace Keeping Force (IPKF) sent under it soon had to fight a war against the LTTE. In about two and a half years 1,165 Indian soldiers were killed, and the force returned in March 1990."
 description: "The India-Sri Lanka Accord (29 July 1987) and the Indian Peace Keeping Force (IPKF): Operation Poomalai, Operation Pawan, the war with the LTTE and the 1990 withdrawal."
 tags: ["ipkf", "peacekeeping", "sri-lanka", "ltte", "rajiv-gandhi", "indian-army", "foreign-policy", "independent-india", "1987"]
-series: { id: badalta-bharat, order: 24 }
+series: { id: badalta-bharat, order: 26 }
 sources:
   - title: "Indian Peace Keeping Force — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force

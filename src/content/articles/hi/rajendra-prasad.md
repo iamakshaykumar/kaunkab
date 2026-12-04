@@ -7,7 +7,7 @@ kaun: [डॉ. राजेंद्र प्रसाद, महात्म�
 kahan: [ज़ीरादेई (सिवान), छपरा, कलकत्ता, पटना, चंपारण, सदाक़त आश्रम, बांकीपुर जेल, राष्ट्रपति भवन]
 saar: 3 दिसंबर 1884 को बिहार के ज़ीरादेई में जन्मे राजेंद्र प्रसाद मेधावी विद्यार्थी और सफल वकील थे, जिन्होंने गांधीजी के चंपारण सत्याग्रह से जुड़कर अपना जीवन स्वतंत्रता आंदोलन को सौंप दिया। वे तीन बार कांग्रेस अध्यक्ष, संविधान सभा के अध्यक्ष और 26 जनवरी 1950 से 13 मई 1962 तक भारत के पहले राष्ट्रपति रहे। 1962 में उन्हें भारत रत्न मिला और 28 फ़रवरी 1963 को पटना में उनका निधन हुआ।
 tags: [rajendra-prasad, rashtrapati, samvidhan-sabha, swatantrata-sangram, congress, bihar, jeevani]
-series: { id: aazadi-ke-nayak, order: 6 }
+series: { id: aazadi-ke-nayak, order: 10 }
 sources:
   - title: "Rajendra Prasad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajendra_Prasad

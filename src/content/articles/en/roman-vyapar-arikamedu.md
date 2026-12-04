@@ -8,7 +8,7 @@ kaun: ["Augustus", "Pliny the Elder", "Strabo", "Mortimer Wheeler", "Vimala Begl
 kahan: ["Arikamedu (Puducherry)", "Muziris (Kerala)", "Bharuch (Gujarat)", "Pudukkottai (Tamil Nadu)", "Alexandria (Egypt)", "Berenike and Myos Hormos (Red Sea)"]
 saar: "After Egypt was added to the Roman Empire in 30 BCE, sea trade from the Red Sea to India grew rapidly. Using the monsoon winds, Roman-Egyptian ships came to ports such as Bharuch, Muziris and Arikamedu and carried away black pepper, spices, pearls, cloth and ivory. The Greek guidebook Periplus, the Muziris Papyrus kept in Vienna, the hoards of Roman coins found in south India and the excavations at Arikamedu are the main evidence of this trade."
 tags: ["rome", "trade", "maritime-trade", "sangam-age", "tamilakam", "kerala", "archaeology", "ancient-india"]
-series: { id: prachin-dakshin-bharat, order: 3 }
+series: { id: prachin-dakshin-bharat, order: 4 }
 sources:
   - title: "Indo-Roman trade relations — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Roman_trade_relations

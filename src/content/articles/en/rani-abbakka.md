@@ -7,7 +7,7 @@ kaun: ["Rani Abbakka Chowta", "Tirumala Raya", "Lakshmappa Arasa", "Zamorin of C
 kahan: ["Ullal", "Mangalore", "Tulunadu (coastal Karnataka)"]
 saar: "In the sixteenth century, Rani Abbakka Chowta of the port of Ullal in coastal Karnataka refused to pay tribute to the Portuguese and faced their attacks several times. Folk tradition calls her 'Abhaya Rani' (the fearless queen), although the stories of more than one queen named 'Abbakka' have blended together in history."
 tags: ["heroine", "portuguese", "karnataka", "tulunadu", "women-history", "navy"]
-series: { id: kshetriya-shaktiyan, order: 16 }
+series: { id: kshetriya-shaktiyan, order: 23 }
 sources:
   - title: "Abbakka Chowta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abbakka_Chowta

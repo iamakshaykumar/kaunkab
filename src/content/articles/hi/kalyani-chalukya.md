@@ -7,7 +7,7 @@ kaun: [तैलप द्वितीय, सोमेश्वर प्रथ
 kahan: ["कल्याणी (आज का बसवकल्याण, कर्नाटक)", मान्यखेट, वेंगी, लक्कुंडी, इटगी]
 saar: "973 ई. में तैलप द्वितीय ने राष्ट्रकूटों को हटाकर पश्चिमी दक्कन में चालुक्य सत्ता फिर स्थापित की, जिसकी राजधानी आगे चलकर कल्याणी बनी। विक्रमादित्य षष्ठ (1076–1126) के समय यह राज्य चरम पर था; उनके दरबार में कश्मीरी कवि बिल्हण ने 'विक्रमांकदेवचरित' और विधिवेत्ता विज्ञानेश्वर ने 'मिताक्षरा' लिखी। 1189 के आसपास यह राज्य होयसल, यादव और काकतीय शक्तियों में बँट गया।"
 tags: [chalukya-vansh, dakkan, karnataka, sahitya, kanoon, mandir]
-series: { id: dakshin-ke-rajvansh, order: 4 }
+series: { id: dakshin-ke-rajvansh, order: 7 }
 sources:
   - title: "Western Chalukya Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Western_Chalukya_Empire

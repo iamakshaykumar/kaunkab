@@ -9,7 +9,7 @@ kahan: ["Gwalior", "Kanpur", "Balrampur", "Lucknow", "New Delhi", "Lahore", "Agr
 saar: "Born in Gwalior on 25 December 1924, Atal Bihari Vajpayee was among the founding members of the Bharatiya Jana Sangh and in 1980 became the first president of the Bharatiya Janata Party. He was Prime Minister for 13 days in 1996 and again from 1998 to 2004; his tenure saw the Pokhran nuclear tests, the historic Lahore bus journey of February 1999, the Kargil War and the Golden Quadrilateral highway project. A powerful orator and poet, Vajpayee received the Bharat Ratna in 2015; he died in Delhi on 16 August 2018."
 description: "The life of Atal Bihari Vajpayee: from the Jana Sangh to the BJP, three-time Prime Minister, the Lahore bus journey (1999), poetry and the Bharat Ratna (2015)."
 tags: ["atal-bihari-vajpayee", "prime-minister", "bjp", "lahore-bus-journey", "poet", "bharat-ratna", "biography"]
-series: { id: badalta-bharat, order: 31 }
+series: { id: badalta-bharat, order: 33 }
 sources:
   - title: "Atal Bihari Vajpayee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee

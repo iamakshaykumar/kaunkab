@@ -7,7 +7,7 @@ kaun: [गुरदित सिंह, कोमागाटा मारू �
 kahan: [हांगकांग, योकोहामा, "वैंकूवर (कनाडा)", "बजबज (दक्षिण 24 परगना, पश्चिम बंगाल)", कलकत्ता]
 saar: 1914 में गुरदित सिंह ने जापानी जहाज़ कोमागाटा मारू किराए पर लेकर 376 भारतीयों को कनाडा ले जाने की कोशिश की। नस्लवादी आप्रवासन क़ानूनों के कारण लगभग दो महीने वैंकूवर में रोके रहने के बाद जहाज़ को लौटा दिया गया। 29 सितंबर 1914 को कलकत्ता के पास बजबज पहुँचने पर हुई झड़प और गोलीबारी में लगभग 20 यात्री मारे गए।
 tags: [swatantrata-sangram, angrezi-shasan, punjab, bangal, sikh-itihas, pravasi-bharatiya]
-series: { id: krantikari-andolan, order: 9 }
+series: { id: krantikari-andolan, order: 10 }
 sources:
   - title: "Komagata Maru incident — Wikipedia"
     url: https://en.wikipedia.org/wiki/Komagata_Maru_incident

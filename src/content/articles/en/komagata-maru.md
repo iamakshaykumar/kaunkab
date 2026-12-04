@@ -7,7 +7,7 @@ kaun: ["Gurdit Singh", "Passengers of the Komagata Maru", "Government of Canada"
 kahan: ["Hong Kong", "Yokohama", "Vancouver (Canada)", "Budge Budge (South 24 Parganas, West Bengal)", "Calcutta"]
 saar: "In 1914 Gurdit Singh chartered the Japanese ship Komagata Maru and tried to take 376 Indians to Canada. After being held at Vancouver for about two months because of racist immigration laws, the ship was sent back. In the clash and firing on its arrival at Budge Budge near Calcutta on 29 September 1914, about 20 passengers were killed."
 tags: ["freedom-struggle", "british-rule", "punjab", "bengal", "sikh-history", "indian-diaspora"]
-series: { id: krantikari-andolan, order: 9 }
+series: { id: krantikari-andolan, order: 10 }
 sources:
   - title: "Komagata Maru incident — Wikipedia"
     url: https://en.wikipedia.org/wiki/Komagata_Maru_incident

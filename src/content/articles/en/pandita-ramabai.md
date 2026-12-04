@@ -7,7 +7,7 @@ kaun: ["Pandita Ramabai", "Ananta Shastri Dongre", "Bipin Behari Medhvi", "Manor
 kahan: ["Mangalore", "Calcutta", "Pune", "Bombay", "Kedgaon (Pune district)"]
 saar: "Pandita Ramabai, a scholar of Sanskrit, opened the Sharada Sadan for child widows in 1889 and later set up the Mukti Mission at Kedgaon. This pioneering voice for women's education and widows' rights also became the centre of a sharp controversy in her own time because of her conversion."
 tags: ["social-reform", "womens-education", "widows", "ramabai", "maharashtra"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 13 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 15 }
 sources:
   - title: "Pandita Ramabai — The High-Caste Hindu Woman (1887)"
   - title: "Uma Chakravarti — Rewriting History: The Life and Times of Pandita Ramabai"

@@ -7,7 +7,7 @@ kaun: [वल्लभभाई पटेल, विट्ठलभाई पट
 kahan: [नडियाद, करमसद, लंदन, खेड़ा, बारडोली, अहमदाबाद, नई दिल्ली, बंबई]
 saar: 31 अक्टूबर 1875 को नडियाद में जन्मे वल्लभभाई पटेल ने खेड़ा और बारडोली के किसान सत्याग्रहों से 'सरदार' की उपाधि पाई। आज़ाद भारत के पहले उप-प्रधानमंत्री और गृह मंत्री के रूप में उन्होंने 560 से अधिक देशी रियासतों को भारत में मिलाने और अखिल भारतीय सेवाओं की नींव रखने का काम किया। 15 दिसंबर 1950 को बंबई में उनका निधन हुआ।
 tags: [sardar-patel, swatantrata-sangram, congress, kisan-andolan, riyasat-vilay, jeevani]
-series: { id: aazadi-ke-nayak, order: 4 }
+series: { id: aazadi-ke-nayak, order: 8 }
 sources:
   - title: "Vallabhbhai Patel — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vallabhbhai_Patel

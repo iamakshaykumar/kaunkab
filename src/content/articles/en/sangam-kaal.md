@@ -7,7 +7,7 @@ kaun: ["Thiruvalluvar", "Ilango Adigal", "Karikala Chola", "Nedunjeliyan"]
 kahan: ["Madurai", "Kaveripattinam (Puhar)", "Vanji", "Arikamedu"]
 saar: "Between about 300 BCE and 300 CE, in the far south of India (Tamilakam), the world-famous Sangam literature was created from the gatherings of Tamil poets under the patronage of Pandya kings. This period was a golden age of the valour of the Chera, Chola and Pandya dynasties and of sea trade with the Roman Empire."
 tags: ["south-india", "literature", "sangam", "culture"]
-series: { id: prachin-dakshin-bharat, order: 1 }
+series: { id: prachin-dakshin-bharat, order: 2 }
 sources:
   - title: "NCERT, Themes in Indian History Part I (Class 12), Chapter: Kings, Farmers and Towns"
     url: https://ncert.nic.in/textbook/pdf/lehs102.pdf

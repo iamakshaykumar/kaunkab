@@ -8,7 +8,7 @@ kaun: ["Ahmad Shah Abdali (Durrani)", "Nader Shah", "Alamgir II", "Najib ud-Daul
 kahan: ["Kandahar", "Lahore", "Multan", "Delhi", "Mathura", "Vrindavan", "Panipat", "Kup (near Malerkotla, Punjab)", "Amritsar"]
 saar: "Ahmad Shah Abdali, who became leader of the Afghans after Nader Shah's assassination in 1747, invaded India repeatedly between 1748 and 1767. He annexed Punjab and Multan to his empire, plundered Delhi, Mathura and Vrindavan in 1757, defeated the Marathas in the Third Battle of Panipat in 1761 and carried out a massacre of the Sikhs in 1762. Even so, he could not found a lasting state in India."
 tags: ["afghan", "mughal", "maratha", "sikh", "punjab", "delhi", "invasion"]
-series: { id: maratha-shakti, order: 15 }
+series: { id: maratha-shakti, order: 24 }
 sources:
   - title: "Ahmad Shah Durrani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani

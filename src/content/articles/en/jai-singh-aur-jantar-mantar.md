@@ -7,7 +7,7 @@ kaun: ["Sawai Jai Singh II", "Vidyadhar Bhattacharya", "Aurangzeb", "Muhammad Sh
 kahan: ["Amer", "Jaipur", "Delhi", "Ujjain", "Varanasi", "Mathura"]
 saar: "Sawai Jai Singh II (1688–1743), the Kachwaha ruler of Amer, laid the foundation of the planned city of Jaipur in 1727 and built astronomical observatories — the Jantar Mantars — at Delhi, Jaipur, Ujjain, Varanasi and Mathura. The Jantar Mantar at Jaipur has been a UNESCO World Heritage Site since 2010."
 tags: ["rajput", "jaipur", "astronomy", "jantar-mantar", "architecture", "unesco"]
-series: { id: mughal-shikhar-aur-patan, order: 15 }
+series: { id: mughal-shikhar-aur-patan, order: 25 }
 sources:
   - title: "Jai Singh II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jai_Singh_II

@@ -8,7 +8,7 @@ kahan: [बेंगलुरु, मुंबई, पुणे, हैदरा
 saar: भारत का सॉफ़्टवेयर उद्योग 1968 में टाटा कंसल्टेंसी सर्विसेज़ (TCS) की स्थापना से शुरू हुआ और 1981 में इन्फ़ोसिस जैसी कंपनियाँ बनीं। 1991 में सरकार ने सॉफ़्टवेयर टेक्नोलॉजी पार्क्स ऑफ़ इंडिया (STPI) बनाकर निर्यात के लिए तेज़ उपग्रह संपर्क और सुविधाएँ दीं, और उसी वर्ष के आर्थिक सुधारों ने रास्ता खोला। 1990 के दशक के अंत में Y2K समस्या ने भारतीय कंपनियों को दुनिया भर में पहचान दिलाई, और बेंगलुरु 'भारत की सिलिकॉन वैली' कहलाने लगा।
 description: "TCS (1968), इन्फ़ोसिस (1981), सॉफ़्टवेयर टेक्नोलॉजी पार्क (1991) और Y2K से बेंगलुरु के 'भारत की सिलिकॉन वैली' बनने तक की कहानी।"
 tags: [soochna-praudyogiki, software, bengaluru, infosys, tcs, udarikaran, swatantra-bharat]
-series: { id: badalta-bharat, order: 27 }
+series: { id: badalta-bharat, order: 29 }
 sources:
   - title: "Information technology in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Information_technology_in_India

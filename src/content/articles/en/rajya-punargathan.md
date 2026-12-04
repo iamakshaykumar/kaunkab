@@ -8,7 +8,7 @@ kaun: ["Potti Sreeramulu", "Jawaharlal Nehru", "Fazl Ali", "Hridayanath Kunzru",
 kahan: ["Madras", "Kurnool", "Andhra State", "Hyderabad", "Kerala", "Mysore", "Bombay"]
 saar: "After Potti Sreeramulu's 58-day fast for a Telugu-speaking state and his death in December 1952, Andhra State was formed in 1953. Then, on the recommendations of the States Reorganisation Commission, the map of India was redrawn on the basis of language from 1 November 1956."
 tags: ["independent-india", "states-reorganisation", "language", "andhra-pradesh", "sreeramulu"]
-series: { id: naye-bharat-ka-nirman, order: 11 }
+series: { id: naye-bharat-ka-nirman, order: 17 }
 sources:
   - title: "Ramachandra Guha — India After Gandhi, Chapter: Ideas of India / Redrawing the Map"
   - title: "Bipan Chandra, Mridula Mukherjee, Aditya Mukherjee — India Since Independence, Chapter: Reorganisation of States"

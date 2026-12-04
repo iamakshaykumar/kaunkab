@@ -8,7 +8,7 @@ kaun: ["Helmut de Terra", "T. N. Khazanchi", "F. R. Allchin", "Robert Bruce Foot
 kahan: ["Burzahom (Srinagar, Kashmir)", "Chirand (Saran, Bihar)", "Koldihwa (Prayagraj, Uttar Pradesh)", "Utnur (Telangana)", "Sanganakallu-Kupgal (Karnataka)", "Mehrgarh (Balochistan)"]
 saar: The Neolithic was the period when people began to make ground and polished stone tools, practise farming, rear animals and settle in one place. In the Indian subcontinent this change did not come all at once — at Mehrgarh it is seen from about 7000 BCE, while at Burzahom in Kashmir, Chirand in Bihar and the ash mounds of South India it emerged in its own forms in the third and second millennia BCE.
 tags: ["neolithic", "archaeology", "farming", "kashmir", "bihar", "south-india", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 3 }
+series: { id: sabhyata-ki-shuruaat, order: 5 }
 sources:
   - title: "Burzahom archaeological site — Wikipedia"
     url: https://en.wikipedia.org/wiki/Burzahom_archaeological_site

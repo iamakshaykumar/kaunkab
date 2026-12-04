@@ -9,7 +9,7 @@ kahan: ["All of India", "Uttar Pradesh", "Andhra Pradesh", "Odisha", "New Delhi"
 saar: "The 2024 general election was held in seven phases from 19 April to 1 June, and the votes were counted on 4 June. With about 970 million registered voters, it was the largest election in the world. The BJP emerged as the largest party with 240 seats but fell short of a majority (272) on its own; the National Democratic Alliance (NDA) won 293 seats and Narendra Modi took the oath as Prime Minister for a third consecutive time on 9 June 2024. The opposition 'INDIA' alliance won about 234 seats."
 description: "The 2024 Lok Sabha election — seven phases, about 970 million voters, the results, the NDA coalition government and the return of a strong opposition."
 tags: ["general-election", "lok-sabha-election", "2024", "nda", "india-alliance", "indian-democracy", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 32 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 48 }
 sources:
   - title: "2024 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/2024_Indian_general_election

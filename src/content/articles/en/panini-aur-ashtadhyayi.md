@@ -8,7 +8,7 @@ kaun: ["Panini", "Katyayana", "Patanjali", "Dakshi"]
 kahan: ["Shalatura (Gandhara)", "Taxila"]
 saar: "Panini of the village of Shalatura in Gandhara, in about the 5th-4th century BCE, bound the rules of the Sanskrit language into nearly four thousand short sutras. His 'Ashtadhyayi' is still the foundation of Sanskrit grammar, and scholars of modern linguistics are also amazed by its precision."
 tags: ["literature", "sanskrit", "grammar", "gandhara", "science"]
-series: { id: vaidik-se-magadh, order: 13 }
+series: { id: vaidik-se-magadh, order: 24 }
 sources:
   - title: "Pāṇini — Wikipedia"
     url: https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini

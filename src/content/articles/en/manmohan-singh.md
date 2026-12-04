@@ -9,7 +9,7 @@ kahan: ["Gah (Punjab, now in Pakistan)", "Chandigarh", "Cambridge", "Oxford", "N
 saar: "Dr. Manmohan Singh (1932–2024) was a renowned economist who served as Governor of the Reserve Bank and Deputy Chairman of the Planning Commission. As Finance Minister in 1991 he launched economic liberalisation, and from 2004 to 2014 he was Prime Minister of India for ten years. His tenure saw major steps such as MGNREGA, the Right to Information, the Right to Education and the India–US nuclear deal. He died on 26 December 2024 at the age of 92."
 description: "The life, policies and legacy of Dr. Manmohan Singh: economist, architect of the 1991 liberalisation and Prime Minister from 2004 to 2014."
 tags: ["manmohan-singh", "prime-minister", "economy", "liberalisation", "upa-government", "independent-india"]
-series: { id: badalta-bharat, order: 26 }
+series: { id: badalta-bharat, order: 28 }
 sources:
   - title: "Manmohan Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Manmohan_Singh

@@ -8,7 +8,7 @@ kaun: ["Kharavela", "Satakarni"]
 kahan: ["Udayagiri hill (Bhubaneswar, Odisha)", "Kalinga", "Magadha"]
 saar: "The seventeen-line Prakrit inscription engraved on the Hathigumpha cave on Udayagiri hill near Bhubaneswar in Odisha gives a year-by-year account of the rule of Kharavela, king of Kalinga. It is the main source of information about Kharavela and is counted among the most important inscriptions of ancient India."
 tags: ["odisha", "inscription", "jainism", "ancient-india", "cave"]
-series: { id: maurya-se-gupta, order: 6 }
+series: { id: maurya-se-gupta, order: 7 }
 sources:
   - title: "Hathigumpha inscription — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hathigumpha_inscription

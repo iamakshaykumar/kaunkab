@@ -11,7 +11,7 @@ saar: "Mahmud Begada (Mahmud Shah I) was Sultan of Gujarat from 1459 to 1511, ha
 description: "Mahmud Begada ruled Gujarat from 1459 to 1511. He took Junagadh and Pavagadh, built Champaner and fought the Portuguese at Diu (1509). Why \"Begada\"?"
 wikidata: Q2768005
 tags: ["gujarat-sultanate", "gujarat", "champaner", "world-heritage", "portuguese", "navy"]
-series: { id: kshetriya-shaktiyan, order: 11 }
+series: { id: kshetriya-shaktiyan, order: 14 }
 sources:
   - title: "M. S. Commissariat — History of Gujarat, Volume 1"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 1"

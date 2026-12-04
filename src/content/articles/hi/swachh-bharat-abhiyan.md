@@ -8,7 +8,7 @@ kahan: [भारत, "वाल्मीकि बस्ती (नई दि�
 saar: 2 अक्टूबर 2014 को गांधी जयंती पर शुरू हुए स्वच्छ भारत मिशन का लक्ष्य था कि गांधीजी की 150वीं जयंती (2 अक्टूबर 2019) तक भारत खुले में शौच से मुक्त हो जाए। सरकार के अनुसार ग्रामीण क्षेत्रों में 10 करोड़ से अधिक घरेलू शौचालय बने और 2019 तक सभी राज्यों के गाँवों ने स्वयं को खुले में शौच से मुक्त घोषित किया। स्वतंत्र सर्वेक्षणों ने शौचालयों तक पहुँच में बड़ा सुधार माना, पर उपयोग और आँकड़ों को लेकर सवाल भी उठाए।
 description: स्वच्छ भारत मिशन (2014) — लक्ष्य, शौचालय निर्माण, ओडीएफ घोषणा, सरकारी दावे और एनएसएस व एनएफएचएस जैसे स्वतंत्र सर्वेक्षणों के निष्कर्ष।
 tags: [swachh-bharat, swachhata, shauchalay, odf, gramin-vikas, jan-swasthya, swatantra-bharat, "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 17 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 25 }
 sources:
   - title: "Swachh Bharat Mission — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swachh_Bharat_Mission

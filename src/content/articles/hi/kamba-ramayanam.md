@@ -7,7 +7,7 @@ kaun: [कंबर (कंबन), सडैयप्प वल्लल, क�
 kahan: [तेरझुंदूर (तमिलनाडु), तिरुवेण्णेयनल्लूर, श्रीरंगम, नाट्टरसनकोट्टै, चोल राज्य]
 saar: तमिल कवि कंबर की 'रामावतारम्', जिसे लोग 'कंब रामायण' कहते हैं, वाल्मीकि रामायण पर आधारित पर अपनी स्वतंत्र दृष्टि वाला तमिल महाकाव्य है। छह कांडों और लगभग 10,500 पदों वाली यह रचना अधिकतर विद्वानों के अनुसार बारहवीं सदी की है। सीता-हरण जैसे प्रसंगों में इसका रूप वाल्मीकि से अलग है, और आज भी तमिल घरों और मंदिरों में इसका पाठ होता है।
 tags: [kamba-ramayanam, tamil-sahitya, ramayan, chola-samrajya, bhakti-andolan, tamilnadu]
-series: { id: dakshin-ke-rajvansh, order: 5 }
+series: { id: dakshin-ke-rajvansh, order: 10 }
 sources:
   - title: "Ramavataram (Kamba Ramayanam) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramavataram

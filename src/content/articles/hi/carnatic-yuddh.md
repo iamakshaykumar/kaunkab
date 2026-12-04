@@ -7,7 +7,7 @@ kaun: [जोसेफ़ फ़्रांस्वा डूप्ले, ल
 kahan: [मद्रास (चेन्नई), पांडिचेरी (पुदुच्चेरी), आर्कट, अंबूर, त्रिचनापल्ली, वांडीवाश (वंदवासी)]
 saar: 1746 से 1763 के बीच दक्षिण भारत के कर्नाटक क्षेत्र में अंग्रेज़ और फ़्रांसीसी ईस्ट इंडिया कंपनियों के बीच तीन युद्ध हुए। फ़्रांसीसी गवर्नर डूप्ले ने भारतीय उत्तराधिकार झगड़ों में दख़ल देकर बढ़त बनाई, पर 1751 में क्लाइव की आर्कट रक्षा से पलड़ा पलटा और 22 जनवरी 1760 को वांडीवाश की लड़ाई ने भारत में फ़्रांसीसी महत्वाकांक्षाओं का अंत कर दिया।
 tags: [east-india-company, francisi, dakshin-bharat, tamilnadu, yuddh, angrezi-shasan]
-series: { id: company-raj, order: 3 }
+series: { id: company-raj, order: 9 }
 sources:
   - title: "Carnatic Wars — Wikipedia"
     url: https://en.wikipedia.org/wiki/Carnatic_Wars

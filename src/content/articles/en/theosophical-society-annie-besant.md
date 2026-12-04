@@ -9,7 +9,7 @@ kahan: ["Adyar (Madras, now Chennai)", "New York (USA)", "Bombay", "Banaras"]
 saar: "Founded in New York in 1875, the Theosophical Society set up its headquarters at Adyar near Madras in 1882. The society promoted respect for Indian religion and philosophy, Sanskrit texts and ancient culture. Annie Besant, who came to India in 1893, opened the Central Hindu College in Banaras, served as the society's president from 1907 to 1933, and later played a major role in the Home Rule movement and in Congress politics."
 description: "The Theosophical Society's Adyar headquarters, Annie Besant's arrival in India, the Central Hindu College and the society's role in the Indian renaissance."
 tags: ["theosophical-society", "annie-besant", "adyar", "social-reform", "indian-renaissance", "british-rule"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 27 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 30 }
 sources:
   - title: "Theosophical Society Adyar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Theosophical_Society_Adyar

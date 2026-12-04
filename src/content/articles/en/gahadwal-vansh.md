@@ -8,7 +8,7 @@ kaun: ["Chandradeva", "Govindachandra", "Kumaradevi", "Lakshmidhara", "Jayachand
 kahan: ["Varanasi", "Kannauj", "Sarnath", "Chandawar (near Firozabad, Uttar Pradesh)"]
 saar: "The Gahadavala dynasty ruled a large part of the Ganga valley from Varanasi and Kannauj from about 1089 to 1194 CE. The kingdom was at its peak under Govindachandra. With Jayachandra's defeat and death in the Battle of Chandawar in 1194, the power of the dynasty was broken."
 tags: ["dynasty", "rajput", "kannauj", "varanasi", "battle-of-chandawar", "ghori"]
-series: { id: harsh-se-tarain, order: 20 }
+series: { id: harsh-se-tarain, order: 28 }
 sources:
   - title: "Gahadavala dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gahadavala_dynasty

@@ -8,7 +8,7 @@ kaun: ["Marthanda Varma", "Ramayyan Dalawa", "Eustachius De Lannoy", "Gustaaf Wi
 kahan: ["Colachel (Kulachal, Kanyakumari district)", "Travancore", "Padmanabhapuram", "Udayagiri Fort"]
 saar: In August 1741 the army of Marthanda Varma, king of Travancore, forced the army of the Dutch East India Company to surrender at Colachel on the southern coast. It was a rare decisive victory of an Indian state over a European power, after which Dutch influence in Malabar began to decline.
 tags: ["travancore", "kerala", "south-india", "dutch", "war", "navy"]
-series: { id: company-raj, order: 2 }
+series: { id: company-raj, order: 8 }
 sources:
   - title: "Battle of Colachel — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Colachel

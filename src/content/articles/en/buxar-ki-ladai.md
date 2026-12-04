@@ -8,7 +8,7 @@ kaun: ["Hector Munro", "Mir Qasim", "Shuja-ud-Daula", "Shah Alam II", "Robert Cl
 kahan: ["Buxar (Bihar)", "Allahabad (Prayagraj)", "Bengal"]
 saar: On 22-23 October 1764 at Buxar, the East India Company defeated the combined army of Mir Qasim, Shuja-ud-Daula, the Nawab of Awadh, and the Mughal emperor Shah Alam II. The Diwani obtained at Allahabad in August 1765 gave the Company the right to collect the revenue of Bengal, Bihar and Orissa.
 tags: ["war", "british-rule", "bengal", "bihar", "mughal-empire"]
-series: { id: company-raj, order: 5 }
+series: { id: company-raj, order: 11 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter 2: From Trade to Territory"
   - title: "Battle of Buxar — Encyclopaedia Britannica"

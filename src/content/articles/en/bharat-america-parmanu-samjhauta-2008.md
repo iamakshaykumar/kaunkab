@@ -8,7 +8,7 @@ kahan: ["Washington", "Hyderabad House, New Delhi", "Vienna (IAEA and NSG)", "Lo
 saar: "On 18 July 2005 Prime Minister Manmohan Singh and US President George W. Bush agreed on civil nuclear cooperation. Under it India agreed to separate its civil and military nuclear facilities and place its civil reactors under international safeguards, and in return the way opened for international trade in nuclear fuel and technology with India. After political upheaval, including the withdrawal of support by the Left parties and a confidence vote in the Lok Sabha, the Nuclear Suppliers Group (NSG) granted India a special waiver on 6 September 2008, and the '123 Agreement' was signed on 10 October 2008."
 description: "The story of the India-US nuclear deal: the 2005 joint statement, the separation plan, the Hyde Act, the confidence vote, the NSG waiver and the 123 Agreement."
 tags: ["nuclear-deal", "india-us-relations", "nsg", "nuclear-energy", "foreign-policy", "2008", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 6 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 7 }
 sources:
   - title: "India–United States Civil Nuclear Agreement — Wikipedia"
     url: https://en.wikipedia.org/wiki/India%E2%80%93United_States_Civil_Nuclear_Agreement

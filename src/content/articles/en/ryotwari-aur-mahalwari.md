@@ -8,7 +8,7 @@ kahan: ["Madras Presidency", "Baramahal (today's Salem–Dharmapuri region)", "B
 saar: "After the Permanent Settlement of Bengal, the East India Company adopted new ways of collecting land revenue in other regions. Under the Ryotwari system associated with Thomas Munro in Madras and Bombay, revenue was taken directly from the cultivator (ryot), while in north India the regulations of 1822 and 1833 created the Mahalwari system, in which the whole village or 'mahal' was collectively responsible for revenue. In both, high rates of assessment pushed peasants towards debt and eviction."
 description: "Ryotwari (Munro, Madras) and Mahalwari (1822, 1833): Company-era land revenue systems, their features, differences and impact on peasants."
 tags: ["land-revenue", "ryotwari", "mahalwari", "company-rule", "peasants", "thomas-munro", "economic-history"]
-series: { id: company-raj, order: 17 }
+series: { id: company-raj, order: 28 }
 sources:
   - title: "Ryotwari system — Encyclopaedia Britannica"
     url: https://www.britannica.com/topic/ryotwari-system

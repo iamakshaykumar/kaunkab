@@ -8,7 +8,7 @@ kahan: ["Mumbai", "Amethi", "New Delhi", "Sriperumbudur (Tamil Nadu)", "Vir Bhum
 saar: "Rajiv Gandhi became India's youngest Prime Minister at the age of 40 on 31 October 1984, after the assassination of his mother Indira Gandhi. His tenure (1984–1989) saw the promotion of computers and telecommunications, the founding of C-DOT, the anti-defection law, a new education policy and the lowering of the voting age from 21 to 18, while he also faced sharp criticism over the Shah Bano case and the Bofors controversy. On 21 May 1991 he was assassinated at Sriperumbudur by an LTTE suicide bomber."
 description: "Rajiv Gandhi (1944–1991): the youngest Prime Minister, computer and telecom initiatives, voting at 18, the Bofors controversy and his assassination at Sriperumbudur."
 tags: ["rajiv-gandhi", "prime-minister", "telecommunications", "computer-revolution", "voting-age", "congress", "independent-india"]
-series: { id: badalta-bharat, order: 23 }
+series: { id: badalta-bharat, order: 25 }
 sources:
   - title: "Rajiv Gandhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajiv_Gandhi

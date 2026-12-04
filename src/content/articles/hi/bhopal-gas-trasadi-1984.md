@@ -8,7 +8,7 @@ kahan: [भोपाल, "मध्य प्रदेश", "पीथमपु�
 saar: 2–3 दिसंबर 1984 की रात भोपाल में यूनियन कार्बाइड इंडिया लिमिटेड के कीटनाशक कारख़ाने के टैंक E610 से लगभग 40 टन ज़हरीली मिथाइल आइसोसाइनेट (MIC) गैस रिसी। मध्य प्रदेश सरकार ने बाद में गैस से जुड़ी 3,787 मौतों की पुष्टि की, जबकि अन्य अनुमान कहीं अधिक हैं, और लाखों लोग प्रभावित हुए। इसे दुनिया की सबसे भयावह औद्योगिक दुर्घटना माना जाता है। मुआवज़े, दोषियों की सज़ा और ज़हरीले कचरे के निपटारे की लड़ाई दशकों तक चली।
 description: "2–3 दिसंबर 1984 की भोपाल गैस त्रासदी: यूनियन कार्बाइड कारख़ाने से MIC गैस का रिसाव, मौतें, 470 मिलियन डॉलर का समझौता और न्याय की लंबी लड़ाई।"
 tags: [bhopal-gas-trasadi, union-carbide, audyogik-durghatna, madhya-pradesh, paryavaran, swatantra-bharat, "1984"]
-series: { id: badalta-bharat, order: 22 }
+series: { id: badalta-bharat, order: 24 }
 sources:
   - title: "Bhopal disaster — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhopal_disaster

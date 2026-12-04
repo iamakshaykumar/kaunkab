@@ -7,7 +7,7 @@ kaun: ["Alexander Cunningham", "Joseph David Beglar", "Dhanabhuti"]
 kahan: ["Bharhut (Satna district, Madhya Pradesh)", "Indian Museum (Kolkata)"]
 saar: "The Buddhist stupa of Bharhut in Satna district, Madhya Pradesh, is famous for its carved stone railing and gateway, on which scenes from the Jataka tales and the life of the Buddha are carved with Brahmi 'captions'. Alexander Cunningham discovered it in 1873, and today a large part of it is in the Indian Museum in Kolkata."
 tags: ["bharhut", "stupa", "buddhism", "shunga", "madhya-pradesh", "sculpture", "ancient-india"]
-series: { id: maurya-se-gupta, order: 2 }
+series: { id: maurya-se-gupta, order: 3 }
 sources:
   - title: "Bharhut — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bharhut

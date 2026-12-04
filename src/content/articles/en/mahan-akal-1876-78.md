@@ -9,7 +9,7 @@ kahan: ["Madras Presidency", "Bombay Presidency", "Mysore", "Hyderabad", "Deccan
 saar: "In 1876 the failure of the monsoon destroyed crops on the Deccan Plateau, and a terrible famine struck Madras, Bombay, Mysore and Hyderabad, spreading to north India in 1877. It is estimated that between 5.6 and 9.6 million people died. Viceroy Lord Lytton's government continued grain exports and cut relief, for which it was sharply criticised. The recommendations of the Famine Commission (1880) that followed led to the Famine Codes."
 description: "The Great Famine of 1876–78: millions affected in Madras, Bombay and Mysore, Lytton's policy, the Temple wage, the 1880 Famine Commission and the Famine Codes."
 tags: ["great-famine", "madras-famine", "lord-lytton", "famine-commission", "famine-codes", "british-raj", "south-india", "1876"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 24 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 27 }
 sources:
   - title: "Great Famine of 1876–1878 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878

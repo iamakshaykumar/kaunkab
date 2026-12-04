@@ -11,7 +11,7 @@ saar: "महमूद बेगड़ा (महमूद शाह प्र�
 description: "महमूद बेगड़ा ने 1459 से 1511 तक गुजरात पर राज किया। जूनागढ़-पावागढ़ की विजय, चंपानेर राजधानी, 1509 का दीव युद्ध और 'बेगड़ा' नाम का अर्थ।"
 wikidata: Q2768005
 tags: [gujarat-saltanat, gujarat, champaner, vishwa-dharohar, portugali, nausena]
-series: { id: kshetriya-shaktiyan, order: 11 }
+series: { id: kshetriya-shaktiyan, order: 14 }
 sources:
   - title: "एम. एस. कॉमिसरियट — History of Gujarat, खंड 1"
   - title: "सतीश चंद्र — मध्यकालीन भारत: सल्तनत से मुग़ल तक, भाग 1"

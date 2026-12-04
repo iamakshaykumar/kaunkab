@@ -8,7 +8,7 @@ kahan: ["Calcutta", "Ochterlony Monument (today Shaheed Minar)", "Noakhali", "Ti
 saar: "After the clash over the Cabinet Mission Plan, the Muslim League called for 'Direct Action Day' to be observed on 16 August 1946. In the communal violence that began in Calcutta that day, more than 4,000 people were killed within three days and about one lakh were made homeless. Violence then spread to Noakhali, Bihar and Garhmukteshwar, which further hardened the road to Partition."
 description: "Direct Action Day of 16 August 1946, the Calcutta riots, the violence in Noakhali and Bihar, Gandhi's peace mission and the impact of these events on Partition."
 tags: ["direct-action-day", "calcutta-riots", "noakhali", "muslim-league", "partition", "communal-violence", "1946"]
-series: { id: azadi-ki-raah, order: 39 }
+series: { id: azadi-ki-raah, order: 50 }
 sources:
   - title: "Direct Action Day — Wikipedia"
     url: https://en.wikipedia.org/wiki/Direct_Action_Day

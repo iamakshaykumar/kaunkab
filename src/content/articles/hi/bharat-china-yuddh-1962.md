@@ -7,7 +7,7 @@ kaun: [जवाहरलाल नेहरू, झोउ एनलाई, म�
 kahan: [अक्साई चिन, लद्दाख, "नेफ़ा (अब अरुणाचल प्रदेश)", नामका चू, तवांग, सेला, बोमडिला, वालोंग, रेज़ांग ला, पैंगोंग झील]
 saar: 20 अक्टूबर 1962 को चीन ने पूर्व में नेफ़ा और पश्चिम में लद्दाख के मोर्चों पर एक साथ हमला किया। सीमा-विवाद, 1959 में दलाई लामा को भारत में शरण और भारत की 'फ़ॉरवर्ड पॉलिसी' की पृष्ठभूमि में हुए इस लगभग एक महीने के युद्ध में भारत को भारी हार झेलनी पड़ी। 21 नवंबर को चीन के एकतरफ़ा युद्धविराम के साथ लड़ाई रुकी।
 tags: [bharat-china-yuddh, seema-vivad, mcmahon-rekha, aksai-chin, nehru, henderson-brooks-report, swatantra-bharat]
-series: { id: badalta-bharat, order: 2 }
+series: { id: badalta-bharat, order: 3 }
 sources:
   - title: "Sino-Indian War — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sino-Indian_War

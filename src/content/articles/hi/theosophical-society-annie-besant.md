@@ -8,7 +8,7 @@ kahan: ["अड्यार (मद्रास, अब चेन्नई)", "�
 saar: 1875 में न्यूयॉर्क में स्थापित थियोसोफ़िकल सोसाइटी ने 1882 में अपना मुख्यालय मद्रास के पास अड्यार में बनाया। इस संस्था ने भारतीय धर्म-दर्शन, संस्कृत ग्रंथों और प्राचीन संस्कृति के प्रति आदर का प्रचार किया। 1893 में भारत आईं एनी बेसेंट ने बनारस में सेंट्रल हिंदू कॉलेज खोला, 1907 से 1933 तक सोसाइटी की अध्यक्ष रहीं और बाद में होम रूल आंदोलन तथा कांग्रेस की राजनीति में भी बड़ी भूमिका निभाई।
 description: "थियोसोफ़िकल सोसाइटी का अड्यार मुख्यालय, एनी बेसेंट का भारत आगमन, सेंट्रल हिंदू कॉलेज और भारतीय पुनर्जागरण में इस संस्था की भूमिका।"
 tags: [theosophical-society, annie-besant, adyar, samaj-sudhar, bhartiya-punarjagaran, angrezi-shasan]
-series: { id: sudhar-aur-rashtriya-chetna, order: 27 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 30 }
 sources:
   - title: "Theosophical Society Adyar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Theosophical_Society_Adyar

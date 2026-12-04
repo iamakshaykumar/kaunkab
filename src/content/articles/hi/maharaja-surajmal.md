@@ -7,7 +7,7 @@ kaun: [महाराजा सूरजमल, बदन सिंह, जव�
 kahan: [भरतपुर, डीग, कुम्हेर, आगरा, "गोवर्धन, मथुरा", हिंडन नदी]
 saar: बदन सिंह के पुत्र सूरजमल ने अठारहवीं सदी के मध्य में भरतपुर को उत्तर भारत की एक बड़ी शक्ति बनाया। उनका लोहागढ़ क़िला अजेय माना गया, 1761 में उन्होंने आगरा का क़िला जीता और पानीपत के बाद लौटते मराठा सैनिकों को शरण दी। 25 दिसंबर 1763 को हिंडन नदी के पास रुहेलों से संघर्ष में उनकी मृत्यु हुई।
 tags: [jat, bharatpur, rajasthan, mughal-patan, maratha, yuddh]
-series: { id: mughal-shikhar-aur-patan, order: 17 }
+series: { id: mughal-shikhar-aur-patan, order: 27 }
 sources:
   - title: "Suraj Mal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Suraj_Mal

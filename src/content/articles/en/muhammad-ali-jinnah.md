@@ -9,7 +9,7 @@ kahan: ["Karachi", "London", "Bombay", "Lucknow", "Lahore", "Delhi"]
 saar: "Born in Karachi and trained in London, barrister Muhammad Ali Jinnah began his political life in the Congress and played a major role in the 1916 Lucknow Pact, for which he was called the 'ambassador of Hindu-Muslim unity'. He drifted away from the Congress in 1920, rebuilt the Muslim League after 1934 and, after the Lahore Resolution of 1940, became the foremost leader of the demand for Pakistan. On 14 August 1947 he became Pakistan's first Governor-General, and he died on 11 September 1948."
 description: "The life of Muhammad Ali Jinnah — from the Congress and the Lucknow Pact to the Muslim League, the Lahore Resolution and becoming Pakistan's first Governor-General."
 tags: ["muhammad-ali-jinnah", "muslim-league", "pakistan", "partition-of-india", "lahore-resolution", "lucknow-pact", "freedom-struggle"]
-series: { id: aazadi-ke-nayak, order: 10 }
+series: { id: aazadi-ke-nayak, order: 14 }
 sources:
   - title: "Muhammad Ali Jinnah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah

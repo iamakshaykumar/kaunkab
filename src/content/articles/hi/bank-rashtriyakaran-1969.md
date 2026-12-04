@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, बंबई, कलकत्ता, भा�
 saar: 19 जुलाई 1969 की रात इंदिरा गांधी की सरकार ने एक अध्यादेश जारी कर देश के 14 सबसे बड़े निजी व्यावसायिक बैंकों का राष्ट्रीयकरण कर दिया, जिनमें से हर एक के पास 50 करोड़ रुपये से अधिक जमा थे। इसका घोषित उद्देश्य था कि बैंकों का पैसा केवल बड़े उद्योगपतियों तक सीमित न रहे, बल्कि किसानों, छोटे कारोबारियों और गाँवों तक पहुँचे। इसी दौर में पूर्व राजाओं को मिलने वाले 'प्रिवी पर्स' को ख़त्म करने की लड़ाई भी चली, जो 1971 में 26वें संविधान संशोधन से पूरी हुई।
 description: "1969 में 14 बड़े बैंकों का राष्ट्रीयकरण क्यों और कैसे हुआ, आर. सी. कूपर मुक़दमा, और 1971 में प्रिवी पर्स की समाप्ति का पूरा संदर्भ।"
 tags: [bank-rashtriyakaran, indira-gandhi, privy-purse, arthvyavastha, samvidhan-sanshodhan, swatantra-bharat, "1969"]
-series: { id: badalta-bharat, order: 10 }
+series: { id: badalta-bharat, order: 12 }
 sources:
   - title: "Nationalisation of banks in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nationalisation_of_banks_in_India

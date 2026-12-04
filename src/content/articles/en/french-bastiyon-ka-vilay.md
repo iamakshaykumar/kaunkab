@@ -8,7 +8,7 @@ kaun: ["Jawaharlal Nehru", "Edouard Goubert", "Kewal Singh", "Stanislas Ostroró
 kahan: ["Chandannagar", "Pondicherry", "Karaikal", "Mahe", "Yanam", "Kizhoor (Puducherry)"]
 saar: "After independence, five French settlements remained in India. After a referendum in 1949, Chandannagar became part of India de facto in 1950 and de jure in 1952. Pondicherry, Karaikal, Mahe and Yanam were handed over to India de facto on 1 November 1954 after the Kizhoor vote of 18 October 1954, while the legal transfer was completed on 16 August 1962."
 tags: ["french-india", "puducherry", "chandannagar", "colonialism", "independent-india", "merger", "kizhoor"]
-series: { id: naye-bharat-ka-nirman, order: 12 }
+series: { id: naye-bharat-ka-nirman, order: 19 }
 sources:
   - title: "French India — Wikipedia"
     url: https://en.wikipedia.org/wiki/French_India

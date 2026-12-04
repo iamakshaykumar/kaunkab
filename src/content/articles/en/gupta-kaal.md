@@ -9,7 +9,7 @@ kahan: ["Pataliputra", "Ujjain", "Prayag", "Nalanda", "Deogarh", "Udayagiri"]
 saar: "The Gupta period (about 320–550 CE) was the era in which the Gupta dynasty ruled much of north India from its centre at Pataliputra; it was founded on firm ground by Chandragupta I and reached its height under Samudragupta and Chandragupta II. Kalidasa's literature, Aryabhata's mathematics and astronomy, gold coinage and temple architecture have led to it often being called a 'Golden Age', though historians debate the term."
 description: "The Gupta period (c. 320–550 CE): rulers from Chandragupta I to Skandagupta, administration, Kalidasa and Aryabhata, art, sources and decline under the Huns."
 tags: ["empire", "science", "literature", "magadha"]
-series: { id: maurya-se-gupta, order: 14 }
+series: { id: maurya-se-gupta, order: 19 }
 sources:
   - title: "NCERT, Themes in Indian History Part I (Class 12), Chapter 2: Kings, Farmers and Towns (the Prayaga Prashasti)"
   - title: "NCERT, Our Pasts-I (Class 6), Chapter: New Empires and Kingdoms"

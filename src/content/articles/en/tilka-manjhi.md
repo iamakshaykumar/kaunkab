@@ -9,7 +9,7 @@ kahan: ["Bhagalpur", "Rajmahal Hills", "Sultanganj", "Jungle Terai (Santhal Parg
 saar: "In the 1780s, the tribal tract of Bhagalpur and the Rajmahal Hills saw resistance against the expansion of the East India Company. Folk tradition regards Tilka Manjhi as the hero of this resistance, and he is counted among India's earliest tribal freedom fighters. Many details of his life rest on folk memory, and historians have long debated the historical evidence about him."
 description: "Tilka Manjhi: folk hero of the 1780s tribal resistance to Company rule in Bhagalpur and the Rajmahal Hills, his story and the historical debate."
 tags: ["tribal-revolt", "tilka-manjhi", "pahariya", "santhal", "bhagalpur", "company-rule", "1784"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 2 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 3 }
 sources:
   - title: "Tilka Majhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tilka_Majhi

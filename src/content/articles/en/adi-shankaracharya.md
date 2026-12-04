@@ -7,7 +7,7 @@ kaun: ["Adi Shankaracharya", "Govinda Bhagavatpada", "Mandana Mishra", "Sureshva
 kahan: ["Kalady (Kerala)", "Sringeri", "Dwarka", "Puri", "Jyotirmath", "Kedarnath"]
 saar: "Born at Kalady in Kerala, Adi Shankaracharya gave Advaita Vedanta a systematic form by writing commentaries on the Upanishads, the Brahma Sutras and the Bhagavad Gita. Tradition credits him with founding monasteries in the four corners of the country."
 tags: ["philosophy", "vedanta", "religion", "kerala", "saint"]
-series: { id: bhakti-aur-sufi, order: 3 }
+series: { id: bhakti-aur-sufi, order: 4 }
 sources:
   - title: "Neil Dalal — Śaṅkara, Stanford Encyclopedia of Philosophy (2021)"
     url: https://plato.stanford.edu/entries/shankara/

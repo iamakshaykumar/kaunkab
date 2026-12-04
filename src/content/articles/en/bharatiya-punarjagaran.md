@@ -7,7 +7,7 @@ kaun: ["Raja Ram Mohan Roy", "Lord William Bentinck", "Dwarkanath Tagore", "Ishw
 kahan: ["Kolkata", "Bristol"]
 saar: In the early 19th century, Raja Ram Mohan Roy launched an intellectual revolution against social evils, superstitions and the practice of sati. The founding of the 'Brahmo Samaj' in 1828 and the law abolishing sati in 1829 laid the foundation of the modern Indian Renaissance.
 tags: ["renaissance", "social-reform", "modern-india"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 1 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 2 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter: Women, Caste and Reform"
     url: https://ncert.nic.in/textbook/pdf/hess107.pdf

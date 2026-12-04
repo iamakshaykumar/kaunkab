@@ -8,7 +8,7 @@ kahan: ["भगूर (नासिक)", पुणे, "इंडिया ह�
 saar: 28 मई 1883 को नासिक के पास भगूर में जन्मे विनायक दामोदर सावरकर ने युवावस्था में 'अभिनव भारत' नामक क्रांतिकारी संगठन बनाया और लंदन में 1857 के विद्रोह को 'स्वतंत्रता संग्राम' बताने वाली पुस्तक लिखी। 1910 में गिरफ़्तारी के बाद उन्हें दो आजीवन कालेपानी की सज़ा मिली और वे अंडमान की सेल्युलर जेल में रहे। रत्नागिरी में नज़रबंदी के दौरान 1923 में उन्होंने 'हिंदुत्व' की अवधारणा प्रस्तुत की और बाद में हिंदू महासभा के अध्यक्ष बने। उनकी विरासत आज भी राजनीतिक बहस का विषय है।
 description: विनायक दामोदर सावरकर — अभिनव भारत, 1857 पर पुस्तक, सेल्युलर जेल, हिंदुत्व की अवधारणा और उनकी विवादित विरासत।
 tags: [swatantrata-sangram, savarkar, abhinav-bharat, cellular-jail, hindutva, hindu-mahasabha, krantikari]
-series: { id: krantikari-andolan, order: 17 }
+series: { id: krantikari-andolan, order: 18 }
 sources:
   - title: "Vinayak Damodar Savarkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar

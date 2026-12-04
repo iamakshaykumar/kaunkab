@@ -9,7 +9,7 @@ kahan: ["Siachen Glacier", "Saltoro Ridge", "Sia La", "Bilafond La", "Gyong La",
 saar: "On 13 April 1984 the Indian Army and Air Force launched 'Operation Meghdoot' and took control of the Siachen Glacier and the key passes of the Saltoro Ridge — Sia La and Bilafond La — and soon afterwards Gyong La as well. This happened a few days ahead of a similar Pakistani plan. Since then Indian soldiers have been posted on the world's highest battlefield, where the weather has taken more lives than enemy bullets."
 description: "Operation Meghdoot of 13 April 1984: the Siachen Glacier dispute, India's control of the Saltoro Ridge passes and the story of the world's highest battlefield."
 tags: ["operation-meghdoot", "siachen", "indian-army", "indian-air-force", "india-pakistan-relations", "ladakh", "independent-india", "1984"]
-series: { id: badalta-bharat, order: 20 }
+series: { id: badalta-bharat, order: 22 }
 sources:
   - title: "Operation Meghdoot — Wikipedia"
     url: https://en.wikipedia.org/wiki/Operation_Meghdoot

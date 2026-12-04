@@ -7,7 +7,7 @@ kaun: ["Alluri Sitarama Raju", "Gam Gantam Dora", "Gam Mallu Dora", "T. G. Ruthe
 kahan: ["Rampa", "Chintapalli", "Krishnadevipeta", "Rajavommangi", "Koyyuru", "Hills of Godavari and Visakhapatnam (Andhra Pradesh)"]
 saar: "In August 1922 the young sannyasi Alluri Sitarama Raju launched an armed revolt against British rule together with tribal people in the Eastern Ghat hills of Andhra. This guerrilla fight of hill people angered by forest laws and forced labour lasted nearly two years and ended on 7 May 1924 with Raju's capture and death."
 tags: ["alluri-sitarama-raju", "rampa-rebellion", "tribal-movement", "freedom-struggle", "andhra-pradesh", "forest-law"]
-series: { id: krantikari-andolan, order: 10 }
+series: { id: krantikari-andolan, order: 11 }
 sources:
   - title: "Bipan Chandra and others — India's Struggle for Independence, Chapter: Peasant and Tribal Movements"
   - title: "Alluri Sitarama Raju — Wikipedia"

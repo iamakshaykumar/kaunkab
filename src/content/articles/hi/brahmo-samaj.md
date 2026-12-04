@@ -7,7 +7,7 @@ kaun: [राजा राममोहन राय, द्वारकाना
 kahan: [कलकत्ता, ढाका, कूचबिहार, बंबई]
 saar: 20 अगस्त 1828 को कलकत्ता में राजा राममोहन राय और द्वारकानाथ टैगोर ने 'ब्रह्म सभा' शुरू की, जो आगे ब्रह्म समाज कहलाई। मूर्तिपूजा और जाति-भेद का विरोध कर एक निराकार ईश्वर की उपासना पर ज़ोर देने वाले इस आंदोलन को देवेंद्रनाथ टैगोर ने संगठित किया और केशवचंद्र सेन ने समाज-सुधार का मंच बनाया। 1866 और 1878 के विभाजनों के बावजूद इसने बंगाल पुनर्जागरण को गहराई से प्रभावित किया।
 tags: [samaj-sudhar, punarjagaran, bangal, dharm, angrezi-shasan]
-series: { id: sudhar-aur-rashtriya-chetna, order: 2 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 3 }
 sources:
   - title: "David Kopf — The Brahmo Samaj and the Shaping of the Modern Indian Mind (Princeton, 1979)"
   - title: "Brahmo Samaj — Wikipedia"

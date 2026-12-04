@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, नया संसद भवन, सें�
 saar: 28 मई 2023 को प्रधानमंत्री नरेंद्र मोदी ने नई दिल्ली में नए संसद भवन का उद्घाटन किया। सितंबर 2023 में इसी भवन में पेश पहला विधेयक संविधान (106वाँ संशोधन) — "नारी शक्ति वंदन अधिनियम" — बना, जो लोकसभा, राज्य विधानसभाओं और दिल्ली विधानसभा में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करता है। लोकसभा ने इसे 454–2 और राज्यसभा ने 214–0 से पारित किया, और 28 सितंबर 2023 को राष्ट्रपति की स्वीकृति मिली। आरक्षण अगली जनगणना और परिसीमन के बाद लागू होना है।
 description: 28 मई 2023 को नए संसद भवन का उद्घाटन और वहाँ पारित पहला बड़ा क़ानून — महिलाओं को एक-तिहाई सीटें देने वाला नारी शक्ति वंदन अधिनियम।
 tags: [nari-shakti-vandan-adhiniyam, mahila-aarakshan, sansad-bhavan, samvidhan-sanshodhan, central-vista, swatantra-bharat, "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 28 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 44 }
 sources:
   - title: "Women's Reservation Bill — Wikipedia"
     url: https://en.wikipedia.org/wiki/Women%27s_Reservation_Bill

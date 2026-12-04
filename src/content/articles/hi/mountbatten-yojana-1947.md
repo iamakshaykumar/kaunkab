@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, लंदन, पंजाब, बंगा�
 saar: 3 जून 1947 को वायसराय लॉर्ड माउंटबेटन ने ब्रिटिश भारत को भारत और पाकिस्तान — दो डोमिनियनों — में बाँटने की योजना घोषित की। इसके आधार पर ब्रिटिश संसद ने भारतीय स्वतंत्रता अधिनियम पारित किया, जिसे 18 जुलाई 1947 को शाही स्वीकृति मिली, और 15 अगस्त 1947 को सत्ता हस्तांतरित हुई। पंजाब और बंगाल की नई सीमा सिरिल रैडक्लिफ़ ने खींची, जिसकी घोषणा 17 अगस्त को हुई।
 description: "3 जून 1947 की माउंटबेटन योजना के प्रावधान, भारतीय स्वतंत्रता अधिनियम 1947 और रैडक्लिफ़ रेखा — विभाजन की पूरी प्रक्रिया सरल भाषा में।"
 tags: [mountbatten-yojana, bharatiya-swatantrata-adhiniyam, radcliffe-rekha, vibhajan, swatantrata-1947, angrezi-shasan]
-series: { id: azadi-ki-raah, order: 41 }
+series: { id: azadi-ki-raah, order: 54 }
 sources:
   - title: "Indian Independence Act 1947 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Independence_Act_1947

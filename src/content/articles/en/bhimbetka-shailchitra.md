@@ -8,7 +8,7 @@ kaun: ["Vishnu Shridhar Wakankar", "W. Kincaid"]
 kahan: ["Bhimbetka (Raisen district, Madhya Pradesh)", "Ratapani Wildlife Sanctuary", "Vindhya range"]
 saar: "The hundreds of rock shelters of Bhimbetka, spread across the Vindhya hills near Bhopal in Madhya Pradesh, hold paintings thousands of years old — hunting, dancing, animals and horse riders. In 1957 V. S. Wakankar recognised their prehistoric importance, and in 2003 the site became a UNESCO World Heritage Site."
 tags: ["rock-art", "prehistoric", "madhya-pradesh", "world-heritage", "archaeology"]
-series: { id: sabhyata-ki-shuruaat, order: 1 }
+series: { id: sabhyata-ki-shuruaat, order: 2 }
 sources:
   - title: "Bhimbetka rock shelters — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters

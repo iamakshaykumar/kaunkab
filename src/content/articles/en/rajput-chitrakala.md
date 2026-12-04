@@ -7,7 +7,7 @@ kaun: ["Sahibdin", "Nisardin", "Nihal Chand", "Sawant Singh (Nagaridas)", "Devid
 kahan: ["Udaipur (Mewar)", "Chawand", "Bundi", "Kota", "Kishangarh", "Basohli", "Guler", "Jasrota", "Kangra"]
 saar: "From the seventeenth to the nineteenth century, many styles of miniature painting flourished at the Rajput courts of Rajasthan and the hills of Punjab. The bright colours of Mewar, the hunting scenes of Bundi-Kota, the 'Bani Thani' of Kishangarh, the intense hues of Basohli and the gentle pre-Kangra style of Nainsukh — at the centre of all these were Krishna devotion, the Ragamala and the life of the royal court."
 tags: ["painting", "art", "rajput", "rajasthan", "krishna-bhakti", "mewar"]
-series: { id: kshetriya-shaktiyan, order: 19 }
+series: { id: kshetriya-shaktiyan, order: 26 }
 sources:
   - title: "Rajput painting — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajput_painting

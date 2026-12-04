@@ -8,7 +8,7 @@ kaun: ["Kambar (Kamban)", "Sadaiyappa Vallal", "Kulottunga Chola III", "Ottakkut
 kahan: ["Therezhundur (Tamil Nadu)", "Tiruvennainallur", "Srirangam", "Nattarasankottai", "Chola kingdom"]
 saar: "The Tamil poet Kambar's 'Ramavataram', popularly called the 'Kamba Ramayanam', is a Tamil epic based on Valmiki's Ramayana but with its own independent vision. With six books and about 10,500 verses, most scholars date it to the twelfth century. It differs from Valmiki in episodes such as the abduction of Sita, and it is still recited in Tamil homes and temples today."
 tags: ["kamba-ramayanam", "tamil-literature", "ramayana", "chola-empire", "bhakti-movement", "tamil-nadu"]
-series: { id: dakshin-ke-rajvansh, order: 5 }
+series: { id: dakshin-ke-rajvansh, order: 10 }
 sources:
   - title: "Ramavataram (Kamba Ramayanam) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramavataram

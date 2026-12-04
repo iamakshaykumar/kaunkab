@@ -8,7 +8,7 @@ kahan: [वॉशिंगटन, "हैदराबाद हाउस, नई
 saar: 18 जुलाई 2005 को प्रधानमंत्री मनमोहन सिंह और अमेरिकी राष्ट्रपति जॉर्ज डब्ल्यू. बुश ने असैन्य परमाणु सहयोग पर सहमति जताई। इसके तहत भारत ने अपने असैन्य और सैन्य परमाणु प्रतिष्ठानों को अलग कर असैन्य रिएक्टरों को अंतरराष्ट्रीय निगरानी में रखना माना, और बदले में उसके लिए परमाणु ईंधन व तकनीक के अंतरराष्ट्रीय व्यापार का रास्ता खुला। वाम दलों के समर्थन वापस लेने और लोकसभा में विश्वास मत जैसी राजनीतिक उथल-पुथल के बाद 6 सितंबर 2008 को परमाणु आपूर्तिकर्ता समूह (NSG) ने भारत को विशेष छूट दी और 10 अक्टूबर 2008 को '123 समझौते' पर हस्ताक्षर हुए।
 description: भारत-अमेरिका परमाणु समझौते की कहानी — 2005 का संयुक्त वक्तव्य, अलगाव योजना, हाइड एक्ट, विश्वास मत, NSG छूट और 123 समझौता।
 tags: [parmanu-samjhauta, bharat-america-sambandh, nsg, parmanu-urja, videsh-niti, "2008", swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 6 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 7 }
 sources:
   - title: "India–United States Civil Nuclear Agreement — Wikipedia"
     url: https://en.wikipedia.org/wiki/India%E2%80%93United_States_Civil_Nuclear_Agreement

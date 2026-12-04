@@ -7,7 +7,7 @@ kaun: ["Henry Louis Vivian Derozio", "Ramgopal Ghosh", "Ramtanu Lahiri", "Dakshi
 kahan: ["Calcutta", "Hindu College (Calcutta)"]
 saar: "In 1826 the seventeen-year-old Henry Louis Vivian Derozio became a teacher at the Hindu College in Calcutta. His students, who asked open questions, were called 'Young Bengal' or the 'Derozians', and they openly challenged superstition, caste restrictions and orthodoxy. After opposition from conservative guardians Derozio was removed from the college in April 1831, and he died in December of the same year at the age of only 22."
 tags: ["renaissance", "social-reform", "bengal", "education", "young-bengal", "derozio", "modern-india"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 3 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 4 }
 sources:
   - title: "Henry Louis Vivian Derozio — Wikipedia"
     url: https://en.wikipedia.org/wiki/Henry_Louis_Vivian_Derozio

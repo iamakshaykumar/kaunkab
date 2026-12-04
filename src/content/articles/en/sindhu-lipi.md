@@ -8,7 +8,7 @@ kaun: ["Iravatham Mahadevan", "Asko Parpola", "Alexander Cunningham"]
 kahan: ["Harappa (Punjab, Pakistan)", "Mohenjo-daro (Sindh, Pakistan)", "Dholavira (Kutch, Gujarat)", "Lothal (Gujarat)"]
 saar: "The people of the Indus Valley Civilisation engraved lines of small signs on seals, potsherds and copper tablets. Despite thousands of inscriptions being found and more than 400 distinct signs being identified, the script has still not been deciphered — its language is unknown, and it is not even fully settled whether it wrote a language at all."
 tags: ["indus-valley", "harappa", "script", "inscription", "archaeology", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 6 }
+series: { id: sabhyata-ki-shuruaat, order: 8 }
 sources:
   - title: "Indus script — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indus_script

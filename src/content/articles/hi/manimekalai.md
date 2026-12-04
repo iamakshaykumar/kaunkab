@@ -7,7 +7,7 @@ kaun: [सीत्तलै सात्तनार, मणिमेकलै,
 kahan: ["पुहार (चोल बंदरगाह-नगर)", मणिपल्लवम द्वीप, वंचि, कांचीपुरम]
 saar: "'मणिमेकलै' तमिल साहित्य के पाँच महाकाव्यों में गिना जाता है और आज बची एकमात्र तमिल बौद्ध साहित्यिक कृति है। सीत्तलै सात्तनार की इस रचना में 'शिलप्पदिकारम' के नायक कोवलन और नर्तकी माधवी की पुत्री मणिमेकलै के बौद्ध भिक्षुणी बनने की कथा है। इसकी तिथि पर मतभेद है; अधिकतर विद्वान इसे लगभग छठी शताब्दी का मानते हैं।"
 tags: [tamil-sahitya, bauddh-dharm, mahakavya, dakshin-bharat, tamilnadu]
-series: { id: prachin-dakshin-bharat, order: 6 }
+series: { id: prachin-dakshin-bharat, order: 7 }
 sources:
   - title: "Manimekalai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Manimekalai

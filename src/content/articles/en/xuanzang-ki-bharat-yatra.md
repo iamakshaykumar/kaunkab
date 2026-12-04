@@ -8,7 +8,7 @@ kaun: ["Xuanzang", "Harshavardhana", "Shilabhadra", "Bhaskaravarman"]
 kahan: ["Nalanda (Bihar)", "Kannauj", "Prayag", "Gandhara", "Kamarupa", "Chang'an (China)"]
 saar: "The Chinese Buddhist monk Xuanzang set out from China in 629 CE in search of Buddhist texts and returned about sixteen years later, in 645 CE. He studied at Nalanda, met the emperor Harshavardhana, and in his travel account left a detailed picture of 7th-century India."
 tags: ["traveller", "buddhism", "nalanda", "harshavardhana", "china"]
-series: { id: harsh-se-tarain, order: 4 }
+series: { id: harsh-se-tarain, order: 5 }
 sources:
   - title: "Xuanzang — Wikipedia"
     url: https://en.wikipedia.org/wiki/Xuanzang

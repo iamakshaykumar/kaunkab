@@ -7,7 +7,7 @@ kaun: ["Makkhali Gosala", "Mahavira", "Ashoka", "Dasharatha Maurya", "Bindusara"
 kahan: ["Shravasti (Uttar Pradesh)", "Barabar and Nagarjuni hills (Jehanabad, Bihar)"]
 saar: "Among the shramana sects that arose in the time of the Buddha and Mahavira, the Ajivikas were a major one, and its most famous teacher was Makkhali Gosala. They believed that everything is fixed in advance by 'niyati' (fate). The Mauryan emperor Ashoka and his grandson Dasharatha donated caves to them in the Barabar-Nagarjuni hills of Bihar."
 tags: ["ajivika", "shramana-tradition", "philosophy", "maurya", "bihar", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 11 }
+series: { id: vaidik-se-magadh, order: 22 }
 sources:
   - title: "Ājīvika — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ajivika

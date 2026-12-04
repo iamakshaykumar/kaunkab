@@ -8,7 +8,7 @@ kaun: ["Avantivarman", "Suyya", "Minister Shura", "Anandavardhana", "Shankaravar
 kahan: ["Kashmir Valley", "Avantipura (Awantipora, Pulwama)", "Suyyapura (Sopore)", "Vitasta (Jhelum) River"]
 saar: "Avantivarman (reigned 855–883 CE) founded the Utpala dynasty in Kashmir and brought stability to the kingdom after a long civil war. His minister and engineer Suyya planned the cleaning of the Vitasta (Jhelum) river, embankments and irrigation works that reduced floods and expanded farming. The ruins of the temples of Avantipura, the capital he founded, still stand today."
 tags: ["kashmir", "utpala-dynasty", "irrigation", "temple", "rajatarangini"]
-series: { id: harsh-se-tarain, order: 12 }
+series: { id: harsh-se-tarain, order: 17 }
 sources:
   - title: "Avantivarman (Utpala dynasty) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Avantivarman_(Utpala_dynasty)

@@ -7,7 +7,7 @@ kaun: ["Rudrama Devi", "Ganapatideva", "Prataparudra", "Ambadeva", "Marco Polo"]
 kahan: ["Warangal (Orugallu)", "Telangana", "Motupalli port", "Chandupatla"]
 saar: "Rudrama Devi, daughter of the Kakatiya king Ganapatideva, ruled from Warangal from about 1262 to 1289 CE in the thirteenth century. She was among the few women rulers of south India, and the Italian traveller Marco Polo also mentioned her kingdom."
 tags: ["heroine", "kakatiya", "telangana", "south-india", "woman-ruler"]
-series: { id: dakshin-ke-rajvansh, order: 8 }
+series: { id: dakshin-ke-rajvansh, order: 13 }
 sources:
   - title: "Rudrama Devi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rudrama_Devi

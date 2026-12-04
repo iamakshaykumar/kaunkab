@@ -7,7 +7,7 @@ kaun: ["Dr. Rajendra Prasad", "Mahatma Gandhi", "Anugrah Narayan Sinha", "Jawaha
 kahan: ["Ziradei (Siwan)", "Chhapra", "Calcutta", "Patna", "Champaran", "Sadaqat Ashram", "Bankipore Jail", "Rashtrapati Bhavan"]
 saar: "Born on 3 December 1884 at Ziradei in Bihar, Rajendra Prasad was a brilliant student and a successful lawyer who joined Gandhiji's Champaran Satyagraha and devoted his life to the freedom movement. He was three times Congress president, president of the Constituent Assembly, and India's first President from 26 January 1950 to 13 May 1962. He received the Bharat Ratna in 1962 and died at Patna on 28 February 1963."
 tags: ["rajendra-prasad", "president", "constituent-assembly", "freedom-struggle", "congress", "bihar", "biography"]
-series: { id: aazadi-ke-nayak, order: 6 }
+series: { id: aazadi-ke-nayak, order: 10 }
 sources:
   - title: "Rajendra Prasad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajendra_Prasad

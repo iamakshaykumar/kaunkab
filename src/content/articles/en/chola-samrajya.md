@@ -7,7 +7,7 @@ kaun: ["Vijayalaya Chola", "Rajaraja I", "Rajendra I"]
 kahan: ["Thanjavur", "Gangaikonda Cholapuram", "Kaveri Delta"]
 saar: The Chola rulers built a powerful state in South India and spread its influence far through maritime trade and naval campaigns. Their temples and inscriptions are important sources for the history of medieval South India.
 tags: ["south-india", "empire", "temple"]
-series: { id: dakshin-ke-rajvansh, order: 2 }
+series: { id: dakshin-ke-rajvansh, order: 4 }
 image:
   src: /images/lekh/chola-samrajya.webp
   alt: "The tall vimana of the Brihadisvara Temple at Thanjavur, built by Rajaraja I"

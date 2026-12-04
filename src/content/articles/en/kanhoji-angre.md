@@ -7,7 +7,7 @@ kaun: ["Kanhoji Angre", "Chhatrapati Shahu", "Peshwa Balaji Vishwanath", "Sekhoj
 kahan: ["Vijaydurg", "Kolaba (Alibag)", "Suvarnadurg", "Khanderi", "Konkan coast"]
 saar: "Kanhoji Angre was head (Sarkhel) of the Maratha navy from about 1698 to 1729. From sea forts such as Vijaydurg, Kolaba and Suvarnadurg he maintained Maratha control over the Konkan coast and faced challenges from the English, Portuguese, Dutch and the Siddis of Janjira."
 tags: ["maratha", "navy", "konkan", "sea-fort", "english", "portuguese"]
-series: { id: maratha-shakti, order: 11 }
+series: { id: maratha-shakti, order: 17 }
 sources:
   - title: "Kanhoji Angre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kanhoji_Angre

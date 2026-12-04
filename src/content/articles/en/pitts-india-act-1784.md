@@ -8,7 +8,7 @@ kahan: ["London", "Calcutta (Bengal Presidency)", "Madras Presidency", "Bombay P
 saar: "In 1784 the government of British Prime Minister William Pitt the Younger passed Pitt's India Act to tighten control over the East India Company. It created a 'Board of Control' of the British government in London, which supervised the Company's political, military and revenue affairs. This began the 'dual system of government' of the Company and the British government, which lasted until 1858."
 description: "Pitt's India Act 1784: the Board of Control, dual government, changes to the Governor-General's council and growing British control over the Company."
 tags: ["company-rule", "pitts-india-act", "board-of-control", "british-legislation", "governor-general", "1784"]
-series: { id: company-raj, order: 12 }
+series: { id: company-raj, order: 19 }
 sources:
   - title: "Pitt's India Act — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pitt%27s_India_Act

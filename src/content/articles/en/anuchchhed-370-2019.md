@@ -9,7 +9,7 @@ kahan: ["Jammu and Kashmir", "Ladakh", "Srinagar", "Jammu", "Leh", "Kargil", "Ne
 saar: "On 5 August 2019, through a Presidential Order and a resolution of Parliament, the Central Government ended the special status given to Jammu and Kashmir under Article 370, and Article 35A also became inoperative. Under the Jammu and Kashmir Reorganisation Act, from 31 October 2019 the state was divided into two union territories — Jammu and Kashmir, and Ladakh. On 11 December 2023 a five-judge bench of the Supreme Court unanimously upheld the decision."
 description: "The removal of Article 370 on 5 August 2019, the reorganisation of Jammu and Kashmir, the reactions of different sides and the Supreme Court's 2023 verdict."
 tags: ["article-370", "jammu-and-kashmir", "ladakh", "constitution", "supreme-court", "union-territory", "independent-india", "2019"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 35 }
 sources:
   - title: "Revocation of the special status of Jammu and Kashmir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Revocation_of_the_special_status_of_Jammu_and_Kashmir

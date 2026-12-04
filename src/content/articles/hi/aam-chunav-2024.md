@@ -8,7 +8,7 @@ kahan: [पूरा भारत, उत्तर प्रदेश, आंध
 saar: 2024 का आम चुनाव 19 अप्रैल से 1 जून तक सात चरणों में हुआ और 4 जून को मतगणना हुई। लगभग 97 करोड़ पंजीकृत मतदाताओं वाला यह दुनिया का सबसे बड़ा चुनाव था। भाजपा 240 सीटों के साथ सबसे बड़ा दल बनी पर अकेले बहुमत (272) से पीछे रह गई; राष्ट्रीय जनतांत्रिक गठबंधन (एनडीए) को 293 सीटें मिलीं और नरेंद्र मोदी ने 9 जून 2024 को लगातार तीसरी बार प्रधानमंत्री पद की शपथ ली। विपक्षी 'इंडिया' गठबंधन को लगभग 234 सीटें मिलीं।
 description: 2024 का लोकसभा चुनाव — सात चरण, लगभग 97 करोड़ मतदाता, नतीजे, एनडीए की गठबंधन सरकार और मज़बूत विपक्ष की वापसी।
 tags: [aam-chunav, loksabha-chunav, "2024", nda, india-gathbandhan, bhartiya-loktantra, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 32 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 48 }
 sources:
   - title: "2024 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/2024_Indian_general_election

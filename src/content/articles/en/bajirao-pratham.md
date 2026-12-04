@@ -7,7 +7,7 @@ kaun: ["Peshwa Bajirao I", "Chhatrapati Shahu", "Nizam-ul-Mulk", "Chhatrasal", "
 kahan: ["Pune", "Palkhed", "Bundelkhand", "Malwa", "Delhi", "Bhopal", "Vasai", "Raverkhedi"]
 saar: "Becoming Peshwa in 1720 at the age of twenty, Bajirao I took Maratha power from the Deccan to North India with a swift cavalry style of warfare. In 1728 he surrounded the Nizam at Palkhed and forced him to a treaty, in 1737 he raided up to the outskirts of Delhi, and in 1738 he gained control of Malwa."
 tags: ["maratha", "peshwa", "bajirao", "nizam", "malwa", "battle"]
-series: { id: maratha-shakti, order: 14 }
+series: { id: maratha-shakti, order: 20 }
 sources:
   - title: "Baji Rao I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Baji_Rao_I

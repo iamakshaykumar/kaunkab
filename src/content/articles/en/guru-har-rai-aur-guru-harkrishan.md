@@ -9,7 +9,7 @@ kahan: ["Kiratpur Sahib", "Delhi", "Bangla Sahib (Delhi)", "Bakala", "Dehradun"]
 saar: "Guru Har Rai (1630–1661) became the seventh Sikh Guru in 1644 at the age of fourteen. He maintained Guru Hargobind's army but avoided war, kept a garden of medicinal plants and an animal enclosure at Kiratpur, and disinherited his elder son Ram Rai for altering the meaning of Gurbani. His younger son Guru Har Krishan became the eighth Guru at about five years of age and died in Delhi in 1664 of smallpox, contracted while serving the sick."
 description: "The lives of the seventh Sikh Guru Har Rai and the 'child Guru' Har Krishan — Kiratpur, Dara Shikoh, the Ram Rai dispute, Delhi's smallpox epidemic and 'Baba Bakale'."
 tags: ["sikh-gurus", "guru-har-rai", "guru-har-krishan", "sikh-history", "kiratpur-sahib", "bangla-sahib", "mughal-era"]
-series: { id: sikh-itihas, order: 6 }
+series: { id: sikh-itihas, order: 8 }
 sources:
   - title: "Guru Har Rai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Guru_Har_Rai

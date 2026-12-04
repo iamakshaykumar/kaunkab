@@ -9,7 +9,7 @@ kahan: ["Sriharikota (Andhra Pradesh)", "Satish Dhawan Space Centre", "The Moon"
 saar: "On 22 October 2008 ISRO launched Chandrayaan-1 from Sriharikota on the PSLV-C11 rocket, and it reached lunar orbit on 8 November 2008. On 14 November its 'Moon Impact Probe' struck near the Moon's south pole, and India became the fifth country to reach the lunar surface. This mission, which lasted about 312 days, played a key role in detecting the widespread presence of water molecules (and hydroxyl) on the Moon's surface."
 description: "Chandrayaan-1 (22 October 2008): India's first lunar mission, the Moon Impact Probe, Jawahar Point and the historic discovery of water molecules on the Moon."
 tags: ["chandrayaan-1", "isro", "space", "moon", "science", "pslv", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 8 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 9 }
 sources:
   - title: "Chandrayaan-1 — ISRO"
     url: https://www.isro.gov.in/Chandrayaan_1.html

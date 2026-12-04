@@ -9,7 +9,7 @@ kahan: ["Hyderabad", "Warangal", "Andhra Pradesh", "Telangana", "New Delhi"]
 saar: "In 1956 the Telangana region of Hyderabad State was merged with Andhra State to create Andhra Pradesh. The demand for a separate state continued from the major agitation of 1969 to the Telangana Rashtra Samithi founded in 2001 and the mass movement of 2009–2013. In February 2014 Parliament passed the Andhra Pradesh Reorganisation Act, and on 2 June 2014 Telangana became India's 29th state, with K. Chandrashekar Rao as its first Chief Minister."
 description: "Telangana became a state on 2 June 2014: the full story of the 1956 merger, the 1969 agitation, the TRS, the Srikrishna Committee and the reorganisation bill."
 tags: ["telangana", "state-formation", "andhra-pradesh", "hyderabad", "kcr", "trs", "independent-india", "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 24 }
 sources:
   - title: "Telangana movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Telangana_movement

@@ -8,7 +8,7 @@ kahan: [उरी, नियंत्रण रेखा, पुलवामा,
 saar: सितंबर 2016 में उरी के सैन्य शिविर पर हमले में 19 भारतीय सैनिक मारे गए, जिसके बाद भारत ने नियंत्रण रेखा के पार "सर्जिकल स्ट्राइक" की घोषणा की। फ़रवरी 2019 में पुलवामा में सीआरपीएफ़ के काफ़िले पर आत्मघाती हमले में 40 जवान मारे गए; इसके बाद भारतीय वायुसेना ने पाकिस्तान के बालाकोट में हवाई हमला किया। दोनों घटनाओं के परिणामों पर भारत और पाकिस्तान के दावे अलग-अलग रहे, और 27 फ़रवरी की हवाई झड़प के बाद पकड़े गए विंग कमांडर अभिनंदन 1 मार्च 2019 को लौटाए गए।
 description: उरी हमला और 2016 की सर्जिकल स्ट्राइक, 2019 का पुलवामा हमला और बालाकोट हवाई हमला — घटनाएँ, दोनों देशों के दावे और परिणाम।
 tags: [surgical-strike, balakot, pulwama, uri-hamla, bharat-pak-sambandh, bhartiya-vayusena, niyantran-rekha, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 27 }
 sources:
   - title: "2016 Indian Line of Control strike — Wikipedia"
     url: https://en.wikipedia.org/wiki/2016_Indian_Line_of_Control_strike

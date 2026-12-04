@@ -8,7 +8,7 @@ kahan: ["Tokyo", "Khandra (Panipat, Haryana)", "Budapest", "Paris", "Doha", "Zur
 saar: "On 7 August 2021 at the Tokyo Olympics, Neeraj Chopra won the gold medal in the javelin final with a throw of 87.58 metres. It was India's first medal and first gold in Olympic athletics (track and field). After this Neeraj won Diamond League, World Championship and Asian Games titles, took silver at Paris 2024 and crossed 90 metres for the first time in 2025."
 description: "From Khandra village in Haryana to the Tokyo podium: Neeraj Chopra's historic javelin gold and the achievements that followed."
 tags: ["neeraj-chopra", "olympics", "tokyo-2020", "javelin-throw", "athletics", "sports", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 27 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 43 }
 sources:
   - title: "Neeraj Chopra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Neeraj_Chopra

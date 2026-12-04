@@ -7,7 +7,7 @@ kaun: ["Chandrashekhar Azad", "Ram Prasad Bismil", "Bhagat Singh", "Sukhdev", "R
 kahan: ["Bhabra (Alirajpur, Madhya Pradesh)", "Banaras", "Kakori", "Lahore", "Allahabad (Alfred Park)"]
 saar: Chandrashekhar, who gave his name as 'Azad' in court in 1921, led the revolutionary movement of north India as commander of the HRA and then the HSRA. On 27 February 1931, when surrounded by police in Alfred Park, Allahabad, he kept his vow of never being captured alive.
 tags: ["freedom-struggle", "revolution", "hsra", "chandrashekhar-azad", "allahabad"]
-series: { id: krantikari-andolan, order: 16 }
+series: { id: krantikari-andolan, order: 17 }
 sources:
   - title: "Bipan Chandra — India's Struggle for Independence, Chapter: The Revolutionary Movement"
   - title: "Manmathnath Gupta — The Thrilling History of the Armed Revolutionary Efforts in India"

@@ -8,7 +8,7 @@ kahan: ["Sriharikota", "Satish Dhawan Space Centre", "The Moon", "Shiv Shakti po
 saar: "The Indian Space Research Organisation's (ISRO) Chandrayaan-3 was launched from Sriharikota on 14 July 2023 by the LVM3 rocket. At about 6:04 pm on 23 August 2023 its Vikram lander made a successful soft landing near the Moon's south pole. India became the fourth country to make a soft landing on the Moon and the first to land near the south pole. The Pragyan rover travelled about 100 metres and confirmed elements such as sulphur on the surface."
 description: "Chandrayaan-3: the Vikram lander's soft landing near the Moon's south pole on 23 August 2023, the Pragyan rover's experiments and the mission's significance."
 tags: ["chandrayaan-3", "isro", "space", "moon", "science", "independent-india", "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 29 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 45 }
 sources:
   - title: "Chandrayaan-3 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chandrayaan-3

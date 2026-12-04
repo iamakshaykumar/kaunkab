@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Ornament from '../../components/Ornament.astro';
-import { render, getEntry } from 'astro:content';
+import { render, getEntry, getCollection } from 'astro:content';
 import { bookSlug, bookUrl, chapterSlug, chapterUrl, wordCount, type Book, type Chapter } from '../../lib/books';
 import { abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
@@ -27,7 +27,8 @@ const prev = chapters[i - 1];
 const next = chapters[i + 1];
 const label = (c: Chapter) => c.data.label ?? (c.data.order === 0 ? s('भूमिका', 'Introduction') : s(`अध्याय ${c.data.order}`, `Chapter ${c.data.order}`));
 /** full original text, if this book has one for the chapter */
-const text = await getEntry('booktext', `${d.book}/${slug}`);
+/* looked up by filter: getEntry logs a warning for every chapter of a book that has no original text */
+const [text] = await getCollection('booktext', (e) => e.id === `${d.book}/${slug}`);
 const { Content: FullText } = text ? await render(text) : { Content: null };
 const esc = (x: string) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 /** the book's note on its original text, with [label](url) turned into links */

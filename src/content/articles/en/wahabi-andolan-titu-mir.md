@@ -9,7 +9,7 @@ kahan: ["Rae Bareli", "Patna", "Peshawar Valley", "Balakot", "Narkelberia", "Bar
 saar: "In the early nineteenth century Syed Ahmad Barelvi led a religious reform movement called the 'Tariqa-i-Muhammadiya', which the British called the 'Wahabi movement'. Inspired by him, Titu Mir of Bengal organised peasants against zamindars and indigo planters and built a bamboo fort at Narkelberia, which British troops destroyed with cannon on 19 November 1831."
 description: "Syed Ahmad Barelvi's Tariqa-i-Muhammadiya (Wahabi) movement and the story of Titu Mir's bamboo fort at Narkelberia in 1831."
 tags: ["wahabi-movement", "titu-mir", "peasant-movement", "bengal", "british-rule", "1831"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 6 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 9 }
 sources:
   - title: "Syed Ahmad Barelvi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syed_Ahmad_Barelvi

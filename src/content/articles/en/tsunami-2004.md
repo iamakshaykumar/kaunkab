@@ -8,7 +8,7 @@ kahan: ["Nagapattinam", "Cuddalore", "Chennai", "Kanyakumari", "Puducherry", "An
 saar: "On the morning of 26 December 2004 an undersea earthquake of magnitude about 9.1 to 9.3 struck near the island of Sumatra in Indonesia, and the huge tsunami waves it raised killed about 2.3 lakh people in 14 countries around the Indian Ocean. In India, according to official figures, about 10,700 people died and about 5,600 went missing; Nagapattinam district in Tamil Nadu and the Andaman and Nicobar Islands were the worst affected. After this tragedy India launched its own tsunami warning centre in Hyderabad in 2007."
 description: "How the 26 December 2004 Indian Ocean tsunami hit Tamil Nadu and the Andaman and Nicobar Islands, the relief effort, and India's new tsunami warning centre."
 tags: ["tsunami", "indian-ocean", "tamil-nadu", "andaman-nicobar", "disaster-management", "2004", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 4 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 5 }
 sources:
   - title: "2004 Indian Ocean earthquake and tsunami — Wikipedia"
     url: https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami

@@ -9,7 +9,7 @@ kahan: ["Trimbak (Nashik)", "Bombay", "Baroda", "London", "Dadar (Bombay)", "Oly
 saar: "Dhundiraj Govind Phalke — Dadasaheb Phalke — born on 30 April 1870 at Trimbak near Nashik, dreamed of bringing Indian stories to the screen after watching the film 'The Life of Christ'. Bringing a camera and equipment from London, he made 'Raja Harishchandra', which premiered at Bombay's Olympia Theatre on 21 April 1913 and was shown to the general public from 3 May 1913. The Government of India regards it as the first Indian feature film, and Phalke is called the 'Father of Indian Cinema'."
 description: "Dadasaheb Phalke laid the foundation of the Indian feature film with 'Raja Harishchandra' in 1913 — the full story."
 tags: ["indian-cinema", "dadasaheb-phalke", "raja-harishchandra", "silent-film", "1913", "bombay", "art-and-culture"]
-series: { id: vigyan-kala-aur-khel, order: 9 }
+series: { id: vigyan-kala-aur-khel, order: 12 }
 sources:
   - title: "Dadasaheb Phalke — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dadasaheb_Phalke

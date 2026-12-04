@@ -8,7 +8,7 @@ kahan: ["Bhojla village", "Jhansi", "Jhansi Fort", "Bundelkhand"]
 saar: "Jhalkari Bai was the daughter of an ordinary Kori family of Bhojla village near Jhansi, who joined Rani Lakshmibai's women's army. According to Bundelkhand folk tradition, during the British siege in April 1858 she, resembling the Rani, disguised herself as the queen and went towards the British camp so that the real Rani could escape safely. She is barely mentioned in written records, but folk memory has made her a leading heroine of 1857."
 description: "Jhalkari Bai, heroine of Jhansi, who according to folk tradition disguised herself as Rani Lakshmibai in 1858 to mislead the British."
 tags: ["revolt-of-1857", "jhalkari-bai", "jhansi", "womens-history", "bundelkhand", "folk-tradition"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 19 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 26 }
 sources:
   - title: "Jhalkaribai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jhalkaribai

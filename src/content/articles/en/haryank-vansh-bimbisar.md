@@ -8,7 +8,7 @@ kaun: ["Bimbisara", "Ajatashatru", "Udayin", "Jivaka", "Kosala Devi", "Chellana"
 kahan: ["Rajagriha (Rajgir, Bihar)", "Magadha", "Anga (Champa)", "Vaishali", "Pataliputra"]
 saar: In the 6th–5th centuries BCE, the Haryanka king Bimbisara and his son Ajatashatru made Magadha the most powerful of the sixteen mahajanapadas. Rajagriha was their capital, and the Buddha and Mahavira were their contemporaries. On this foundation the Nanda and Maurya empires later rose.
 tags: ["magadha", "mahajanapada", "buddhism", "jainism", "bihar", "dynasty"]
-series: { id: vaidik-se-magadh, order: 12 }
+series: { id: vaidik-se-magadh, order: 23 }
 sources:
   - title: "Haryanka dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Haryanka_dynasty

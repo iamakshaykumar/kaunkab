@@ -8,7 +8,7 @@ kahan: ["Poil (Sylhet, now Bangladesh)", "Calcutta", "Lahore", "Madras", "Buxar 
 saar: "Born on 7 November 1858 in Sylhet (now Bangladesh), Bipin Chandra Pal was a fiery orator, journalist and social reformer, counted with Lala Lajpat Rai and Bal Gangadhar Tilak in the Extremist trio 'Lal-Bal-Pal'. In opposition to the Partition of Bengal he preached swadeshi, boycott and national education. In 1907 he was jailed for six months for refusing to testify against Aurobindo Ghose in the 'Bande Mataram' case. He died in Calcutta on 20 May 1932."
 description: "Bipin Chandra Pal — the 'Pal' of 'Lal-Bal-Pal'; fiery orator, journalist and social reformer of the swadeshi movement."
 tags: ["freedom-struggle", "lal-bal-pal", "extremists", "swadeshi-movement", "partition-of-bengal", "bengal", "journalism"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 30 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 33 }
 sources:
   - title: "Bipin Chandra Pal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bipin_Chandra_Pal

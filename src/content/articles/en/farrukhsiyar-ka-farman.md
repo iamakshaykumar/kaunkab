@@ -8,7 +8,7 @@ kaun: ["Farrukhsiyar", "John Surman", "William Hamilton", "Khwaja Sarhad", "Murs
 kahan: ["Delhi", "Calcutta", "Murshidabad", "Bengal", "Bombay", "Madras"]
 saar: "In 1717 the Mughal emperor Farrukhsiyar issued a farman to the English East India Company granting it duty-free trade in Bengal in return for only 3,000 rupees a year. Later, the misuse of this concession prepared the ground for conflict between the Nawabs of Bengal and the Company."
 tags: ["east-india-company", "mughal-empire", "bengal", "trade", "farrukhsiyar", "british-rule"]
-series: { id: mughal-shikhar-aur-patan, order: 12 }
+series: { id: mughal-shikhar-aur-patan, order: 21 }
 sources:
   - title: "Farrukh Siyar's Farman — Banglapedia"
     url: https://en.banglapedia.org/index.php/Farrukh_Siyar%E2%80%99s_Farman

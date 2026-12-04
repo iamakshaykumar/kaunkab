@@ -11,7 +11,7 @@ saar: "पुरंदर की संधि जून 1665 में (अध�
 description: "पुरंदर की संधि जून 1665 (अधिकतर स्रोतों में 11 जून) में शिवाजी और मिर्ज़ा राजा जयसिंह के बीच हुई: शिवाजी ने 23 क़िले मुग़लों को सौंपे और 12 अपने पास रखे।"
 wikidata: Q7837197
 tags: [maratha, shivaji, mughal, aurangzeb, sandhi, maharashtra]
-series: { id: maratha-shakti, order: 4 }
+series: { id: maratha-shakti, order: 7 }
 sources:
   - title: "Treaty of Purandar (1665) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Treaty_of_Purandar_(1665)

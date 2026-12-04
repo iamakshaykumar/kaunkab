@@ -9,7 +9,7 @@ kahan: ["Sriharikota (Andhra Pradesh)", "Satish Dhawan Space Centre", "ISTRAC (B
 saar: "On 5 November 2013 ISRO launched the Mars Orbiter Mission (Mangalyaan) from Sriharikota on the PSLV-C25 rocket. After a journey of about 300 days it reached Mars orbit on 24 September 2014. With this India became the first country to reach Mars on its first attempt and the first Asian country to do so. Built at a low cost of about 450 crore rupees, the spacecraft was designed for six months but kept working for about eight years."
 description: "Mangalyaan: India's Mars Orbiter Mission, launched on 5 November 2013, which reached Mars orbit on its first attempt on 24 September 2014."
 tags: ["mangalyaan", "isro", "space", "mars", "science", "pslv", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 13 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
 sources:
   - title: "Mars Orbiter Mission — ISRO"
     url: https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html

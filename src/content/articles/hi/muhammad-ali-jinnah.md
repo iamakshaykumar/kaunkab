@@ -8,7 +8,7 @@ kahan: [कराची, लंदन, बंबई, लखनऊ, लाहौ�
 saar: कराची में जन्मे और लंदन में पढ़े बैरिस्टर मुहम्मद अली जिन्ना ने राजनीति की शुरुआत कांग्रेस से की और 1916 के लखनऊ समझौते में बड़ी भूमिका निभाई, जिसके लिए उन्हें 'हिंदू-मुस्लिम एकता का राजदूत' कहा गया। 1920 में वे कांग्रेस से अलग हुए, 1934 के बाद मुस्लिम लीग को फिर खड़ा किया और 1940 के लाहौर प्रस्ताव के बाद पाकिस्तान की माँग के सबसे बड़े नेता बने। 14 अगस्त 1947 को वे पाकिस्तान के पहले गवर्नर-जनरल बने और 11 सितंबर 1948 को उनका निधन हुआ।
 description: मुहम्मद अली जिन्ना का जीवन — कांग्रेस और लखनऊ समझौते से लेकर मुस्लिम लीग, लाहौर प्रस्ताव और पाकिस्तान के पहले गवर्नर-जनरल बनने तक।
 tags: [muhammad-ali-jinnah, muslim-league, pakistan, bharat-vibhajan, lahore-prastav, lucknow-samjhauta, swatantrata-sangram]
-series: { id: aazadi-ke-nayak, order: 10 }
+series: { id: aazadi-ke-nayak, order: 14 }
 sources:
   - title: "Muhammad Ali Jinnah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah

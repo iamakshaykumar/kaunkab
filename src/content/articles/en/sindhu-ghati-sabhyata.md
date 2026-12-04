@@ -7,7 +7,7 @@ kaun: ["Daya Ram Sahni", "Rakhal Das Banerji"]
 kahan: ["Harappa", "Mohenjo-daro", "Lothal", "Dholavira", "Kalibangan"]
 saar: "One of the oldest urban civilisations in the world, whose planned cities, baked-brick houses and covered drains still amaze people today."
 tags: ["civilisation", "city", "archaeology"]
-series: { id: sabhyata-ki-shuruaat, order: 4 }
+series: { id: sabhyata-ki-shuruaat, order: 6 }
 sources:
   - title: "NCERT, Themes in Indian History Part 1 (Class 12), Chapter 1: Bricks, Beads and Bones"
   - title: "Indus Valley Civilisation — Wikipedia"

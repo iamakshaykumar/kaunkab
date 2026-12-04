@@ -7,7 +7,7 @@ kaun: ["Surya Sen", "Ganesh Ghosh", "Lokenath Bal", "Ananta Singh", "Ambika Chak
 kahan: ["Chittagong (now Bangladesh)", "Jalalabad Hill", "Pahartali"]
 saar: On the night of 18 April 1930, revolutionaries led by Surya Sen ('Masterda') raided the police and Auxiliary Force armouries of Chittagong and cut the communication lines. With the battle of Jalalabad Hill, the sacrifice of Pritilata Waddedar and the hanging of Surya Sen in 1934, this chapter became the hallmark of Bengal's revolutionary movement.
 tags: ["freedom-struggle", "revolution", "bengal", "surya-sen"]
-series: { id: krantikari-andolan, order: 15 }
+series: { id: krantikari-andolan, order: 16 }
 sources:
   - title: "Manini Chatterjee — Do and Die: The Chittagong Uprising 1930–34"
   - title: "Bipan Chandra — India's Struggle for Independence, Chapter: The Revolutionary Movement"

@@ -8,7 +8,7 @@ kahan: ["London", "Calcutta", "Madras", "Bombay", "China"]
 saar: "The East India Company's charter was renewed by the British Parliament every twenty years. The Charter Act of 1813 ended the Company's monopoly of trade with India (except tea and the China trade), allowed Christian missionaries to come to India and provided one lakh rupees a year for education. The 1833 Act stopped the Company's trade entirely, made it a purely administrative body and turned the Governor-General of Bengal into the 'Governor-General of India'."
 description: "Charter Acts of 1813 and 1833: end of the Company's trade monopoly, one lakh rupees for education, missionaries, Governor-General of India and the Law Commission."
 tags: ["company-rule", "charter-act", "british-legislation", "governor-general", "constitutional-history", "1813", "1833"]
-series: { id: company-raj, order: 16 }
+series: { id: company-raj, order: 27 }
 sources:
   - title: "Charter Act 1813 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Charter_Act_1813

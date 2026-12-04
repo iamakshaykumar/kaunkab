@@ -8,7 +8,7 @@ kaun: ["Ramanujacharya", "Yadavaprakasha", "Yamunacharya", "Periya Nambi", "Vish
 kahan: ["Sriperumbudur", "Kanchipuram", "Srirangam", "Melukote (Karnataka)"]
 saar: "Ramanuja, the teacher of the eleventh-twelfth century, gave the 'Vishishtadvaita' interpretation of Vedanta, in which God, the soul and the world are all considered real and bhakti is shown as the path to liberation. Making Srirangam his centre, he gave the Sri Vaishnava tradition an organised form, which influenced the later bhakti movement."
 tags: ["philosophy", "vedanta", "bhakti", "religion", "south-india", "vaishnava"]
-series: { id: bhakti-aur-sufi, order: 4 }
+series: { id: bhakti-aur-sufi, order: 5 }
 sources:
   - title: "Ramanuja — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramanuja

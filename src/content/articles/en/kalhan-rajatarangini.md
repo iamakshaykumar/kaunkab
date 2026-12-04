@@ -8,7 +8,7 @@ kaun: ["Kalhana", "Champaka", "King Jayasimha", "King Harsha (Kashmir)", "Jonara
 kahan: ["Kashmir", "Parihasapura"]
 saar: "In 1148–49 CE the Kashmiri poet Kalhana wrote the 'Rajatarangini' (River of Kings) in Sanskrit — a chronological history of the kings of Kashmir in eight tarangas. The early parts are full of legends, but the later parts are so reliable that it is called India's first systematic historical work."
 tags: ["kashmir", "literature", "historiography", "sanskrit", "rajatarangini"]
-series: { id: harsh-se-tarain, order: 19 }
+series: { id: harsh-se-tarain, order: 27 }
 sources:
   - title: "Rajatarangini — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajatarangini

@@ -9,7 +9,7 @@ kahan: ["Lord's (London)", "Tunbridge Wells", "Old Trafford (Manchester)", "Engl
 saar: "On 25 June 1983, at Lord's in London, India under Kapil Dev's captaincy beat two-time world champions West Indies by 43 runs to win the Cricket World Cup for the first time. After scoring only 183 runs, the Indian bowlers bowled West Indies out for 140; Mohinder Amarnath was named Man of the Match. Before the tournament India was considered a weak team, but this victory changed the picture of cricket in the country forever."
 description: "India's historic 1983 World Cup win: Kapil Dev's 175 not out, the semi-final win over England and the defeat of West Indies in the Lord's final."
 tags: ["cricket", "world-cup", "kapil-dev", "sports", "1983", "independent-india"]
-series: { id: vigyan-kala-aur-khel, order: 21 }
+series: { id: vigyan-kala-aur-khel, order: 41 }
 sources:
   - title: "1983 Cricket World Cup — Wikipedia"
     url: https://en.wikipedia.org/wiki/1983_Cricket_World_Cup

@@ -7,7 +7,7 @@ kaun: [सामंतसेन, हेमंतसेन, विजयसेन
 kahan: [राढ़ (पश्चिम बंगाल), गौड़, नवद्वीप (नदिया), विक्रमपुर, लखनौती, देवपाड़ा (राजशाही), मिथिला]
 saar: कर्नाटक से आए सेन वंश ने ग्यारहवीं-बारहवीं सदी में पाल वंश की जगह ली और पहली बार लगभग पूरे बंगाल को एक शासन के नीचे लाया। विजयसेन ने राज्य की नींव रखी, बल्लालसेन ने उसे मज़बूत किया और लक्ष्मणसेन के दरबार में जयदेव जैसे कवि रहे। 1204 के आसपास बख़्तियार ख़िलजी के नदिया पर हमले के बाद सेन सत्ता पूर्वी बंगाल तक सिमट गई।
 tags: [sen-vansh, bangal, rajvansh, madhyakalin-bharat, sanskrit-sahitya]
-series: { id: harsh-se-tarain, order: 21 }
+series: { id: harsh-se-tarain, order: 29 }
 sources:
   - title: "Sena dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sena_dynasty

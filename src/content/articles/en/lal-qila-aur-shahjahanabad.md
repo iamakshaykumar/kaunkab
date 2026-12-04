@@ -7,7 +7,7 @@ kaun: ["Shah Jahan", "Ustad Ahmad Lahori", "Aurangzeb", "Nader Shah", "Bahadur S
 kahan: ["Shahjahanabad (Old Delhi)", "Banks of the Yamuna", "Chandni Chowk"]
 saar: "In 1639 the Mughal emperor Shah Jahan decided to move the capital from Agra to Delhi and had a huge fort-palace of red sandstone built on the bank of the Yamuna, completed in 1648. The city that grew around it was called Shahjahanabad. Since 1947 the national flag has been hoisted from here on Independence Day."
 tags: ["mughal-empire", "shah-jahan", "architecture", "world-heritage", "delhi"]
-series: { id: mughal-shikhar-aur-patan, order: 7 }
+series: { id: mughal-shikhar-aur-patan, order: 8 }
 sources:
   - title: "Red Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Red_Fort

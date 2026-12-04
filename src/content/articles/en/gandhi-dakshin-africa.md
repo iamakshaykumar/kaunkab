@@ -8,7 +8,7 @@ kaun: ["Mohandas Karamchand Gandhi", "Kasturba Gandhi", "Dada Abdulla", "Hermann
 kahan: ["Durban", "Pietermaritzburg", "Johannesburg", "Phoenix (Natal)", "Tolstoy Farm", "Newcastle"]
 saar: "In 1893 the young barrister Mohandas Gandhi came to South Africa for a court case and stayed for 21 years. His journey began with the humiliation at Pietermaritzburg station and went on through the Natal Indian Congress, Indian Opinion, Phoenix and Tolstoy Farm to the first satyagraha of 1906. In 1914 he returned to India after winning some relief for Indians."
 tags: ["mahatma-gandhi", "south-africa", "satyagraha", "ahimsa", "indian-diaspora", "biography"]
-series: { id: aazadi-ke-nayak, order: 1 }
+series: { id: aazadi-ke-nayak, order: 2 }
 sources:
   - title: "Mahatma Gandhi in South Africa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi_in_South_Africa

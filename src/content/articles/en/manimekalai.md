@@ -7,7 +7,7 @@ kaun: ["Seethalai Sathanar", "Manimekalai", "Madhavi", "Kovalan", "Udayakumaran"
 kahan: ["Puhar (Chola port city)", "Manipallavam island", "Vanchi", "Kanchipuram"]
 saar: "'Manimekalai' is counted among the five great epics of Tamil literature and is the only Tamil Buddhist literary work that survives today. This work by Seethalai Sathanar tells how Manimekalai, daughter of Kovalan, hero of the 'Silappatikaram', and the dancer Madhavi, became a Buddhist nun. Its date is debated; most scholars place it at about the sixth century."
 tags: ["tamil-literature", "buddhism", "epic", "south-india", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 6 }
+series: { id: prachin-dakshin-bharat, order: 7 }
 sources:
   - title: "Manimekalai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Manimekalai

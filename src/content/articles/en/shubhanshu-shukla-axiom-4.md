@@ -8,7 +8,7 @@ kahan: ["International Space Station", "Kennedy Space Center (Florida)", "Pacifi
 saar: "On 25 June 2025, Indian Air Force Group Captain Shubhanshu Shukla went into space as the pilot of the 'Axiom-4' mission of the American private company Axiom Space, and the next day became the first Indian to reach the International Space Station. He is the second Indian to go into space, after Rakesh Sharma in 1984. After staying about 18 days on the station and carrying out ISRO experiments, he returned to Earth on 15 July 2025."
 description: "Through the 2025 Axiom-4 mission, Shubhanshu Shukla became the first Indian to visit the International Space Station and the second Indian in space."
 tags: ["shubhanshu-shukla", "axiom-4", "space", "isro", "gaganyaan", "indian-air-force", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 36 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 52 }
 sources:
   - title: "Axiom Mission 4 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Axiom_Mission_4

@@ -8,7 +8,7 @@ kahan: ["Calcutta", "Dhaka", "Berlin", "Paris", "Santiniketan"]
 saar: "In 1924 Satyendra Nath Bose, a young physicist at Dhaka University, derived Planck's radiation law by counting particles of light in a new statistical way and sent his paper directly to Albert Einstein. Einstein translated it into German, had it published, and extended the idea to atoms. This gave rise to 'Bose-Einstein statistics', and in Bose's honour a whole class of particles is called 'bosons'."
 description: "In 1924 Satyendra Nath Bose laid the foundation of Bose-Einstein statistics with a paper sent to Einstein; 'boson' particles are named after him."
 tags: ["satyendra-nath-bose", "bose-einstein-statistics", "boson", "physics", "quantum", "indian-science", "albert-einstein"]
-series: { id: vigyan-kala-aur-khel, order: 11 }
+series: { id: vigyan-kala-aur-khel, order: 20 }
 sources:
   - title: "Satyendra Nath Bose — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyendra_Nath_Bose

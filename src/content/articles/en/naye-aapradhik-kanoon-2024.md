@@ -9,7 +9,7 @@ kahan: ["New Delhi", "Parliament House", "All of India"]
 saar: "From 1 July 2024 three new criminal laws came into force in India. The Bharatiya Nyaya Sanhita replaced the Indian Penal Code of 1860, the Bharatiya Nagarik Suraksha Sanhita replaced the Code of Criminal Procedure, and the Bharatiya Sakshya Adhiniyam replaced the Indian Evidence Act of 1872. The government described them as freedom from colonial-era laws and a shift 'from punishment to justice', while critics raised questions about police powers and the lack of debate in Parliament."
 description: "In force from 1 July 2024, the BNS, BNSS and BSA replaced the IPC, CrPC and Evidence Act — the main changes and the debate around them."
 tags: ["new-criminal-laws", "bharatiya-nyaya-sanhita", "bnss", "sakshya-adhiniyam", "legal-reform", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 33 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 49 }
 sources:
   - title: "Bharatiya Nyaya Sanhita — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bharatiya_Nyaya_Sanhita

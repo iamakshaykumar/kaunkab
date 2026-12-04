@@ -8,7 +8,7 @@ kahan: [भारत, वाराणसी, वडोदरा, उत्तर
 saar: 7 अप्रैल से 12 मई 2014 तक नौ चरणों में हुए 16वीं लोकसभा के चुनाव में लगभग 83.4 करोड़ पंजीकृत मतदाता थे और 66.4 प्रतिशत मतदान हुआ, जो तब तक का सबसे अधिक था। 16 मई को आए नतीजों में भाजपा ने 282 सीटें जीतकर 1984 के बाद पहली बार किसी एक दल को अपने दम पर बहुमत दिलाया, जबकि कांग्रेस 44 सीटों पर सिमट गई। 26 मई 2014 को नरेंद्र मोदी प्रधानमंत्री बने।
 description: 2014 का लोकसभा चुनाव — नौ चरण, 66.4% मतदान, भाजपा को 282 सीटें, कांग्रेस को 44, पहली बार नोटा और 30 साल बाद एक दल का बहुमत।
 tags: [aam-chunav, lok-sabha, chunav-aayog, bhajpa, congress, loktantra, swatantra-bharat, "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 15 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 23 }
 sources:
   - title: "2014 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/2014_Indian_general_election

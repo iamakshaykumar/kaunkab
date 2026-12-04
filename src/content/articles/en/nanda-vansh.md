@@ -7,7 +7,7 @@ kaun: ["Mahapadma Nanda", "Dhana Nanda", "Chandragupta Maurya", "Chanakya", "Ale
 kahan: ["Pataliputra", "Magadha", "Kalinga", "Beas river (Punjab)"]
 saar: Around 345 BCE, Mahapadma Nanda laid the foundation of the Nanda dynasty on the throne of Magadha. The Nandas built the first large empire in the Ganges plain, whose huge army and immense wealth were discussed even by Greek writers. Around 322 BCE, Chandragupta Maurya removed the last Nanda king, Dhana Nanda, and founded the Maurya dynasty.
 tags: ["nanda", "magadha", "maurya", "mahajanapada", "bihar"]
-series: { id: vaidik-se-magadh, order: 16 }
+series: { id: vaidik-se-magadh, order: 28 }
 sources:
   - title: "Nanda Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nanda_Empire

@@ -9,7 +9,7 @@ kahan: ["New Delhi", "New Parliament Building", "Central Vista", "Lok Sabha", "R
 saar: "On 28 May 2023 Prime Minister Narendra Modi inaugurated the new Parliament building in New Delhi. In September 2023 the first bill introduced in this building became the Constitution (106th Amendment) — the 'Nari Shakti Vandan Adhiniyam' — which reserves one-third of seats for women in the Lok Sabha, the state legislative assemblies and the Delhi assembly. The Lok Sabha passed it 454–2 and the Rajya Sabha 214–0, and it received the President's assent on 28 September 2023. The reservation is to take effect after the next census and delimitation."
 description: "The new Parliament building opened on 28 May 2023 and the first major law passed there: the Nari Shakti Vandan Adhiniyam reserving a third of seats for women."
 tags: ["nari-shakti-vandan-adhiniyam", "womens-reservation", "parliament-building", "constitutional-amendment", "central-vista", "independent-india", "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 28 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 44 }
 sources:
   - title: "Women's Reservation Bill — Wikipedia"
     url: https://en.wikipedia.org/wiki/Women%27s_Reservation_Bill

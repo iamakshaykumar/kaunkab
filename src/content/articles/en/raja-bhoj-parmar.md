@@ -8,7 +8,7 @@ kaun: ["Raja Bhoj", "Sindhuraja", "Munja", "Jayasimha I"]
 kahan: ["Dhar", "Malwa", "Bhojpur (Raisen)", "Ujjain"]
 saar: "Raja Bhoj of the Paramara dynasty ruled Malwa from Dhar from about 1010 to 1055 CE. Besides being a warrior, he is famous as a scholar and patron of the arts. Several works on grammar, poetics and architecture are linked with his name, and the grand Shiva temple at Bhojpur is regarded as his gift."
 tags: ["paramara", "malwa", "madhya-pradesh", "literature", "architecture"]
-series: { id: harsh-se-tarain, order: 14 }
+series: { id: harsh-se-tarain, order: 19 }
 sources:
   - title: "Bhoja — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhoja

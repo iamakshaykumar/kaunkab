@@ -9,7 +9,7 @@ kahan: ["Anandpur Sahib", "Sarsa river", "Chamkaur Sahib", "Morinda", "Sirhind (
 saar: "The Chaar Sahibzade were the four sons of Guru Gobind Singh. After leaving Anandpur in December 1704, the elder sons Ajit Singh and Jujhar Singh were killed fighting the Mughal army at the Battle of Chamkaur. The younger sons Zorawar Singh and Fateh Singh, aged about nine and six, were put to death on the orders of Wazir Khan, the faujdar of Sirhind, for refusing to give up their faith. Since 2022 the Government of India has marked 26 December as 'Veer Bal Diwas'."
 description: "The martyrdom of Guru Gobind Singh's four sons — the Battle of Chamkaur, the sacrifice of the younger Sahibzade at Sirhind, Fatehgarh Sahib and Veer Bal Diwas."
 tags: ["chaar-sahibzade", "guru-gobind-singh", "chamkaur", "sirhind", "fatehgarh-sahib", "veer-bal-diwas", "sikh-history"]
-series: { id: sikh-itihas, order: 10 }
+series: { id: sikh-itihas, order: 12 }
 sources:
   - title: "Battle of Chamkaur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Chamkaur

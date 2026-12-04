@@ -9,7 +9,7 @@ kahan: ["Bandlapalli (Anantapur, Andhra Pradesh)", "Rural India", "Maharashtra"]
 saar: "The National Rural Employment Guarantee Act 2005 gave every rural household the legal right to at least 100 days of wage employment a year. It was launched in 200 districts on 2 February 2006 from Bandlapalli village in Andhra Pradesh, and by 2008 it covered all of rural India. In 2009 it was renamed after Mahatma Gandhi. In December 2025 Parliament passed the 'Viksit Bharat — Guarantee for Rozgar and Ajeevika Mission (Gramin)' Act to replace it."
 description: "The story of MGNREGA, which gave villages a legal guarantee of 100 days of work: its launch, provisions, impact, debates and the new law of 2025."
 tags: ["mgnrega", "nrega", "rural-employment", "poverty-alleviation", "panchayat", "2005", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 7 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 8 }
 sources:
   - title: "Mahatma Gandhi National Rural Employment Guarantee Act, 2005 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi_National_Rural_Employment_Guarantee_Act,_2005

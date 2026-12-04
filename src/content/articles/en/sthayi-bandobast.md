@@ -7,7 +7,7 @@ kaun: ["Lord Cornwallis", "John Shore", "Thomas Munro", "Holt Mackenzie"]
 kahan: ["Bengal", "Bihar", "Orissa", "Banaras"]
 saar: "In 1793 the Governor-General Lord Cornwallis introduced the Permanent Settlement in Bengal, Bihar and Orissa, under which the land revenue collected from zamindars was fixed forever. It gave birth to the zamindari system, whose effect on rural Indian society lasted for more than a hundred and fifty years."
 tags: ["british-rule", "land-revenue", "zamindari", "east-india-company", "peasants"]
-series: { id: company-raj, order: 10 }
+series: { id: company-raj, order: 17 }
 sources:
   - title: "NCERT, Themes in Indian History Part 3 (Class 12), Chapter: Colonialism and the Countryside — Exploring Official Archives"
   - title: "Bipan Chandra — Modern India, Chapter: British Land Revenue Policy"

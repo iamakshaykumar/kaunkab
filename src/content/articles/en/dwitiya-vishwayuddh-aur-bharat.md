@@ -8,7 +8,7 @@ kahan: ["North Africa", "East Africa", "Italy", "Malaya and Singapore", "Burma",
 saar: "On 3 September 1939 Viceroy Linlithgow declared India a party to the Second World War without consulting Indian leaders. The Indian Army of about two lakh men grew to more than 2.5 million and fought in Africa, Italy and Burma; in 1944 the Japanese offensive was stopped at Imphal and Kohima. The war profoundly changed India's economy, its politics and the future of British rule."
 description: "How India entered the Second World War in 1939–1945, where the Indian Army fought, the battles of Imphal and Kohima, and the war's impact on India's economy."
 tags: ["world-war", "british-rule", "army", "imphal", "kohima", "freedom-struggle", "economy"]
-series: { id: azadi-ki-raah, order: 27 }
+series: { id: azadi-ki-raah, order: 32 }
 sources:
   - title: "India in World War II — Wikipedia"
     url: https://en.wikipedia.org/wiki/India_in_World_War_II

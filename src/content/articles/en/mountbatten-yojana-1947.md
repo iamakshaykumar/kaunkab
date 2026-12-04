@@ -9,7 +9,7 @@ kahan: ["New Delhi", "London", "Punjab", "Bengal", "North-West Frontier Province
 saar: "On 3 June 1947 Viceroy Lord Mountbatten announced the plan to divide British India into two dominions — India and Pakistan. On its basis the British Parliament passed the Indian Independence Act, which received royal assent on 18 July 1947, and power was transferred on 15 August 1947. The new border of Punjab and Bengal was drawn by Cyril Radcliffe, and it was announced on 17 August."
 description: "The provisions of the Mountbatten Plan of 3 June 1947, the Indian Independence Act 1947 and the Radcliffe Line — the whole process of Partition in simple language."
 tags: ["mountbatten-plan", "indian-independence-act", "radcliffe-line", "partition", "independence-1947", "british-rule"]
-series: { id: azadi-ki-raah, order: 41 }
+series: { id: azadi-ki-raah, order: 54 }
 sources:
   - title: "Indian Independence Act 1947 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Independence_Act_1947

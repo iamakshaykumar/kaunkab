@@ -8,7 +8,7 @@ kaun: ["Faxian (Fa-Hien)", "Daojing", "Chandragupta II"]
 kahan: ["Chang'an (China)", "Khotan", "Gandhara", "Mathura", "Pataliputra", "Bodh Gaya", "Tamralipti", "Sri Lanka"]
 saar: "The Chinese Buddhist monk Faxian set out on foot from China in 399 CE in search of the Buddhist Vinaya texts and reached India through Central Asia. After spending about ten years in India, he returned to China by sea via Sri Lanka in 412 CE. His travel account gives a rare glimpse of north India in the time of Chandragupta II."
 tags: ["traveller", "china", "gupta", "buddhism", "magadha"]
-series: { id: maurya-se-gupta, order: 19 }
+series: { id: maurya-se-gupta, order: 26 }
 sources:
   - title: "Faxian — Wikipedia"
     url: https://en.wikipedia.org/wiki/Faxian

@@ -8,7 +8,7 @@ kahan: ["चिंगरी नवाटोली (गुमला)", "रां
 saar: अप्रैल 1914 में छोटानागपुर (आज का झारखंड) के गुमला क्षेत्र के युवा उराँव जतरा भगत ने घोषणा की कि सर्वोच्च देवता धर्मेश ने उन्हें संदेश दिया है। उन्होंने भूत-प्रेत की पूजा, बलि, शराब और मांस छोड़ने तथा ज़मींदारों के लिए बेगार और लगान बंद करने का आह्वान किया। यह धार्मिक सुधार जल्दी ही 'लगान-बंदी' आंदोलन बन गया। जतरा की गिरफ़्तारी के बाद भी आंदोलन चलता रहा और 1920 के दशक में टाना भगत गांधी के अनुयायी बनकर खादी, चरखा और तिरंगे को अपनाने लगे।
 description: टाना भगत आंदोलन (1914) — जतरा भगत के नेतृत्व में उराँव आदिवासियों का धार्मिक सुधार, लगान-बंदी और गांधीवादी सत्याग्रह।
 tags: [swatantrata-sangram, adivasi-andolan, tana-bhagat, oraon, jharkhand, chhotanagpur, gandhi]
-series: { id: angrezon-ke-viruddh-vidroh, order: 26 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 37 }
 sources:
   - title: "Oraon Tana Vagat Movement — Banglapedia"
     url: https://en.banglapedia.org/index.php/Oraon_Tana_Vagat_Movement

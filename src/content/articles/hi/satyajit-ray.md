@@ -8,7 +8,7 @@ kahan: [कलकत्ता, शांतिनिकेतन, लंदन, 
 saar: 2 मई 1921 को कलकत्ता में जन्मे सत्यजीत राय भारत के सबसे प्रसिद्ध फ़िल्मकारों में गिने जाते हैं। 1955 में आई उनकी पहली फ़िल्म 'पथेर पांचाली' ने 1956 के कान फ़िल्म समारोह में पुरस्कार जीतकर भारतीय सिनेमा को दुनिया के नक़्शे पर ला दिया। उन्होंने 36 फ़िल्में बनाईं, संगीत रचा, फेलूदा और प्रोफ़ेसर शंकु जैसे पात्र रचे। 1992 में उन्हें मानद ऑस्कर और भारत रत्न मिला, और उसी वर्ष 23 अप्रैल को उनका निधन हुआ।
 description: "सत्यजीत राय का जीवन और सिनेमा: 'पथेर पांचाली' (1955), अपु त्रयी, 'चारुलता', फेलूदा, और 1992 का मानद ऑस्कर व भारत रत्न।"
 tags: [satyajit-ray, cinema, pather-panchali, bangla-sahitya, kolkata, swatantra-bharat, jeevani]
-series: { id: vigyan-kala-aur-khel, order: 17 }
+series: { id: vigyan-kala-aur-khel, order: 28 }
 sources:
   - title: "Satyajit Ray — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyajit_Ray

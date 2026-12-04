@@ -11,7 +11,7 @@ saar: "पेशवाओं के अधीन मराठा शक्ति
 description: "बालाजी विश्वनाथ, बाजीराव प्रथम और नानासाहेब के अधीन मराठा शक्ति कैसे फैली: चौथ-सरदेशमुखी, मालवा, दिल्ली 1737, अटक 1758, पानीपत 1761। संक्षिप्त टिप्पणी सहित।"
 wikidata: Q83618
 tags: [maratha, peshwa, samrajya-vistar]
-series: { id: maratha-shakti, order: 12 }
+series: { id: maratha-shakti, order: 18 }
 sources:
   - title: "जी. एस. सरदेसाई — न्यू हिस्ट्री ऑफ द मराठाज (New History of the Marathas, भाग 2)"
     url: https://archive.org/details/in.ernet.dli.2015.42468

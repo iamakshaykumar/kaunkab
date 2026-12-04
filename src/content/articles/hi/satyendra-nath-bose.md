@@ -8,7 +8,7 @@ kahan: [कलकत्ता, ढाका, बर्लिन, पेरिस
 saar: 1924 में ढाका विश्वविद्यालय के युवा भौतिकशास्त्री सत्येंद्र नाथ बोस ने प्रकाश के कणों को एक नए सांख्यिकीय तरीक़े से गिनकर प्लांक का विकिरण नियम निकाला और अपना शोधपत्र सीधे अल्बर्ट आइंस्टीन को भेजा। आइंस्टीन ने उसका जर्मन अनुवाद कर प्रकाशित करवाया और इस विचार को परमाणुओं तक बढ़ाया। इसी से 'बोस-आइंस्टीन सांख्यिकी' बनी, और बोस के सम्मान में एक पूरी श्रेणी के कणों को 'बोसॉन' कहा जाता है।
 description: सत्येंद्र नाथ बोस ने 1924 में आइंस्टीन को भेजे शोधपत्र से बोस-आइंस्टीन सांख्यिकी की नींव रखी; 'बोसॉन' कण उन्हीं के नाम पर हैं।
 tags: [satyendra-nath-bose, bose-einstein-sankhyiki, boson, bhautiki, quantum, bhartiya-vigyan, albert-einstein]
-series: { id: vigyan-kala-aur-khel, order: 11 }
+series: { id: vigyan-kala-aur-khel, order: 20 }
 sources:
   - title: "Satyendra Nath Bose — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyendra_Nath_Bose

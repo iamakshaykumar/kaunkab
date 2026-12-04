@@ -9,7 +9,7 @@ kahan: ["Qissa Khwani Bazaar (Peshawar)", "North-West Frontier Province", "Abbot
 saar: "On 23 April 1930, British troops opened fire on an unarmed crowd gathered in Peshawar's Qissa Khwani Bazaar to protest the arrest of Khan Abdul Ghaffar Khan and other leaders. Official figures put the deaths at about 20, while local and nationalist sources put them in the hundreds. On the same day, soldiers of the Garhwal Rifles led by Havildar Chandra Singh Garhwali refused to fire on the unarmed people."
 description: "The Qissa Khwani Bazaar firing in Peshawar on 23 April 1930, the Garhwali soldiers' refusal to fire, and the story of Chandra Singh Garhwali."
 tags: ["qissa-khwani-bazaar", "peshawar", "chandra-singh-garhwali", "garhwal-rifles", "khudai-khidmatgar", "civil-disobedience", "1930"]
-series: { id: azadi-ki-raah, order: 25 }
+series: { id: azadi-ki-raah, order: 26 }
 sources:
   - title: "Qissa Khwani massacre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Qissa_Khwani_massacre

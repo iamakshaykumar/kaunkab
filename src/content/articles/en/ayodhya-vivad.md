@@ -9,7 +9,7 @@ kahan: ["Ayodhya (Uttar Pradesh)", "Faizabad", "Lucknow", "Dhannipur (Ayodhya di
 saar: "Many Hindus believe that the land in Ayodhya on which the 16th-century Babri Masjid stood is the birthplace of Lord Rama; it was the subject of a legal and political dispute for decades. On 6 December 1992 a crowd of kar sevaks demolished the mosque, after which riots broke out in the country. On 9 November 2019 a five-judge bench of the Supreme Court unanimously ordered that the disputed 2.77 acres be given to a trust for building a temple and that a separate 5 acres be given for a mosque. On 22 January 2024 the consecration (pran-pratishtha) of Ram Lalla took place in the new Ram temple."
 description: "The Ayodhya dispute: the Babri Masjid demolition of 6 December 1992, the Supreme Court verdict of 9 November 2019, and the consecration of 22 January 2024."
 tags: ["ayodhya", "babri-masjid", "ram-janmabhoomi", "supreme-court", "ram-temple", "independent-india"]
-series: { id: badalta-bharat, order: 29 }
+series: { id: badalta-bharat, order: 31 }
 sources:
   - title: "Ayodhya dispute — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ayodhya_dispute

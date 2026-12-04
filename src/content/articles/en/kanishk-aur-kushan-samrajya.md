@@ -7,7 +7,7 @@ kaun: ["Kanishka I", "Ashvaghosha", "Charaka", "Vasumitra", "Nagarjuna"]
 kahan: ["Purushapura (Peshawar)", "Mathura", "Kashmir", "Taxila"]
 saar: "In the first and second centuries CE, the Kushan emperor Kanishka ruled a vast empire stretching from Central Asia to the Gangetic plain. He controlled the Silk Route and patronised Gandhara and Mathura art as well as Mahayana Buddhism."
 tags: ["empire", "silk-route", "buddhism", "art"]
-series: { id: maurya-se-gupta, order: 9 }
+series: { id: maurya-se-gupta, order: 11 }
 sources:
   - title: "NCERT, Themes in Indian History Part I (Class 12), Chapter 2: Kings, Farmers and Towns"
     url: https://ncert.nic.in/textbook/pdf/lehs102.pdf

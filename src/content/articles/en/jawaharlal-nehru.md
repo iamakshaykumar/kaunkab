@@ -8,7 +8,7 @@ kaun: ["Jawaharlal Nehru", "Motilal Nehru", "Kamala Nehru", "Indira Gandhi", "Ma
 kahan: ["Allahabad", "Harrow", "Cambridge", "Lahore", "Ahmednagar Fort", "New Delhi"]
 saar: "Born in Allahabad on 14 November 1889, Jawaharlal Nehru was among Gandhiji's closest associates and moved the resolution for 'Purna Swaraj' at the 1929 Lahore session. He spent more than nine years in jail during the movement and wrote books such as 'The Discovery of India'. As India's first Prime Minister from 1947 to 1964 he laid the foundations of democracy, planning, scientific institutions and non-alignment."
 tags: ["jawaharlal-nehru", "freedom-struggle", "congress", "prime-minister", "independent-india", "biography"]
-series: { id: aazadi-ke-nayak, order: 7 }
+series: { id: aazadi-ke-nayak, order: 11 }
 sources:
   - title: "Jawaharlal Nehru — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jawaharlal_Nehru

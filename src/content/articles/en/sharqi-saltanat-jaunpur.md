@@ -7,7 +7,7 @@ kaun: ["Malik Sarwar (Khwaja Jahan)", "Mubarak Shah", "Ibrahim Shah Sharqi", "Ma
 kahan: ["Jaunpur (Uttar Pradesh)", "Kannauj", "Bihar", "Delhi"]
 saar: "When the Tughluq Sultanate weakened, Malik Sarwar founded the Sharqi Sultanate at Jaunpur in 1394. Lasting about 85 years, this sultanate patronised unique buildings such as the Atala Mosque, as well as scholars and music, because of which Jaunpur was called 'Shiraz-i-Hind'; in 1479 Bahlul Lodi conquered it."
 tags: ["sultanate-period", "sharqi-dynasty", "jaunpur", "uttar-pradesh", "architecture", "music"]
-series: { id: kshetriya-shaktiyan, order: 5 }
+series: { id: kshetriya-shaktiyan, order: 6 }
 sources:
   - title: "Jaunpur Sultanate — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jaunpur_Sultanate

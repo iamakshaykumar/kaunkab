@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, "भारत मंडपम (प्रग�
 saar: भारत ने 1 दिसंबर 2022 से 30 नवंबर 2023 तक G20 की अध्यक्षता की और "वसुधैव कुटुम्बकम — एक पृथ्वी, एक परिवार, एक भविष्य" को इसका विषय बनाया। देश के लगभग 60 शहरों में 200 से अधिक बैठकें हुईं। 9–10 सितंबर 2023 को नई दिल्ली के भारत मंडपम में हुए शिखर सम्मेलन में अफ़्रीकी संघ को G20 का स्थायी सदस्य बनाया गया और नई दिल्ली नेताओं की घोषणा सर्वसम्मति से स्वीकार हुई।
 description: भारत की G20 अध्यक्षता (2022–23), 9–10 सितंबर 2023 का नई दिल्ली शिखर सम्मेलन, अफ़्रीकी संघ की सदस्यता और नई दिल्ली घोषणा।
 tags: [g20, videsh-niti, nai-dilli, africi-sangh, vasudhaiva-kutumbakam, swatantra-bharat, "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 31 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 47 }
 sources:
   - title: "2023 G20 New Delhi summit — Wikipedia"
     url: https://en.wikipedia.org/wiki/2023_G20_New_Delhi_summit

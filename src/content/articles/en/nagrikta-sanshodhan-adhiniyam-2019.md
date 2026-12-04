@@ -8,7 +8,7 @@ kahan: ["New Delhi", "Assam", "Shaheen Bagh", "Jamia Millia Islamia", "Kerala", 
 saar: "The Citizenship (Amendment) Act 2019 changed the Citizenship Act of 1955 to ease the path to citizenship for Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants who came to India from Afghanistan, Bangladesh and Pakistan by 31 December 2014. The government called it a humanitarian step for persecuted minorities in neighbouring countries, while critics objected to discrimination on the basis of religion and to its link with the National Register of Citizens. Protests were held across the country against the law; its rules were notified on 11 March 2024."
 description: "The provisions of the Citizenship (Amendment) Act 2019, the arguments of the government and critics, nationwide protests, court challenges and the 2024 rules."
 tags: ["caa", "citizenship-law", "parliament", "protests", "supreme-court", "nrc", "independent-india", "2019"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 23 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 36 }
 sources:
   - title: "Citizenship (Amendment) Act, 2019 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Citizenship_(Amendment)_Act,_2019

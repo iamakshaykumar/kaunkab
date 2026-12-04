@@ -7,7 +7,7 @@ kaun: [जवाहरलाल नेहरू, चाऊ एन-लाई, ए
 kahan: [पेकिंग (बीजिंग), नई दिल्ली, तिब्बत, यातुंग, ग्यांत्से, गारतोक, कालिम्पोंग, बांडुंग]
 saar: 29 अप्रैल 1954 को पेकिंग में भारत और चीन ने 'तिब्बत क्षेत्र और भारत के बीच व्यापार और आवागमन' पर समझौता किया, जिसकी प्रस्तावना में शांतिपूर्ण सह-अस्तित्व के पाँच सिद्धांत — पंचशील — लिखे गए। इसी दौर में 'हिंदी-चीनी भाई-भाई' का नारा लोकप्रिय हुआ, पर आठ वर्ष की अवधि वाला यह समझौता जून 1962 में समाप्त हो गया और उसी साल अक्टूबर में दोनों देशों के बीच युद्ध छिड़ गया।
 tags: [panchsheel, bharat-china-sambandh, videsh-niti, tibbat, nehru, gutnirpeksh-andolan, swatantra-bharat]
-series: { id: naye-bharat-ka-nirman, order: 9 }
+series: { id: naye-bharat-ka-nirman, order: 14 }
 sources:
   - title: "1954 Sino-Indian Agreement — Wikipedia"
     url: https://en.wikipedia.org/wiki/1954_Sino-Indian_Agreement

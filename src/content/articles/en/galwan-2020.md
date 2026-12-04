@@ -9,7 +9,7 @@ kahan: ["Galwan Valley", "Eastern Ladakh", "Patrolling Point 14", "Pangong Tso",
 saar: "In April–May 2020 Indian and Chinese soldiers came face to face at several places along the Line of Actual Control (LAC) in eastern Ladakh. In a violent clash in the Galwan Valley on the night of 15 June 2020, 20 Indian soldiers including Colonel B. Santosh Babu were killed; China later acknowledged the deaths of 4 of its soldiers. It was the first deadly clash on the India–China border in about 45 years. After long military and diplomatic talks the armies pulled back in phases, and in October 2024 an agreement was reached on patrolling in Depsang and Demchok."
 description: "The Galwan Valley clash of 15 June 2020, the India–China military standoff in eastern Ladakh, the claims of both sides, the talks and the 2024 patrolling agreement."
 tags: ["galwan", "india-china-relations", "ladakh", "line-of-actual-control", "indian-army", "border-dispute", "independent-india", "2020"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 25 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 40 }
 sources:
   - title: "2020 Galwan Valley clash — Wikipedia"
     url: https://en.wikipedia.org/wiki/2020_Galwan_Valley_clash

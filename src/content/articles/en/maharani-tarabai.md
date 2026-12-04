@@ -8,7 +8,7 @@ kaun: ["Maharani Tarabai", "Chhatrapati Rajaram", "Shivaji II", "Aurangzeb", "Dh
 kahan: ["Sinhagad", "Satara", "Panhala", "Vishalgad", "Malwa", "Gujarat", "Khed", "Kolhapur"]
 saar: "After the death of Chhatrapati Rajaram in March 1700, his wife Tarabai declared her young son Shivaji II Chhatrapati and, as regent, led the Maratha struggle against Aurangzeb's huge army. Until Aurangzeb's death in 1707 Maratha power not only survived but spread into Mughal territories."
 tags: ["maratha", "heroine", "aurangzeb", "deccan", "kolhapur"]
-series: { id: maratha-shakti, order: 10 }
+series: { id: maratha-shakti, order: 16 }
 sources:
   - title: "Tarabai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tarabai

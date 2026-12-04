@@ -8,7 +8,7 @@ kaun: ["Chhatrapati Rajaram", "Aurangzeb", "Zulfiqar Khan", "Santaji Ghorpade", 
 kahan: ["Raigad", "Jinji (Tamil Nadu)", "Vishalgad", "Satara", "Sinhagad", "Dodderi"]
 saar: "In 1689, with Sambhaji captured and Raigad under siege, his younger brother Rajaram took the reins of the Maratha state and made the Jinji fort in the far south its centre. The siege of Jinji, which lasted about eight years, kept the Mughal army tied down, while commanders such as Santaji and Dhanaji carried out guerrilla attacks on the Mughals from Maharashtra to Karnataka."
 tags: ["maratha", "maharashtra", "mughal-empire", "aurangzeb", "south-india", "tamil-nadu", "war"]
-series: { id: maratha-shakti, order: 9 }
+series: { id: maratha-shakti, order: 14 }
 sources:
   - title: "Rajaram I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajaram_I

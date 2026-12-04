@@ -8,7 +8,7 @@ kaun: ["Murshid Quli Khan", "Shuja-ud-din", "Sarfaraz Khan", "Alivardi Khan", "R
 kahan: ["Murshidabad", "Dhaka", "Giria", "Orissa", "Bihar", "Calcutta"]
 saar: "The Mughal diwan Murshid Quli Khan became governor of Bengal in 1717 and laid the foundation of an almost independent nawabi from Murshidabad. Alivardi Khan seized power in 1740 and spent ten years battling Maratha invasions. In 1756 his grandson Siraj-ud-Daulah became nawab, and with his defeat at Plassey in 1757 this independent nawabi came to an end."
 tags: ["bengal", "bihar", "nawab", "mughal-decline", "east-india-company", "maratha"]
-series: { id: mughal-shikhar-aur-patan, order: 14 }
+series: { id: mughal-shikhar-aur-patan, order: 23 }
 sources:
   - title: "Nawab of Bengal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nawab_of_Bengal

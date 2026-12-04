@@ -8,7 +8,7 @@ kaun: ["Nana Phadnavis", "Peshwa Narayanrao", "Sawai Madhavrao", "Raghunathrao",
 kahan: ["Satara", "Pune", "Panipat", "Salbai", "Kharda", "Menavali"]
 saar: Balaji Janardan Bhanu, known as Nana Phadnavis, was the real manager of the Peshwa government at Pune for about three decades after the murder of Peshwa Narayanrao in 1773. Through the 'Barbhai' council, financial management and diplomacy, he blocked the alliance between Raghunathrao and the British and kept the Maratha confederacy together. After his death on 13 March 1800, Maratha power quickly fell apart.
 tags: ["maratha", "peshwa", "diplomacy", "anglo-maratha-war", "pune"]
-series: { id: maratha-shakti, order: 20 }
+series: { id: maratha-shakti, order: 29 }
 sources:
   - title: "Nana Fadnavis — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nana_Fadnavis

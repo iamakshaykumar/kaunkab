@@ -8,7 +8,7 @@ kahan: [फ़रीदपुर, मदारीपुर, बहादुर�
 saar: फ़राइज़ी आंदोलन 1818 में हाजी शरीयतुल्लाह ने पूर्वी बंगाल के फ़रीदपुर क्षेत्र में शुरू किया। आरंभ में यह मुसलमानों से अनिवार्य धार्मिक कर्तव्यों (फ़राइज़) के पालन का सुधार आंदोलन था, पर उनके बेटे दूदू मियाँ के नेतृत्व में यह ज़मींदारों और नील बागान मालिकों के ख़िलाफ़ किसानों का संगठित आंदोलन बन गया।
 description: "1818 में हाजी शरीयतुल्लाह द्वारा शुरू फ़राइज़ी आंदोलन, जिसे दूदू मियाँ ने पूर्वी बंगाल के किसानों का ज़मींदार-विरोधी संगठन बना दिया।"
 tags: [faraizi-andolan, kisan-andolan, bangal, dharmik-sudhar, angrezi-shasan, zamindari]
-series: { id: angrezon-ke-viruddh-vidroh, order: 5 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 8 }
 sources:
   - title: "Faraizi movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Faraizi_movement

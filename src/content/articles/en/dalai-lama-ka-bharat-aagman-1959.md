@@ -9,7 +9,7 @@ kahan: ["Lhasa", "Norbulingka", "Khenzimane", "Tawang", "Tezpur", "Mussoorie", "
 saar: "In March 1959, amid an uprising against Chinese rule in Lhasa, the 14th Dalai Lama quietly left the Norbulingka palace on the night of 17 March, crossed the Himalaya and reached India at Khenzimane, in today's Arunachal Pradesh, on 31 March. The Nehru government gave him asylum. In April 1959 a Tibetan government in exile was set up in Mussoorie, and it moved to Dharamshala in 1960. Since then McLeod Ganj in Himachal Pradesh has been the centre of the exiled Tibetan community."
 description: "The Dalai Lama's 1959 flight from Lhasa, his arrival in India via Tawang, and the exiled Tibetan community that settled in Dharamshala."
 tags: ["dalai-lama", "tibet", "tibetan-refugees", "dharamshala", "mcleod-ganj", "india-china-relations", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 14 }
+series: { id: naye-bharat-ka-nirman, order: 25 }
 sources:
   - title: "14th Dalai Lama — Wikipedia"
     url: https://en.wikipedia.org/wiki/14th_Dalai_Lama

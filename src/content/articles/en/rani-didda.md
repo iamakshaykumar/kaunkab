@@ -7,7 +7,7 @@ kaun: ["Didda", "Kshemagupta", "Simharaja", "Abhimanyu II", "Nandigupta", "Tribh
 kahan: ["Kashmir", "Srinagar", "Lohara (Poonch region)"]
 saar: "Didda, the daughter of King Simharaja of Lohara, became the queen of King Kshemagupta of Kashmir. After her husband's death in 958 CE she ruled first in the name of her son and then of three grandsons, and from 980 to 1003 CE she herself ruled Kashmir. Kalhana's Rajatarangini shows her as a ruthless but skilful politician."
 tags: ["kashmir", "queen", "rajatarangini", "lohara-dynasty", "woman-ruler"]
-series: { id: harsh-se-tarain, order: 13 }
+series: { id: harsh-se-tarain, order: 18 }
 sources:
   - title: "Didda — Wikipedia"
     url: https://en.wikipedia.org/wiki/Didda

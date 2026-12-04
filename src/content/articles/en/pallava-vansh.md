@@ -8,7 +8,7 @@ kaun: ["Mahendravarman I", "Narasimhavarman I", "Dandin"]
 kahan: ["Kanchipuram", "Mahabalipuram (Mamallapuram)", "Badami"]
 saar: Between the fourth and eighth centuries, the Pallava dynasty laid the foundation of Dravidian temple architecture in South India. In the time of Narasimhavarman I 'Mahamalla', monolithic rathas and magnificent shore temples were made at Mahabalipuram by the sea, carved out of huge granite rocks.
 tags: ["south-india", "temple-art", "dravidian-style"]
-series: { id: prachin-dakshin-bharat, order: 9 }
+series: { id: prachin-dakshin-bharat, order: 11 }
 sources:
   - title: "Group of Monuments at Mahabalipuram — UNESCO World Heritage Centre"
     url: https://whc.unesco.org/en/list/249/

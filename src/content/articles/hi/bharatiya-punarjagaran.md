@@ -7,7 +7,7 @@ kaun: [राजा राममोहन राय, लॉर्ड विल�
 kahan: [कोलकाता, ब्रिस्टल]
 saar: 19वीं शताब्दी के प्रारंभ में राजा राममोहन राय ने कुप्रथाओं, अंधविश्वासों और सती प्रथा के विरुद्ध वैचारिक क्रांति छेड़ी। 1828 में 'ब्रह्म समाज' की स्थापना और 1829 में सती उन्मूलन क़ानून ने आधुनिक भारतीय पुनर्जागरण की आधारशिला रखी।
 tags: [punarjagaran, samaj-sudhar, adhunik-bharat]
-series: { id: sudhar-aur-rashtriya-chetna, order: 1 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 2 }
 sources:
   - title: "NCERT, हमारे अतीत-III (कक्षा 8), अध्याय: महिलाएँ, जाति एवं सुधार"
     url: https://ncert.nic.in/textbook/pdf/hess107.pdf

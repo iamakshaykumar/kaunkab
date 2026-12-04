@@ -7,7 +7,7 @@ kaun: [मोहनदास करमचंद गांधी, कस्तू
 kahan: [डरबन, पीटरमारित्ज़बर्ग, जोहान्सबर्ग, "फ़ीनिक्स (नेटाल)", टॉल्सटॉय फ़ार्म, न्यूकैसल]
 saar: 1893 में एक मुक़दमे के सिलसिले में दक्षिण अफ़्रीका पहुँचे युवा बैरिस्टर मोहनदास गांधी वहाँ 21 वर्ष रहे। पीटरमारित्ज़बर्ग स्टेशन पर हुए अपमान से शुरू हुआ सफ़र नेटाल इंडियन कांग्रेस, 'इंडियन ओपिनियन', फ़ीनिक्स और टॉल्सटॉय फ़ार्म से होता हुआ 1906 के पहले सत्याग्रह तक पहुँचा। 1914 में भारतीयों को कुछ राहत दिलाकर वे भारत लौटे।
 tags: [mahatma-gandhi, dakshin-africa, satyagraha, ahinsa, pravasi-bharatiya, jeevani]
-series: { id: aazadi-ke-nayak, order: 1 }
+series: { id: aazadi-ke-nayak, order: 2 }
 sources:
   - title: "Mahatma Gandhi in South Africa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi_in_South_Africa

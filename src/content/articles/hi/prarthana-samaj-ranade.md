@@ -8,7 +8,7 @@ kahan: [बंबई, पुणे, "निफाड (नासिक)", मह�
 saar: 31 मार्च 1867 को बंबई में डॉ. आत्माराम पांडुरंग और साथियों ने प्रार्थना समाज की स्थापना की, जो ब्राह्मो समाज से प्रेरित एक ईश्वरवादी सुधार आंदोलन था। इसने मूर्तिपूजा और जाति-भेद का विरोध किया और विधवा-विवाह, स्त्री-शिक्षा तथा दलितों की उन्नति के लिए काम किया। न्यायमूर्ति महादेव गोविंद रानडे इसके सबसे प्रभावशाली नेता बने, जिन्होंने समाज-सुधार को राष्ट्रीय उन्नति से जोड़ा।
 description: "1867 में बंबई में बने प्रार्थना समाज, उसके विचारों और न्यायमूर्ति महादेव गोविंद रानडे के समाज-सुधार, अर्थशास्त्र व इतिहास-लेखन का परिचय।"
 tags: [prarthana-samaj, ranade, samaj-sudhar, maharashtra, bhartiya-punarjagaran, angrezi-shasan]
-series: { id: sudhar-aur-rashtriya-chetna, order: 22 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 24 }
 sources:
   - title: "Prarthana Samaj — Wikipedia"
     url: https://en.wikipedia.org/wiki/Prarthana_Samaj

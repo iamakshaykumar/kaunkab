@@ -7,7 +7,7 @@ kaun: [भीकाजी रुस्तम कामा, रुस्तमज
 kahan: [बंबई (मुंबई), लंदन, पेरिस, "स्टुटगार्ट (जर्मनी)", "विशी (फ़्रांस)", "पुणे (मराठा व केसरी ग्रंथालय)"]
 saar: 22 अगस्त 1907 को जर्मनी के स्टुटगार्ट में अंतरराष्ट्रीय समाजवादी कांग्रेस के मंच पर मैडम भीकाजी कामा ने भारत की स्वतंत्रता का झंडा फहराया और दुनिया के सामने भारत की आज़ादी की माँग रखी। बंबई के धनी पारसी परिवार की यह महिला लगभग तीन दशक यूरोप में निर्वासन में रहकर क्रांतिकारी पत्र और विचार भारत भेजती रहीं।
 tags: [swatantrata-sangram, videsh-mein-kranti, rashtriya-dhwaj, india-house, mahila-swatantrata-senani, parsi]
-series: { id: krantikari-andolan, order: 6 }
+series: { id: krantikari-andolan, order: 7 }
 sources:
   - title: "Bhikaiji Cama — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhikaiji_Cama

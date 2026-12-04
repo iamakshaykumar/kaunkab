@@ -7,7 +7,7 @@ kaun: ["Sukaphaa (Chaolung Sukaphaa)", "Sutephaa", "Moran and Borahi communities
 kahan: ["Mong Mao (Yunnan)", "Patkai Hills", "Namrup", "Charaideo (Assam)"]
 saar: "In the thirteenth century the Tai prince Sukaphaa, with his companions, crossed the Patkai Hills and reached the Brahmaputra valley in 1228 and laid the foundation of the Ahom kingdom, which ruled Assam for about six hundred years. The 'Moidams' of the Ahom kings at Charaideo, the capital he founded, became a UNESCO World Heritage Site in 2024."
 tags: ["ahom", "assam", "northeast-india", "dynasty", "world-heritage"]
-series: { id: kshetriya-shaktiyan, order: 1 }
+series: { id: kshetriya-shaktiyan, order: 2 }
 sources:
   - title: "Sukaphaa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sukaphaa

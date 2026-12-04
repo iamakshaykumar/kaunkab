@@ -8,7 +8,7 @@ kahan: ["India", "Varanasi", "Vadodara", "Uttar Pradesh", "New Delhi"]
 saar: "The election to the 16th Lok Sabha, held in nine phases from 7 April to 12 May 2014, had about 834 million registered voters, and turnout was 66.4 per cent, the highest until then. In the results announced on 16 May, the BJP won 282 seats, giving a single party a majority on its own for the first time since 1984, while the Congress was reduced to 44 seats. On 26 May 2014 Narendra Modi became Prime Minister."
 description: "The 2014 Lok Sabha election: nine phases, 66.4% turnout, 282 seats for the BJP, 44 for the Congress, NOTA for the first time and a single-party majority after 30 years."
 tags: ["general-election", "lok-sabha", "election-commission", "bjp", "congress", "democracy", "independent-india", "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 15 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 23 }
 sources:
   - title: "2014 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/2014_Indian_general_election

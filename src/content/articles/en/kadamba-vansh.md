@@ -8,7 +8,7 @@ kaun: ["Mayurasharma", "Kakusthavarman", "Shantivarman", "Kubja"]
 kahan: ["Banavasi (Uttara Kannada, Karnataka)", "Talagunda (Shivamogga, Karnataka)", "Halmidi (Hassan, Karnataka)", "Kanchipuram"]
 saar: "Around 345 CE the Brahmin Mayurasharma, humiliated by the Pallavas, took up arms and laid the foundation of the Kadamba kingdom at Banavasi. The Kadambas are regarded as the first local dynasty to adopt Kannada in governance; the Sanskrit pillar inscription of Talagunda and the Kannada inscription of Halmidi are the main sources of their history."
 tags: ["kadamba", "south-india", "karnataka", "kannada", "inscription", "dynasty", "ancient-india"]
-series: { id: prachin-dakshin-bharat, order: 10 }
+series: { id: prachin-dakshin-bharat, order: 12 }
 sources:
   - title: "Kadamba dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kadamba_dynasty

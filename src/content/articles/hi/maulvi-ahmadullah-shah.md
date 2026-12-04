@@ -8,7 +8,7 @@ kahan: [फ़ैज़ाबाद, लखनऊ, चिनहट, शाहज
 saar: मौलवी अहमदुल्लाह शाह 1857 के संग्राम में अवध के सबसे जुझारू नेताओं में थे। फ़ैज़ाबाद के 'मौलवी' और 'डंका शाह' के नाम से मशहूर इस धार्मिक नेता ने जनता को विद्रोह के लिए तैयार किया, चिनहट और लखनऊ की लड़ाइयों में भाग लिया और लखनऊ छिनने के बाद भी शाहजहाँपुर-रुहेलखंड में लड़ते रहे। 5 जून 1858 को पुवायाँ के राजा के महल के द्वार पर उन्हें गोली मार दी गई।
 description: "1857 में अवध के जुझारू नेता मौलवी अहमदुल्लाह शाह — फ़ैज़ाबाद के 'डंका शाह' — की चिनहट, लखनऊ और शाहजहाँपुर की लड़ाइयाँ।"
 tags: [1857-ka-sangram, ahmadullah-shah, awadh, faizabad, lucknow, angrezi-shasan]
-series: { id: angrezon-ke-viruddh-vidroh, order: 20 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 27 }
 sources:
   - title: "Ahmadullah Shah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahmadullah_Shah

@@ -8,7 +8,7 @@ kahan: ["ओट्टपिडारम (तिरुनेलवेली)", "�
 saar: 5 सितंबर 1872 को तमिलनाडु के ओट्टपिडारम में जन्मे वकील वी. ओ. चिदंबरम पिल्लै ने अक्टूबर 1906 में 'स्वदेशी स्टीम नेविगेशन कंपनी' बनाकर तूतीकोरिन और कोलंबो के बीच ब्रिटिश जहाज़ कंपनी के एकाधिकार को चुनौती दी। 1908 में कोरल मिल हड़ताल के बाद उन पर राजद्रोह का मुक़दमा चला और दो आजीवन कारावास की सज़ा हुई, जो अपील में घटी। जेल में उनसे कोल्हू खिंचवाया गया। उन्हें 'कप्पलोट्टिय तमिऴन' — जहाज़ चलाने वाला तमिल — कहा जाता है।
 description: वी. ओ. चिदंबरम पिल्लै ने 1906 में स्वदेशी जहाज़ कंपनी बनाकर अंग्रेज़ी एकाधिकार को चुनौती दी; राजद्रोह में लंबी सज़ा पाई।
 tags: [swatantrata-sangram, swadeshi-andolan, vo-chidambaram-pillai, tamil-nadu, tuticorin, garam-dal]
-series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 43 }
 sources:
   - title: "V. O. Chidambaram Pillai — Wikipedia"
     url: https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai

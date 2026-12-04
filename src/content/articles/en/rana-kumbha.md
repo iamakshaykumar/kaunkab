@@ -8,7 +8,7 @@ kaun: ["Rana Kumbha", "Rana Mokal", "Mahmud Khalji", "Mandan", "Udai Singh (Uda)
 kahan: ["Chittorgarh", "Kumbhalgarh", "Sarangpur", "Ranakpur", "Mewar (Rajasthan)"]
 saar: "Rana Kumbha, who ruled Mewar from 1433 to 1468, fought long wars with the sultans of Malwa and Gujarat, built the Vijay Stambh of Chittor and the vast fort of Kumbhalgarh, and also wrote works on music and literature himself."
 tags: ["mewar", "rajput", "rajasthan", "fort", "architecture", "rana-kumbha"]
-series: { id: kshetriya-shaktiyan, order: 10 }
+series: { id: kshetriya-shaktiyan, order: 13 }
 sources:
   - title: "Gaurishankar Hirachand Ojha — History of the Udaipur State"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 1"

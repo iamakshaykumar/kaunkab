@@ -8,7 +8,7 @@ kaun: ["Alauddin Khilji", "Jalaluddin Khilji", "Malik Kafur", "Zafar Khan", "Zia
 kahan: ["Delhi", "Siri", "Devagiri", "Ranthambore", "Chittor", "Warangal"]
 saar: "Alauddin Khilji, who ruled the Delhi Sultanate from 1296 to 1316, checked repeated Mongol invasions, created a unique market system that fixed the prices of grain and other goods, and sent military campaigns as far as the Deccan. His rule was harsh, but it gave the Sultanate for the first time the form of a large empire."
 tags: ["delhi-sultanate", "khilji-dynasty", "economy", "mongol", "sultan"]
-series: { id: dilli-saltanat-ki-kahani, order: 9 }
+series: { id: dilli-saltanat-ki-kahani, order: 14 }
 sources:
   - title: "Ziauddin Barani — Tarikh-i-Firozshahi (contemporary account of the market controls)"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 1"

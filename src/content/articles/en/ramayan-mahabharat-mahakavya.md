@@ -8,7 +8,7 @@ kaun: ["Valmiki", "Vedavyasa", "V. S. Sukthankar", "G. H. Bhatt"]
 kahan: ["Bhandarkar Oriental Research Institute (Pune)", "Oriental Institute (Vadodara)"]
 saar: "The Ramayana and the Mahabharata are two Sanskrit epics that Indian tradition calls itihasa. Tradition regards them as the works of Valmiki and Vyasa, while modern scholars see them as texts that kept growing in oral form for centuries, with their main structure taking shape between about 500 BCE and 400 CE. In the twentieth century, critical editions of both were prepared in Pune and Vadodara by comparing thousands of manuscripts."
 tags: ["ramayana", "mahabharata", "sanskrit-literature", "epic", "manuscripts", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 5 }
+series: { id: vaidik-se-magadh, order: 12 }
 sources:
   - title: "Ramayana — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramayana

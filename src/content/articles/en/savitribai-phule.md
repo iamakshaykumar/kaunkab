@@ -7,7 +7,7 @@ kaun: ["Savitribai Phule", "Jyotirao Phule", "Fatima Sheikh", "Tatyasaheb Bhide"
 kahan: ["Naigaon (Satara)", "Pune (Bhide Wada)", "Maharashtra"]
 saar: "In 1848, at Bhide Wada in Pune, Savitribai and Jyotirao Phule started a school for girls, counted among the first girls' schools run by Indians. Their struggle against caste and gender discrimination took the form of the Satyashodhak Samaj in 1873."
 tags: ["social-reform", "women-education", "phule", "satyashodhak-samaj", "maharashtra"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 4 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 5 }
 sources:
   - title: "Dhananjay Keer — Mahatma Jotirao Phooley: Father of the Indian Social Revolution"
   - title: "Rosalind O'Hanlon — Caste, Conflict and Ideology: Mahatma Jotirao Phule and Low Caste Protest in Nineteenth-Century Western India"

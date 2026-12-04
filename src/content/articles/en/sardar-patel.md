@@ -8,7 +8,7 @@ kaun: ["Vallabhbhai Patel", "Vithalbhai Patel", "Mahatma Gandhi", "Jawaharlal Ne
 kahan: ["Nadiad", "Karamsad", "London", "Kheda", "Bardoli", "Ahmedabad", "New Delhi", "Bombay"]
 saar: "Born at Nadiad on 31 October 1875, Vallabhbhai Patel earned the title 'Sardar' through the peasant satyagrahas of Kheda and Bardoli. As independent India's first Deputy Prime Minister and Home Minister, he worked to merge more than 560 princely states into India and laid the foundation of the all-India services. He died in Bombay on 15 December 1950."
 tags: ["sardar-patel", "freedom-struggle", "congress", "peasant-movement", "princely-states-integration", "biography"]
-series: { id: aazadi-ke-nayak, order: 4 }
+series: { id: aazadi-ke-nayak, order: 8 }
 sources:
   - title: "Vallabhbhai Patel — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vallabhbhai_Patel

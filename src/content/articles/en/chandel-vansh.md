@@ -8,7 +8,7 @@ kaun: ["Nannuka", "Yashovarman", "Dhanga", "Vidyadhara", "Kirtivarman", "Madanav
 kahan: ["Bundelkhand", "Khajuraho", "Kalinjar", "Mahoba"]
 saar: "The Chandela dynasty ruled the Bundelkhand region (Jejakabhukti) from the ninth to the fourteenth century. Starting as feudatories of the Pratiharas, the Chandelas became independent and powerful under Yashovarman and Dhanga, Vidyadhara faced Mahmud of Ghazni, and the temples of Khajuraho and the fort of Kalinjar became their greatest marks."
 tags: ["dynasty", "rajput", "chandela-dynasty", "bundelkhand", "madhya-pradesh", "kalinjar"]
-series: { id: harsh-se-tarain, order: 11 }
+series: { id: harsh-se-tarain, order: 16 }
 sources:
   - title: "Chandelas of Jejakabhukti — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chandelas_of_Jejakabhukti

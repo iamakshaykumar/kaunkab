@@ -8,7 +8,7 @@ kaun: ["Bhimrao Ramji Ambedkar", "Ramji Sakpal", "Sayajirao Gaekwad", "Shahu Mah
 kahan: ["Mhow", "Bombay", "New York", "London", "Mahad", "Pune", "Nagpur", "Delhi"]
 saar: "Born on 14 April 1891 in Mhow into a Mahar family, Bhimrao Ambedkar endured the humiliation of untouchability and earned doctorates in economics from Columbia and London. After the Mahad Satyagraha, the Poona Pact and a long struggle for Dalit rights, he became chairman of the Constitution's Drafting Committee and the country's first law minister. On 14 October 1956 he embraced Buddhism at Nagpur along with hundreds of thousands of followers."
 tags: ["bhimrao-ambedkar", "dalit-movement", "constitution", "social-reform", "buddhism", "biography"]
-series: { id: aazadi-ke-nayak, order: 8 }
+series: { id: aazadi-ke-nayak, order: 12 }
 sources:
   - title: "B. R. Ambedkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/B._R._Ambedkar

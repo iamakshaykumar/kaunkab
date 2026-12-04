@@ -7,7 +7,7 @@ kaun: ["Harihara", "Bukka Raya", "Krishnadevaraya"]
 kahan: ["Vijayanagara", "Hampi", "Tungabhadra River"]
 saar: "The Vijayanagara Empire, which arose in South India in the 14th century, became famous for its capital, its temples and its far-flung trade. After the battle of 1565 the capital was ruined, but its architecture can still be seen today at Hampi."
 tags: ["south-india", "empire", "hampi"]
-series: { id: dakshin-ke-rajvansh, order: 9 }
+series: { id: dakshin-ke-rajvansh, order: 15 }
 image:
   src: /images/lekh/vijayanagar-samrajya.webp
   alt: "The stone Garuda chariot in the Vitthala temple complex at Hampi — carved wheels, stone elephants in front and a mandapa behind"

@@ -7,7 +7,7 @@ kaun: [हम्मीरदेव चौहान, जैत्रसिंह,
 kahan: ["रणथंभौर (सवाई माधोपुर, राजस्थान)", झाइन, मालवा, दिल्ली, हिंदूवाट घाटी]
 saar: रणथंभौर के चौहान राजा हम्मीरदेव (लगभग 1283–1301) ने दिल्ली के ख़िलजी सुल्तानों का डटकर सामना किया। जलालुद्दीन ख़िलजी के हमले विफल रहे, पर 1299 में विद्रोही मंगोल सैनिकों को शरण देने के बाद अलाउद्दीन ख़िलजी ने रणथंभौर को घेर लिया। महीनों के घेरे, अकाल और अपने सेनापतियों के दलबदल के बाद जुलाई 1301 में हम्मीर अंतिम युद्ध में मारे गए और क़िला सल्तनत के हाथ चला गया।
 tags: [hammir-dev, ranthambore, chauhan-vansh, alauddin-khilji, dilli-saltanat, rajasthan, rajput]
-series: { id: kshetriya-shaktiyan, order: 2 }
+series: { id: kshetriya-shaktiyan, order: 3 }
 sources:
   - title: "Hammiradeva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hammiradeva

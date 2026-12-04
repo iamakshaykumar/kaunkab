@@ -8,7 +8,7 @@ kaun: ["Ambhi", "Chandragupta Maurya", "Ashoka", "Jivaka", "Alexander Cunningham
 kahan: ["Taxila (Rawalpindi district, Punjab, Pakistan)", "Gandhara"]
 saar: "Taxila, located near Rawalpindi in present-day Pakistan, was the chief city of ancient Gandhara, through which trade routes linking India, Central Asia and Iran passed. Because of its famous teachers it was regarded far and wide as a centre of education. Its ruins have been a UNESCO World Heritage Site since 1980."
 tags: ["gandhara", "education", "city", "archaeology", "world-heritage"]
-series: { id: vaidik-se-magadh, order: 8 }
+series: { id: vaidik-se-magadh, order: 15 }
 sources:
   - title: "Taxila — UNESCO World Heritage Centre"
     url: https://whc.unesco.org/en/list/139/

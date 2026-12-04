@@ -8,7 +8,7 @@ kaun: ["Biswa Singha", "Naranarayan", "Chilarai (Shuklabdhaj)", "Sankardev", "Ra
 kahan: ["Kamata kingdom", "Cooch Behar", "Nilachal Hill (Guwahati)", "Brahmaputra valley", "Koch Hajo"]
 saar: "In the sixteenth century Biswa Singha laid the foundation of the Koch kingdom in north Bengal and western Assam. Under his son King Naranarayan and the commander Chilarai it became the greatest power of the north-east, the Kamakhya temple was rebuilt, and Sankardev's Vaishnava movement received patronage. After 1581 the kingdom split into Cooch Behar and Koch Hajo."
 tags: ["koch-kingdom", "assam", "bengal", "north-east-india", "dynasty", "kamakhya"]
-series: { id: kshetriya-shaktiyan, order: 14 }
+series: { id: kshetriya-shaktiyan, order: 18 }
 sources:
   - title: "Koch dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Koch_dynasty

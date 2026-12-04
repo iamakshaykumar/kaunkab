@@ -8,7 +8,7 @@ kahan: ["श्रीहरिकोटा (आंध्र प्रदेश)"
 saar: 5 नवंबर 2013 को इसरो ने PSLV-C25 रॉकेट से श्रीहरिकोटा से मार्स ऑर्बिटर मिशन (मंगलयान) छोड़ा। लगभग 300 दिन की यात्रा के बाद 24 सितंबर 2014 को यह मंगल की कक्षा में पहुँचा। इसके साथ भारत पहले ही प्रयास में मंगल तक पहुँचने वाला पहला देश और ऐसा करने वाला पहला एशियाई देश बना। लगभग 450 करोड़ रुपये की कम लागत वाला यह यान छह महीने के लिए बना था, पर लगभग आठ साल तक काम करता रहा।
 description: मंगलयान — 5 नवंबर 2013 को प्रक्षेपित भारत का मार्स ऑर्बिटर मिशन, जो 24 सितंबर 2014 को पहले ही प्रयास में मंगल की कक्षा में पहुँचा।
 tags: [mangalyaan, isro, antriksh, mangal-grah, vigyan, pslv, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 13 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
 sources:
   - title: "Mars Orbiter Mission — ISRO"
     url: https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html

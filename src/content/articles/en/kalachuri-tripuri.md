@@ -8,7 +8,7 @@ kaun: ["Kokkala I", "Yuvarajadeva I", "Gangeyadeva", "Lakshmikarna (Karna)", "Ya
 kahan: ["Tripuri (Tewar, Jabalpur)", "Dahala (Chedi)", "Varanasi", "Prayaga", "Malwa", "Bundelkhand", "Ratanpur"]
 saar: "The Kalachuris of Tripuri, also called the Kalachuris of Chedi or Dahala, ruled central India from Tripuri near Jabalpur. This dynasty, earlier subordinate to the Pratiharas and Rashtrakutas, was given the form of an empire by Gangeyadeva (c. 1015–1041), and his son Lakshmikarna (c. 1041–1073) took the title 'Chakravarti' after campaigns from Bengal to Malwa. In the twelfth century the dynasty grew weaker."
 tags: ["kalachuri-dynasty", "madhya-pradesh", "dynasty", "medieval-india", "coins"]
-series: { id: harsh-se-tarain, order: 15 }
+series: { id: harsh-se-tarain, order: 20 }
 sources:
   - title: "Kalachuris of Tripuri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri

@@ -7,7 +7,7 @@ kaun: [उदियन चेरलातन, नेडुम चेरलात
 kahan: [करूर (वंजी), मुज़िरिस (मुचिरी), पट्टणम, तोंडी, पुगलूर, कोडुंगल्लूर, केरल]
 saar: तमिलकम के तीन प्राचीन राजवंशों में से एक चेर वंश ने आज के केरल और पश्चिमी तमिलनाडु पर शासन किया। संगम कविताएँ इनके राजाओं का गुणगान करती हैं, और इनका बंदरगाह मुज़िरिस काली मिर्च के बदले रोमन सोना लाने वाले व्यापार का बड़ा केंद्र था। नौवीं से बारहवीं सदी तक कोडुंगल्लूर के चेर पेरुमालों ने इस नाम को फिर जीवित रखा।
 tags: [dakshin-bharat, kerala, sangam, vyapar, rom, chera]
-series: { id: prachin-dakshin-bharat, order: 2 }
+series: { id: prachin-dakshin-bharat, order: 3 }
 sources:
   - title: "Chera dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chera_dynasty

@@ -8,7 +8,7 @@ kaun: ["Jawaharlal Nehru", "Zhou Enlai", "N. Raghavan", "Chang Han-fu", "B. R. A
 kahan: ["Peking (Beijing)", "New Delhi", "Tibet", "Yatung", "Gyantse", "Gartok", "Kalimpong", "Bandung"]
 saar: On 29 April 1954 in Peking, India and China signed an agreement on 'Trade and Intercourse between the Tibet Region and India', in whose preamble the five principles of peaceful coexistence — Panchsheel — were written. In this period the slogan 'Hindi-Chini Bhai-Bhai' became popular, but this agreement, with a term of eight years, expired in June 1962 and in October of the same year war broke out between the two countries.
 tags: ["panchsheel", "india-china-relations", "foreign-policy", "tibet", "nehru", "non-aligned-movement", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 9 }
+series: { id: naye-bharat-ka-nirman, order: 14 }
 sources:
   - title: "1954 Sino-Indian Agreement — Wikipedia"
     url: https://en.wikipedia.org/wiki/1954_Sino-Indian_Agreement

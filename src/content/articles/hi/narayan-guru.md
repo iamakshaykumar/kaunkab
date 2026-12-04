@@ -7,7 +7,7 @@ kaun: [श्री नारायण गुरु, डॉ. पद्मना�
 kahan: ["चेम्पझंती (तिरुवनंतपुरम, केरल)", "अरुविप्पुरम (नेय्यार नदी, केरल)", "शिवगिरि (वर्कला, केरल)", "आलुवा (अलवाये, केरल)", त्रावणकोर रियासत]
 saar: 1888 में शिवरात्रि की रात श्री नारायण गुरु ने केरल के अरुविप्पुरम में नेय्यार नदी से निकाले गए पत्थर को शिवलिंग के रूप में प्रतिष्ठित किया। उस समय यह अधिकार केवल ब्राह्मणों का माना जाता था। "मनुष्य के लिए एक जाति, एक धर्म, एक ईश्वर" का संदेश देने वाले गुरु ने 1903 में एसएनडीपी योगम की नींव रखी और केरल में जाति-विरोधी सुधार आंदोलन को दिशा दी।
 tags: [samaj-sudhar, chhuachhut-virodh, kerala, travancore, bhakti-aur-darshan]
-series: { id: sudhar-aur-rashtriya-chetna, order: 15 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 17 }
 sources:
   - title: "Narayana Guru — Wikipedia"
     url: https://en.wikipedia.org/wiki/Narayana_Guru

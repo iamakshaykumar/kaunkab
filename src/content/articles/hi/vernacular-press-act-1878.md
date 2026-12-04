@@ -8,7 +8,7 @@ kahan: [कलकत्ता, बंगाल, "ब्रिटिश भार
 saar: 14 मार्च 1878 को वायसराय लॉर्ड लिटन की परिषद ने वर्नाक्यूलर प्रेस एक्ट पारित किया, जो केवल भारतीय भाषाओं के अख़बारों पर लागू होता था। इसके तहत ज़िला मजिस्ट्रेट प्रकाशकों से ज़मानत ले सकता था, आपत्तिजनक सामग्री पर ज़मानत ज़ब्त कर सकता था और उसके फ़ैसले के विरुद्ध अदालत में अपील नहीं हो सकती थी। अंग्रेज़ी अख़बार इससे मुक्त थे, इसलिए इसे भेदभावपूर्ण 'गैगिंग एक्ट' कहा गया। लॉर्ड रिपन के समय 1882 में यह क़ानून रद्द हुआ।
 description: लॉर्ड लिटन का वर्नाक्यूलर प्रेस एक्ट 1878 — प्रावधान, अमृत बाज़ार पत्रिका का रातोंरात अंग्रेज़ी बनना, विरोध और 1882 में रिपन द्वारा रद्द होना।
 tags: [vernacular-press-act, lord-lytton, press-ki-azadi, amrita-bazar-patrika, lord-ripon, british-raj, "1878"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 25 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 28 }
 sources:
   - title: "Vernacular Press Act — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vernacular_Press_Act

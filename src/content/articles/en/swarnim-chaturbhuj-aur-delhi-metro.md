@@ -9,7 +9,7 @@ kahan: ["Delhi", "Mumbai", "Chennai", "Kolkata", "Shahdara–Tis Hazari (Delhi)"
 saar: "During Atal Bihari Vajpayee's government, two major infrastructure projects moved forward in India. The Golden Quadrilateral linked Delhi, Mumbai, Chennai and Kolkata with about 5,846 kilometres of four- to six-lane highways; construction began in earnest around 2001 and the project was declared complete in 2012. On 24 December 2002 the first line of the Delhi Metro, built under the leadership of E. Sreedharan, was inaugurated, opening a new era of urban transport in India."
 description: "The Golden Quadrilateral highway linking Delhi, Mumbai, Chennai and Kolkata, and the Delhi Metro launched in 2002: a new start for Indian infrastructure."
 tags: ["golden-quadrilateral", "delhi-metro", "highways", "infrastructure", "vajpayee", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 1 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 2 }
 sources:
   - title: "Golden Quadrilateral — Wikipedia"
     url: https://en.wikipedia.org/wiki/Golden_Quadrilateral

@@ -8,7 +8,7 @@ kaun: ["M. S. Swaminathan", "Norman Borlaug", "C. Subramaniam", "Lal Bahadur Sha
 kahan: ["Punjab", "Haryana", "Western Uttar Pradesh", "Indian Agricultural Research Institute (Pusa), New Delhi", "Mexico"]
 saar: In the mid-1960s, amid repeated droughts and dependence on food-grain imports, India adopted a new way of farming based on high-yielding dwarf wheat seeds brought from Mexico, chemical fertilisers and irrigation. This 'Green Revolution', associated with M. S. Swaminathan and Norman Borlaug, rapidly increased wheat production in Punjab, Haryana and western Uttar Pradesh, though its environmental and social side effects are also criticised.
 tags: ["green-revolution", "agriculture", "swaminathan", "punjab", "wheat", "economy", "independent-india"]
-series: { id: badalta-bharat, order: 6 }
+series: { id: badalta-bharat, order: 7 }
 sources:
   - title: "Green Revolution in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Green_Revolution_in_India

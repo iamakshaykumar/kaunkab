@@ -8,7 +8,7 @@ kahan: [नई दिल्ली, संसद भवन]
 saar: हिंदू कोड बिल हिंदुओं के विवाह, तलाक़, उत्तराधिकार, गोद लेने और संरक्षकता से जुड़े निजी क़ानूनों को एक लिखित और सुधरे हुए रूप में लाने का प्रयास था। क़ानून मंत्री भीमराव आंबेडकर का व्यापक विधेयक 1951 में भारी विरोध के कारण अटक गया और उन्होंने इस्तीफ़ा दे दिया। पहले आम चुनाव के बाद नेहरू सरकार ने इसे चार अलग क़ानूनों में बाँटकर 1955–56 में पारित कराया, जिनमें हिंदू विवाह अधिनियम 1955 और हिंदू उत्तराधिकार अधिनियम 1956 प्रमुख हैं।
 description: हिंदू कोड बिल की कहानी — आंबेडकर का विधेयक, 1951 का विरोध और इस्तीफ़ा, और 1955–56 में बने हिंदू विवाह व उत्तराधिकार अधिनियम।
 tags: [hindu-code-bill, hindu-vivah-adhiniyam, hindu-uttaradhikar-adhiniyam, bhimrao-ambedkar, jawaharlal-nehru, mahila-adhikar, swatantra-bharat]
-series: { id: naye-bharat-ka-nirman, order: 13 }
+series: { id: naye-bharat-ka-nirman, order: 22 }
 sources:
   - title: "Hindu code bills — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hindu_code_bills

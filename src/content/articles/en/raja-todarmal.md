@@ -8,7 +8,7 @@ kaun: ["Raja Todar Mal", "Akbar", "Sher Shah Suri", "Khwaja Shah Mansur", "Abul 
 kahan: ["Agra", "Fatehpur Sikri", "Gujarat", "Bengal", "Lahore", "Varanasi"]
 saar: "Raja Todar Mal, who began his career under Sher Shah Suri, became Akbar's most famous revenue officer. In the zabt-dahsala system introduced in 1580, cash land revenue was fixed on the basis of ten years' average yield and prices, and it became the backbone of Mughal administration."
 tags: ["mughal-empire", "akbar", "land-revenue", "administration", "todar-mal"]
-series: { id: mughal-samrajya-ka-uday, order: 13 }
+series: { id: mughal-samrajya-ka-uday, order: 16 }
 sources:
   - title: "Abul Fazl — Ain-i-Akbari, trans. H. Blochmann and H. S. Jarrett"
   - title: "Irfan Habib — The Agrarian System of Mughal India, 1556–1707"

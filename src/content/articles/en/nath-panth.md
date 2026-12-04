@@ -8,7 +8,7 @@ kaun: ["Adinath (Shiva)", "Matsyendranath (Machhandarnath)", "Gorakhnath", "Kabi
 kahan: ["Gorakhpur (Uttar Pradesh)", "Maharashtra", "Nepal", "Punjab", "Rajasthan"]
 saar: The Nath Panth is an ancient tradition of Shaiva yogis, which regards Shiva as 'Adinath' and Matsyendranath and Gorakhnath as its early gurus. Organised between about the 11th and 13th centuries, this tradition left a deep mark on hatha yoga, the vernacular 'bani' and the saints of the Bhakti movement.
 tags: ["nath-panth", "gorakhnath", "hatha-yoga", "shaiva", "yoga", "bhakti-movement", "saint-tradition"]
-series: { id: bhakti-aur-sufi, order: 5 }
+series: { id: bhakti-aur-sufi, order: 6 }
 sources:
   - title: "Natha Sampradaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Natha_Sampradaya

@@ -8,7 +8,7 @@ kaun: ["Sarojini Naidu", "Aghorenath Chattopadhyay", "Govindarajulu Naidu", "Mah
 kahan: ["Hyderabad", "London", "Cambridge", "Kanpur", "Dandi", "Dharasana", "Lucknow"]
 saar: "Born in Hyderabad on 13 February 1879, Sarojini Naidu was a well-known poet in English, called the 'Nightingale of India'. Joining the freedom struggle with Gandhiji, she became the first Indian woman to preside over the Congress in 1925, and on 15 August 1947 became Governor of the United Provinces (Uttar Pradesh), the country's first woman Governor."
 tags: ["sarojini-naidu", "freedom-struggle", "congress", "women", "literature", "biography"]
-series: { id: aazadi-ke-nayak, order: 3 }
+series: { id: aazadi-ke-nayak, order: 7 }
 sources:
   - title: "Sarojini Naidu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sarojini_Naidu

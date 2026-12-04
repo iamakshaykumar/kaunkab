@@ -8,7 +8,7 @@ kahan: [टोक्यो, "खंडरा (पानीपत, हरिय�
 saar: 7 अगस्त 2021 को टोक्यो ओलंपिक में नीरज चोपड़ा ने भाला फेंक के फ़ाइनल में 87.58 मीटर की थ्रो से स्वर्ण पदक जीता। यह ओलंपिक में एथलेटिक्स (ट्रैक एंड फ़ील्ड) में भारत का पहला पदक और पहला स्वर्ण था। इसके बाद नीरज ने डायमंड लीग, विश्व चैंपियनशिप और एशियाई खेलों के ख़िताब जीते, पेरिस 2024 में रजत लिया और 2025 में पहली बार 90 मीटर पार किया।
 description: हरियाणा के खंडरा गाँव से टोक्यो के पोडियम तक — नीरज चोपड़ा का ऐतिहासिक भाला फेंक स्वर्ण और उसके बाद की उपलब्धियाँ।
 tags: [neeraj-chopra, olympic, tokyo-2020, bhala-phenk, athletics, khel, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 27 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 43 }
 sources:
   - title: "Neeraj Chopra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Neeraj_Chopra

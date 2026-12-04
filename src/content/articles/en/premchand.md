@@ -9,7 +9,7 @@ kahan: ["Lamhi (Varanasi)", "Banaras", "Gorakhpur", "Kanpur", "Lucknow", "Bombay
 saar: "Dhanpat Rai Srivastava, known to the world as Premchand, is counted among the greatest storytellers of Hindi and Urdu. He wrote more than three hundred stories and over a dozen novels, among them 'Godaan', 'Gaban', 'Nirmala' and 'Rangbhoomi'. In his writing, the lives of peasants, women, Dalits and ordinary people emerged with such truthfulness for the first time."
 description: "The life of Munshi Premchand (1880–1936): the ban on 'Soz-e-Watan', novels like 'Godaan', stories like 'Kafan' and 'Idgah', and his legacy."
 tags: ["premchand", "hindi-literature", "urdu-literature", "short-story", "novel", "godaan", "varanasi"]
-series: { id: vigyan-kala-aur-khel, order: 10 }
+series: { id: vigyan-kala-aur-khel, order: 13 }
 sources:
   - title: "Premchand — Wikipedia"
     url: https://en.wikipedia.org/wiki/Premchand

@@ -10,7 +10,7 @@ kahan: ["Bori Bunder (Mumbai)", "Thane"]
 saar: "India's first passenger train ran on 16 April 1853 from Bori Bunder in Bombay to Thane, a distance of about 34 kilometres. The train, with 14 coaches and about 400 passengers, was pulled by three steam locomotives — Sahib, Sindh and Sultan."
 description: "India's first passenger train ran on 16 April 1853 from Bori Bunder (Bombay) to Thane, about 34 km, with 14 coaches, about 400 passengers and three engines."
 tags: ["british-rule", "railway", "mumbai", "technology", "dalhousie"]
-series: { id: company-raj, order: 21 }
+series: { id: company-raj, order: 37 }
 sources:
   - title: "History of rail transport in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/History_of_rail_transport_in_India

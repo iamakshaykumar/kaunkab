@@ -8,7 +8,7 @@ kahan: ["जंतर-मंतर (नई दिल्ली)", "रामल�
 saar: अप्रैल 2011 में सामाजिक कार्यकर्ता अन्ना हज़ारे ने दिल्ली के जंतर-मंतर पर 'जन लोकपाल' क़ानून की माँग को लेकर अनशन शुरू किया, जो देखते-देखते देशव्यापी भ्रष्टाचार-विरोधी आंदोलन बन गया। अगस्त 2011 में उनकी गिरफ़्तारी और रामलीला मैदान पर 12 दिन के अनशन के बाद संसद ने उनकी प्रमुख माँगों पर सहमति जताई। लंबी बहस के बाद दिसंबर 2013 में लोकपाल और लोकायुक्त विधेयक पारित हुआ और 1 जनवरी 2014 को यह क़ानून बना।
 description: 2011 का अन्ना हज़ारे आंदोलन — जंतर-मंतर, रामलीला मैदान का 12 दिन का अनशन, जन लोकपाल की माँग और लोकपाल व लोकायुक्त अधिनियम 2013।
 tags: [anna-hazare, lokpal, bhrashtachar-virodhi-andolan, jan-andolan, "2011", sansad, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 11 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
 sources:
   - title: "2011 Indian anti-corruption movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/2011_Indian_anti-corruption_movement

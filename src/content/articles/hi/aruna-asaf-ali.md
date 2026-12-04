@@ -8,7 +8,7 @@ kahan: ["कालका (आज हरियाणा)", "गोवालिय
 saar: 9 अगस्त 1942 की सुबह, जब गांधी समेत कांग्रेस के लगभग सभी बड़े नेता गिरफ़्तार कर लिए गए, तब 33 वर्षीय अरुणा आसफ़ अली ने बंबई के गोवालिया टैंक मैदान में तिरंगा फहराकर भारत छोड़ो आंदोलन का बिगुल बजा दिया। इसके बाद वे लगभग चार साल भूमिगत रहकर आंदोलन चलाती रहीं। आज़ादी के बाद वे दिल्ली की पहली महापौर बनीं और 1997 में उन्हें मरणोपरांत भारत रत्न मिला।
 description: "अरुणा आसफ़ अली ने 9 अगस्त 1942 को गोवालिया टैंक मैदान में तिरंगा कैसे फहराया, भूमिगत आंदोलन, दिल्ली की पहली महापौर और भारत रत्न तक का सफ़र।"
 tags: [aruna-asaf-ali, bharat-chhodo-andolan, swatantrata-sangram, mahila-swatantrata-senani, august-kranti-maidan, bharat-ratna]
-series: { id: aazadi-ke-nayak, order: 11 }
+series: { id: aazadi-ke-nayak, order: 23 }
 sources:
   - title: "Aruna Asaf Ali — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aruna_Asaf_Ali

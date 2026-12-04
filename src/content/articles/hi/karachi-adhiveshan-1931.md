@@ -8,7 +8,7 @@ kahan: ["कराची (सिंध, अब पाकिस्तान म�
 saar: मार्च 1931 में सरदार वल्लभभाई पटेल की अध्यक्षता में हुए कांग्रेस के कराची अधिवेशन ने गांधी-इरविन समझौते को मंज़ूरी दी और पहली बार 'मौलिक अधिकारों और राष्ट्रीय आर्थिक कार्यक्रम' का प्रस्ताव पारित किया। जवाहरलाल नेहरू द्वारा तैयार इस प्रस्ताव ने बताया कि स्वतंत्र भारत में आम आदमी के लिए स्वराज का क्या अर्थ होगा, और इसकी कई बातें बाद में भारत के संविधान में दिखाई दीं।
 description: कांग्रेस का कराची अधिवेशन (मार्च 1931), गांधी-इरविन समझौते की मंज़ूरी, भगत सिंह की फाँसी की छाया और मौलिक अधिकारों का ऐतिहासिक प्रस्ताव।
 tags: [karachi-adhiveshan, congress, maulik-adhikar, sardar-patel, jawaharlal-nehru, swatantrata-sangram, "1931"]
-series: { id: azadi-ki-raah, order: 26 }
+series: { id: azadi-ki-raah, order: 28 }
 sources:
   - title: "Karachi Resolution, 1931 — Constitution of India (constitutionofindia.net)"
     url: https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/

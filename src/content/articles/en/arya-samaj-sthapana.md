@@ -8,7 +8,7 @@ kaun: ["Swami Dayananda Saraswati", "Swami Virjanand", "Swami Shraddhanand", "La
 kahan: ["Bombay (Mumbai)", "Tankara (Gujarat)", "Lahore", "Varanasi", "Ajmer"]
 saar: "On 10 April 1875 Swami Dayananda Saraswati founded the Arya Samaj in Bombay. Holding the Vedas to be the highest authority, he opposed idol worship, birth-based caste distinctions and many social evils, and spread his ideas widely through 'Satyarth Prakash'. The Arya Samaj became a major movement for education and social reform in northern India, especially in Punjab."
 tags: ["social-reform", "revival", "religious-reform", "education", "punjab"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 7 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 8 }
 sources:
   - title: "Arya Samaj — Wikipedia"
     url: https://en.wikipedia.org/wiki/Arya_Samaj

@@ -8,7 +8,7 @@ kahan: ["Kalka (today Haryana)", "Gowalia Tank Maidan (today August Kranti Maida
 saar: "On the morning of 9 August 1942, when almost all the senior Congress leaders including Gandhi had been arrested, 33-year-old Aruna Asaf Ali hoisted the tricolour at Bombay's Gowalia Tank Maidan and sounded the bugle of the Quit India Movement. After this she stayed underground for nearly four years, keeping the movement going. After independence she became Delhi's first Mayor, and in 1997 she was posthumously awarded the Bharat Ratna."
 description: "How Aruna Asaf Ali hoisted the tricolour at Gowalia Tank Maidan on 9 August 1942, her underground struggle, and her journey to Delhi's first Mayor and the Bharat Ratna."
 tags: ["aruna-asaf-ali", "quit-india-movement", "freedom-struggle", "women-freedom-fighters", "august-kranti-maidan", "bharat-ratna"]
-series: { id: aazadi-ke-nayak, order: 11 }
+series: { id: aazadi-ke-nayak, order: 23 }
 sources:
   - title: "Aruna Asaf Ali — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aruna_Asaf_Ali

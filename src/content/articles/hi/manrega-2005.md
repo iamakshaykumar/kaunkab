@@ -8,7 +8,7 @@ kahan: ["बंदलापल्ली (अनंतपुर, आंध्र 
 saar: राष्ट्रीय ग्रामीण रोज़गार गारंटी अधिनियम 2005 ने गाँवों के हर परिवार को साल में कम से कम 100 दिन के मज़दूरी वाले काम का क़ानूनी अधिकार दिया। 2 फ़रवरी 2006 को आंध्र प्रदेश के बंदलापल्ली गाँव से 200 ज़िलों में इसकी शुरुआत हुई और 2008 तक यह पूरे ग्रामीण भारत में लागू हो गया। 2009 में इसका नाम महात्मा गांधी के नाम पर रखा गया। दिसंबर 2025 में संसद ने इसकी जगह 'विकसित भारत — रोज़गार और आजीविका गारंटी मिशन (ग्रामीण)' अधिनियम पारित किया।
 description: गाँवों को 100 दिन के रोज़गार की क़ानूनी गारंटी देने वाले मनरेगा की कहानी — शुरुआत, प्रावधान, प्रभाव, विवाद और 2025 में आया नया क़ानून।
 tags: [manrega, nrega, gramin-rozgar, garibi-unmulan, panchayat, "2005", swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 7 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 8 }
 sources:
   - title: "Mahatma Gandhi National Rural Employment Guarantee Act, 2005 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahatma_Gandhi_National_Rural_Employment_Guarantee_Act,_2005

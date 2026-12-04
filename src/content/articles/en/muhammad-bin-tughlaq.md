@@ -8,7 +8,7 @@ kaun: ["Muhammad bin Tughluq", "Ghiyasuddin Tughluq", "Ziauddin Barani", "Ibn Ba
 kahan: ["Delhi", "Daulatabad (Devagiri)", "Tughluqabad", "Thatta (Sindh)"]
 saar: Muhammad bin Tughluq, who ruled the Delhi Sultanate from 1325 to 1351, made bold experiments such as shifting the capital to Daulatabad and issuing a token currency of copper and brass. The plans were grand, but their harsh and hasty execution caused great suffering and the empire began to break up.
 tags: ["delhi-sultanate", "tughluq-dynasty", "sultan", "currency", "economy"]
-series: { id: dilli-saltanat-ki-kahani, order: 11 }
+series: { id: dilli-saltanat-ki-kahani, order: 17 }
 sources:
   - title: "Ziauddin Barani — Tarikh-i-Firoz Shahi (contemporary account)"
   - title: "Ibn Battuta — Rihla (eyewitness account of Muhammad bin Tughluq's court)"

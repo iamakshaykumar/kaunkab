@@ -8,7 +8,7 @@ kaun: ["Vindhyashakti", "Pravarasena I", "Rudrasena II", "Prabhavatigupta", "Pra
 kahan: ["Vidarbha (Maharashtra)", "Nandivardhana (Nagardhan, near Nagpur)", "Pravarapura", "Vatsagulma (Washim)", "Ajanta"]
 saar: "The Vakataka dynasty ruled a large part of the Deccan from the 3rd to the 5th century and was a contemporary and relative of the Guptas. Prabhavatigupta, daughter of Chandragupta II, ruled here as regent, and many of the famous Ajanta caves were made in the reign of King Harishena."
 tags: ["vakataka", "deccan", "maharashtra", "gupta-age", "ajanta", "architecture"]
-series: { id: maurya-se-gupta, order: 13 }
+series: { id: maurya-se-gupta, order: 17 }
 sources:
   - title: "Vakataka dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vakataka_dynasty

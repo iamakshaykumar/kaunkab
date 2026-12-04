@@ -7,7 +7,7 @@ kaun: ["Ahilyabai Holkar", "Malharrao Holkar", "Khanderao Holkar", "Maleerao Hol
 kahan: ["Chondi (Maharashtra)", "Indore", "Maheshwar", "Kashi (Varanasi)", "Malwa"]
 saar: "After losing her husband, father-in-law and son, Ahilyabai Holkar took charge of the Holkar state of Malwa in 1767 and ruled from Maheshwar for about twenty-eight years. She is remembered even today for her just administration, her encouragement of trade and weaving, and for building temples, ghats and dharamshalas across the country, including the Kashi Vishwanath temple."
 tags: ["maratha", "holkar", "malwa", "heroine", "temple-building", "good-governance"]
-series: { id: maratha-shakti, order: 18 }
+series: { id: maratha-shakti, order: 27 }
 sources:
   - title: "Ahilyabai Holkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahilyabai_Holkar

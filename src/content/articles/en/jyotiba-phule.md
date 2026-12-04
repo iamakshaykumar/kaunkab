@@ -8,7 +8,7 @@ kaun: ["Jyotirao Phule", "Savitribai Phule", "Fatima Sheikh", "Vitthalrao Vandek
 kahan: ["Pune", "Satara (Maharashtra)"]
 saar: "Jyotirao Phule (1827–1890) was a leading social reformer of nineteenth-century Maharashtra who directly challenged the caste system and Brahmin priestly domination. In 1873 he wrote the book 'Gulamgiri' and founded the Satyashodhak Samaj. The education and rights of Shudras, Ati-Shudras, peasants and women were at the centre of his thinking."
 tags: ["social-reform", "phule", "satyashodhak-samaj", "anti-caste", "education", "maharashtra", "renaissance"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 5 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 6 }
 sources:
   - title: "Jyotirao Phule — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jyotirao_Phule

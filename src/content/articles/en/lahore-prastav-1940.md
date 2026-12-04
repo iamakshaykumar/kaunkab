@@ -8,7 +8,7 @@ kahan: ["Minto Park (today Greater Iqbal Park), Lahore", "Punjab", "Bengal", "De
 saar: "At the Muslim League session held in Lahore's Minto Park from 22 to 24 March 1940, a resolution was passed demanding that the Muslim-majority regions of north-western and eastern India be grouped to form 'Independent States'. The word 'Pakistan' did not appear in the resolution, yet it came to be called the 'Pakistan Resolution', and it later became the basis of the demand for the partition of India."
 description: "What the Lahore Resolution of 23 March 1940 was, what it said, who moved it, how people reacted to it and how it paved the way to Partition."
 tags: ["muslim-league", "lahore-resolution", "jinnah", "partition", "freedom-struggle", "british-rule"]
-series: { id: azadi-ki-raah, order: 28 }
+series: { id: azadi-ki-raah, order: 34 }
 sources:
   - title: "Lahore Resolution — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lahore_Resolution

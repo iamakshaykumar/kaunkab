@@ -8,7 +8,7 @@ kaun: ["Licchavis", "Chetaka", "Mahavira", "Gautama Buddha", "Ajatashatru", "Vas
 kahan: ["Vaishali (Bihar)", "Kundagrama", "Rajagriha", "Kolhua"]
 saar: "Around the sixth century BCE, the Vajji confederacy in North Bihar was a state where not one king but an assembly of the heads of clans ruled. The capital of this gana-sangha, led by the Licchavis, was Vaishali. The Buddha praised its unity, and finally Ajatashatru of Magadha conquered it."
 tags: ["mahajanapada", "gana-sangha", "vaishali", "licchavi", "bihar", "buddhism", "jainism"]
-series: { id: vaidik-se-magadh, order: 7 }
+series: { id: vaidik-se-magadh, order: 14 }
 sources:
   - title: "Vajjika League — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vajjika_League

@@ -9,7 +9,7 @@ kahan: ["Bhagur (Nashik)", "Pune", "India House (London)", "Marseille", "Cellula
 saar: "Born on 28 May 1883 at Bhagur near Nashik, Vinayak Damodar Savarkar founded the revolutionary organisation 'Abhinav Bharat' in his youth and, in London, wrote a book describing the revolt of 1857 as a 'war of independence'. After his arrest in 1910 he was given two sentences of transportation for life and was held in the Cellular Jail in the Andamans. While confined to Ratnagiri he put forward the concept of 'Hindutva' in 1923, and later became president of the Hindu Mahasabha. His legacy is still a subject of political debate."
 description: "Vinayak Damodar Savarkar — Abhinav Bharat, the book on 1857, the Cellular Jail, the concept of Hindutva and his contested legacy."
 tags: ["freedom-struggle", "savarkar", "abhinav-bharat", "cellular-jail", "hindutva", "hindu-mahasabha", "revolutionaries"]
-series: { id: krantikari-andolan, order: 17 }
+series: { id: krantikari-andolan, order: 18 }
 sources:
   - title: "Vinayak Damodar Savarkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar

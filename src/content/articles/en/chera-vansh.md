@@ -8,7 +8,7 @@ kaun: ["Udiyan Cheralatan", "Nedum Cheralatan", "Senguttuvan", "Ashoka", "Pliny"
 kahan: ["Karur (Vanji)", "Muziris (Muchiri)", "Pattanam", "Tondi", "Pugalur", "Kodungallur", "Kerala"]
 saar: The Chera dynasty, one of the three ancient dynasties of Tamilakam, ruled present-day Kerala and western Tamil Nadu. Sangam poems praise its kings, and its port Muziris was a major centre of the trade that brought Roman gold in exchange for pepper. From the ninth to the twelfth century the Chera Perumals of Kodungallur revived the name.
 tags: ["south-india", "kerala", "sangam", "trade", "rome", "chera"]
-series: { id: prachin-dakshin-bharat, order: 2 }
+series: { id: prachin-dakshin-bharat, order: 3 }
 sources:
   - title: "Chera dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chera_dynasty

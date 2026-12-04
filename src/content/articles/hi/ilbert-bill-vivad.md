@@ -7,7 +7,7 @@ kaun: [लॉर्ड रिपन, सर कोर्टने इल्ब�
 kahan: [कलकत्ता, बंगाल, बंबई, मद्रास, लंदन]
 saar: 1883 में वायसराय लॉर्ड रिपन की सरकार ने विधि सदस्य कोर्टने इल्बर्ट का एक विधेयक पेश किया, जिससे वरिष्ठ भारतीय न्यायाधीश ग्रामीण ज़िलों में भी यूरोपीय अभियुक्तों के मुक़दमे सुन सकते। भारत में रह रहे अंग्रेज़ों के उग्र विरोध के कारण जनवरी 1884 में समझौता करना पड़ा — यूरोपीय अभियुक्त को आधे यूरोपीय सदस्यों वाली जूरी माँगने का अधिकार मिला। इस विवाद ने शिक्षित भारतीयों में संगठित राष्ट्रीय राजनीति की ज़रूरत का एहसास जगाया।
 tags: [angrezi-shasan, swatantrata-sangram, kanoon, bangal, prashasan, rashtravad]
-series: { id: sudhar-aur-rashtriya-chetna, order: 9 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 10 }
 sources:
   - title: "Ilbert Bill — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ilbert_Bill

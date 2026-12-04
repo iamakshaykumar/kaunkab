@@ -8,7 +8,7 @@ kaun: ["Thiruvalluvar", "Parimelazhagar", "Costanzo Beschi", "G. U. Pope", "Leo 
 kahan: ["Tamilakam", "Kanyakumari (Tamil Nadu)"]
 saar: "The Tirukkural is a famous Tamil book of ethics linked to the saint Thiruvalluvar. It has 1330 short couplets (kurals) divided into 133 chapters, which teach life's lessons in three parts: virtue, wealth and polity, and love. Its date of composition is disputed, but most scholars place it at around the fifth century CE."
 tags: ["literature", "tamil-literature", "ethics", "south-india", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 7 }
+series: { id: prachin-dakshin-bharat, order: 8 }
 sources:
   - title: "Kural — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kural

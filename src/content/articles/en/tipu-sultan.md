@@ -7,7 +7,7 @@ kaun: ["Tipu Sultan", "Hyder Ali", "Lord Cornwallis", "Lord Wellesley"]
 kahan: ["Srirangapatna (Karnataka)", "Mysore", "Devanahalli", "Mangalore"]
 saar: "Tipu Sultan, son of Hyder Ali, became ruler of Mysore in 1782 and for about two decades was the firmest opponent of the East India Company. With his death on 4 May 1799 while defending Srirangapatna, the way was opened for the British in South India."
 tags: ["battle", "british-rule", "mysore", "south-india"]
-series: { id: company-raj, order: 9 }
+series: { id: company-raj, order: 16 }
 sources:
   - title: "NCERT, Our Pasts-III (Class 8), Chapter 2: From Trade to Territory"
   - title: "Tipu Sultan — Encyclopaedia Britannica"

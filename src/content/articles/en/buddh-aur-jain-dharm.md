@@ -7,7 +7,7 @@ kaun: ["Gautama Buddha", "Vardhamana Mahavira"]
 kahan: ["Lumbini", "Bodh Gaya", "Sarnath", "Vaishali", "Pavapuri"]
 saar: In the 6th century BCE, Buddhism and Jainism arose in opposition to complex sacrificial rituals and social restrictions. This idea of non-violence, ethical conduct and equality influenced the whole world.
 tags: ["religion", "philosophy", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 9 }
+series: { id: vaidik-se-magadh, order: 19 }
 sources:
   - title: "NCERT, Themes in Indian History Part I (Class 12), Chapter 4: Thinkers, Beliefs and Buildings"
     url: https://ncert.nic.in/textbook/pdf/lehs104.pdf

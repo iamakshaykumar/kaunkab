@@ -8,7 +8,7 @@ kahan: ["पोइल (सिलहट, अब बांग्लादेश)",
 saar: 7 नवंबर 1858 को सिलहट (अब बांग्लादेश) में जन्मे बिपिन चंद्र पाल प्रखर वक्ता, पत्रकार और समाज-सुधारक थे, जो लाला लाजपत राय और बाल गंगाधर तिलक के साथ 'लाल-बाल-पाल' की गरम दल तिकड़ी में गिने जाते हैं। बंग-भंग के विरोध में उन्होंने स्वदेशी, बहिष्कार और राष्ट्रीय शिक्षा का प्रचार किया। 1907 में 'वंदे मातरम्' मुक़दमे में अरविंद घोष के विरुद्ध गवाही देने से इनकार करने पर उन्हें छह महीने की जेल हुई। 20 मई 1932 को कलकत्ता में उनका निधन हुआ।
 description: बिपिन चंद्र पाल — 'लाल-बाल-पाल' के पाल; स्वदेशी आंदोलन के प्रखर वक्ता, पत्रकार और समाज-सुधारक।
 tags: [swatantrata-sangram, lal-bal-pal, garam-dal, swadeshi-andolan, bang-bhang, bengal, patrakarita]
-series: { id: sudhar-aur-rashtriya-chetna, order: 30 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 33 }
 sources:
   - title: "Bipin Chandra Pal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bipin_Chandra_Pal

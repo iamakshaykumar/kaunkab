@@ -8,7 +8,7 @@ kaun: ["Kalidasa", "Chandragupta II (Vikramaditya)"]
 kahan: ["Ujjayini (Ujjain)", "Malwa"]
 saar: "Kalidasa is regarded as the most famous poet and dramatist of Sanskrit. His works such as Abhijnanashakuntalam, Meghaduta, Raghuvamsha and Kumarasambhava are linked to the Gupta period of about the 4th–5th century CE and remain a treasure of Indian literature today."
 tags: ["literature", "sanskrit", "gupta", "kalidasa", "drama"]
-series: { id: maurya-se-gupta, order: 20 }
+series: { id: maurya-se-gupta, order: 27 }
 sources:
   - title: "Kalidasa — Encyclopaedia Britannica"
     url: https://www.britannica.com/biography/Kalidasa

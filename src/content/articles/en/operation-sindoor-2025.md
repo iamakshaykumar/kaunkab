@@ -8,7 +8,7 @@ kahan: ["Pahalgam", "Baisaran Valley (Jammu and Kashmir)", "Bahawalpur", "Muridk
 saar: "On 22 April 2025, terrorists killed 26 civilians, most of them tourists, in the Baisaran Valley near Pahalgam in Jammu and Kashmir. India held Pakistan-based terrorist organisations responsible, while Pakistan denied any role. On 7 May, under 'Operation Sindoor', India struck nine sites in Pakistan and Pakistan-administered Kashmir. After a military conflict lasting four days, a ceasefire between the two countries took effect from the evening of 10 May 2025."
 description: "The Pahalgam terror attack of 22 April 2025, Operation Sindoor in May 2025, the India–Pakistan military clash and the 10 May ceasefire — with the claims of both sides."
 tags: ["operation-sindoor", "pahalgam-attack", "india-pakistan-conflict", "jammu-kashmir", "terrorism", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 35 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 51 }
 sources:
   - title: "2025 India–Pakistan conflict — Wikipedia"
     url: https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict

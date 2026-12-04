@@ -9,7 +9,7 @@ kahan: ["Delhi", "Singhu border", "Tikri border", "Ghazipur border", "Punjab", "
 saar: "In September 2020 Parliament passed three laws on agriculture. According to the government they gave farmers the freedom to sell produce outside the mandis, while the protesting farmers' unions feared they would weaken the mandi system and the minimum support price (MSP). From November 2020 thousands of farmers camped on Delhi's borders for about a year. On 19 November 2021 the Prime Minister announced the laws would be withdrawn, on 29 November Parliament repealed them, and from 11 December 2021 the farmers began returning home."
 description: "The three farm laws of 2020, the year-long farmers' protest on Delhi's borders and the repeal of the laws in November 2021, with the arguments of both sides."
 tags: ["farmers-protest", "farm-laws", "samyukt-kisan-morcha", "msp", "parliament", "independent-india", "2020"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 26 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 41 }
 sources:
   - title: "2020–2021 Indian farmers' protest — Wikipedia"
     url: https://en.wikipedia.org/wiki/2020%E2%80%932021_Indian_farmers%27_protest

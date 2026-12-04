@@ -8,7 +8,7 @@ kahan: ["बंबई (आज मुंबई)", "सी व्यू बिल�
 saar: भारत छोड़ो आंदोलन के दौरान, जब अख़बारों पर सख़्त सेंसरशिप थी, 22 वर्षीय छात्रा उषा मेहता और उनके साथियों ने बंबई से एक गुप्त रेडियो स्टेशन चलाया। 'कांग्रेस रेडियो' ने अगस्त से नवंबर 1942 तक आंदोलन की ख़बरें और नेताओं के संदेश प्रसारित किए और पुलिस से बचने के लिए बार-बार जगह बदली। 12 नवंबर 1942 को पुलिस ने स्टेशन पकड़ लिया और उषा मेहता को कारावास की सज़ा हुई।
 description: "भारत छोड़ो आंदोलन में उषा मेहता का गुप्त कांग्रेस रेडियो कैसे बना, क्या प्रसारित करता था, कैसे पकड़ा गया और उनकी विरासत क्या है।"
 tags: [usha-mehta, congress-radio, bharat-chhodo-andolan, swatantrata-sangram, mahila-swatantrata-senani, mumbai]
-series: { id: azadi-ki-raah, order: 32 }
+series: { id: azadi-ki-raah, order: 38 }
 sources:
   - title: "Congress Radio — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Radio

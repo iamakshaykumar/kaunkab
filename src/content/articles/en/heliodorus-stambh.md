@@ -8,7 +8,7 @@ kaun: ["Heliodorus", "Antialcidas", "Kashiputra Bhagabhadra", "Alexander Cunning
 kahan: ["Besnagar (Vidisha, Madhya Pradesh)", "Taxila", "Vidisha", "Udayagiri", "Sanchi"]
 saar: The stone pillar standing at Besnagar near Vidisha was raised in about 113 BCE by Heliodorus, a Greek of Taxila, as a Garuda standard in honour of Vasudeva. He was the ambassador of the Indo-Greek king Antialcidas and calls himself a 'Bhagavata' in the inscription. Local people have worshipped it as 'Khamb Baba'.
 tags: ["shunga-period", "indo-greek", "inscription", "bhagavata-dharma", "madhya-pradesh"]
-series: { id: maurya-se-gupta, order: 4 }
+series: { id: maurya-se-gupta, order: 5 }
 sources:
   - title: "Heliodorus pillar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Heliodorus_pillar

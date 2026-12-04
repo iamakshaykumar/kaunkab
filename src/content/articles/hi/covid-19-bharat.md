@@ -8,7 +8,7 @@ kahan: [त्रिशूर, केरल, नई दिल्ली, मु�
 saar: भारत में कोविड-19 का पहला मामला 30 जनवरी 2020 को केरल में मिला। मार्च 2020 में देशव्यापी लॉकडाउन लगा, जिससे संक्रमण की रफ़्तार तो धीमी हुई, पर प्रवासी मज़दूरों और अर्थव्यवस्था पर भारी असर पड़ा। अप्रैल–मई 2021 की दूसरी लहर में रोज़ाना चार लाख से अधिक मामले आए और अस्पतालों में ऑक्सीजन की भारी कमी हुई। 16 जनवरी 2021 से शुरू हुए टीकाकरण अभियान में जुलाई 2022 तक 200 करोड़ से अधिक ख़ुराकें दी गईं।
 description: भारत में कोविड-19 महामारी — पहला मामला, लॉकडाउन, प्रवासी मज़दूर संकट, दूसरी लहर, ऑक्सीजन संकट, टीकाकरण अभियान और मृतकों के आँकड़ों पर बहस।
 tags: [covid-19, mahamari, lockdown, tikakaran, swasthya, pravasi-mazdoor, swatantra-bharat, "2020"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 24 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 39 }
 sources:
   - title: "COVID-19 pandemic in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India

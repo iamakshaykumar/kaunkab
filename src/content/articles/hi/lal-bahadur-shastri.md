@@ -7,7 +7,7 @@ kaun: [लाल बहादुर शास्त्री, जवाहरल
 kahan: [मुग़लसराय, वाराणसी (काशी विद्यापीठ), इलाहाबाद, नई दिल्ली, ताशकंद (उज़्बेकिस्तान)]
 saar: सादगी के लिए प्रसिद्ध लाल बहादुर शास्त्री (1904–1966) 9 जून 1964 को नेहरू के बाद भारत के प्रधानमंत्री बने। अनाज की कमी और 1965 के भारत-पाक युद्ध के कठिन दौर में उन्होंने "जय जवान, जय किसान" का नारा दिया। 10 जनवरी 1966 को उन्होंने ताशकंद घोषणा पर हस्ताक्षर किए और अगले ही दिन, 11 जनवरी 1966 को ताशकंद में उनका निधन हो गया।
 tags: [swatantra-bharat, pradhanmantri, bharat-pak-yuddh-1965, harit-kranti, uttarpradesh]
-series: { id: badalta-bharat, order: 3 }
+series: { id: badalta-bharat, order: 4 }
 sources:
   - title: "Lal Bahadur Shastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri

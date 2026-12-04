@@ -8,7 +8,7 @@ kaun: ["Damodar Hari Chapekar", "Balkrishna Hari Chapekar", "Vasudeo Hari Chapek
 kahan: ["Pune", "Chinchwad", "Ganeshkhind", "Yerawada Jail"]
 saar: Enraged by the harsh and humiliating actions of the Plague Committee in Pune during the plague epidemic of 1896–97, Damodar and Balkrishna Chapekar shot Plague Commissioner W. C. Rand and Lieutenant Ayerst on 22 June 1897. All three Chapekar brothers were hanged.
 tags: ["revolution", "maharashtra", "pune", "plague", "british-rule", "tilak"]
-series: { id: krantikari-andolan, order: 2 }
+series: { id: krantikari-andolan, order: 3 }
 sources:
   - title: "Chapekar brothers — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chapekar_brothers

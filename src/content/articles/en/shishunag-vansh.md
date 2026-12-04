@@ -8,7 +8,7 @@ kaun: ["Shishunaga", "Kalashoka (Kakavarna)", "Nagadasaka", "Mahanandin", "Mahap
 kahan: ["Rajagriha (Rajgir, Bihar)", "Vaishali (Bihar)", "Pataliputra (Patna, Bihar)", "Avanti (Ujjain, Madhya Pradesh)"]
 saar: "In about 413 BCE the minister Shishunaga removed the last Haryanka king and took the throne of Magadha, and he ended the Pradyota dynasty of Avanti and merged it into Magadha. The Second Buddhist Council was held at Vaishali in the time of his son Kalashoka. In about 345 BCE the Nanda dynasty ended this dynasty."
 tags: ["magadha", "shishunaga", "dynasty", "buddhism", "bihar", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 14 }
+series: { id: vaidik-se-magadh, order: 25 }
 sources:
   - title: "Shishunaga dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shishunaga_dynasty

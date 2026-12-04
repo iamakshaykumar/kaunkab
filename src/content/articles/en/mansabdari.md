@@ -8,7 +8,7 @@ kaun: ["Akbar", "Shah Jahan", "Aurangzeb", "Abul Fazl", "Raja Todar Mal"]
 kahan: ["Agra", "Fatehpur Sikri", "Delhi", "Deccan"]
 saar: "In the 1570s Akbar built a systematic scheme of giving Mughal officers a 'mansab' (post or rank), in which each officer's salary, prestige and the number of horsemen he had to maintain were fixed by a number. Pay was often given not in cash but as a 'jagir' — the right to collect the land revenue of an area. This mansabdari-jagirdari system became the backbone of the empire's army and administration."
 tags: ["mughal-empire", "administration", "akbar", "land-revenue", "army"]
-series: { id: mughal-samrajya-ka-uday, order: 14 }
+series: { id: mughal-samrajya-ka-uday, order: 17 }
 sources:
   - title: "Mansabdar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mansabdar

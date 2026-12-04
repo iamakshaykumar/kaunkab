@@ -9,7 +9,7 @@ kahan: ["D. Y. Patil Stadium, Navi Mumbai", "India", "Sri Lanka"]
 saar: "On 2 November 2025, at the D. Y. Patil Stadium in Navi Mumbai, the Indian women's cricket team led by Harmanpreet Kaur defeated South Africa by 52 runs to win the One Day International World Cup for the first time. In the final Shafali Verma scored 87 runs and Deepti Sharma took 5 wickets along with a half-century. Earlier, in the semi-final, India had achieved a record target of 339 runs against Australia thanks to Jemimah Rodrigues's unbeaten 127."
 description: "On 2 November 2025 in Navi Mumbai, the Indian women's team beat South Africa by 52 runs to win their first ODI World Cup."
 tags: ["women-cricket", "cricket-world-cup", "2025", "harmanpreet-kaur", "sports", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 37 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 53 }
 sources:
   - title: "2025 Women's Cricket World Cup final — Wikipedia"
     url: https://en.wikipedia.org/wiki/2025_Women%27s_Cricket_World_Cup_final

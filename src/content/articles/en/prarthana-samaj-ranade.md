@@ -8,7 +8,7 @@ kahan: ["Bombay", "Pune", "Niphad (Nashik)", "Maharashtra"]
 saar: "On 31 March 1867, Dr Atmaram Pandurang and his colleagues founded the Prarthana Samaj in Bombay, a theistic reform movement inspired by the Brahmo Samaj. It opposed idol worship and caste discrimination and worked for widow remarriage, women's education and the uplift of Dalits. Justice Mahadev Govind Ranade became its most influential leader, linking social reform with national progress."
 description: "The Prarthana Samaj founded in Bombay in 1867, its ideas, and Justice Mahadev Govind Ranade's work in social reform, economics and history writing."
 tags: ["prarthana-samaj", "ranade", "social-reform", "maharashtra", "indian-renaissance", "british-rule"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 22 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 24 }
 sources:
   - title: "Prarthana Samaj — Wikipedia"
     url: https://en.wikipedia.org/wiki/Prarthana_Samaj

@@ -8,7 +8,7 @@ kaun: ["Vishnuvardhana", "Shantala Devi", "Ketamalla", "Dasoja", "Chavana", "Ram
 kahan: ["Belur (Hassan District, Karnataka)", "Halebidu (Dwarasamudra)", "Somanathapura", "Yagachi River"]
 saar: "In 1117 CE the Hoysala king Vishnuvardhana began building the Chennakeshava temple at Belur, and a few years later the Hoysaleswara temple began to rise in his capital Dwarasamudra (Halebidu). With their star-shaped plans and extremely fine carving on soapstone, these temples became UNESCO World Heritage Sites in 2023 together with the Keshava temple at Somanathapura."
 tags: ["temple", "architecture", "karnataka", "hoysala-dynasty", "south-india", "world-heritage"]
-series: { id: dakshin-ke-rajvansh, order: 6 }
+series: { id: dakshin-ke-rajvansh, order: 11 }
 sources:
   - title: "Sacred Ensembles of the Hoysalas — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas

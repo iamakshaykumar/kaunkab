@@ -7,7 +7,7 @@ kaun: ["Malik Kafur", "Alauddin Khalji", "Ramachandra", "Prataparudra", "Veera B
 kahan: ["Devagiri", "Warangal", "Dwarasamudra", "Madurai", "Khambhat", "Delhi"]
 saar: "Between 1308 and 1311, Alauddin Khalji's commander Malik Kafur raided the territories of the Yadavas of Devagiri, the Kakatiyas of Warangal, the Hoysalas of Dwarasamudra and the Pandyas of Madurai. The aim of these campaigns was not to conquer the south directly, but to collect huge wealth and annual tribute from its kings."
 tags: ["malik-kafur", "khalji-dynasty", "delhi-sultanate", "south-india", "deccan", "war"]
-series: { id: dilli-saltanat-ki-kahani, order: 10 }
+series: { id: dilli-saltanat-ki-kahani, order: 15 }
 sources:
   - title: "Amir Khusrau — Khazain-ul-Futuh (c. 1311)"
   - title: "Ziauddin Barani — Tarikh-i-Firoz Shahi"

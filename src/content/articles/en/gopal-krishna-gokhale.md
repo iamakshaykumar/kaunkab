@@ -8,7 +8,7 @@ kaun: ["Gopal Krishna Gokhale", "Mahadev Govind Ranade", "Bal Gangadhar Tilak", 
 kahan: ["Kotluk (Ratnagiri, Maharashtra)", "Pune", "Bombay", "Calcutta", "Benares", "Durban (South Africa)"]
 saar: "Gopal Krishna Gokhale (1866–1915) was a leading figure of the Moderate wing of Congress, who criticised British rule through constitutional means, facts and reasoning. In 1905 he founded the 'Servants of India Society' in Pune and in the same year presided over the Benares Congress. His budget speeches in the Central Legislative Council and his bill for compulsory primary education are famous. Mahatma Gandhi regarded him as his political guru."
 tags: ["congress", "moderates", "freedom-struggle", "social-reform", "education", "maharashtra", "gandhi"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 17 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 19 }
 sources:
   - title: "B. R. Nanda — Gokhale: The Indian Moderates and the British Raj (Princeton, 1977)"
   - title: "Gopal Krishna Gokhale — Wikipedia"

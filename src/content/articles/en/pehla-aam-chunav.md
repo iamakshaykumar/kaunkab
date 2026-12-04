@@ -7,7 +7,7 @@ kaun: ["Sukumar Sen", "Jawaharlal Nehru", "Dr. B. R. Ambedkar", "Acharya J. B. K
 kahan: ["Chini tehsil (Himachal Pradesh)", "Bombay", "Delhi", "All over India"]
 saar: "In the first general election of independent India, held between 25 October 1951 and 21 February 1952, every citizen above the age of 21 got the right to vote. Despite about 173 million voters, low literacy and difficult geography, this election, conducted under Chief Election Commissioner Sukumar Sen, was regarded as the largest democratic experiment in the world up to that time."
 tags: ["election-1952", "democracy", "election-commission", "nehru", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 7 }
+series: { id: naye-bharat-ka-nirman, order: 12 }
 sources:
   - title: "1951–52 Indian general election — Wikipedia"
     url: https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election

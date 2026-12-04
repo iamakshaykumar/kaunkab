@@ -8,7 +8,7 @@ kahan: ["उत्तरी अफ़्रीका", "पूर्वी अ�
 saar: 3 सितंबर 1939 को वायसराय लिनलिथगो ने भारतीय नेताओं से पूछे बिना भारत को द्वितीय विश्वयुद्ध में शामिल घोषित कर दिया। लगभग दो लाख की भारतीय सेना बढ़कर 25 लाख से अधिक हो गई और उसने अफ़्रीका, इटली और बर्मा में लड़ाई लड़ी; 1944 में इम्फाल और कोहिमा में जापानी आक्रमण रोका गया। युद्ध ने भारत की अर्थव्यवस्था, राजनीति और अंग्रेज़ी राज के भविष्य को गहराई से बदल दिया।
 description: "1939–1945 में भारत द्वितीय विश्वयुद्ध में कैसे शामिल हुआ, भारतीय सेना कहाँ लड़ी, इम्फाल-कोहिमा की लड़ाई और युद्ध का भारत की अर्थव्यवस्था पर असर।"
 tags: [vishwayuddh, angrezi-shasan, sena, imphal, kohima, swatantrata-sangram, arthvyavastha]
-series: { id: azadi-ki-raah, order: 27 }
+series: { id: azadi-ki-raah, order: 32 }
 sources:
   - title: "India in World War II — Wikipedia"
     url: https://en.wikipedia.org/wiki/India_in_World_War_II

@@ -7,7 +7,7 @@ kaun: ["Amarendra Nath", "Vasant Shinde", "Vagheesh Narasimhan", "David Reich", 
 kahan: ["Rakhigarhi (Hisar region, Haryana)", "Ghaggar plain"]
 saar: "The village of Rakhigarhi in Haryana is counted among the largest known sites of the Harappan civilisation. A settlement from the Pre-Harappan to the Mature Harappan period, planned streets, drains and a large cemetery have been found here. In 2019 the ancient DNA of a Harappan individual was read for the first time from a skeleton found here."
 tags: ["indus-valley", "harappa", "haryana", "archaeology", "dna", "ancient-india"]
-series: { id: sabhyata-ki-shuruaat, order: 8 }
+series: { id: sabhyata-ki-shuruaat, order: 10 }
 sources:
   - title: "Rakhigarhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rakhigarhi

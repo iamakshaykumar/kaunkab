@@ -7,7 +7,7 @@ kaun: [निज़ाम-उल-मुल्क आसफ़ जाह प्�
 kahan: [दक्कन, शकरखेड़ा (बरार), औरंगाबाद, पालखेड, भोपाल, बुरहानपुर, खुल्दाबाद]
 saar: मुग़ल अमीर मीर क़मरुद्दीन ख़ान, जिन्हें निज़ाम-उल-मुल्क की उपाधि मिली थी, ने 11 अक्टूबर 1724 को शकरखेड़ा की लड़ाई में बादशाह समर्थित सूबेदार मुबारिज़ ख़ान को हराकर दक्कन पर अपना अधिकार पक्का किया। औपचारिक रूप से मुग़ल अधीनता मानते हुए भी उन्होंने जिस स्वायत्त आसफ़जाही राज्य की नींव रखी, वही आगे चलकर हैदराबाद रियासत बना और 1948 तक चला।
 tags: [hyderabad, dakkan, nizam, mughal-patan, maratha, yuddh]
-series: { id: mughal-shikhar-aur-patan, order: 11 }
+series: { id: mughal-shikhar-aur-patan, order: 20 }
 sources:
   - title: "Asaf Jah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Asaf_Jah_I

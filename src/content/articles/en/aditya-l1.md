@@ -8,7 +8,7 @@ kahan: ["Sriharikota", "Satish Dhawan Space Centre", "Lagrange point L1", "Benga
 saar: "Aditya-L1 is India's first space-based solar mission. ISRO launched it from Sriharikota on 2 September 2023 on the PSLV-C57 rocket. After a journey of about four months, on 6 January 2024 it was placed in a halo orbit around the first Sun–Earth Lagrange point (L1), about 1.5 million kilometres from Earth, from where it watches the Sun without interruption. It carries seven scientific instruments."
 description: "Aditya-L1: India's first solar mission, its launch on 2 September 2023, the journey to the L1 point, its seven instruments and its importance for studying the Sun."
 tags: ["aditya-l1", "isro", "space", "sun", "science", "independent-india", "2023"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 30 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 46 }
 sources:
   - title: "Aditya-L1 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aditya-L1

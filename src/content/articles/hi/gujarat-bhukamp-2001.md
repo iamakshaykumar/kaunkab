@@ -8,7 +8,7 @@ kahan: [भुज, भचाऊ, अंजार, गांधीधाम, अ�
 saar: 26 जनवरी 2001 की सुबह, गणतंत्र दिवस के दिन, गुजरात के कच्छ ज़िले में लगभग 7.7 तीव्रता का भीषण भूकंप आया। भुज, भचाऊ, अंजार और गांधीधाम जैसे नगर लगभग मलबे में बदल गए और अहमदाबाद तक इमारतें ढहीं। सरकारी आँकड़ों के अनुसार लगभग 13,800 से अधिक लोग मारे गए (कुछ अनुमान 20,000 तक के हैं) और लगभग 1.67 लाख घायल हुए। इसके बाद हुआ पुनर्निर्माण भारत में आपदा प्रबंधन की नई सोच का आधार बना।
 description: 26 जनवरी 2001 को कच्छ में आए भीषण भूकंप, भुज-भचाऊ-अंजार की तबाही और उसके बाद के पुनर्निर्माण व आपदा प्रबंधन क़ानूनों की कहानी।
 tags: [kachchh-bhukamp, bhuj, gujarat, aapda-prabandhan, punarnirman, "2001", swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 2 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 3 }
 sources:
   - title: "2001 Gujarat earthquake — Wikipedia"
     url: https://en.wikipedia.org/wiki/2001_Gujarat_earthquake

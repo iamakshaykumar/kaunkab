@@ -8,7 +8,7 @@ kahan: ["Karnal (Haryana)", "Chandigarh", "Texas (USA)", "Kennedy Space Center, 
 saar: "Born in Karnal, Haryana, Kalpana Chawla was the first woman of Indian origin to go into space. On 19 November 1997 she flew into space for the first time aboard the American space shuttle Columbia (STS-87). While returning from her second flight, STS-107, on 1 February 2003, the Columbia shuttle broke apart as it re-entered the Earth's atmosphere, and all seven crew members, including Kalpana, were killed."
 description: "Kalpana Chawla of Karnal, the first woman of Indian origin in space: from her first flight in 1997 to the Columbia disaster of 2003."
 tags: ["kalpana-chawla", "space", "nasa", "columbia-shuttle", "women", "haryana"]
-series: { id: vigyan-kala-aur-khel, order: 23 }
+series: { id: vigyan-kala-aur-khel, order: 43 }
 sources:
   - title: "Kalpana Chawla — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kalpana_Chawla

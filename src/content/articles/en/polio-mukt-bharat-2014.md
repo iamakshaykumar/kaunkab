@@ -9,7 +9,7 @@ kahan: ["India", "Delhi", "Howrah (West Bengal)", "Uttar Pradesh", "Bihar"]
 saar: "At one time more than half of the world's polio cases occurred in India. In the Pulse Polio campaign that began in 1994–95, lakhs of vaccinators gave 'two drops' of vaccine to crores of children each time, from house to house and at stations and bus stands. The last case was found in Howrah on 13 January 2011, and on 27 March 2014 the World Health Organization certified the entire South-East Asia Region, including India, as polio-free."
 description: "The story of the Pulse Polio campaign: from 741 cases in 2009 to the last case in 2011, and India's polio-free certification on 27 March 2014."
 tags: ["polio", "pulse-polio", "health", "vaccination", "world-health-organization", "independent-india", "2014"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 14 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
 sources:
   - title: "A push to vaccinate every child, everywhere, ended polio in India — WHO India"
     url: https://www.who.int/india/news/feature-stories/detail/a-push-to-vaccinate-every-child-everywhere-ended-polio-in-india

@@ -8,7 +8,7 @@ kahan: ["Jantar Mantar (New Delhi)", "Ramlila Maidan (New Delhi)", "Tihar Jail",
 saar: "In April 2011 social activist Anna Hazare began a fast at Jantar Mantar in Delhi demanding a 'Jan Lokpal' law, which quickly became a nationwide anti-corruption movement. After his arrest in August 2011 and a 12-day fast at Ramlila Maidan, Parliament agreed to his main demands. After a long debate the Lokpal and Lokayuktas Bill was passed in December 2013 and became law on 1 January 2014."
 description: "Anna Hazare's 2011 movement: Jantar Mantar, the 12-day fast at Ramlila Maidan, the demand for a Jan Lokpal and the Lokpal and Lokayuktas Act 2013."
 tags: ["anna-hazare", "lokpal", "anti-corruption-movement", "mass-movement", "2011", "parliament", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 11 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
 sources:
   - title: "2011 Indian anti-corruption movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/2011_Indian_anti-corruption_movement

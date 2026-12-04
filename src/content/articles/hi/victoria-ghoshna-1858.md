@@ -8,7 +8,7 @@ kahan: [इलाहाबाद, लंदन, कलकत्ता]
 saar: 1857 के विद्रोह के बाद ब्रिटिश संसद ने 2 अगस्त 1858 को भारत सरकार अधिनियम पारित किया, जिससे ईस्ट इंडिया कंपनी का शासन समाप्त हुआ और भारत का शासन सीधे ब्रिटिश ताज के हाथ में चला गया। 1 नवंबर 1858 को इलाहाबाद के दरबार में लॉर्ड कैनिंग ने महारानी विक्टोरिया की घोषणा पढ़ी, जिसमें देशी रियासतों का विलय न करने, धार्मिक मामलों में दख़ल न देने और नौकरियों में भेदभाव न करने के वादे किए गए।
 description: 1858 का भारत सरकार अधिनियम और महारानी विक्टोरिया की घोषणा — कंपनी राज का अंत, भारत सचिव का पद, वायसराय और घोषणा के प्रमुख वादे।
 tags: [government-of-india-act-1858, maharani-victoria, company-raj-ka-ant, lord-canning, british-raj, "1858"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 19 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 21 }
 sources:
   - title: "Government of India Act 1858 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Government_of_India_Act_1858

@@ -10,7 +10,7 @@ kahan: [बोरी बंदर (मुंबई), ठाणे]
 saar: "भारत की पहली यात्री रेलगाड़ी 16 अप्रैल 1853 को बंबई के बोरी बंदर से ठाणे तक चली और लगभग 34 किलोमीटर की दूरी तय की। 14 डिब्बों और लगभग 400 यात्रियों वाली इस गाड़ी को तीन भाप इंजनों — साहिब, सिंध और सुल्तान — ने खींचा।"
 description: "भारत की पहली यात्री रेलगाड़ी 16 अप्रैल 1853 को बंबई के बोरी बंदर से ठाणे तक लगभग 34 किमी चली; 14 डिब्बे, लगभग 400 यात्री और तीन इंजन: साहिब, सिंध, सुल्तान।"
 tags: [angrezi-shasan, railway, mumbai, takneek, dalhousie]
-series: { id: company-raj, order: 21 }
+series: { id: company-raj, order: 37 }
 sources:
   - title: "History of rail transport in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/History_of_rail_transport_in_India

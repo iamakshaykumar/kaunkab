@@ -8,7 +8,7 @@ kahan: [सियाचिन ग्लेशियर, साल्टोरो
 saar: 13 अप्रैल 1984 को भारतीय सेना और वायुसेना ने 'ऑपरेशन मेघदूत' शुरू कर सियाचिन ग्लेशियर और साल्टोरो रिज के प्रमुख दर्रों — सिया ला और बिलाफ़ोंड ला — पर नियंत्रण कर लिया, और कुछ ही समय बाद ग्योंग ला पर भी। यह पाकिस्तान की ऐसी ही योजना से कुछ दिन पहले हुआ। तब से भारतीय सैनिक दुनिया के सबसे ऊँचे युद्धक्षेत्र पर तैनात हैं, जहाँ दुश्मन की गोली से ज़्यादा जानें मौसम ने ली हैं।
 description: "13 अप्रैल 1984 का ऑपरेशन मेघदूत: सियाचिन ग्लेशियर का विवाद, साल्टोरो रिज के दर्रों पर भारत का नियंत्रण और दुनिया के सबसे ऊँचे युद्धक्षेत्र की कहानी।"
 tags: [operation-meghdoot, siachen, bhartiya-sena, bhartiya-vayusena, bharat-pak-sambandh, ladakh, swatantra-bharat, "1984"]
-series: { id: badalta-bharat, order: 20 }
+series: { id: badalta-bharat, order: 22 }
 sources:
   - title: "Operation Meghdoot — Wikipedia"
     url: https://en.wikipedia.org/wiki/Operation_Meghdoot

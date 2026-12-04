@@ -8,7 +8,7 @@ kaun: ["Zamorin (Samuthiri)", "Kunjali Marakkars (four)", "Ibn Battuta", "Zheng 
 kahan: ["Calicut (Kozhikode)", "Tirunavaya", "Ponnani", "Kottakkal (Iringal)", "Chaliyam", "Cochin", "Goa", "Kappad"]
 saar: "The Zamorins of Calicut (Kozhikode), called Samuthiri in Malayalam, were the most powerful rulers of the Malabar coast from roughly the 14th to the 18th century. The trade in pepper and spices made Calicut a great port for Arab, Chinese and later European merchants. After the arrival of the Portuguese in 1498 the Zamorins resisted them for about a century, in which the Kunjali Marakkar admirals played a large part. Their independent rule ended with Hyder Ali's invasion in 1766."
 tags: ["kerala", "maritime-trade", "navy", "portuguese", "malabar"]
-series: { id: kshetriya-shaktiyan, order: 9 }
+series: { id: kshetriya-shaktiyan, order: 10 }
 sources:
   - title: "Zamorin — Wikipedia"
     url: https://en.wikipedia.org/wiki/Zamorin

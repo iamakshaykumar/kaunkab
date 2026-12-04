@@ -8,7 +8,7 @@ kahan: [सिंगापुर, "सेंटोसा द्वीप (सि
 saar: 12 दिसंबर 2024 को सिंगापुर में चेन्नई के 18 वर्षीय डी. गुकेश ने चीन के डिंग लिरेन को 7½–6½ से हराकर विश्व शतरंज चैंपियनशिप जीती। वे इतिहास के सबसे कम उम्र के निर्विवाद विश्व चैंपियन और विश्वनाथन आनंद के बाद यह ख़िताब जीतने वाले दूसरे भारतीय बने। निर्णायक 14वीं बाज़ी में डिंग की एक भूल के बाद गुकेश ने जीत पक्की की।
 description: 12 दिसंबर 2024 को सिंगापुर में डी. गुकेश ने डिंग लिरेन को हराकर सबसे कम उम्र में विश्व शतरंज चैंपियन बनने का इतिहास रचा।
 tags: [d-gukesh, shatranj, vishwa-chess-championship, khel, chennai, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 34 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 50 }
 sources:
   - title: "World Chess Championship 2024 — Wikipedia"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2024

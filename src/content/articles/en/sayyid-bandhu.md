@@ -8,7 +8,7 @@ kaun: ["Sayyid Hasan Ali Khan (Abdullah Khan)", "Sayyid Husain Ali Khan", "Farru
 kahan: ["Delhi", "Agra", "Deccan", "Hasanpur", "Barha (Upper Doab)"]
 saar: "The Sayyid brothers of Barha, Abdullah Khan and Husain Ali Khan, placed Farrukhsiyar on the throne in 1713 and then deposed and killed him in 1719. These 'kingmakers', who made and unmade emperors for seven years, were defeated in 1720 by an alliance of Muhammad Shah and the Turani nobles."
 tags: ["mughal-empire", "mughal-decline", "delhi", "maratha", "farrukhsiyar", "sayyid-brothers"]
-series: { id: mughal-shikhar-aur-patan, order: 10 }
+series: { id: mughal-shikhar-aur-patan, order: 19 }
 sources:
   - title: "Sayyid brothers — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sayyid_brothers

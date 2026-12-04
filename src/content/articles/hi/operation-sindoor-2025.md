@@ -8,7 +8,7 @@ kahan: [पहलगाम, "बैसरन घाटी (जम्मू-क�
 saar: 22 अप्रैल 2025 को जम्मू-कश्मीर के पहलगाम के पास बैसरन घाटी में आतंकवादियों ने 26 नागरिकों की हत्या कर दी, जिनमें अधिकांश पर्यटक थे। भारत ने इसके लिए पाकिस्तान-स्थित आतंकवादी संगठनों को ज़िम्मेदार ठहराया, जबकि पाकिस्तान ने किसी भी भूमिका से इनकार किया। 7 मई को भारत ने 'ऑपरेशन सिंदूर' के तहत पाकिस्तान और पाकिस्तान-प्रशासित कश्मीर में नौ ठिकानों पर हमले किए। चार दिन चले सैन्य संघर्ष के बाद 10 मई 2025 की शाम से दोनों देशों के बीच संघर्ष-विराम लागू हुआ।
 description: 22 अप्रैल 2025 का पहलगाम आतंकी हमला, मई 2025 का ऑपरेशन सिंदूर, भारत-पाकिस्तान सैन्य टकराव और 10 मई का संघर्ष-विराम — दोनों पक्षों के दावों सहित।
 tags: [operation-sindoor, pahalgam-hamla, bharat-pak-sangharsh, jammu-kashmir, aatankwad, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 35 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 51 }
 sources:
   - title: "2025 India–Pakistan conflict — Wikipedia"
     url: https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict

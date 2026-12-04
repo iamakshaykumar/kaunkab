@@ -8,7 +8,7 @@ kahan: [भारत, मुंबई, नई दिल्ली, सिंग�
 saar: यूनिफ़ाइड पेमेंट्स इंटरफ़ेस (यूपीआई) भारतीय राष्ट्रीय भुगतान निगम (एनपीसीआई) की बनाई प्रणाली है, जिसकी पायलट शुरुआत 11 अप्रैल 2016 को रिज़र्व बैंक के गवर्नर रघुराम राजन ने की। इससे मोबाइल फ़ोन पर किसी भी बैंक खाते से तुरंत, चौबीसों घंटे और बिना शुल्क पैसा भेजा जा सकता है। नोटबंदी के बाद इसका उपयोग तेज़ी से बढ़ा, और 2026 तक यह हर महीने 20 अरब से अधिक लेन-देन संभालने लगा — यह दुनिया की सबसे बड़ी रियल-टाइम भुगतान प्रणालियों में है।
 description: यूपीआई की कहानी — एनपीसीआई, 2016 की शुरुआत, भीम ऐप, क्यूआर कोड, नोटबंदी के बाद उछाल, विदेशों तक विस्तार और इसकी चुनौतियाँ।
 tags: [upi, npci, digital-bhugtan, fintech, reserve-bank, digital-india, swatantra-bharat, "2016"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 18 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 26 }
 sources:
   - title: "Unified Payments Interface — Wikipedia"
     url: https://en.wikipedia.org/wiki/Unified_Payments_Interface

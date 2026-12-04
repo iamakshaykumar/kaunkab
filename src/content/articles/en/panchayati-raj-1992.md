@@ -9,7 +9,7 @@ kahan: ["Nagaur (Rajasthan)", "New Delhi", "Parliament House"]
 saar: "In December 1992 Parliament passed the 73rd and 74th Constitutional Amendments, which for the first time gave constitutional status to village panchayats and urban municipalities. The 73rd Amendment came into force on 24 April 1993 and the 74th on 1 June 1993. They provided for regular elections every five years, reservation for the Scheduled Castes and Tribes, at least one-third of seats for women, a State Election Commission and a State Finance Commission."
 description: "The 73rd and 74th Amendments (1992–93) gave panchayats and municipalities constitutional status, reservation for women and regular elections."
 tags: ["panchayati-raj", "municipalities", "constitutional-amendment", "local-self-government", "women-reservation", "independent-india"]
-series: { id: badalta-bharat, order: 30 }
+series: { id: badalta-bharat, order: 32 }
 sources:
   - title: "Panchayati raj in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Panchayati_raj_in_India

@@ -8,7 +8,7 @@ kaun: ["Malik Ambar", "Chengiz Khan (Peshwa of Ahmednagar)", "Murtaza Nizam Shah
 kahan: ["Harar (Ethiopia)", "Ahmednagar", "Junnar", "Khadki (Aurangabad/Chhatrapati Sambhajinagar)", "Bhatvadi", "Khuldabad"]
 saar: "Born in Ethiopia and sold as a slave several times, Malik Ambar revived the scattered Ahmednagar Sultanate after 1600. Guerrilla warfare with Maratha horsemen, land revenue reforms and the founding of the city of Khadki (today's Chhatrapati Sambhajinagar) are his major achievements."
 tags: ["deccan", "ahmadnagar", "nizamshahi", "guerrilla-warfare", "maratha", "mughal-empire"]
-series: { id: kshetriya-shaktiyan, order: 20 }
+series: { id: kshetriya-shaktiyan, order: 27 }
 sources:
   - title: "Richard M. Eaton — A Social History of the Deccan, 1300–1761: Eight Indian Lives (Chapter: Malik Ambar)"
   - title: "Radhey Shyam — Life and Times of Malik Ambar"

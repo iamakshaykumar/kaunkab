@@ -8,7 +8,7 @@ kahan: [कोहिमा, शिलांग, इंफाल, अगरतल
 saar: आज़ादी के समय पूर्वोत्तर का अधिकांश भाग असम प्रांत में था, जबकि मणिपुर और त्रिपुरा रियासतें थीं। अलग पहचान और स्वशासन की माँगों के बीच 1 दिसंबर 1963 को नागालैंड भारत का 16वाँ राज्य बना। 21 जनवरी 1972 को मेघालय, मणिपुर और त्रिपुरा पूर्ण राज्य बने तथा मिज़ोरम और अरुणाचल प्रदेश केंद्रशासित प्रदेश। 30 जून 1986 के मिज़ो शांति समझौते के बाद 20 फ़रवरी 1987 को मिज़ोरम और उसी दिन अरुणाचल प्रदेश भी पूर्ण राज्य बने।
 description: "नागालैंड (1963), मेघालय-मणिपुर-त्रिपुरा (1972), मिज़ो समझौता (1986) और मिज़ोरम-अरुणाचल (1987) — पूर्वोत्तर के राज्य कैसे बने।"
 tags: [purvottar-bharat, nagaland, meghalaya, mizoram, arunachal-pradesh, rajyon-ka-punargathan, swatantra-bharat]
-series: { id: naye-bharat-ka-nirman, order: 16 }
+series: { id: naye-bharat-ka-nirman, order: 28 }
 sources:
   - title: "North-Eastern Areas (Reorganisation) Act, 1971 — Wikipedia"
     url: https://en.wikipedia.org/wiki/North-Eastern_Areas_(Reorganisation)_Act,_1971

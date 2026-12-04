@@ -7,7 +7,7 @@ kaun: ["Pulakeshin II", "Mangalesha", "Harshavardhana", "Kubja Vishnuvardhana", 
 kahan: ["Badami (Vatapi)", "Aihole", "Narmada River", "Vengi", "Kanchi"]
 saar: "Pulakeshin II (about 610–642 CE), a king of the Chalukyas of Badami, was among the most glorious rulers of South India. He stopped Harshavardhana, the emperor of North India, on the bank of the Narmada, after which the Narmada became the boundary between the two empires."
 tags: ["chalukya", "south-india", "empire", "war", "karnataka"]
-series: { id: prachin-dakshin-bharat, order: 13 }
+series: { id: prachin-dakshin-bharat, order: 18 }
 sources:
   - title: "Chalukya dynasty — Encyclopaedia Britannica"
     url: https://www.britannica.com/topic/Chalukya-dynasty

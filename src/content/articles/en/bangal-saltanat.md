@@ -8,7 +8,7 @@ kaun: ["Shamsuddin Ilyas Shah", "Sikandar Shah", "Ghiyasuddin Azam Shah", "Raja 
 kahan: ["Pandua (Malda)", "Gauda (Lakhnauti)", "Sonargaon", "Ekdala, Bengal", "Rajmahal"]
 saar: "In 1352 Shamsuddin Ilyas Shah joined Lakhnauti, Satgaon and Sonargaon to form an independent Bengal Sultanate, which lasted about two and a quarter centuries. Pandua and Gauda were its capitals. Sultans such as Alauddin Husain Shah patronised Bengali literature, and after the Battle of Rajmahal in 1576 Bengal was absorbed into the Mughal empire."
 tags: ["sultanate-period", "bengal", "bengali-literature", "architecture", "regional-sultanate", "eastern-india"]
-series: { id: kshetriya-shaktiyan, order: 4 }
+series: { id: kshetriya-shaktiyan, order: 5 }
 sources:
   - title: "Bengal Sultanate — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bengal_Sultanate
