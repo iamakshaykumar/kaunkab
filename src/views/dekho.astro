@@ -1,0 +1,30 @@
+---
+import { pageJsonLd, siteBase } from '../lib/seo';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import VideoShala from '../components/VideoShala.astro';
+import { getArticles } from '../lib/content';
+import { langFromUrl, pick, ui } from '../i18n';
+
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const articles = await getArticles(lang);
+const pageDesc = s(
+  'प्राचीन और मध्यकालीन भारत का इतिहास वीडियो में — समय-क्रम में देखें, हर वीडियो के साथ उसका पूरा लेख पढ़ें और जहाँ छोड़ा था वहीं से फिर देखें।',
+  'Ancient and medieval Indian history on video — watch in time order, read the full article behind each video, and pick up where you left off.',
+);
+---
+<Base title={t.videos} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/dekho/', name: t.videos, description: pageDesc, homeName: t.siteName })}>
+  <PageHero
+    kicker={s('देखें', 'Watch')}
+    title={s('वीडियो में इतिहास', 'History on video')}
+    lead={s(
+      'दो खंड — प्राचीन और मध्यकाल। हर वीडियो एक लेख से बना है और समय-क्रम में सजा है: कालरेखा से कोई भी पड़ाव चुनें, एक वीडियो ख़त्म होते ही अगला अपने-आप चलेगा।',
+      'Two parts — ancient and medieval. Each video is made from one of our articles and they are laid out in time order: pick any stop on the timeline and the next video starts when one ends. The narration is in Hindi.',
+    )}
+  />
+  <div class="container">
+    <VideoShala articles={articles} />
+  </div>
+</Base>

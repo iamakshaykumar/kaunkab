@@ -4,6 +4,7 @@ export const t = {
   search: 'खोजें',
   timeline: 'समयरेखा',
   audiobook: 'ऑडियोबुक',
+  videos: 'वीडियो',
   series: 'शृंखला',
   eras: 'काल',
   prachin: 'प्राचीन',

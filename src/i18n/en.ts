@@ -7,6 +7,7 @@ export const t: Record<UIKey, string> = {
   search: 'Search',
   timeline: 'Timeline',
   audiobook: 'Audiobook',
+  videos: 'Videos',
   series: 'Series',
   eras: 'Eras',
   prachin: 'Ancient',
