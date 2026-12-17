@@ -7,7 +7,7 @@ kaun: ["Pritilata Waddedar", "Surya Sen (Masterda)", "Nirmal Sen", "Kalpana Datt
 kahan: ["Dhalghat (Patiya)", "Chittagong", "Pahartali", "Dhaka", "Calcutta"]
 saar: "Born in Chittagong in 1911, Pritilata Waddedar was a brilliant philosophy graduate and a school headmistress who joined Surya Sen's revolutionary group. In September 1932 Surya Sen gave her command of an attack on the Pahartali European Club, which is said to have carried the sign 'Dogs and Indians not allowed'. Trapped after the attack, she swallowed potassium cyanide rather than be arrested. Her sacrifice at only 21 became an inspiration for women revolutionaries in Bengal."
 tags: ["revolutionary", "women", "chittagong", "bengal", "surya-sen", "bangladesh"]
-series: { id: krantikari-andolan, order: 24 }
+series: { id: krantikari-andolan, order: 26 }
 sources:
   - title: "Pritilata Waddedar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pritilata_Waddedar

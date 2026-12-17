@@ -7,7 +7,7 @@ kaun: ["Queen Hiradevi", "Yuvaraja II (Kalachuri)", "Devapala (Kachchhapaghata)"
 kahan: ["Hirapur, Odisha", "Bhedaghat, Jabalpur", "Mitaoli, Morena", "Ranipur-Jharial", "Khajuraho", "Narmada River"]
 saar: "The Chausath Yogini temples are unusual temples that are usually circular and roofless, with images of yoginis — goddesses of the Tantric tradition — installed in cells set into their inner wall. The Hirapur temple in Odisha (about the 9th century) is the smallest and best preserved, the temple at Bhedaghat near Jabalpur (early 11th century) is the largest, and the Mitaoli temple in Morena district (11th century) is built on a hill. These temples are believed to be linked to the yogini cult and Kaula Tantric practice that flourished between the 9th and 12th centuries."
 tags: ["yogini", "tantra", "temple", "odisha", "madhyapradesh", "kalachuri", "architecture"]
-series: { id: mandir-sthapatya, order: 6 }
+series: { id: mandir-sthapatya, order: 8 }
 sources:
   - title: "Chausath Yogini Temple — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chausath_Yogini_Temple

@@ -8,7 +8,7 @@ kahan: ["Goleshwar", "Karad", "Kolhapur", "London", "Helsinki", "Mumbai"]
 saar: "Khashaba Dadasaheb Jadhav, a wrestler from Goleshwar village in Satara district of Maharashtra, won the bronze medal in bantamweight freestyle wrestling at the 1952 Helsinki Olympics and earned the distinction of being independent India's first individual Olympic medallist. At the 1948 London Olympics he had finished sixth in the flyweight class, and for the 1952 trip he had to raise donations and loans. He later retired from the Maharashtra police as an Assistant Commissioner of Police. He died in a road accident on 14 August 1984; he received the Arjuna Award posthumously, but never a Padma honour."
 description: "The story of K. D. Jadhav: the akhara of Goleshwar, London 1948, a crowd-funded trip to Helsinki and independent India's first individual Olympic medal in 1952."
 tags: ["kd-jadhav", "wrestling", "olympics", "helsinki-1952", "maharashtra", "sport", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 34 }
+series: { id: vigyan-kala-aur-khel, order: 39 }
 sources:
   - title: "K. D. Jadhav — Wikipedia"
     url: https://en.wikipedia.org/wiki/K._D._Jadhav

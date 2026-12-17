@@ -7,7 +7,7 @@ kaun: ["Marco Polo", "Kublai Khan", "Princess Kökechin", "Sundara Pandya (Sonde
 kahan: ["Ma'bar (Coromandel Coast)", "Mutfili (Motupalli)", "Coilum (Kollam)", "Kayal", "Mylapore", "Gulf of Mannar"]
 saar: "Returning from China in the early 1290s, the Venetian merchant Marco Polo passed along the southern coasts of India. He wrote about the pearls, horse trade and kings of 'Ma'bar', the Pandya kingdom, and mentioned a queen of a kingdom called 'Mutfili', whom historians link to the Kakatiya queen Rudrama Devi. His account was written in a Genoese prison in 1298–99 and played a large part in shaping the image of India in medieval Europe."
 tags: ["marco-polo", "pandya", "kakatiya", "rudrama-devi", "travellers", "pearls", "trade", "tamil-nadu", "andhra-pradesh", "kerala"]
-series: { id: dakshin-ke-rajvansh, order: 14 }
+series: { id: dakshin-ke-rajvansh, order: 17 }
 sources:
   - title: "Marco Polo — Wikipedia"
     url: https://en.wikipedia.org/wiki/Marco_Polo

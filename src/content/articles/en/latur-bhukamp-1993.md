@@ -7,7 +7,7 @@ kaun: ["Sharad Pawar", "P. V. Narasimha Rao", "The villagers of Killari", "India
 kahan: ["Killari", "Latur", "Dharashiv (Osmanabad)", "Ausa", "Nilanga", "Maharashtra"]
 saar: "At about 3:56 on the morning of 30 September 1993, an earthquake of magnitude 6.2 struck the Latur and Osmanabad (today Dharashiv) districts of Maharashtra, with its epicentre near the village of Killari. Sleeping people were buried under the rubble of heavy stone-and-mud houses; about ten thousand people died and 52 villages were completely destroyed. It is regarded as the deadliest earthquake recorded in a stable continental region. Large-scale rehabilitation followed and the country turned its attention to earthquake-safe construction, although several problems linked to the rehabilitation remain to this day."
 tags: ["earthquake", "latur", "killari", "disaster", "maharashtra", "rehabilitation"]
-series: { id: badalta-bharat, order: 42 }
+series: { id: badalta-bharat, order: 48 }
 sources:
   - title: "1993 Latur earthquake — Wikipedia"
     url: https://en.wikipedia.org/wiki/1993_Latur_earthquake

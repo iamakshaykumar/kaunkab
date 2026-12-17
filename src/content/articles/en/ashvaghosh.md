@@ -7,7 +7,7 @@ kaun: ["Ashvaghosha", "Gautama Buddha", "Nanda", "Sundari", "Kanishka", "Parshva
 kahan: ["Saketa (Ayodhya)", "Purushapura (Peshawar)", "Kapilavastu", "Nepal", "Turfan"]
 saar: "Ashvaghosha was a Buddhist monk, philosopher and great Sanskrit poet of the first-second century CE, whom tradition links with the Kushan emperor Kanishka. His epic 'Buddhacharita' tells the life of the Buddha, and his 'Saundarananda' tells the story of the renunciation of Nanda, the Buddha's half-brother. He cast Buddhist teaching in the language of classical Sanskrit poetry and is counted among the greatest Sanskrit poets before Kalidasa. Fragments of the 'Shariputraprakarana' also establish him as the oldest known Sanskrit dramatist."
 tags: ["buddhism", "literature", "sanskrit", "kushan", "kanishka", "kavya"]
-series: { id: maurya-se-gupta, order: 12 }
+series: { id: maurya-se-gupta, order: 13 }
 sources:
   - title: "Aśvaghoṣa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ashvaghosha

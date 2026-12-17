@@ -7,7 +7,7 @@ kaun: [माधववर्मन प्रथम, माधववर्मन 
 kahan: [इंद्रपालनगर, "अमरपुर (धरणीकोटा)", देंडुलूरु, वेंगी, उंडवल्ली, भैरवकोना, विजयवाड़ा]
 saar: विष्णुकुंडिन वंश ने लगभग 420 से 624 ई. तक आज के आंध्र प्रदेश और तेलंगाना के बड़े हिस्से पर राज किया। इसके सबसे शक्तिशाली राजा माधववर्मन द्वितीय ने वेंगी के शालंकायनों को हटाकर तटीय आंध्र जीता, वाकाटकों से वैवाहिक संबंध जोड़ा और अश्वमेध जैसे वैदिक यज्ञ किए। उंडवल्ली और भैरवकोना की गुफाएँ इसी वंश से जोड़ी जाती हैं। सातवीं सदी की शुरुआत में बादामी के चालुक्य पुलकेशिन द्वितीय ने वेंगी जीत ली और यहीं से पूर्वी चालुक्य वंश का आरंभ हुआ।
 tags: [vishnukundin, andhra, telangana, vengi, undavalli, gufa-mandir, prachin-dakshin]
-series: { id: prachin-dakshin-bharat, order: 14 }
+series: { id: prachin-dakshin-bharat, order: 18 }
 sources:
   - title: "Vishnukundina dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vishnukundina_dynasty

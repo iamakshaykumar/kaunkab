@@ -7,7 +7,7 @@ kaun: ["Kanaklata Barua", "Mukunda Kakati", "Jyoti Prasad Agarwala", "Rebati Mah
 kahan: ["Barangabari", "Gohpur", "Darrang, Assam", "Tezpur"]
 saar: "Kanaklata Barua was a teenager from Barangabari village in Assam's Darrang district who took part in the Quit India Movement as a member of a youth squad called the 'Mrityu Bahini'. On 20 September 1942, while leading a procession of unarmed villagers to hoist the tricolour at the Gohpur police station, she was killed by a police bullet. Mukunda Kakati, who picked up her fallen flag, was also killed. In Assam she is remembered as 'Birbala' and 'Shaheed'."
 tags: ["freedom-struggle", "quit-india", "assam", "gohpur", "women", "martyr", "northeast"]
-series: { id: aazadi-ke-nayak, order: 22 }
+series: { id: aazadi-ke-nayak, order: 28 }
 sources:
   - title: "Kanaklata Barua — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kanaklata_Barua

@@ -7,7 +7,7 @@ kaun: ["K. Kelappan", "A. K. Gopalan", "P. Krishna Pillai", "Mannathu Padmanabha
 kahan: ["Guruvayur", "Ponnani taluk, Malabar", "Kozhikode", "Travancore"]
 saar: "In 1931–32 a satyagraha was held at the Guruvayur Sri Krishna temple in Malabar for the entry of so-called 'avarna' and Dalit Hindus, led by K. Kelappan, the 'Kerala Gandhi'. In September 1932 Kelappan began a fast unto death, which ended on 2 October 1932 at Gandhi's request. A referendum then held in Ponnani taluk showed a majority in favour of temple entry for all castes. The temple doors finally opened to all in 1947, after a temple entry law was passed in Madras Province."
 tags: ["guruvayur", "temple-entry", "kelappan", "satyagraha", "kerala", "malabar", "social-reform"]
-series: { id: azadi-ki-raah, order: 29 }
+series: { id: azadi-ki-raah, order: 34 }
 sources:
   - title: "Guruvayur Satyagraha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Guruvayur_Satyagraha

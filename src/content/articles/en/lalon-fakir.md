@@ -7,7 +7,7 @@ kaun: ["Lalon Shah (Lalon Fakir)", "Siraj Sain", "Malam Shah", "Jyotirindranath 
 kahan: ["Cheuriya, Kushtia", "Harishpur, Jhenaidah", "Kaliganga River", "Bengal", "Bangladesh"]
 saar: "Lalon Fakir (c. 1774–1890) was Bengal's most famous Baul saint-poet, who rejected distinctions of caste and religion and sang of the search for the 'moner manush' — the person who dwells within the heart. There is still disagreement about his birth and his religion of origin, and Lalon himself refused to answer that question. His akhra (hermitage) and shrine are at Cheuriya near Kushtia. Hundreds of his songs survived through oral tradition and influenced all of Bengal, including Rabindranath Tagore."
 tags: ["baul", "bhakti", "sufi", "bengal", "bangladesh", "folk-music", "poetry"]
-series: { id: bhakti-aur-sufi, order: 42 }
+series: { id: bhakti-aur-sufi, order: 48 }
 sources:
   - title: "Lalon — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lalon

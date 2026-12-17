@@ -7,7 +7,7 @@ kaun: ["Yusuf Adil Shah", "Ismail Adil Shah", "Ibrahim Adil Shah I", "Ali Adil S
 kahan: ["Bijapur", "Goa", "Raichur", "Talikota", "Nauraspur", "Ibrahim Rauza"]
 saar: "Yusuf Adil Shah, a governor of the Bahmani Sultanate, laid the foundation of the independent Adil Shahi sultanate at Bijapur around 1490. This dynasty fought Vijayanagara and the Portuguese, took part in the battle of Talikota in 1565 and saw several swings between Shia and Sunni policies. In the time of Ibrahim Adil Shah II (1580–1627) Bijapur became a great centre of music, the Dakhni language, painting and architecture. The sultanate came to an end with Aurangzeb's conquest in 1686."
 tags: ["adil-shahi", "bijapur", "deccan-sultanates", "ibrahim-adil-shah-ii", "talikota", "karnataka", "bahmani", "dakhni"]
-series: { id: dakshin-ke-rajvansh, order: 21 }
+series: { id: dakshin-ke-rajvansh, order: 27 }
 sources:
   - title: "Bijapur Sultanate (Adil Shahi dynasty) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Adil_Shahi_dynasty

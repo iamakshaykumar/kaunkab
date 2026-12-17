@@ -7,7 +7,7 @@ kaun: [जयप्रकाश नारायण, आचार्य नरे
 kahan: [पटना, बंबई, नासिक, रामगढ़, हज़ारीबाग]
 saar: 1934 में जेल से छूटे युवा कांग्रेसियों ने कांग्रेस के भीतर ही एक समाजवादी दल — कांग्रेस समाजवादी पार्टी — बनाया। 17 मई 1934 को पटना में इसकी नींव पड़ी और 22–23 अक्टूबर 1934 को बंबई में अखिल भारतीय दल बना, जिसके अध्यक्ष आचार्य नरेंद्र देव और महासचिव जयप्रकाश नारायण थे। पार्टी ने किसानों-मज़दूरों को संगठित करने और कांग्रेस को अधिक क्रांतिकारी दिशा देने का प्रयास किया, और भारत छोड़ो आंदोलन में इसके नेताओं की भूमिका बड़ी रही। 1948 में यह कांग्रेस से अलग होकर सोशलिस्ट पार्टी बन गई।
 tags: [congress-socialist-party, socialism, jayaprakash-narayan, narendra-deva, lohia, freedom-struggle]
-series: { id: azadi-ki-raah, order: 30 }
+series: { id: azadi-ki-raah, order: 35 }
 sources:
   - title: "Congress Socialist Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Socialist_Party

@@ -7,7 +7,7 @@ kaun: ["C. N. Annadurai", "Lal Bahadur Shastri", "Jawaharlal Nehru", "M. Bhaktav
 kahan: ["Madras State", "Madurai", "Tiruchirappalli", "New Delhi"]
 saar: "Under the Constitution, Hindi was to become the sole official language of the Union from 26 January 1965 and the use of English was to decline. Fearing that non-Hindi speakers would lose out in jobs and administration, a major agitation led by students and the DMK broke out in Madras State (today's Tamil Nadu), in which about 70 people died according to government estimates. Prime Minister Shastri pledged to honour Nehru's assurances, and the 1967 amendment ensured that the use of English would continue indefinitely."
 tags: ["language", "official-language", "hindi", "tamil-nadu", "dmk", "independent-india", "lal-bahadur-shastri"]
-series: { id: badalta-bharat, order: 34 }
+series: { id: badalta-bharat, order: 35 }
 sources:
   - title: "Anti-Hindi agitations of Tamil Nadu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anti-Hindi_agitations_of_Tamil_Nadu

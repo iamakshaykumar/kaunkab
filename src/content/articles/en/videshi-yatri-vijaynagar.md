@@ -7,7 +7,7 @@ kaun: ["Niccolò de' Conti", "Abdur Razzaq Samarqandi", "Domingo Paes", "Fernão
 kahan: ["Vijayanagara (Hampi)", "Calicut (Kozhikode)", "Goa", "Herat", "Venice"]
 saar: "In the fifteenth and sixteenth centuries several travellers from Italy, Persia and Portugal reached the capital of Vijayanagara and described its vast size, fortifications, markets and festivals. The accounts of Niccolò de' Conti (about 1420), Abdur Razzaq (1443), Domingo Paes (about 1520) and Fernão Nuniz (1535–37) are today among the most important sources for understanding the ruins of Hampi. Historians consider them valuable, but also keep their exaggerations and limitations in mind."
 tags: ["vijayanagara", "hampi", "travellers", "abdur-razzaq", "domingo-paes", "nuniz", "niccolo-de-conti", "krishnadevaraya", "karnataka"]
-series: { id: dakshin-ke-rajvansh, order: 20 }
+series: { id: dakshin-ke-rajvansh, order: 24 }
 sources:
   - title: "Niccolò de' Conti — Wikipedia"
     url: https://en.wikipedia.org/wiki/Niccol%C3%B2_de%27_Conti

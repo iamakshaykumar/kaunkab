@@ -8,7 +8,7 @@ kaun: ["Jahangir", "Akbar", "Khusrau", "Nur Jahan", "Khurram (Shah Jahan)", "Mah
 kahan: ["Fatehpur Sikri", "Agra", "Lahore", "Kashmir", "Kangra", "Kandahar"]
 saar: "Akbar's son Salim became emperor in 1605 under the name 'Nur-ud-din Muhammad Jahangir'. His 22-year reign is remembered for the golden chain of justice, the autobiography 'Tuzuk-i-Jahangiri' and a deep interest in nature and painting — but the rebellion of his son Khusrau, the martyrdom of Guru Arjan Dev and the court struggles of his last years are also part of the same era."
 tags: ["mughal-empire", "jahangir", "administration", "painting", "agra"]
-series: { id: mughal-shikhar-aur-patan, order: 1 }
+series: { id: mughal-shikhar-aur-patan, order: 2 }
 sources:
   - title: "Jahangir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jahangir

@@ -7,7 +7,7 @@ kaun: ["Mortimer Wheeler", "George Dales", "Kenneth Kennedy", "Liviu Giosan", "G
 kahan: ["Mohenjo-daro", "Harappa", "Ghaggar-Hakra river", "Sindh, Pakistan", "Gujarat", "Ganga-Yamuna Doab", "Pirak"]
 saar: "After about 1900 BCE the great cities of the Harappan civilisation were gradually abandoned, the use of standard weights, seals and script declined, and people spread out east and south into small villages. At one time an 'Aryan invasion' was blamed, but later research showed this idea to be weak. Today most scholars hold a combination of causes responsible — a weakening monsoon, rivers shifting course and drying up, floods and a decline in trade. It was not a sudden destruction but a long shift from urban to rural life."
 tags: ["indus-valley", "harappan", "decline", "climate-change", "archaeology", "ghaggar-hakra"]
-series: { id: sabhyata-ki-shuruaat, order: 17 }
+series: { id: sabhyata-ki-shuruaat, order: 22 }
 sources:
   - title: "Indus Valley Civilisation — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indus_Valley_Civilisation

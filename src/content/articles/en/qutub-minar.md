@@ -7,7 +7,7 @@ kaun: ["Qutb-ud-din Aibak", "Iltutmish", "Firuz Shah Tughluq", "Alauddin Khilji"
 kahan: ["Mehrauli (Delhi)"]
 saar: "Around 1199 Qutb-ud-din Aibak had the first storey of the Qutb Minar built at Mehrauli in Delhi, and his successor Iltutmish added three more storeys by about 1220. The 72.5-metre-high minar, the nearby Quwwat-ul-Islam Mosque and the Gupta-era iron pillar are today a UNESCO World Heritage Site."
 tags: ["delhi-sultanate", "architecture", "slave-dynasty", "world-heritage", "delhi"]
-series: { id: dilli-saltanat-ki-kahani, order: 4 }
+series: { id: dilli-saltanat-ki-kahani, order: 6 }
 sources:
   - title: "NCERT, Our Pasts-II (Class 7), Chapter: Rulers and Buildings"
   - title: "Archaeological Survey of India (ASI) — monument introduction for the Qutb Minar complex"

@@ -7,7 +7,7 @@ kaun: ["Lakhpat Rai", "Jaspat Rai", "Yahiya Khan", "Ahmad Shah Abdali", "Jassa S
 kahan: ["Lahore", "Kahnuwan (Gurdaspur)", "Basohli", "Kup-Rahira (Malerkotla)", "Barnala", "Amritsar"]
 saar: "Ghallughara means great destruction or massacre. Two events in Sikh history are remembered by this name — the Chhota (lesser) Ghallughara of 1746, when the army of Lahore's diwan Lakhpat Rai surrounded and killed Sikhs in the marshy forests of Kahnuwan, and the Vadda (great) Ghallughara of 5 February 1762, when Ahmad Shah Abdali attacked a Sikh convoy at Kup-Rahira near Malerkotla. Thousands of Sikhs were killed in both, yet within a few years the Sikhs had established their control over Punjab."
 tags: ["sikh", "ghallughara", "abdali", "mughal", "punjab", "massacre"]
-series: { id: sikh-itihas, order: 15 }
+series: { id: sikh-itihas, order: 17 }
 sources:
   - title: "Sikh holocaust of 1746 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sikh_holocaust_of_1746

@@ -7,7 +7,7 @@ kaun: ["Karikala Chola", "Ilamchetchenni", "Arthur Cotton", "K. A. Nilakanta Sas
 kahan: ["Kallanai (Grand Anicut)", "Kaveri River", "Uraiyur", "Puhar (Kaveripattinam)", "Venni", "Tiruchirappalli", "Thanjavur"]
 saar: "Karikala was the most famous early Chola king of the Sangam age, who secured his power by defeating an alliance of Chera and Pandya kings at the battle of Venni. Tradition regards him as the builder of the Kallanai (Grand Anicut) on the Kaveri river — this structure of unhewn stone, about 329 metres long, still works today and is counted among the oldest functioning water-regulation structures in the world. Karikala's time is placed around the second century CE, but scholars disagree on his date and on many of his achievements. The Kallanai is still the lifeline of farming in the Kaveri delta."
 tags: ["chola", "sangam", "tamil-nadu", "kaveri", "irrigation", "ancient-india"]
-series: { id: prachin-dakshin-bharat, order: 10 }
+series: { id: prachin-dakshin-bharat, order: 11 }
 sources:
   - title: "Kallanai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kallanai

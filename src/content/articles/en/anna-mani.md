@@ -7,7 +7,7 @@ kaun: ["Anna Mani", "C. V. Raman"]
 kahan: ["Peermade", "Presidency College, Madras", "Indian Institute of Science, Bengaluru", "London", "Pune", "Thiruvananthapuram"]
 saar: "Born in Peermade in Travancore, Anna Mani researched the optical properties of diamond and ruby in C. V. Raman's laboratory, but because of formal rules she was not awarded a PhD. Joining the India Meteorological Department in 1948, she drove forward the work of making weather instruments in India itself and standardising them. Her contribution to measuring solar radiation, studying the ozone layer and surveying wind energy is regarded as pioneering. She retired as Deputy Director General in 1976 and died in 2001."
 tags: ["science", "meteorology", "imd", "women-scientists", "kerala", "ozone"]
-series: { id: vigyan-kala-aur-khel, order: 27 }
+series: { id: vigyan-kala-aur-khel, order: 28 }
 sources:
   - title: "Anna Mani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anna_Mani

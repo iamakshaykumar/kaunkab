@@ -7,7 +7,7 @@ kaun: ["Gautamiputra Satakarni", "Gautami Balashri", "Vasishthiputra Pulumavi", 
 kahan: ["Nashik (Pandavleni)", "Pratishthana (Paithan)", "Govardhana", "Karla", "Saurashtra", "Avanti", "Vidarbha"]
 saar: "Gautamiputra Satakarni was the most famous king of the Satavahana dynasty, who defeated the Shaka satrap Nahapana and re-established Satavahana power in the Deccan and western India. The most important source about him is the eulogy inscribed in Cave 3 of the Pandavleni caves at Nashik, which his mother Gautami Balashri had written in the 19th regnal year of his son Pulumavi. In this inscription he is called the destroyer of the Shakas, Yavanas and Pahlavas, the one who wiped out the Kshaharata dynasty, and the master of 'horses that drank the water of three oceans'. Historians still debate his dates and many of the inscription's claims."
 tags: ["satavahana", "gautamiputra", "nashik", "inscription", "prashasti", "maharashtra"]
-series: { id: maurya-se-gupta, order: 13 }
+series: { id: maurya-se-gupta, order: 14 }
 sources:
   - title: "Gautamiputra Satakarni — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gautamiputra_Satakarni

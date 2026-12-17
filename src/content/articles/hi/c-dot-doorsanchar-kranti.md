@@ -7,7 +7,7 @@ kaun: [सैम पित्रोदा, राजीव गांधी, इ�
 kahan: [नई दिल्ली, बेंगलुरु, "कित्तूर, कर्नाटक", "तितलागढ़, ओडिशा", शिकागो]
 saar: 1980 के दशक की शुरुआत में भारत में टेलीफ़ोन कनेक्शन के लिए वर्षों इंतज़ार करना पड़ता था और ज़्यादातर गाँव फ़ोन से कटे थे। 25 अगस्त 1984 को सैम पित्रोदा की पहल पर सरकार ने 'सी-डॉट' (टेलीमैटिक्स विकास केंद्र) बनाया, जिसका लक्ष्य था '36 महीने, 36 करोड़' में स्वदेशी डिजिटल एक्सचेंज बनाना। 1986 में कर्नाटक के कित्तूर में पहला ग्रामीण स्वचालित एक्सचेंज (RAX) लगा और तकनीक दर्जनों भारतीय कंपनियों को दी गई। इन्हीं एक्सचेंजों और STD-PCO बूथों ने आम लोगों तक लंबी दूरी की टेलीफ़ोन सुविधा पहुँचाई।
 tags: [c-dot, sam-pitroda, telephone, doorsanchar, rajiv-gandhi, vigyan-takneek, swatantra-bharat]
-series: { id: badalta-bharat, order: 38 }
+series: { id: badalta-bharat, order: 43 }
 sources:
   - title: "Centre for Development of Telematics — Wikipedia"
     url: https://en.wikipedia.org/wiki/Centre_for_Development_of_Telematics

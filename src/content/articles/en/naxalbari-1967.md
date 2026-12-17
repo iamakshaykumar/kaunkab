@@ -7,7 +7,7 @@ kaun: ["Charu Majumdar", "Kanu Sanyal", "Jangal Santhal", "Sonam Wangdi", "Ajoy 
 kahan: ["Naxalbari", "Darjeeling district", "Siliguri", "Bengai Jote", "Calcutta, West Bengal"]
 saar: "In May 1967, in the Naxalbari area of Darjeeling district in West Bengal, landless peasants, sharecroppers and Adivasis began seizing the land and grain of the big landowners (jotedars). On 25 May 1967 police firing in the village of Bengai Jote killed 11 people, most of them women, including two children. The uprising was crushed by July, but the ideas of leaders such as Charu Majumdar and Kanu Sanyal led to the formation of the CPI(ML) in 1969, and the 'Naxalite' movement spread to many parts of the country."
 tags: ["naxalbari", "naxalism", "peasant-movement", "west-bengal", "communism", "independent-india"]
-series: { id: badalta-bharat, order: 36 }
+series: { id: badalta-bharat, order: 37 }
 sources:
   - title: "Naxalbari uprising — Wikipedia"
     url: https://en.wikipedia.org/wiki/Naxalbari_uprising

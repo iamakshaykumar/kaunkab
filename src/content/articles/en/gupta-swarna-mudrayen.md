@@ -7,7 +7,7 @@ kaun: ["Chandragupta I", "Kumaradevi", "Samudragupta", "Chandragupta II", "Kumar
 kahan: ["Bayana", "Pataliputra", "Mathura", "National Museum (New Delhi)"]
 saar: "The gold coins issued by the Gupta kings were called 'dinara' in inscriptions — a word that came from the Roman 'denarius'. Starting from the Kushan tradition, Gupta coins soon became a wholly Indian art: on them the king appears holding a bow, hunting a lion, playing the veena or with the Ashvamedha horse, and on the reverse goddesses such as Lakshmi or Durga. The hoard of about 1,821 coins found at Bayana in Rajasthan in 1946 transformed the understanding of these coins. These coins are a living record of the Gupta kings' propaganda, religion and art."
 tags: ["gupta", "coins", "numismatics", "art", "bayana", "ancient-india"]
-series: { id: maurya-se-gupta, order: 20 }
+series: { id: maurya-se-gupta, order: 21 }
 sources:
   - title: "The Bayana Hoard of Gupta Coins — LiveHistoryIndia"
     url: https://livehistoryindia.com/story/eras/the-bayana-hoard-of-gupta-coins

@@ -8,7 +8,7 @@ kaun: ["Nur Jahan (Mehr-un-Nisa)", "Jahangir", "Mirza Ghiyas Beg (Itimad-ud-Daul
 kahan: ["Kandahar", "Agra", "Lahore", "Kashmir"]
 saar: After her marriage to Jahangir in 1611, Mehr-un-Nisa became 'Nur Jahan' and came to be counted among the most influential figures of the Mughal court. Coins were struck in her name, royal farmans were issued, and the tomb she had built in Agra for her father Itimad-ud-Daula is a gem of Mughal architecture.
 tags: ["mughal-empire", "jahangir", "women-history", "architecture", "agra"]
-series: { id: mughal-shikhar-aur-patan, order: 3 }
+series: { id: mughal-shikhar-aur-patan, order: 4 }
 sources:
   - title: "Ruby Lal — Empress: The Astonishing Reign of Nur Jahan (W. W. Norton, 2018)"
   - title: "Jahangir — Tuzuk-i-Jahangiri (Jahangirnama), trans. W. M. Thackston"

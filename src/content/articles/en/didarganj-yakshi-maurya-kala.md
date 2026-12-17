@@ -7,7 +7,7 @@ kaun: ["Ashoka", "D. B. Spooner", "J. N. Samaddar", "E. H. C. Walsh", "John Irwi
 kahan: ["Patna (Pataliputra)", "Didarganj", "Kumhrar", "Chunar", "Rampurva", "Sankissa", "Lauriya-Nandangarh", "Vaishali"]
 saar: "In the Maurya period Indian art moved from wood to stone, and its greatest hallmark became a mirror-like shine on stone, known as the 'Mauryan polish'. Ashoka's huge monolithic pillars and the lion, bull and elephant capitals on top of them are the finest examples of this royal art. Found in 1917 on the bank of the Ganga near Patna, the chauri-bearing Didarganj Yakshi was long regarded as Mauryan art because of this very polish, although many scholars now place it in a later period. This article tells the story of these works, their technique and the debates around them."
 tags: ["maurya", "art", "sculpture", "ashoka-pillar", "yakshi", "patna", "bihar"]
-series: { id: maurya-samrajya-ki-kahani, order: 13 }
+series: { id: maurya-samrajya-ki-kahani, order: 14 }
 sources:
   - title: "Didarganj Yakshi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Didarganj_Yakshi

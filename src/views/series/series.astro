@@ -5,6 +5,7 @@ import ProgressCount from '../../components/ProgressCount.astro';
 import { articleUrl, getSeriesArticles, getSeriesList, slugOf, type Article, type Series } from '../../lib/content';
 import { formatKab } from '../../lib/dates';
 import { findImage } from '../../lib/images';
+import { findVideo } from '../../lib/videos';
 import { render } from 'astro:content';
 import { ORG_NAME, abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
@@ -53,15 +54,19 @@ const jsonLd = {
     ]),
   ],
 };
+// the series' first video, to start the video hall from
+const firstVideo = items.map((a) => findVideo(slugOf(a))).find(Boolean);
 ---
 <Base title={series.data.title} description={series.data.description} image={img} jsonLd={jsonLd}>
   <PageHero kicker={s(`शृंखला · ${items.length} भाग`, `Series · ${items.length} parts`)} title={series.data.title} lead={series.data.description} image={img}>
     <div class="hero-actions">
       {items[0] && <a class="btn btn-primary" href={articleUrl(items[0])}>{s('भाग 1 से शुरू करें →', 'Start with part 1 →')}</a>}
-      <a class:list={['btn', img ? 'btn-ghost-light' : '']} href={L(`/suno/?s=${id}`)}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
-        {s('यह शृंखला सुनें', 'Listen to this series')}
-      </a>
+      {firstVideo && (
+        <a class:list={['btn', img ? 'btn-ghost-light' : '']} href={L(`/dekho/#v=${firstVideo.id}`)}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor"/></svg>
+          {s('इस शृंखला के वीडियो देखें', 'Watch this series on video')}
+        </a>
+      )}
       <ProgressCount slugs={items.map(slugOf)} />
     </div>
   </PageHero>

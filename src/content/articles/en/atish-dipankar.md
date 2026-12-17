@@ -7,7 +7,7 @@ kaun: ["Atisha Dipankara Shrijnana", "Lha Lama Yeshe-Ö", "Jangchub-Ö", "Nagtso
 kahan: ["Vajrayogini (Vikramapura, Bangladesh)", "Vikramashila", "Suvarnadvipa (Sumatra)", "Guge (western Tibet)", "Nyethang (near Lhasa)", "Dhaka"]
 saar: "Atisha Dipankara Shrijnana (c. 982–1054) was a Buddhist master born in Vikramapura in Bengal, counted among the leading scholars of the Pala-period Vikramashila Mahavihara. After twelve years of study in Sumatra, at about the age of sixty he crossed the Himalayas to Tibet at the invitation of the kingdom of Guge in western Tibet. There he wrote the 'Bodhipathapradipa', and with his disciple Dromtön the foundations of the Kadam tradition were laid. In Tibet he is still remembered as 'Jowo Je' (the Great Lord)."
 tags: ["atisha-dipankara", "buddhism", "vikramashila", "tibet", "pala-dynasty", "bangladesh"]
-series: { id: harsh-se-tarain, order: 22 }
+series: { id: harsh-se-tarain, order: 25 }
 sources:
   - title: "Atiśa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ati%C5%9Ba

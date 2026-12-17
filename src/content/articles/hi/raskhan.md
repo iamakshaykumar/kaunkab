@@ -7,7 +7,7 @@ kaun: [रसखान (सैयद इब्राहीम), गोस्व�
 kahan: [महाबन, गोकुल, वृंदावन, मथुरा, दिल्ली, "पिहानी, हरदोई"]
 saar: रसखान का असली नाम सैयद इब्राहीम बताया जाता है; वे पठान परिवार के मुसलमान थे जो कृष्ण-भक्ति में डूबकर ब्रज के कवि बन गए। परंपरा के अनुसार उन्होंने गोकुल में गोस्वामी विट्ठलनाथ से दीक्षा ली और पुष्टिमार्ग से जुड़े। 'सुजान रसखान' और 'प्रेमवाटिका' उनकी प्रसिद्ध रचनाएँ हैं, जिनके सवैये आज भी ब्रज में गाए जाते हैं। मथुरा के पास महाबन में उनकी समाधि है।
 tags: [bhakti, krishna, braj, kavita, pushtimarg, mughal, uttarpradesh]
-series: { id: bhakti-aur-sufi, order: 38 }
+series: { id: bhakti-aur-sufi, order: 43 }
 sources:
   - title: "Raskhan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Raskhan

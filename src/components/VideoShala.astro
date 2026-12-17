@@ -1,6 +1,6 @@
 ---
 /**
- * Video hall: the two YouTube playlists (ancient, medieval) as a timeline index + a framed stage.
+ * Video hall: the channel's videos in three reels (ancient, medieval, modern) as a timeline index + a framed stage.
  * Nothing from YouTube loads until the visitor presses play; the poster is the article's image.
  */
 import { eraLabel, eraRangeLabel } from '../lib/eras';
@@ -52,7 +52,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
     {reels.map((r, n) => (
       <button type="button" role="tab" class={`reel era-${r.id}`} id={`vs-tab-${r.id}`} data-reel={r.id}
         aria-selected={n === 0 ? 'true' : 'false'} aria-controls="vs-hall" tabindex={n === 0 ? 0 : -1}>
-        <span class="r-no" aria-hidden="true">{n === 0 ? 'I' : 'II'}</span>
+        <span class="r-no" aria-hidden="true">{['I', 'II', 'III'][n]}</span>
         <span class="r-body">
           <span class="r-kicker">{tr('खंड', 'Part')} {n + 1} · {eraRangeLabel(r.id, lang)}</span>
           <strong class="r-name">{eraLabel(r.id, lang)} {tr('भारत', 'India')}</strong>
@@ -179,7 +179,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
 
 <script>
   type Item = { id: string; t: string; s: string; d: number; y: string; h: string; p: string };
-  type Reel = 'prachin' | 'madhyakaal';
+  type Reel = 'prachin' | 'madhyakaal' | 'adhunik';
   // minimal surface of the YouTube IFrame API that this page uses
   type YTPlayer = {
     loadVideoById(o: { videoId: string; startSeconds?: number }): void;
@@ -406,7 +406,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
         b.tabIndex = on ? 0 : -1;
       });
       hall.setAttribute('aria-labelledby', `vs-tab-${r}`);
-      stage.classList.remove('era-prachin', 'era-madhyakaal');
+      stage.classList.remove('era-prachin', 'era-madhyakaal', 'era-adhunik');
       stage.classList.add(`era-${r}`);
       root.querySelectorAll<HTMLElement>('[data-rekha]').forEach((ol) => (ol.hidden = ol.dataset.rekha !== r));
       const last = store.get(`last:${r}`);
@@ -493,7 +493,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
   .vs { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
 
   /* ---------- parts ---------- */
-  .reels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+  .reels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
   .reel {
     position: relative; display: flex; align-items: stretch; gap: 1rem; padding: 1rem 1.25rem; text-align: left; cursor: pointer;
     font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--era);
@@ -660,14 +660,15 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
 
   /* ---------- small screens: stage first, index below ---------- */
   @media (max-width: 900px) {
+    .reels { grid-template-columns: 1fr; }
     .hall { grid-template-columns: 1fr; }
     .stage { scroll-margin-top: calc(var(--header-h) + .5rem); }
     .index { position: static; max-height: 70vh; }
   }
   @media (max-width: 600px) {
     .reels { gap: .6rem; }
-    .reel { flex-direction: column; gap: .4rem; padding: .85rem; }
-    .r-no { width: auto; justify-content: start; border-right: 0; padding: 0; font-size: 1.2rem; }
+    .reel { padding: .75rem .9rem; }
+    .r-no { width: 2.4rem; padding-right: .75rem; font-size: 1.25rem; }
     .r-meta, .r-prog { font-size: .78rem; }
     .r-prog { flex-direction: column; align-items: stretch; gap: .3rem; }
     .stage { margin-inline: -16px; }

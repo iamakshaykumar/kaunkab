@@ -7,7 +7,7 @@ kaun: [नलिनी रंजन सरकार, बिधान चंद�
 kahan: [खड़गपुर, हिजली, कोलकाता, बंबई, मद्रास, कानपुर, दिल्ली]
 saar: आज़ादी के बाद उद्योग और विज्ञान के लिए इंजीनियर तैयार करने हेतु 1946 की सरकार समिति ने एमआईटी जैसे उच्च तकनीकी संस्थानों की सिफ़ारिश की। इसी से पहला भारतीय प्रौद्योगिकी संस्थान (आईआईटी) खड़गपुर में उस इमारत में शुरू हुआ जो कभी अंग्रेज़ों का हिजली डिटेंशन कैंप था; 18 अगस्त 1951 को मौलाना आज़ाद ने इसका औपचारिक उद्घाटन किया। 1956 के क़ानून से इसे राष्ट्रीय महत्व का संस्थान बनाया गया और 1958 से 1961 के बीच बंबई, मद्रास, कानपुर और दिल्ली में नए आईआईटी खुले।
 tags: [iit, shiksha, vigyan, kharagpur, nehru, naya-bharat]
-series: { id: naye-bharat-ka-nirman, order: 16 }
+series: { id: naye-bharat-ka-nirman, order: 18 }
 sources:
   - title: "Indian Institute of Technology Kharagpur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur

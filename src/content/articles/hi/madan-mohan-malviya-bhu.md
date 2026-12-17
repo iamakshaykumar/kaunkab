@@ -7,7 +7,7 @@ kaun: [मदन मोहन मालवीय, एनी बेसेंट, 
 kahan: [वाराणसी, प्रयागराज, कमच्छा (वाराणसी), दिल्ली]
 saar: प्रयागराज में 1861 में जन्मे पंडित मदन मोहन मालवीय ने 1905 में बनारस कांग्रेस अधिवेशन के दौरान एक बड़े हिंदू विश्वविद्यालय का विचार सार्वजनिक किया। एनी बेसेंट के सेंट्रल हिंदू कॉलेज के साथ मिलकर, राजाओं और आम लोगों से चंदा जुटाकर, 1915 के बनारस हिंदू यूनिवर्सिटी एक्ट के तहत विश्वविद्यालय बना। 4 फ़रवरी 1916 को वसंत पंचमी के दिन वायसराय लॉर्ड हार्डिंग ने इसकी आधारशिला रखी। आज BHU एशिया के सबसे बड़े आवासीय विश्वविद्यालयों में गिना जाता है।
 tags: [malviya, bhu, varanasi, shiksha, rashtriya-andolan, vishvavidyalaya]
-series: { id: sudhar-aur-rashtriya-chetna, order: 42 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 48 }
 sources:
   - title: "Madan Mohan Malaviya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Madan_Mohan_Malaviya

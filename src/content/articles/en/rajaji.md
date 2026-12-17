@@ -7,7 +7,7 @@ kaun: ["C. Rajagopalachari", "Mahatma Gandhi", "Jawaharlal Nehru", "K. Kamaraj",
 kahan: ["Thorapalli (Hosur)", "Salem", "Madras", "Vedaranyam", "Calcutta", "New Delhi"]
 saar: "Chakravarti Rajagopalachari (1878–1972), known as Rajaji, went from being a Salem lawyer to a close associate of Gandhi, and broke the salt law at Vedaranyam in 1930. He was Premier of the Madras Presidency, Governor of West Bengal and, in 1948–50, the last (and only Indian) Governor-General of India. Later, as a critic of Nehru's policies, he founded the Swatantra Party. His retellings of the Ramayana and Mahabharata are still widely read, and in 1954 he received one of the first Bharat Ratna awards."
 tags: ["freedom-struggle", "rajaji", "madras", "governor-general", "swatantra-party", "bharat-ratna"]
-series: { id: aazadi-ke-nayak, order: 15 }
+series: { id: aazadi-ke-nayak, order: 16 }
 sources:
   - title: "C. Rajagopalachari — Wikipedia"
     url: https://en.wikipedia.org/wiki/C._Rajagopalachari

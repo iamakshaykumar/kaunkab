@@ -7,7 +7,7 @@ kaun: ["James Pattison Walker", "Barindra Kumar Ghosh", "Ullaskar Dutt", "Vinaya
 kahan: ["Port Blair (Sri Vijaya Puram)", "Andaman Islands", "Ross Island", "Viper Island"]
 saar: "Built between 1896 and 1906 at Port Blair in the Andaman Islands, the Cellular Jail was the British prison that Indians knew as 'Kala Pani'. This seven-winged building had more than about 690 solitary cells, so that prisoners could not even talk to one another. Hundreds of political prisoners from across the country, including Bengal, Punjab and Maharashtra, endured hard labour and torture here, and several died during hunger strikes. In 1979 it was declared a national memorial."
 tags: ["kala-pani", "andaman", "prison", "freedom-struggle", "port-blair", "memorial"]
-series: { id: krantikari-andolan, order: 19 }
+series: { id: krantikari-andolan, order: 20 }
 sources:
   - title: "Cellular Jail — Wikipedia"
     url: https://en.wikipedia.org/wiki/Cellular_Jail

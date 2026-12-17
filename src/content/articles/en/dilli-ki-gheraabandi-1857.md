@@ -7,7 +7,7 @@ kaun: ["Bahadur Shah Zafar", "Bakht Khan", "Mirza Mughal", "Henry Barnard", "Arc
 kahan: ["Delhi", "Delhi Ridge", "Badli-ki-Serai", "Kashmiri Gate", "Red Fort", "Humayun's Tomb", "Khooni Darwaza"]
 saar: "In May 1857 the rebel sepoys of Meerut reached Delhi and proclaimed Bahadur Shah Zafar their emperor, making Delhi the symbol of the whole rebellion. From 8 June to 21 September 1857 the British army besieged Delhi from its camp on the Ridge to the north of the city. On 14 September the Kashmiri Gate was blown open and the assault began, and after several days of street fighting the city fell to the British. The emperor was arrested at Humayun's Tomb and later exiled to Rangoon, and the city suffered looting and reprisals."
 tags: ["revolt-of-1857", "delhi", "bahadur-shah-zafar", "kashmiri-gate", "mughal", "military-history"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 28 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 33 }
 sources:
   - title: "Siege of Delhi (1857) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siege_of_Delhi

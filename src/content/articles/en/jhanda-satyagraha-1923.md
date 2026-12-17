@@ -7,7 +7,7 @@ kaun: ["Jamnalal Bajaj", "Vinoba Bhave", "Sardar Vallabhbhai Patel", "Vithalbhai
 kahan: ["Nagpur", "Jabalpur", "Civil Lines, Nagpur", "Tiger Gap ground, Nagpur", "Central Provinces"]
 saar: "In 1923 a non-violent satyagraha was waged in Jabalpur and Nagpur in the Central Provinces for the right to hoist the national flag (the Swaraj flag) and take out processions with it. In Nagpur, from 1 May, despite Section 144, volunteers marched every day with the flag towards the prohibited Civil Lines and courted arrest; Jamnalal Bajaj and Vinoba Bhave also went to jail. In July the Congress made it a national movement and Sardar Patel took command. On 18 August 1923 a procession with the flag was taken out, and by 3 September all the satyagrahis had been released."
 tags: ["satyagraha", "national-flag", "nagpur", "jabalpur", "sardar-patel", "congress"]
-series: { id: azadi-ki-raah, order: 25 }
+series: { id: azadi-ki-raah, order: 28 }
 sources:
   - title: "Flag Satyagraha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Flag_Satyagraha

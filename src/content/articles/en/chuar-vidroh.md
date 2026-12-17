@@ -7,7 +7,7 @@ kaun: ["Durjan Singh", "Rani Shiromani", "Jagannath Singh (Dhalbhum)", "Lal Sing
 kahan: ["Jungle Mahal", "Midnapore", "Bankura", "Raipur", "Karnagarh", "Dhalbhum", "Manbhum"]
 saar: "At the end of the eighteenth century, in Jungle Mahal, the forested western region of Bengal, the Bhumij and other local communities repeatedly rose against the East India Company's revenue pressure, a movement the British called the 'Chuar revolt'. Its most intense phase came in 1798–99, when rebels linked to Durjan Singh, the dispossessed zamindar of Raipur, and Rani Shiromani of Karnagarh shook Company rule around Midnapore. The revolt was suppressed, but the Company was forced to take steps such as returning the Paiks' lands and creating a separate district called Jungle Mahals in 1805."
 tags: ["chuar", "bhumij", "jungle-mahal", "bengal", "jharkhand", "revolt", "company-raj"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 4 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 5 }
 sources:
   - title: "Chuar rebellion — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chuar_rebellion

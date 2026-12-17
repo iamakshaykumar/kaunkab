@@ -7,7 +7,7 @@ kaun: ["Aurangzeb", "Prince Akbar", "Chhatrapati Sambhaji", "Sikandar Adil Shah"
 kahan: ["Aurangabad", "Bijapur", "Golconda", "Raigad", "Jinji", "Satara", "Ahmednagar", "Khuldabad"]
 saar: "In 1681 Aurangzeb reached the Deccan in pursuit of his rebel son Akbar and the Marathas, and never returned to north India. He conquered Bijapur in 1686 and Golconda in 1687, bringing the Mughal empire to its greatest extent, and in 1689 he captured Sambhaji and had him put to death. But Maratha resistance continued under Rajaram and Tarabai. By the time Aurangzeb died at Ahmednagar in 1707, this long war had exhausted the empire's treasury and administration."
 tags: ["mughal", "aurangzeb", "deccan", "bijapur", "golconda", "maratha", "sambhaji"]
-series: { id: mughal-shikhar-aur-patan, order: 17 }
+series: { id: mughal-shikhar-aur-patan, order: 22 }
 sources:
   - title: "Mughal–Maratha Wars — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mughal%E2%80%93Maratha_Wars

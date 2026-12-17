@@ -7,7 +7,7 @@ kaun: ["Ramagupta", "Dhruvadevi", "Chandragupta II", "Samudragupta", "Vishakhada
 kahan: ["Vidisha", "Eran", "Durjanpur", "Pataliputra"]
 saar: "In the official genealogies of the Gupta dynasty, Chandragupta II's name comes directly after Samudragupta, but the surviving fragments of the Sanskrit play 'Devichandraguptam' tell the story of another king in between — Ramagupta — who agreed to surrender his queen Dhruvadevi to a Shaka enemy. Later literature, Jain image inscriptions found near Vidisha and copper coins have been used to give this story a historical basis. Even so, historians still disagree on how real Ramagupta was and how true the story is."
 tags: ["gupta", "drama", "sanskrit", "vidisha", "inscriptions", "literature"]
-series: { id: maurya-se-gupta, order: 22 }
+series: { id: maurya-se-gupta, order: 24 }
 sources:
   - title: "Ramagupta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramagupta

@@ -7,7 +7,7 @@ kaun: ["M. S. Swaminathan", "Norman Borlaug", "Mina Swaminathan", "C. Subramania
 kahan: ["Kumbakonam", "Indian Agricultural Research Institute (Pusa), New Delhi", "Wageningen", "Cambridge", "International Rice Research Institute, Philippines", "Chennai"]
 saar: "M. S. Swaminathan, who turned to agricultural science after being shaken by the Bengal famine of 1943, is regarded as the leading scientist of India's Green Revolution. Together with Norman Borlaug he led the effort to adapt Mexico's dwarf wheat to Indian fields, and later headed ICAR, served on the Planning Commission and led the International Rice Research Institute in the Philippines. After receiving the first World Food Prize in 1987 he set up his research foundation in Chennai and advocated an environment-friendly 'Evergreen Revolution'. He died in 2023 and was awarded the Bharat Ratna posthumously in 2024."
 tags: ["science", "agriculture", "green-revolution", "swaminathan", "food-security", "bharat-ratna"]
-series: { id: vigyan-kala-aur-khel, order: 33 }
+series: { id: vigyan-kala-aur-khel, order: 38 }
 sources:
   - title: "M. S. Swaminathan — Wikipedia"
     url: https://en.wikipedia.org/wiki/M._S._Swaminathan

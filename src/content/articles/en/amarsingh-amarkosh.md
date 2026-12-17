@@ -7,7 +7,7 @@ kaun: ["Amarasimha", "Vikramaditya", "Kshirasvamin", "Sarvananda", "Subhutichand
 kahan: ["Ujjayini", "Nepal", "Bengal", "Kerala", "Sri Lanka"]
 saar: "Amarasimha's 'Amarakosha', whose real name is 'Namalinganushasana', is the most famous thesaurus of Sanskrit. It is written in verse and divided into three kandas, so that it can be memorised easily. Along with the synonyms of each word it also gives the word's gender. Amarasimha's date is not certain, but more than forty commentaries were written on the work, and for centuries it was learnt by heart in the traditional schools of India."
 tags: ["sanskrit", "dictionary", "literature", "grammar", "gupta-period"]
-series: { id: prachin-gyan-aur-kala, order: 22 }
+series: { id: prachin-gyan-aur-kala, order: 26 }
 sources:
   - title: "Amarakosha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Amarakosha

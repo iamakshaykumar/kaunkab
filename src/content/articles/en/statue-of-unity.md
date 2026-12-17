@@ -7,7 +7,7 @@ kaun: ["Sardar Vallabhbhai Patel", "Narendra Modi", "Ram V. Sutar", "Larsen & To
 kahan: ["Sadhu Bet", "Narmada River", "Kevadia (Ekta Nagar), Narmada district", "Sardar Sarovar Dam", "Gujarat"]
 saar: "The Statue of Unity is a 182-metre statue of Sardar Vallabhbhai Patel standing on Sadhu Bet island in the Narmada River in Gujarat, facing the Sardar Sarovar Dam. Prime Minister Narendra Modi dedicated it to the nation on 31 October 2018, Patel's birth anniversary. Larsen & Toubro built it to a design by sculptor Ram V. Sutar. It is the tallest statue in the world and has become a major tourist centre, but its cost and the land of local Adivasis also sparked debate."
 tags: ["sardar-patel", "gujarat", "narmada", "statue", "tourism", "twenty-first-century"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 34 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 39 }
 sources:
   - title: "Statue of Unity — Wikipedia"
     url: https://en.wikipedia.org/wiki/Statue_of_Unity

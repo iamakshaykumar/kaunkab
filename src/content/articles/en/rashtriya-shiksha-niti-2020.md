@@ -7,7 +7,7 @@ kaun: ["K. Kasturirangan", "T. S. R. Subramanian", "Prakash Javadekar", "Narendr
 kahan: ["New Delhi", "India"]
 saar: "On 29 July 2020 the Union Cabinet approved the National Education Policy 2020, which replaced the education policy of 1986. Based on the draft of a committee chaired by K. Kasturirangan, the policy changed the school structure from 10+2 to 5+3+3+4, stressed teaching in the mother tongue up to Class 5, and opened the way to a four-year degree with multiple entry and exit points in higher education. Some states also raised objections to it over language policy and Centre-state relations."
 tags: ["shiksha", "nep-2020", "education-policy", "kasturirangan", "ikkisvi-sadi"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 42 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 47 }
 sources:
   - title: "National Education Policy 2020 — Wikipedia"
     url: https://en.wikipedia.org/wiki/National_Education_Policy_2020

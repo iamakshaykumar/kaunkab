@@ -7,7 +7,7 @@ kaun: ["Mahmud of Ghazni", "Bhima I", "Kumarapala", "Ahilyabai Holkar", "Sardar 
 kahan: ["Prabhas Patan, Gujarat", "Veraval", "Saurashtra", "Junagadh"]
 saar: "Located at Prabhas Patan on the coast of Gujarat, Somnath is regarded as the first of the twelve jyotirlingas of Shiva. From Mahmud of Ghazni's attack in 1026 to Aurangzeb's order of 1706, the temple was broken down several times and each time rose again in some form. Around 1783 Ahilyabai Holkar built a new temple nearby. After independence, on Sardar Patel's initiative, a new temple was built with public contributions, in which President Rajendra Prasad consecrated the jyotirlinga on 11 May 1951."
 tags: ["somnath", "jyotirlinga", "gujarat", "temple-architecture", "sardar-patel", "reconstruction"]
-series: { id: mandir-sthapatya, order: 10 }
+series: { id: mandir-sthapatya, order: 14 }
 sources:
   - title: "Somnath temple — Wikipedia"
     url: https://en.wikipedia.org/wiki/Somnath_temple

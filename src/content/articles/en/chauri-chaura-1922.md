@@ -9,7 +9,7 @@ kahan: ["Chauri Chaura", "Gauri Bazaar", "Gorakhpur (United Provinces)", "Bardol
 saar: "On 4 February 1922 at Chauri Chaura in Gorakhpur district, a crowd enraged by police firing set fire to the police station, killing 22 policemen. Deeply hurt by the violence, Mahatma Gandhi suspended the Non-Cooperation Movement across the country on 12 February 1922. In the trial that followed, 19 people were hanged."
 description: "The Chauri Chaura incident of 4 February 1922: the burning of the police station, Gandhi's withdrawal of non-cooperation, the trial and 19 hangings."
 tags: ["chauri-chaura", "non-cooperation-movement", "mahatma-gandhi", "gorakhpur", "freedom-struggle", "1922"]
-series: { id: azadi-ki-raah, order: 24 }
+series: { id: azadi-ki-raah, order: 27 }
 sources:
   - title: "Chauri Chaura incident — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chauri_Chaura_incident

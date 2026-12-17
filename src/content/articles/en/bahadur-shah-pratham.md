@@ -7,7 +7,7 @@ kaun: ["Bahadur Shah I", "Aurangzeb", "Azam Shah", "Kam Bakhsh", "Guru Gobind Si
 kahan: ["Burhanpur", "Kabul", "Jajau", "Hyderabad", "Lohgarh", "Lahore", "Mehrauli"]
 saar: "Aurangzeb's second son Muhammad Mu'azzam (Shah Alam) defeated his brother Azam Shah at the Battle of Jajau near Agra after their father's death in 1707, and at about 64 became emperor under the name Bahadur Shah I. He followed a policy of settlement with the Rajputs and Marathas, defeated his brother Kam Bakhsh and faced the rise of Banda Singh Bahadur in the Punjab. His death at Lahore in 1712 began the era of succession quarrels that weakened the empire."
 tags: ["mughal", "bahadur-shah-i", "aurangzeb", "later-mughals", "jajau", "rajput", "sikh", "maratha"]
-series: { id: mughal-shikhar-aur-patan, order: 18 }
+series: { id: mughal-shikhar-aur-patan, order: 23 }
 sources:
   - title: "Bahadur Shah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bahadur_Shah_I

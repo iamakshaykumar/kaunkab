@@ -7,7 +7,7 @@ kaun: ["Rawal Jaisal", "Bhati Rajputs", "Rawal Devraj", "Alauddin Khalji", "Firu
 kahan: ["Jaisalmer", "Trikuta Hill", "Lodurva", "Thar Desert", "Rajasthan"]
 saar: "Built on Trikuta Hill in the middle of the Thar Desert, Jaisalmer Fort was begun in 1156 by the Bhati Rajput ruler Rawal Jaisal. Made of yellow sandstone, the fort glows like gold in the sunlight, which is why it is called the 'Sonar Qila' (Golden Fort). Standing on trade routes, the fort witnessed a long history, from the Khalji and Tughlaq sieges to a treaty with the British. Thousands of people still live inside it today, and since 2013 it has been part of the UNESCO World Heritage Site 'Hill Forts of Rajasthan'."
 tags: ["jaisalmer", "bhati", "rajput", "fort", "rajasthan", "thar"]
-series: { id: kshetriya-shaktiyan, order: 1 }
+series: { id: kshetriya-shaktiyan, order: 2 }
 sources:
   - title: "Jaisalmer Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jaisalmer_Fort

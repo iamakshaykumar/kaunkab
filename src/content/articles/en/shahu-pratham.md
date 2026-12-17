@@ -7,7 +7,7 @@ kaun: ["Shahu I", "Yesubai", "Aurangzeb", "Azam Shah", "Maharani Tarabai", "Bala
 kahan: ["Raigad", "Satara", "Khed", "Kolhapur", "Delhi", "Ahmednagar"]
 saar: "Shahu, the son of Sambhaji Maharaj, became a prisoner of the Mughals with his mother Yesubai at the age of only seven after the fall of Raigad in 1689, and spent about eighteen years in Aurangzeb's camp. Released after Aurangzeb's death in 1707, he defeated Tarabai's side at the battle of Khed and was crowned at Satara in January 1708. By making Balaji Vishwanath Peshwa in 1713 he began the arrangement through which Maratha power spread into north India. His reign of about 41 years, until his death in 1749, was the longest of any Chhatrapati."
 tags: ["maratha", "shahu", "chhatrapati", "satara", "peshwa", "mughal", "aurangzeb"]
-series: { id: maratha-shakti, order: 13 }
+series: { id: maratha-shakti, order: 16 }
 sources:
   - title: "Shahu I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shahu_I

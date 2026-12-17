@@ -7,7 +7,7 @@ kaun: [ताराबाई शिंदे, बापूजी हरि श�
 kahan: [बुलढाणा, बरार, पुणे, सूरत]
 saar: बरार के बुलढाणा में जन्मी ताराबाई शिंदे (लगभग 1850–1910) ने 1882 में मराठी में 'स्त्री पुरुष तुलना' नाम की पुस्तिका लिखी, जिसे अक्सर आधुनिक भारत का पहला नारीवादी पाठ कहा जाता है। यह सूरत की एक युवा विधवा विजयलक्ष्मी को मिली सज़ा और उस पर छपे एक अख़बारी लेख की प्रतिक्रिया में लिखी गई थी। इसमें ताराबाई ने पितृसत्ता, जाति, धर्मग्रंथों और पुरुषों के दोहरे मानदंडों पर तीखे सवाल उठाए। समाज ने इसका विरोध किया, ज्योतिराव फुले ने इसकी सराहना की, और लगभग सौ साल बाद 1975 में इसका पुनर्प्रकाशन हुआ।
 tags: [tarabai-shinde, stri-purush-tulana, narivad, mahila, satyashodhak-samaj, marathi-sahitya, sudhar]
-series: { id: sudhar-aur-rashtriya-chetna, order: 26 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
 sources:
   - title: "Tarabai Shinde — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tarabai_Shinde

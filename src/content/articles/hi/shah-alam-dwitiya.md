@@ -7,7 +7,7 @@ kaun: ["शाह आलम द्वितीय (अली गौहर)", आ
 kahan: [दिल्ली, बक्सर, इलाहाबाद, पटना, पालम, महरौली]
 saar: शाह आलम द्वितीय 1759 से 1806 तक लगभग 47 वर्ष मुग़ल बादशाह रहे, पर उनका वास्तविक अधिकार बहुत छोटे क्षेत्र तक सीमित था। बक्सर की हार के बाद 1765 की इलाहाबाद संधि से उन्होंने बंगाल, बिहार और उड़ीसा की दीवानी ईस्ट इंडिया कंपनी को सौंपी। 1772 में मराठों की मदद से वे दिल्ली लौटे, 1788 में रोहिल्ला सरदार ग़ुलाम क़ादिर ने उन्हें अंधा कर दिया, और 1803 में वे अंग्रेज़ों के संरक्षण में आ गए। 'आफ़ताब' उपनाम से वे कवि भी थे।
 tags: [mughal, shah-alam, buxar, allahabad-treaty, east-india-company, marathas, delhi]
-series: { id: mughal-shikhar-aur-patan, order: 28 }
+series: { id: mughal-shikhar-aur-patan, order: 33 }
 sources:
   - title: "Shah Alam II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shah_Alam_II

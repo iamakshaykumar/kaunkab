@@ -7,7 +7,7 @@ kaun: ["Shivaji", "Moropant Trimbak Pingle", "Annaji Datto", "Hambirrao Mohite",
 kahan: ["Raigad", "Rajgad", "Maharashtra", "Konkan"]
 saar: "At the time of his coronation at Raigad in 1674, Shivaji gave his system of government a formal shape, at the centre of which was a council of eight ministers, the 'Ashtapradhan Mandal'. The Peshwa, Amatya, Sachiv, Mantri, Senapati, Sumant, Nyayadhish and Panditrao each had a department of his own, but the final decision belonged to the king. In the same period the language of the court was turned from Persian towards Marathi and the 'Rajavyavaharakosha' was prepared. Later these posts became hereditary and the post of Peshwa became the most powerful."
 tags: ["maratha", "shivaji", "administration", "ashtapradhan", "raigad", "maharashtra"]
-series: { id: maratha-shakti, order: 11 }
+series: { id: maratha-shakti, order: 13 }
 sources:
   - title: "Ashta Pradhan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ashta_Pradhan

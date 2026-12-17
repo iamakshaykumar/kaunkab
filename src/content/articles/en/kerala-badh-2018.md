@@ -7,7 +7,7 @@ kaun: ["Pinarayi Vijayan", "J. Mercykutty Amma", "Kerala's fishermen", "Indian N
 kahan: ["Kerala", "Idukki", "Ernakulam", "Pathanamthitta", "Alappuzha", "Thrissur", "Wayanad", "Periyar River"]
 saar: "Between June and August 2018 Kerala received far more rain than normal, and in mid-August the state was hit by its worst floods and landslides in nearly a hundred years. About 480 people lost their lives, more than a million people went to relief camps, and the gates of 35 of the state's 54 dams had to be opened. Along with the Army, Navy, Air Force and the National Disaster Response Force, Kerala's fishermen rescued thousands of people in their boats. Afterwards the state began reconstruction under the 'Rebuild Kerala' initiative."
 tags: ["kerala", "flood", "disaster", "monsoon", "rescue", "twenty-first-century"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 33 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 38 }
 sources:
   - title: "2018 Kerala floods — Wikipedia"
     url: https://en.wikipedia.org/wiki/2018_Kerala_floods

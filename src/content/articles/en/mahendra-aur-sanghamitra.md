@@ -7,7 +7,7 @@ kaun: ["Mahendra (Mahinda)", "Sanghamitta", "Ashoka", "Devanampiya Tissa", "Mogg
 kahan: ["Ujjain", "Vidisha", "Pataliputra", "Bodh Gaya", "Tamralipti", "Mihintale", "Anuradhapura"]
 saar: "According to Sri Lankan tradition, Emperor Ashoka's son Mahendra (Mahinda in Pali) reached Sri Lanka around the middle of the third century BCE with the message of Buddhism and converted King Devanampiya Tissa. His sister Sanghamitta brought a branch of the Bodhi tree of Bodh Gaya, which is worshipped today in Anuradhapura as the 'Jaya Sri Maha Bodhi', and she founded the order of nuns there. The story comes mainly from Sri Lanka's chronicles, the Dipavamsa and the Mahavamsa. The brother and sister are still remembered in Sri Lanka in the Poson and Unduvap full-moon festivals."
 tags: ["maurya", "ashoka", "buddhism", "sri-lanka", "mahavamsa", "bhikkhuni"]
-series: { id: maurya-samrajya-ki-kahani, order: 17 }
+series: { id: maurya-samrajya-ki-kahani, order: 19 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)

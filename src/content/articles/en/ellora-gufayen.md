@@ -7,7 +7,7 @@ kaun: ["Kalachuri dynasty", "Chalukyas of Badami", "Dantidurga", "Krishna I (Ras
 kahan: ["Ellora (Verul)", "Chhatrapati Sambhajinagar (Aurangabad)", "Charanandri Hills", "Maharashtra"]
 saar: "At Ellora, about 29 kilometres from Chhatrapati Sambhajinagar (Aurangabad) in Maharashtra, more than 100 caves were cut out of basalt rock, of which 34 main caves are open to visitors — 12 Buddhist, 17 Hindu and 5 Jain. They were made between roughly the sixth and tenth centuries, in the times of dynasties such as the Kalachuris, Chalukyas and Rashtrakutas. The Vishvakarma cave, the Dashavatara cave, the Kailasa temple and the Indra Sabha are its famous creations. In 1983 Ellora was declared a UNESCO World Heritage Site."
 tags: ["ellora", "cave-temples", "buddhism", "jainism", "rashtrakuta", "maharashtra", "unesco"]
-series: { id: prachin-gyan-aur-kala, order: 25 }
+series: { id: prachin-gyan-aur-kala, order: 29 }
 sources:
   - title: "Ellora Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ellora_Caves

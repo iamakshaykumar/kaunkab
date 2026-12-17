@@ -7,7 +7,7 @@ kaun: ["Warren Hastings", "Edmund Burke", "Richard Brinsley Sheridan", "Charles 
 kahan: ["Westminster Hall", "London", "Calcutta", "Benares", "Awadh"]
 saar: "When Warren Hastings, the first Governor-General of Bengal, returned to England in 1785, charges of corruption, oppression and abuse of power were brought against him under the leadership of Edmund Burke. On 13 February 1788 his impeachment trial began before the House of Lords in Westminster Hall, London, and it went on, with breaks, for seven years. In April 1795 he was acquitted of all charges, but the trial ruined him financially. The trial became a symbol of the question of to whom English officials in India were accountable."
 tags: ["company-raj", "warren-hastings", "impeachment", "edmund-burke", "bengal", "east-india-company"]
-series: { id: company-raj, order: 20 }
+series: { id: company-raj, order: 22 }
 sources:
   - title: "Impeachment of Warren Hastings — Wikipedia"
     url: https://en.wikipedia.org/wiki/Impeachment_of_Warren_Hastings

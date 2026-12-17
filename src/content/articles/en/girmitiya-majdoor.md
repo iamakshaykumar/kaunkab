@@ -7,7 +7,7 @@ kaun: ["Girmitiya labourers", "Totaram Sanadhya", "Gopal Krishna Gokhale", "Moha
 kahan: ["Mauritius", "Fiji", "Trinidad", "British Guiana", "Suriname", "Natal (South Africa)", "Calcutta", "Madras"]
 saar: "After slavery ended in the British Empire in 1834, plantation owners began bringing labourers on contract from India. Under the 'girmit', a word formed from 'agreement', more than a million Indians went between 1834 and 1917 to colonies such as Mauritius, the Caribbean, South Africa and Fiji to work in the sugar-cane fields. Because of the harsh conditions, the historian Hugh Tinker called it 'a new system of slavery'. After opposition from Indian nationalists this recruitment was stopped in 1917, and by 1920 the remaining contracts had been ended."
 tags: ["company-raj", "girmitiya", "diaspora", "mauritius", "fiji", "trinidad", "labour"]
-series: { id: company-raj, order: 32 }
+series: { id: company-raj, order: 36 }
 sources:
   - title: "Indian indenture system — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_indenture_system

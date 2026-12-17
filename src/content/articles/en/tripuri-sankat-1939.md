@@ -7,7 +7,7 @@ kaun: ["Subhas Chandra Bose", "Mahatma Gandhi", "Pattabhi Sitaramayya", "Govind 
 kahan: ["Tripuri (near Jabalpur)", "Calcutta", "Haripura", "Nagpur", "Rajkot"]
 saar: "In January 1939 Subhas Chandra Bose won the Congress presidency a second time, defeating the Gandhi-backed candidate Pattabhi Sitaramayya by 1580 votes to 1377. After this, 12 of the 15 members of the Working Committee resigned, and at the Tripuri session in March 1939 the Pant Resolution was passed, asking the president to form the Working Committee in accordance with Gandhi's wishes. When the deadlock could not be broken, Bose resigned on 29 April 1939 and in May 1939 formed the Forward Bloc within the Congress. The episode reveals deep differences over the strategy of the national movement."
 tags: ["tripuri", "subhas-chandra-bose", "forward-bloc", "congress", "gandhi", "madhya-pradesh", "freedom-struggle"]
-series: { id: azadi-ki-raah, order: 33 }
+series: { id: azadi-ki-raah, order: 38 }
 sources:
   - title: "All India Forward Bloc — Wikipedia"
     url: https://en.wikipedia.org/wiki/All_India_Forward_Bloc

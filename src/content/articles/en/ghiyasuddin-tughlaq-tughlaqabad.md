@@ -7,7 +7,7 @@ kaun: ["Ghiyasuddin Tughlaq", "Khusrau Khan", "Jauna Khan (Muhammad bin Tughlaq)
 kahan: ["Tughlaqabad", "Delhi", "Dipalpur", "Warangal", "Bengal", "Tirhut"]
 saar: "A frontier general named Ghazi Malik defeated Khusrau Khan in 1320, became Sultan of Delhi as Ghiyasuddin Tughlaq and founded the Tughlaq dynasty. He began building Tughlaqabad, a fortified city with massive stone walls, south of Delhi. In 1325, while returning from his Bengal campaign, he died when a wooden pavilion collapsed. His tomb with its sloping walls and the legends linked to Nizamuddin Auliya remain the identity of Tughlaqabad today."
 tags: ["delhi-sultanate", "tughlaq", "tughlaqabad", "delhi", "architecture", "fort"]
-series: { id: dilli-saltanat-ki-kahani, order: 16 }
+series: { id: dilli-saltanat-ki-kahani, order: 19 }
 sources:
   - title: "Ghiyath al-Din Tughluq — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq

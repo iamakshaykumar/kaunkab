@@ -7,7 +7,7 @@ kaun: [जलालुद्दीन फ़ीरोज़ ख़िलजी, 
 kahan: [किलोखड़ी, दिल्ली, कड़ा-मानिकपुर, रणथंभौर, झाईन, देवगिरि]
 saar: 1290 में वृद्ध सेनापति जलालुद्दीन ख़िलजी ने बलबन के वंश के अंतिम शासकों को हटाकर दिल्ली सल्तनत में ख़िलजी वंश की नींव रखी, जिसे इतिहासकार 'ख़िलजी क्रांति' कहते हैं। लगभग सत्तर वर्ष की उम्र में सुल्तान बने जलालुद्दीन विद्रोहियों तक को क्षमा करने वाले नरम शासक के रूप में जाने गए। उन्होंने मंगोल आक्रमण को रोका, पर रणथंभौर का घेरा छोड़ दिया। जुलाई 1296 में कड़ा-मानिकपुर में उनके भतीजे और दामाद अलाउद्दीन ने उनकी हत्या करवा दी।
 tags: [dilli-saltanat, khilji, madhyakaal, mongol, rajniti, delhi]
-series: { id: dilli-saltanat-ki-kahani, order: 12 }
+series: { id: dilli-saltanat-ki-kahani, order: 15 }
 sources:
   - title: "Jalal-ud-Din Khalji — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jalal_ud_din_Firuz_Khalji

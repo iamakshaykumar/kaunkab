@@ -7,7 +7,7 @@ kaun: ["Sant Janabai", "Sant Namdev", "Damasheti", "Gonai", "Vitthal (Vithoba)"]
 kahan: ["Gangakhed", "Pandharpur", "Parbhani, Maharashtra"]
 saar: "Janabai was a Marathi saint-poet of the thirteenth–fourteenth century, born at Gangakhed, who as a child began working as a maidservant in the family of Sant Namdev at Pandharpur. Without any formal education she composed about 300 abhangas, in which Vitthal is seen as mother, father, friend and fellow servant. Grinding grain, fetching water and sweeping become worship in her abhangas. In the Varkari tradition she is remembered with reverence alongside Dnyaneshwar, Namdev and Tukaram."
 tags: ["bhakti", "varkari", "maharashtra", "pandharpur", "vitthal", "abhang", "women-saints"]
-series: { id: bhakti-aur-sufi, order: 18 }
+series: { id: bhakti-aur-sufi, order: 19 }
 sources:
   - title: "Janabai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Janabai

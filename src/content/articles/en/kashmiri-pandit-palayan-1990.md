@@ -7,7 +7,7 @@ kaun: ["Kashmiri Pandits", "Jagmohan", "Farooq Abdullah", "Tika Lal Taploo", "Ne
 kahan: ["Kashmir Valley", "Srinagar", "Jammu", "Delhi"]
 saar: "In late 1989 armed militancy intensified in the Kashmir Valley and several Kashmiri Pandits were killed in targeted attacks. From around 19 January 1990, amid threats and an atmosphere of insecurity, most Pandit families of the Valley left for Jammu, Delhi and other parts of the country. Estimates of how many left and how many were killed vary, and its causes and responsibility are still debated. More than three decades later, most displaced families have not been able to return to the Valley."
 tags: ["kashmir", "kashmiri-pandit", "displacement", "militancy", "jammu-kashmir"]
-series: { id: badalta-bharat, order: 41 }
+series: { id: badalta-bharat, order: 47 }
 sources:
   - title: "Exodus of Kashmiri Hindus — Wikipedia"
     url: https://en.wikipedia.org/wiki/Exodus_of_Kashmiri_Hindus

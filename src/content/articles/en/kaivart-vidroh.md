@@ -7,7 +7,7 @@ kaun: ["Divya (Divvoka)", "Rudoka", "Bhima", "Mahipala II", "Ramapala", "Sandhya
 kahan: ["Varendra (North Bengal)", "Naogaon, Bangladesh", "Dibar Dighi", "Gauda", "Somapura Mahavihara"]
 saar: "In the later eleventh century, during the reign of the Pala king Mahipala II, a major revolt broke out in the Varendra region of north Bengal, led by the Kaivarta chief Divya. Mahipala II was killed in battle, and Varendra remained independent for about a generation under Divya, his brother Rudoka and his nephew Bhima. Ramapala, with the help of feudal chiefs, defeated Bhima and took Varendra back. The main source for these events is Sandhyakar Nandi's 'Ramacharita', and historians still debate whether it was a revolt of feudal lords or of peasants."
 tags: ["pala-dynasty", "bengal", "varendra", "kaivarta", "revolt", "ramacharita"]
-series: { id: harsh-se-tarain, order: 25 }
+series: { id: harsh-se-tarain, order: 29 }
 sources:
   - title: "Varendra rebellion — Wikipedia"
     url: https://en.wikipedia.org/wiki/Varendra_rebellion

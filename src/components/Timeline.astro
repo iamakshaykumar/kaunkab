@@ -8,7 +8,7 @@ import { ERAS, eraBlurb, eraLabel, eraRangeLabel, eraTitle } from '../lib/eras';
 import { articleUrl, slugOf, type Article } from '../lib/content';
 import { formatKab, formatYear } from '../lib/dates';
 import { findImage } from '../lib/images';
-import { findAudio, formatDuration } from '../lib/audio';
+import { findVideo } from '../lib/videos';
 import Ornament from './Ornament.astro';
 
 interface Props {
@@ -51,9 +51,9 @@ const haystack = (a: Article) =>
     <p class="status" aria-live="polite" data-status></p>
   </div>
 
-  <a class="ab-link" href={L("/suno/")}>
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
-    <span><strong>{t.audiobook}</strong> — {s("सारी कहानियाँ एक के बाद एक, लगातार सुनें", "listen to every story, one after another")}</span>
+  <a class="ab-link" href={L("/dekho/")}>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor"/></svg>
+    <span><strong>{t.videos}</strong> — {s("पूरा इतिहास वीडियो में, समय-क्रम से एक के बाद एक देखें", "the whole story on video, one after another in time order")}</span>
     <span aria-hidden="true">→</span>
   </a>
 
@@ -69,9 +69,9 @@ const haystack = (a: Article) =>
         <ol class="events">
           {g.items.map((a, i) => {
             const img = findImage(`lekh/${slugOf(a)}-sm`) ?? findImage(`lekh/${slugOf(a)}`);
-            const audio = findAudio(slugOf(a));
+            const video = findVideo(slugOf(a));
             return (
-              <li class={`event ${i % 2 ? 'right' : 'left'}${audio ? ' has-audio' : ''}`} data-slug={slugOf(a)} data-text={haystack(a)}>
+              <li class={`event ${i % 2 ? 'right' : 'left'}${video ? ' has-video' : ''}`} data-slug={slugOf(a)} data-text={haystack(a)}>
                 <span class="year">{formatYear(a.data.kab.start, lang)}</span>
                 <span class="dot" aria-hidden="true"></span>
                 <div class="ev-cell">
@@ -84,12 +84,11 @@ const haystack = (a: Article) =>
                     <span class="read">{s("पढ़ा हुआ", "Read")}</span>
                   </span>
                 </a>
-                {audio && (
-                  <button type="button" class="listen" data-listen={audio.src} data-title={a.data.title} data-href={articleUrl(a)}
-                    aria-label={s(`"${a.data.title}" की कहानी सुनें (${formatDuration(audio.seconds)})`, `Listen to "${a.data.title}" (${formatDuration(audio.seconds, lang)})`)} title={s(`कहानी सुनें · ${formatDuration(audio.seconds)}`, `Listen · ${formatDuration(audio.seconds, lang)}`)}>
-                    <svg class="i-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-                    <svg class="i-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
-                  </button>
+                {video && (
+                  <a class="listen" href={L(`/dekho/#v=${video.id}`)}
+                    aria-label={s(`"${a.data.title}" का वीडियो देखें`, `Watch the video: "${a.data.title}"`)} title={s('वीडियो देखें', 'Watch the video')}>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                  </a>
                 )}
                 </div>
               </li>
@@ -104,25 +103,6 @@ const haystack = (a: Article) =>
     <p class="empty" hidden data-empty>{s("कोई घटना नहीं मिली। कोई और शब्द आज़माएँ।", "No events found. Try another word.")}</p>
   </div>
 
-  <div class="mini" data-mini hidden role="region" aria-label={s("कहानी प्लेयर", "Story player")}>
-    <button type="button" class="m-play" data-m-play aria-label={s("चलाएँ / रोकें", "Play / pause")}>
-      <svg class="i-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-      <svg class="i-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
-    </button>
-    <div class="m-body">
-      <a class="m-title clamp-1" data-m-title href="#"></a>
-      <input type="range" class="m-seek" data-m-seek min="0" max="100" value="0" step="0.1" aria-label={s("कहानी में आगे-पीछे जाएँ", "Seek within the story")} />
-    </div>
-    <span class="m-time" data-m-time>0:00</span>
-    <button type="button" class="m-next" data-m-next aria-label={s("अगली कहानी", "Next story")} title={s("अगली कहानी", "Next story")}>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5.5v13l9-6.5zM16 5h2.5v14H16z"/></svg>
-    </button>
-    <button type="button" class="m-close" data-m-close aria-label={s("प्लेयर बंद करें", "Close player")}>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-    </button>
-    <audio preload="none" data-m-audio></audio>
-  </div>
-
   <button type="button" class="to-top" data-to-top hidden aria-label={s("ऊपर जाएँ", "Back to top")} title={s("ऊपर जाएँ", "Back to top")}>
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
@@ -132,65 +112,6 @@ const haystack = (a: Article) =>
   const EN = document.documentElement.lang === 'en';
   const S = (hi: string, en: string) => (EN ? en : hi);
   import { browserProgress } from '../lib/progress';
-
-  // ---- story audio: one shared mini player for all timeline events ----
-  const mini = document.querySelector<HTMLElement>('[data-mini]');
-  if (mini) {
-    const au = mini.querySelector<HTMLAudioElement>('[data-m-audio]')!;
-    const title = mini.querySelector<HTMLAnchorElement>('[data-m-title]')!;
-    const seek = mini.querySelector<HTMLInputElement>('[data-m-seek]')!;
-    const time = mini.querySelector<HTMLElement>('[data-m-time]')!;
-    const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
-    let current: HTMLButtonElement | null = null;
-    const start = (btn: HTMLButtonElement) => {
-      current = btn;
-      au.src = btn.dataset.listen!;
-      title.textContent = btn.dataset.title!;
-      title.href = btn.dataset.href!;
-      mini.hidden = false;
-      au.play();
-    };
-    // next story = the next listen button after the current one that matches the active filter/search
-    const nextBtn = () => {
-      const all = [...document.querySelectorAll<HTMLButtonElement>('[data-listen]')].filter(
-        (b) => !b.closest('.band[hidden]') && !b.closest('.event[data-nomatch]'),
-      );
-      const i = current ? all.indexOf(current) : -1;
-      return all[i + 1];
-    };
-    const playNext = () => {
-      const n = nextBtn();
-      if (n) start(n); else sync();
-    };
-    const sync = () => {
-      const on = !au.paused;
-      mini.classList.toggle('playing', on);
-      document.querySelectorAll('.listen.playing').forEach((b) => { if (b !== current) b.classList.remove('playing'); });
-      current?.classList.toggle('playing', on);
-    };
-    document.querySelectorAll<HTMLButtonElement>('[data-listen]').forEach((btn) =>
-      btn.addEventListener('click', () => {
-        if (current === btn) { if (au.paused) au.play(); else au.pause(); return; }
-        start(btn);
-      }),
-    );
-    mini.querySelector('[data-m-play]')!.addEventListener('click', () => { if (au.paused) au.play(); else au.pause(); });
-    mini.querySelector('[data-m-close]')!.addEventListener('click', () => {
-      au.pause(); mini.hidden = true; current?.classList.remove('playing'); current = null;
-    });
-    au.addEventListener('play', sync);
-    au.addEventListener('pause', sync);
-    au.addEventListener('ended', playNext);
-    mini.querySelector('[data-m-next]')!.addEventListener('click', playNext);
-    au.addEventListener('timeupdate', () => {
-      if (!au.duration) return;
-      const p = (au.currentTime / au.duration) * 100;
-      seek.value = String(p);
-      seek.style.setProperty('--p', `${p}%`);
-      time.textContent = fmt(au.currentTime);
-    });
-    seek.addEventListener('input', () => { if (au.duration) au.currentTime = (+seek.value / 100) * au.duration; });
-  }
 
   const read = new Set(browserProgress().getRead());
   document.querySelectorAll<HTMLElement>('.event[data-slug]').forEach((el) => {
@@ -355,7 +276,6 @@ const haystack = (a: Article) =>
   }
   .to-top[hidden] { display: none; }
   .to-top:hover { color: var(--accent); border-color: var(--accent); }
-  :global(body:has([data-mini]:not([hidden]))) .to-top { bottom: 5.5rem; }
 
   .band { padding: 2rem 0 1rem; }
   .band[hidden], .event[hidden], .compact .event[hidden] { display: none; }
@@ -399,7 +319,7 @@ const haystack = (a: Article) =>
   .is-read .read { display: inline-block; }
   .empty { text-align: center; color: var(--muted); padding: 3rem 0; }
 
-  .has-audio .ev-body { padding-right: 2.6rem; }
+  .has-video .ev-body { padding-right: 2.6rem; }
   .listen {
     position: absolute; right: .6rem; bottom: .6rem; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
     display: grid; place-items: center; color: #fff; background: var(--era); box-shadow: var(--shadow);
@@ -407,31 +327,6 @@ const haystack = (a: Article) =>
   }
   .listen:hover { transform: scale(1.08); filter: brightness(1.1); }
   .listen:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .listen .i-pause, .m-play .i-pause, .playing > .i-play, .playing .m-play .i-play { display: none; }
-  .listen.playing > .i-pause, .playing .m-play .i-pause { display: block; }
-
-  .mini {
-    position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 40; width: min(640px, calc(100% - 2rem));
-    display: flex; align-items: center; gap: .8rem; padding: .6rem .8rem;
-    background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--gold); box-shadow: var(--shadow-lg);
-    font-family: var(--font-ui);
-  }
-  .mini[hidden] { display: none; }
-  .m-play { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; color: #fff; background: var(--accent); }
-  .m-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .3rem; }
-  .m-title { font-weight: 700; color: var(--fg); text-decoration: none; font-size: .95rem; }
-  .m-title:hover { color: var(--accent); }
-  .m-seek {
-    --p: 0%; width: 100%; height: 5px; appearance: none; -webkit-appearance: none; cursor: pointer; border-radius: 3px;
-    background: linear-gradient(to right, var(--accent) var(--p), var(--border) var(--p));
-  }
-  .m-seek::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); }
-  .m-seek::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 0; }
-  .m-time { flex: none; font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .m-next { flex: none; width: 36px; height: 36px; border: 0; background: transparent; color: var(--fg); cursor: pointer; display: grid; place-items: center; }
-  .m-next:hover { color: var(--accent); }
-  .m-close { flex: none; width: 36px; height: 36px; border: 0; background: transparent; color: var(--muted); cursor: pointer; display: grid; place-items: center; }
-  .m-close:hover { color: var(--fg); }
 
   @media (max-width: 860px) {
     .filters { gap: .5rem; padding: .6rem 0; }

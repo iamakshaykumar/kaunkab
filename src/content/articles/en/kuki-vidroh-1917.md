@@ -7,7 +7,7 @@ kaun: ["Chengjapao", "Pache", "Ngulkhup", "Khutinthang", "Ngullen", "Tintong", "
 kahan: ["Manipur", "Mombi", "Aisan", "Chassad", "Jampi", "Chin Hills (Burma)", "Sadiya", "Imphal"]
 saar: "During the First World War the British government wanted to recruit a 'Labour Corps' of workers from the hills of Manipur to send to France, which the Kuki chiefs strongly opposed. In 1917 the chiefs sacrificed a mithun and swore that no one would go to France, and from December 1917 armed conflict broke out across a large area of Manipur, the Naga Hills and the Chin Hills. The British, using the Assam Rifles and detachments from Burma, burned at least 126 villages, and by the spring of 1919 the main chiefs had surrendered. Whether the event should be called the 'Kuki Rebellion' or the 'Anglo-Kuki War' is still disputed in Manipur today."
 tags: ["manipur", "kuki", "northeast", "first-world-war", "adivasi", "uprising"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 38 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 43 }
 sources:
   - title: "Kuki Rebellion of 1917–1919 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kuki_Rebellion_of_1917%E2%80%931919

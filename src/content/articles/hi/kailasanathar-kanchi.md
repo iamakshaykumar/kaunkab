@@ -7,7 +7,7 @@ kaun: ["नरसिंहवर्मन द्वितीय (राजसि
 kahan: [काँचीपुरम, मामल्लपुरम, पट्टदकल, तंजावुर]
 saar: तमिलनाडु के काँचीपुरम में स्थित कैलासनाथ मंदिर पल्लव राजा नरसिंहवर्मन द्वितीय 'राजसिंह' ने लगभग 700 ई. के आसपास बनवाया। गुफा काटने के बजाय पत्थर के खंड जोड़कर बने दक्षिण भारत के शुरुआती बड़े मंदिरों में इसकी गिनती होती है। इसकी चहारदीवारी में 58 छोटे देवालय, बलुआ पत्थर की बारीक मूर्तियाँ और चित्रों के अवशेष हैं। चालुक्य राजा विक्रमादित्य द्वितीय ने काँची जीतने के बाद भी इस मंदिर को नुक़सान नहीं पहुँचाया, और यह बाद के कई मंदिरों का आदर्श बना।
 tags: [pallava, rajasimha, kanchipuram, mandir-sthapatya, dravid-shaili, tamilnadu]
-series: { id: prachin-dakshin-bharat, order: 21 }
+series: { id: prachin-dakshin-bharat, order: 26 }
 sources:
   - title: "Kailasanathar Temple, Kanchipuram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram

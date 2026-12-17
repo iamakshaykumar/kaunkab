@@ -7,7 +7,7 @@ kaun: [हुमायूँ, अकबर, जहाँगीर, मीर स
 kahan: [काबुल, आगरा, फ़तेहपुर सीकरी, लाहौर]
 saar: ईरान से हुमायूँ के साथ जुड़े दो फ़ारसी उस्तादों — मीर सैयद अली और अब्दुस्समद — से शुरू हुई मुग़ल चित्रकला अकबर की कार्यशाला में भारतीय और फ़ारसी परंपराओं के मेल से एक नई शैली बनी। हम्ज़ानामा जैसी विशाल परियोजनाओं से निखरी यह कला जहाँगीर के समय यथार्थवादी व्यक्ति-चित्रों और प्रकृति-अध्ययनों के शिखर पर पहुँची।
 tags: [mughal-samrajya, chitrakala, kala, akbar, jahangir]
-series: { id: mughal-shikhar-aur-patan, order: 4 }
+series: { id: mughal-shikhar-aur-patan, order: 5 }
 sources:
   - title: "Mughal painting — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mughal_painting

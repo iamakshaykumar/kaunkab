@@ -8,7 +8,7 @@ kahan: ["India", "New Delhi", "Chhattisgarh", "Rajasthan"]
 saar: "The National Food Security Act, passed in September 2013, gave about two-thirds of the country's population — up to 75% of people in villages and 50% in towns — the legal right to receive cheap grain. Every eligible person became entitled to 5 kg of grain a month (rice at 3 rupees, wheat at 2 rupees and coarse grains at 1 rupee a kilo), and the poorest Antyodaya households to 35 kg. Provisions for the nutrition of pregnant women, breastfeeding mothers and children were also included. Since January 2023 this grain has been made completely free."
 description: "A legal right to cheap (and now free) grain for about 80 crore people — the history, provisions, debates and impact of the National Food Security Act 2013."
 tags: ["nfsa", "food-security", "ration", "pds", "poverty", "law", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 21 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 23 }
 sources:
   - title: "National Food Security Act, 2013 — Wikipedia"
     url: https://en.wikipedia.org/wiki/National_Food_Security_Act,_2013

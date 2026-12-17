@@ -7,7 +7,7 @@ kaun: ["M. C. Mary Kom", "Dingko Singh", "K. Kosana Meitei", "M. Narjit Singh", 
 kahan: ["Kangathei", "Churachandpur, Manipur", "Imphal", "New Delhi", "London", "Tokyo"]
 saar: "Born into a farming family in Manipur, M. C. Mary Kom took up boxing around 2000 and was soon counted among the most successful women boxers in the world. She won eight medals at the World Championships, including six golds, a record for any woman boxer. With a bronze at the 2012 London Olympics she became the first Indian woman boxer to win an Olympic medal. Her comeback after motherhood, her membership of the Rajya Sabha and her boxing academy in Imphal are other important parts of her story."
 tags: ["boxing", "olympics", "manipur", "women", "sports", "northeast"]
-series: { id: vigyan-kala-aur-khel, order: 40 }
+series: { id: vigyan-kala-aur-khel, order: 47 }
 sources:
   - title: "Mary Kom — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mary_Kom

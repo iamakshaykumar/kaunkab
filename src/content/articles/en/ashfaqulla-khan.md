@@ -7,7 +7,7 @@ kaun: ["Ashfaqulla Khan", "Ram Prasad Bismil", "Rajendra Lahiri", "Thakur Roshan
 kahan: ["Shahjahanpur", "Kakori", "Daltonganj", "Delhi", "Faizabad"]
 saar: "Born into a Pathan family of Shahjahanpur on 22 October 1900, Ashfaqulla Khan wrote Urdu poetry under the pen name 'Hasrat'. His friendship with Ram Prasad Bismil is counted among the best-known examples of Hindu-Muslim unity in the freedom movement. As a member of the Hindustan Republican Association he took part in the Kakori train action of 1925, stayed on the run for about a year and a quarter, and was caught in Delhi in December 1926. He was hanged in Faizabad jail on 19 December 1927."
 tags: ["ashfaqulla-khan", "revolutionary", "hra", "kakori", "shahjahanpur", "unity"]
-series: { id: krantikari-andolan, order: 21 }
+series: { id: krantikari-andolan, order: 23 }
 sources:
   - title: "Ashfaqulla Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ashfaqulla_Khan

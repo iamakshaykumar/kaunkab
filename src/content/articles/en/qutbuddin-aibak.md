@@ -8,7 +8,7 @@ kaun: ["Qutb-ud-din Aibak", "Muhammad of Ghor", "Taj al-Din Yildiz", "Nasir-ud-d
 kahan: ["Lahore", "Delhi", "Ajmer", "Nishapur", "Ghazni", "Kalinjar"]
 saar: "Qutb-ud-din Aibak was sold as a slave in childhood, became a trusted commander of Muhammad of Ghor, and after 1192 managed the Ghurid territories in India. After Muhammad's assassination in 1206 he took power at Lahore and is regarded as the first Sultan of Delhi. In November 1210 he died at Lahore after falling from his horse while playing chaugan."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "ghurid", "architecture", "punjab"]
-series: { id: dilli-saltanat-ki-kahani, order: 2 }
+series: { id: dilli-saltanat-ki-kahani, order: 3 }
 sources:
   - title: "Qutb ud-Din Aibak — Wikipedia"
     url: https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak

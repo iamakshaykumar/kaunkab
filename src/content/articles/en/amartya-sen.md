@@ -7,7 +7,7 @@ kaun: ["Amartya Sen", "Rabindranath Tagore", "Ashutosh Sen", "Kshitimohan Sen", 
 kahan: ["Santiniketan", "Dhaka", "Presidency College, Calcutta", "Trinity College, Cambridge", "Delhi School of Economics", "Harvard"]
 saar: "Born in Santiniketan, Amartya Sen received the 1998 Nobel Memorial Prize in Economic Sciences 'for his contributions to welfare economics'. He did original work on social choice theory, the measurement of poverty and the causes of famine, and showed that famines arise not only from a shortage of food but also from the collapse of people's access to it. His 'capability approach' argues for measuring development by people's real freedoms rather than by income, and it became the conceptual foundation of the United Nations Human Development Index. In 1999 he was honoured with the Bharat Ratna."
 tags: ["economics", "nobel", "famine", "development", "bengal", "bharat-ratna"]
-series: { id: vigyan-kala-aur-khel, order: 36 }
+series: { id: vigyan-kala-aur-khel, order: 42 }
 sources:
   - title: "Amartya Sen — Wikipedia"
     url: https://en.wikipedia.org/wiki/Amartya_Sen

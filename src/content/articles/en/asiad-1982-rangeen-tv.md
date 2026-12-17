@@ -7,7 +7,7 @@ kaun: ["Indira Gandhi", "Rajiv Gandhi", "Giani Zail Singh", "Jagmohan", "Charles
 kahan: ["New Delhi", "Jawaharlal Nehru Stadium", "Indira Gandhi Indoor Stadium", "Asian Games Village", "Siri Fort"]
 saar: "From 19 November to 4 December 1982 the 9th Asian Games were held in New Delhi, in which about 3,400 athletes from 33 countries took part in 196 events across 21 sports. New stadiums, a Games village, flyovers and hotels were built for the Games, changing the face of Delhi. For this very occasion Doordarshan began colour broadcasting from 15 August 1982, and national broadcasting expanded with the help of the INSAT-1A satellite. India finished fifth with 57 medals, including 13 golds."
 tags: ["asiad", "sports", "doordarshan", "television", "delhi", "independent-india"]
-series: { id: badalta-bharat, order: 37 }
+series: { id: badalta-bharat, order: 41 }
 sources:
   - title: "1982 Asian Games — Wikipedia"
     url: https://en.wikipedia.org/wiki/1982_Asian_Games

@@ -7,7 +7,7 @@ kaun: [ई. एम. एस. नंबूदिरीपाद, सी. अच्
 kahan: [तिरुवनंतपुरम, केरल, अंगमाली, नई दिल्ली]
 saar: 1957 में नवगठित केरल राज्य के पहले चुनाव में कम्युनिस्ट पार्टी ऑफ़ इंडिया सबसे बड़ी पार्टी बनी और 5 अप्रैल 1957 को ई. एम. एस. नंबूदिरीपाद मुख्यमंत्री बने। उनकी सरकार ने भूमि सुधार और शिक्षा विधेयक जैसे बड़े क़दम उठाए, जिनके विरोध में चर्च, नायर सर्विस सोसाइटी, मुस्लिम लीग और कांग्रेस ने 'विमोचन समरम' (मुक्ति संघर्ष) छेड़ा। 31 जुलाई 1959 को केंद्र ने अनुच्छेद 356 के तहत इस सरकार को बर्ख़ास्त कर दिया, जिस पर आज तक बहस होती है।
 tags: [kerala, communist, ems-namboodiripad, bhumi-sudhar, anuchhed-356, vimochana-samaram, naya-bharat]
-series: { id: naye-bharat-ka-nirman, order: 24 }
+series: { id: naye-bharat-ka-nirman, order: 28 }
 sources:
   - title: "First E. M. S. Namboodiripad ministry — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_E._M._S._Namboodiripad_ministry

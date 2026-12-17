@@ -8,7 +8,7 @@ kahan: ["Varanasi", "Paris", "Maihar", "Delhi", "New York", "London", "San Diego
 saar: "Born in Banaras, Ravi Shankar spent his childhood touring Europe and America with his brother Uday Shankar's dance troupe, and then underwent seven years of rigorous training under Ustad Allauddin Khan in Maihar. After making his name as music director of All India Radio and composer for Satyajit Ray's 'Apu Trilogy', from 1956 onwards he popularised Indian classical music in the West. His association with Yehudi Menuhin and George Harrison, the stages of Monterey and Woodstock, and the 1971 'Concert for Bangladesh' became milestones of his journey. He received the Bharat Ratna in 1999 and died on 11 December 2012."
 description: "The story of Pandit Ravi Shankar: training in Maihar, music for the Apu Trilogy, Menuhin and George Harrison, Woodstock and the sitar's world journey."
 tags: ["ravi-shankar", "sitar", "music", "hindustani-classical-music", "maihar-gharana", "bharat-ratna", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 31 }
+series: { id: vigyan-kala-aur-khel, order: 32 }
 sources:
   - title: "Ravi Shankar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ravi_Shankar

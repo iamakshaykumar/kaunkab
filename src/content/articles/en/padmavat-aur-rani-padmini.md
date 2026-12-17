@@ -7,7 +7,7 @@ kaun: ["Malik Muhammad Jayasi", "Rani Padmini", "Ratansen", "Alauddin Khalji", "
 kahan: ["Chittorgarh", "Jais (Amethi)", "Singhal Dvipa", "Delhi", "Arakan"]
 saar: "The famous story of Rani Padmini first appears in 'Padmavat', the Awadhi epic of the Sufi poet Malik Muhammad Jayasi, written around 1540 — more than two hundred years after the siege of Chittor in 1303. Alauddin Khalji and Ratan Singh, king of Chittor, are historical figures, but contemporary writers do not mention Padmini, so most historians regard her as a literary character. After Jayasi the story was retold again and again in new forms in Rajasthani, Persian, Bengali and English works and became a symbol of Rajput valour and national feeling. This article explains the poem, its changing forms and its relationship with history."
 tags: ["padmavat", "jayasi", "padmini", "chittorgarh", "awadhi", "legend", "sufi-literature"]
-series: { id: kshetriya-shaktiyan, order: 22 }
+series: { id: kshetriya-shaktiyan, order: 27 }
 sources:
   - title: "Padmavat — Wikipedia"
     url: https://en.wikipedia.org/wiki/Padmavat

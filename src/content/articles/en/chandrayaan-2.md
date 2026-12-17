@@ -7,7 +7,7 @@ kaun: ["K. Sivan", "Muthayya Vanitha", "Ritu Karidhal", "Narendra Modi", "Shanmu
 kahan: ["Sriharikota, Andhra Pradesh", "ISRO, Bengaluru", "The Moon's south polar region"]
 saar: "Chandrayaan-2 was India's second lunar mission, launched from Sriharikota on 22 July 2019 by a GSLV Mk III rocket. It carried an orbiter, the 'Vikram' lander and the 'Pragyan' rover, and its goal was a soft landing near the Moon's south pole. On 7 September 2019, during the descent, contact with Vikram was lost at an altitude of about 2.1 kilometres and it crashed into the surface. Even so, the orbiter went on successfully circling the Moon, and on the lessons of this mission Chandrayaan-3 made a successful landing in 2023."
 tags: ["isro", "space", "chandrayaan", "science", "moon", "twenty-first-century"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 37 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 42 }
 sources:
   - title: "Chandrayaan-2 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chandrayaan-2

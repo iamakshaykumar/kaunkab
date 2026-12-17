@@ -7,7 +7,7 @@ kaun: ["Nongda Lairen Pakhangba", "Kiyamba", "Khagemba", "Pamheiba (Garib Niwaz)
 kahan: ["Manipur", "Kangla", "Imphal", "Ava (Burma)", "Assam", "Murshidabad"]
 saar: "The old name of the Manipur valley was Kangleipak, where the Meitei kings of the Ningthouja dynasty ruled from Kangla in Imphal. Their court chronicle, the 'Cheitharol Kumbaba', dates its beginning to 33 CE, but its regular records are considered reliable only from the late fifteenth century. In the eighteenth century King Pamheiba (Garib Niwaz) made Vaishnavism the state religion and fought wars with Burma. His grandson Bhagyachandra withstood a Burmese invasion, regained the kingdom and gave shape to the tradition of the Manipuri Ras Lila."
 tags: ["manipur", "kangleipak", "meitei", "vaishnavism", "raslila", "northeast"]
-series: { id: kshetriya-shaktiyan, order: 16 }
+series: { id: kshetriya-shaktiyan, order: 20 }
 sources:
   - title: "Cheitharol Kumbaba — Wikipedia"
     url: https://en.wikipedia.org/wiki/Cheitharol_Kumbaba

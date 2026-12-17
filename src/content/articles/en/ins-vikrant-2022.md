@@ -7,7 +7,7 @@ kaun: ["Narendra Modi", "Rajnath Singh", "Admiral R. Hari Kumar", "Cochin Shipya
 kahan: ["Kochi", "Kerala", "Arabian Sea"]
 saar: "INS Vikrant is the first aircraft carrier designed and built in India; it was built by Cochin Shipyard and commissioned into the Navy by Prime Minister Narendra Modi in Kochi on 2 September 2022. About 262 metres long with a displacement of around 43,000 tonnes, the ship is said to have about 76 per cent indigenous content. It was named after the first Vikrant of 1961, which played an important role in the 1971 war. A new naval ensign (Nishaan) was also unveiled at the same ceremony."
 tags: ["nausena", "ins-vikrant", "aircraft-carrier", "kochi", "raksha", "ikkisvi-sadi"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 13 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 15 }
 sources:
   - title: "INS Vikrant (2013) — Wikipedia"
     url: https://en.wikipedia.org/wiki/INS_Vikrant_(2013)

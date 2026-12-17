@@ -7,7 +7,7 @@ kaun: [सी. एन. अन्नादुरै, लाल बहादुर
 kahan: [मद्रास राज्य, मदुरै, तिरुचिरापल्ली, नई दिल्ली]
 saar: संविधान के अनुसार 26 जनवरी 1965 से हिंदी को संघ की एकमात्र राजभाषा बनना था और अंग्रेज़ी का प्रयोग घटना था। इस आशंका से कि ग़ैर-हिंदीभाषियों को नौकरियों और प्रशासन में नुक़सान होगा, मद्रास राज्य (आज का तमिलनाडु) में छात्रों और द्रमुक के नेतृत्व में बड़ा आंदोलन हुआ, जिसमें सरकारी अनुमान से लगभग 70 लोग मारे गए। प्रधानमंत्री शास्त्री ने नेहरू के आश्वासनों को निभाने का वचन दिया और 1967 के संशोधन से अंग्रेज़ी का प्रयोग अनिश्चित काल तक जारी रहना तय हुआ।
 tags: [bhasha, rajbhasha, hindi, tamil-nadu, dmk, swatantra-bharat, lal-bahadur-shastri]
-series: { id: badalta-bharat, order: 34 }
+series: { id: badalta-bharat, order: 35 }
 sources:
   - title: "Anti-Hindi agitations of Tamil Nadu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anti-Hindi_agitations_of_Tamil_Nadu

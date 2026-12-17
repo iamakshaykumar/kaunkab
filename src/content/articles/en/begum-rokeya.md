@@ -7,7 +7,7 @@ kaun: ["Rokeya Sakhawat Hossain", "Sakhawat Hossain", "Ibrahim Saber", "Karimunn
 kahan: ["Pairaband", "Rangpur", "Bhagalpur", "Calcutta", "Sodepur"]
 saar: "Born in 1880 in the village of Pairaband in Rangpur district of Bengal, Rokeya was denied formal schooling at home because she was a girl, but learnt Bengali and English with the help of her brother and sister. In 1905 she wrote 'Sultana's Dream' in English, which imagines 'Ladyland', a scientific country run by women. After her husband's death she opened the Sakhawat Memorial Girls' School in Bhagalpur in 1909 and in Calcutta in 1911, and worked all her life for the education of Muslim girls. She died on 9 December 1932."
 tags: ["begum-rokeya", "women-education", "bengal", "literature", "feminism", "social-reform"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 39 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 45 }
 sources:
   - title: "Begum Rokeya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Begum_Rokeya

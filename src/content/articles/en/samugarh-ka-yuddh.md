@@ -7,7 +7,7 @@ kaun: ["Shah Jahan", "Dara Shikoh", "Aurangzeb", "Murad Bakhsh", "Shah Shuja", "
 kahan: ["Samugarh", "Agra", "Dharmat", "Bahadurpur", "Khajwa", "Deorai", "Delhi"]
 saar: "As soon as Shah Jahan fell ill in September 1657, war broke out among his four sons — Dara, Shuja, Aurangzeb and Murad — for the throne. On 29 May 1658, at Samugarh near Agra, the armies of Aurangzeb and Murad decisively defeated Dara Shikoh. After this Shah Jahan was confined in Agra Fort, Murad was imprisoned and Aurangzeb became emperor. With the defeats of Shuja and Dara in the battles of Khajwa and Deorai (1659), the struggle was almost over."
 tags: ["mughal", "aurangzeb", "dara-shikoh", "shahjahan", "war-of-succession", "samugarh", "agra", "battle"]
-series: { id: mughal-shikhar-aur-patan, order: 13 }
+series: { id: mughal-shikhar-aur-patan, order: 18 }
 sources:
   - title: "Battle of Samugarh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Samugarh

@@ -7,7 +7,7 @@ kaun: ["Harihara I", "Bukka Raya I", "Sangama", "Vidyaranya", "Veera Ballala III
 kahan: ["Vijayanagara", "Anegondi", "Kampili", "Tungabhadra River", "Sringeri", "Madurai"]
 saar: "In 1336 the brothers Harihara and Bukka of the Sangama family laid the foundation of a new kingdom on the bank of the Tungabhadra river, which later became the Vijayanagara Empire. The old dynasties of the south had been broken by the invasions of the Delhi Sultanate, and this new power rose in that vacuum. Historians disagree about the brothers' origins and about the role of the sage Vidyaranya. By Bukka's time the kingdom had spread over the Hoysala territory, the Madurai Sultanate and the coastal regions."
 tags: ["vijayanagara", "sangama", "harihara", "bukka", "hampi", "karnataka", "delhi-sultanate", "vidyaranya"]
-series: { id: dakshin-ke-rajvansh, order: 16 }
+series: { id: dakshin-ke-rajvansh, order: 20 }
 sources:
   - title: "Harihara I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Harihara_I

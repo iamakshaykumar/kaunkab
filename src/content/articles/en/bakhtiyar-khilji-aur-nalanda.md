@@ -8,7 +8,7 @@ kaun: ["Muhammad bin Bakhtiyar Khalji", "Lakshmana Sena", "Muhammad of Ghor", "Q
 kahan: ["Odantapuri (Bihar Sharif)", "Nalanda", "Vikramashila", "Nadia (Navadvipa)", "Lakhnauti (Gauda)", "Devkot"]
 saar: "In the late 12th century, the Ghurid commander Muhammad bin Bakhtiyar Khalji raided Bihar and, around 1204, suddenly seized the Sena capital Nadia and set up his rule at Lakhnauti. It was during these campaigns that Buddhist mahaviharas such as Odantapuri, Vikramashila and Nalanda were ruined — though historians debate how directly he was involved in the destruction of Nalanda."
 tags: ["bakhtiyar-khilji", "bihar", "bengal", "buddhism", "nalanda", "delhi-sultanate"]
-series: { id: dilli-saltanat-ki-kahani, order: 3 }
+series: { id: dilli-saltanat-ki-kahani, order: 4 }
 sources:
   - title: "Minhaj-us-Siraj Juzjani — Tabaqat-i-Nasiri (c. 1260; English translation: H. G. Raverty)"
   - title: "Biography of Dharmasvamin, translated by George Roerich (Patna, 1959)"

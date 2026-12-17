@@ -7,7 +7,7 @@ kaun: ["Wajid Ali Shah", "Lord Dalhousie", "James Outram", "William Sleeman", "B
 kahan: ["Lucknow", "Awadh", "Calcutta", "Metiabruz"]
 saar: "In February 1856 Governor-General Lord Dalhousie deposed Nawab Wajid Ali Shah of Awadh on a charge of 'misgovernment' and annexed Awadh to the territory of the East India Company. Awadh had been the Company's ally for fifty years and had paid for its troops, so the annexation caused deep anger among the court, the landholders and the many sepoys who came from Awadh. Wajid Ali Shah settled at Metiabruz in Calcutta and recreated the culture of Lucknow there. The very next year, in 1857, Awadh became the biggest centre of the revolt."
 tags: ["company-raj", "awadh", "lucknow", "wajid-ali-shah", "dalhousie", "1857-background"]
-series: { id: company-raj, order: 40 }
+series: { id: company-raj, order: 46 }
 sources:
   - title: "Wajid Ali Shah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Wajid_Ali_Shah

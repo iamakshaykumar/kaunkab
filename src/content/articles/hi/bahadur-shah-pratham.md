@@ -7,7 +7,7 @@ kaun: [बहादुर शाह प्रथम, औरंगज़ेब, �
 kahan: [बुरहानपुर, काबुल, जाजऊ, हैदराबाद, लोहगढ़, लाहौर, महरौली]
 saar: औरंगज़ेब के दूसरे बेटे मुहम्मद मुअज़्ज़म (शाह आलम) ने 1707 में पिता की मृत्यु के बाद आगरा के पास जाजऊ की लड़ाई में भाई आज़म शाह को हराया और लगभग 64 वर्ष की आयु में बहादुर शाह प्रथम के नाम से बादशाह बने। उन्होंने राजपूतों और मराठों से समझौते की नीति अपनाई, भाई काम बख़्श को हराया और पंजाब में बंदा सिंह बहादुर के उभार का सामना किया। 1712 में लाहौर में उनकी मृत्यु के बाद उत्तराधिकार के झगड़ों का वह दौर शुरू हुआ जिसने साम्राज्य को कमज़ोर कर दिया।
 tags: [mughal, bahadur-shah-i, aurangzeb, later-mughals, jajau, rajput, sikh, maratha]
-series: { id: mughal-shikhar-aur-patan, order: 18 }
+series: { id: mughal-shikhar-aur-patan, order: 23 }
 sources:
   - title: "Bahadur Shah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bahadur_Shah_I

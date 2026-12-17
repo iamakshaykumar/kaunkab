@@ -7,7 +7,7 @@ kaun: [मुहम्मद शाह, सैयद बंधु, निज़�
 kahan: [दिल्ली, शाहजहानाबाद, करनाल, हसनपुर, मानुपुर, निज़ामुद्दीन दरगाह]
 saar: मुहम्मद शाह 1719 में सैयद बंधुओं की मदद से मुग़ल गद्दी पर बैठे और लगभग 29 वर्ष राज किया, जो औरंगज़ेब के बाद किसी मुग़ल बादशाह का सबसे लंबा शासन था। उनके समय में दक्कन, अवध और बंगाल लगभग स्वतंत्र हो गए, मराठे दिल्ली तक पहुँचे और 1739 में नादिर शाह ने दिल्ली लूटी। इसके बावजूद उनका दरबार संगीत, चित्रकला और उर्दू शायरी का बड़ा केंद्र बना। 'रंगीला' उपनाम उनकी इसी रंगीन, कला-प्रेमी छवि से जुड़ा है।
 tags: [mughal, muhammad-shah, delhi, khayal, nadir-shah, mughal-painting, urdu]
-series: { id: mughal-shikhar-aur-patan, order: 24 }
+series: { id: mughal-shikhar-aur-patan, order: 29 }
 sources:
   - title: "Muhammad Shah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Muhammad_Shah

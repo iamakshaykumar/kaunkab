@@ -7,7 +7,7 @@ kaun: [संत चोखामेळा, सोयराबाई, कर्�
 kahan: [मंगलवेढ़ा, पंढरपुर, "मेहुणा राजा, बुलढाणा", महाराष्ट्र]
 saar: चोखामेळा चौदहवीं सदी के महाराष्ट्र के वारकरी संत थे, जो महार जाति में जन्मे थे और जिन्हें समाज 'अछूत' मानता था। संत नामदेव से प्रेरित होकर वे विट्ठल के भक्त बने, पर उन्हें पंढरपुर मंदिर के भीतर जाने नहीं दिया गया। उनके अभंगों में भक्ति के साथ जाति-भेद की पीड़ा और प्रश्न दोनों हैं। मंगलवेढ़ा में दीवार गिरने से उनकी मृत्यु हुई और उनकी समाधि पंढरपुर के विट्ठल मंदिर के द्वार के सामने है।
 tags: [bhakti, varkari, maharashtra, pandharpur, vitthal, abhang, dalit-itihas]
-series: { id: bhakti-aur-sufi, order: 19 }
+series: { id: bhakti-aur-sufi, order: 20 }
 sources:
   - title: "Chokhamela — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chokhamela

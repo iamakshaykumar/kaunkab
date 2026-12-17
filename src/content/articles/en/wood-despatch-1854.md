@@ -7,7 +7,7 @@ kaun: ["Charles Wood", "Lord Dalhousie", "Bankim Chandra Chattopadhyay", "Jaduna
 kahan: ["Calcutta", "Bombay", "Madras", "London"]
 saar: "On 19 July 1854 Charles Wood, President of the Board of Control, sent Governor-General Dalhousie a long letter on education, known as 'Wood's Despatch'. It recommended a connected system of education from primary school to university, an education department in every province, grants to private schools, women's education and teacher training. On this basis India's first modern universities were founded in 1857 at Calcutta, Bombay and Madras, on the model of the University of London. This system gave rise to a new educated middle class, although it remained mainly urban and English-centred."
 tags: ["company-raj", "education", "university", "wood-despatch", "calcutta-university", "dalhousie"]
-series: { id: company-raj, order: 39 }
+series: { id: company-raj, order: 44 }
 sources:
   - title: "Wood's despatch — Wikipedia"
     url: https://en.wikipedia.org/wiki/Wood%27s_despatch

@@ -8,7 +8,7 @@ kahan: ["Koothali", "Payyoli", "Kannur", "Los Angeles", "Jakarta", "Seoul", "Kin
 saar: "Pilavullakandi Thekkeparambil Usha of Kozhikode district in Kerala is the best-known name in Indian athletics. In the final of the 400-metre hurdles at the 1984 Los Angeles Olympics she missed the bronze medal by a hundredth of a second, yet that race is counted among the most memorable events in Indian sporting history. By winning five golds at the 1985 Jakarta Asian Championships and four golds at the 1986 Seoul Asian Games she ranked among Asia's finest runners. After retiring in 2000 she founded the Usha School of Athletics, and in 2022 she became a member of the Rajya Sabha and the first woman president of the Indian Olympic Association."
 description: "The story of P. T. Usha: from Payyoli to Los Angeles 1984, the medal missed by 0.01 seconds, Asian Games golds and the presidency of the Indian Olympic Association."
 tags: ["pt-usha", "athletics", "olympics", "asian-games", "kerala", "women", "sport", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 37 }
+series: { id: vigyan-kala-aur-khel, order: 44 }
 sources:
   - title: "P. T. Usha — Wikipedia"
     url: https://en.wikipedia.org/wiki/P._T._Usha

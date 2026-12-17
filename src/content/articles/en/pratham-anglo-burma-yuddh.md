@@ -7,7 +7,7 @@ kaun: ["Maha Bandula", "King Bagyidaw", "Lord Amherst", "Archibald Campbell"]
 kahan: ["Assam", "Manipur", "Arakan", "Rangoon (Yangon)", "Yandabo", "Cachar", "Chittagong"]
 saar: "In the early nineteenth century the Konbaung kings of Burma (Myanmar) extended their rule as far as Arakan, Manipur and Assam, which brought them into conflict with the East India Company on the Bengal frontier. War broke out on 5 March 1824; the Burmese general Maha Bandula put up stiff resistance, but the Company's army captured Rangoon by sea. In the Treaty of Yandabo on 24 February 1826 Burma gave up Assam, Manipur, Arakan and Tenasserim and agreed to pay an indemnity of one million pounds. Through this war north-east India came within the sphere of British rule."
 tags: ["company-raj", "burma", "myanmar", "assam", "manipur", "northeast-india"]
-series: { id: company-raj, order: 29 }
+series: { id: company-raj, order: 33 }
 sources:
   - title: "First Anglo-Burmese War — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Anglo-Burmese_War

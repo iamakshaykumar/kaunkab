@@ -7,7 +7,7 @@ kaun: ["Madhava Varma I", "Madhava Varma II", "Vikramendra Varma I", "Indra Bhat
 kahan: ["Indrapalanagara", "Amarapura (Dharanikota)", "Denduluru", "Vengi", "Undavalli", "Bhairavakona", "Vijayawada"]
 saar: "The Vishnukundina dynasty ruled large parts of present-day Andhra Pradesh and Telangana from about 420 to 624 CE. Its most powerful king, Madhava Varma II, conquered coastal Andhra by removing the Salankayanas of Vengi, formed a marriage alliance with the Vakatakas and performed Vedic sacrifices such as the Ashvamedha. The caves of Undavalli and Bhairavakona are associated with this dynasty. Early in the seventh century the Chalukya king Pulakeshin II of Badami conquered Vengi, and from there the Eastern Chalukya dynasty began."
 tags: ["vishnukundina", "andhra", "telangana", "vengi", "undavalli", "cave-temples", "ancient-south-india"]
-series: { id: prachin-dakshin-bharat, order: 14 }
+series: { id: prachin-dakshin-bharat, order: 18 }
 sources:
   - title: "Vishnukundina dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vishnukundina_dynasty

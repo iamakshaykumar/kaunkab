@@ -7,7 +7,7 @@ kaun: ["Bhumaka", "Nahapana", "Ushavadata", "Chashtana", "Jayadaman", "Rudradama
 kahan: ["Ujjain", "Bharuch (Bhrigukachchha)", "Nashik", "Karla", "Saurashtra", "Kutch", "Malwa"]
 saar: "The Western Kshatrapas were rulers of Shaka origin from Central Asia who ruled parts of Gujarat, Malwa, Rajasthan and Maharashtra from about the first century to the beginning of the fifth century CE. First Nahapana of the Kshaharata dynasty controlled the sea trade of Bharuch and was defeated by the Satavahana king Gautamiputra Satakarni; then Chashtana's Kardamaka dynasty made Ujjain its capital and ruled for about three hundred years. Their silver coins carried the king's name, his father's name and the year of minting in the Shaka era, making this one of the best-dated dynasties of ancient India. Around 400 CE the Gupta emperor Chandragupta II ended their rule."
 tags: ["western-kshatrapas", "shaka", "ujjain", "coins", "gujarat", "malwa"]
-series: { id: maurya-se-gupta, order: 10 }
+series: { id: maurya-se-gupta, order: 11 }
 sources:
   - title: "Western Satraps — Wikipedia"
     url: https://en.wikipedia.org/wiki/Western_Satraps

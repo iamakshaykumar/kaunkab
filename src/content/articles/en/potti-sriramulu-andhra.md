@@ -7,7 +7,7 @@ kaun: ["Potti Sriramulu", "Jawaharlal Nehru", "Tanguturi Prakasam", "Bulusu Samb
 kahan: ["Madras", "Kurnool", "Nellore", "Vijayawada", "Anakapalle", "Rayalaseema", "Coastal Andhra"]
 saar: "On 19 October 1952 the Gandhian activist Potti Sriramulu began a fast unto death in Madras demanding a separate Telugu-speaking Andhra state, and he died about 58 days later in December 1952. Because of the fierce agitation that followed his death, Nehru announced the creation of Andhra State on 19 December 1952. Andhra State came into being on 1 October 1953 with Kurnool as its capital, and it is regarded as the first state of independent India formed on the basis of language."
 tags: ["andhra", "potti-sriramulu", "language", "states", "hunger-strike", "new-india"]
-series: { id: naye-bharat-ka-nirman, order: 18 }
+series: { id: naye-bharat-ka-nirman, order: 20 }
 sources:
   - title: "Potti Sreeramulu — Wikipedia"
     url: https://en.wikipedia.org/wiki/Potti_Sreeramulu

@@ -7,7 +7,7 @@ kaun: ["Raja Todar Mal", "Raja Man Singh", "Narayana Bhatta", "Aurangzeb", "Ahil
 kahan: ["Varanasi (Kashi)", "Gyanvapi", "Ganga ghats", "Uttar Pradesh"]
 saar: "The Kashi Vishwanath temple of Varanasi is one of Shiva's twelve jyotirlingas and is counted among the holiest Hindu places of pilgrimage. From the end of the twelfth century to the seventeenth century, the temple here was broken down and rebuilt several times — the temple built around 1585 in the time of Akbar's minister Todar Mal was demolished in 1669 on Aurangzeb's order, and the Gyanvapi mosque was built on the site. In 1780 Ahilyabai Holkar, the queen of Indore, built the present temple nearby, whose spire was later gilded by Maharaja Ranjit Singh. The dispute over the Gyanvapi complex is still before the courts."
 tags: ["kashi", "varanasi", "jyotirlinga", "temple-architecture", "ahilyabai", "uttar-pradesh"]
-series: { id: mandir-sthapatya, order: 16 }
+series: { id: mandir-sthapatya, order: 21 }
 sources:
   - title: "Kashi Vishwanath Temple — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple

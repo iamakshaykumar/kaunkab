@@ -7,7 +7,7 @@ kaun: ["Sudhanshu Mani", "Narendra Modi", "Piyush Goyal", "Integral Coach Factor
 kahan: ["Chennai", "New Delhi", "Varanasi", "Kota–Sawai Madhopur section", "Katra"]
 saar: "The Vande Bharat Express is the first semi-high-speed train made in India, built as 'Train 18' in about 18 months by the Integral Coach Factory in Chennai under its general manager Sudhanshu Mani. It has no separate locomotive; motors are fitted in coaches throughout the train. Prime Minister Narendra Modi flagged off the first Vande Bharat on the New Delhi–Varanasi route on 15 February 2019. Today more than eighty such trains run, although their average speed on old tracks and their fares remain subjects of debate."
 tags: ["railways", "vande-bharat", "make-in-india", "transport", "technology", "twenty-first-century"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 38 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 43 }
 sources:
   - title: "Vande Bharat Express — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vande_Bharat_Express

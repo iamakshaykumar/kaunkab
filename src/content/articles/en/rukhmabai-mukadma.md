@@ -7,7 +7,7 @@ kaun: ["Rukhmabai", "Dadaji Bhikaji", "Jayantibai", "Sakharam Arjun", "Behramji 
 kahan: ["Bombay", "Calcutta", "London", "Edinburgh", "Surat", "Rajkot"]
 saar: "Rukhmabai (1864–1955) was married at the age of 11, but when she grew up she refused to live with her husband. In 1884 her husband Dadaji Bhikaji sued for 'restitution of conjugal rights'; in 1887 the court ordered her to go to her husband or face six months in jail, but she said she would rather go to jail. This case, and the death in 1889 of ten-year-old Phulmoni Dasi, sparked a nationwide debate on child marriage, after which the Age of Consent Act of 1891 was passed. Rukhmabai went on to become a doctor and treated women for 35 years."
 tags: ["rukhmabai", "age-of-consent-act", "child-marriage", "womens-rights", "law", "bombay", "reform"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 40 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 46 }
 sources:
   - title: "Rukhmabai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rukhmabai

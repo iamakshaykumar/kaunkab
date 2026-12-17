@@ -7,7 +7,7 @@ kaun: [शाह बानो बेगम, मोहम्मद अहमद �
 kahan: [इंदौर, नई दिल्ली, सर्वोच्च न्यायालय]
 saar: इंदौर की 62 वर्षीय शाह बानो को 1978 में उनके वकील पति ने तलाक़ दे दिया, जिसके बाद उन्होंने दंड प्रक्रिया संहिता की धारा 125 के तहत गुज़ारा भत्ता माँगा। 23 अप्रैल 1985 को सर्वोच्च न्यायालय की पाँच जजों की पीठ ने सर्वसम्मति से उनके पक्ष में फ़ैसला दिया। इस फ़ैसले पर देश भर में तीखी बहस हुई और 1986 में राजीव गांधी सरकार ने मुस्लिम महिला (तलाक़ पर अधिकार संरक्षण) अधिनियम पारित किया। यह मामला आज भी पर्सनल लॉ, महिला अधिकार और समान नागरिक संहिता की बहस का अहम संदर्भ है।
 tags: [shah-bano, supreme-court, personal-law, mahila-adhikar, rajiv-gandhi, kanoon]
-series: { id: badalta-bharat, order: 39 }
+series: { id: badalta-bharat, order: 44 }
 sources:
   - title: "Mohd. Ahmed Khan v. Shah Bano Begum — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mohd._Ahmed_Khan_v._Shah_Bano_Begum

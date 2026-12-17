@@ -7,7 +7,7 @@ kaun: ["Vishnuvardhana (Bittideva)", "Shantala Devi", "Ramanujacharya", "Veera B
 kahan: ["Belur", "Halebidu (Dwarasamudra)", "Talakad", "Shravanabelagola", "Shivaganga", "Nolambavadi", "Kanchi"]
 saar: "Bittideva, who later came to be known as Vishnuvardhana, was the Hoysala king from about 1108 to 1152 and laid the foundation for turning a small hill kingdom into a major power of South India. Around 1116 he defeated a Chola general at Talakad, recovered the Gangavadi region and took the title 'Talakadugonda'. According to tradition he converted from Jainism to Vaishnavism, while his chief queen Shantala Devi remained a Jain all her life. The Chennakeshava temple at Belur, consecrated in 1117, is the greatest symbol of his reign."
 tags: ["hoysala", "karnataka", "belur", "chola", "jain", "vaishnav", "south-india"]
-series: { id: dakshin-ke-rajvansh, order: 9 }
+series: { id: dakshin-ke-rajvansh, order: 11 }
 sources:
   - title: "Vishnuvardhana — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vishnuvardhana

@@ -7,7 +7,7 @@ kaun: [शाहजहाँ, दारा शिकोह, औरंगज़�
 kahan: [सामूगढ़, आगरा, धरमत, बहादुरपुर, खजवा, देवराई, दिल्ली]
 saar: सितंबर 1657 में शाहजहाँ के बीमार पड़ते ही उनके चारों बेटों — दारा, शुजा, औरंगज़ेब और मुराद — में गद्दी के लिए युद्ध छिड़ गया। 29 मई 1658 को आगरा के पास सामूगढ़ में औरंगज़ेब और मुराद की सेनाओं ने दारा शिकोह को निर्णायक रूप से हराया। इसके बाद शाहजहाँ आगरा क़िले में नज़रबंद हुए, मुराद क़ैद किए गए और औरंगज़ेब बादशाह बने। खजवा और देवराई की लड़ाइयों (1659) के बाद शुजा और दारा की हार के साथ यह संघर्ष लगभग समाप्त हो गया।
 tags: [mughal, aurangzeb, dara-shikoh, shahjahan, war-of-succession, samugarh, agra, battle]
-series: { id: mughal-shikhar-aur-patan, order: 13 }
+series: { id: mughal-shikhar-aur-patan, order: 18 }
 sources:
   - title: "Battle of Samugarh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Samugarh

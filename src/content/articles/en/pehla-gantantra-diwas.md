@@ -7,7 +7,7 @@ kaun: ["Dr. Rajendra Prasad", "C. Rajagopalachari", "Jawaharlal Nehru", "Sukarno
 kahan: ["New Delhi", "Government House (Rashtrapati Bhavan)", "Irwin Amphitheatre (National Stadium)"]
 saar: "On 26 January 1950 the Constitution of India came into force and the country changed from a British dominion into a sovereign republic. The date was chosen because on this day in 1930 the Congress had celebrated 'Purna Swaraj' Day. At 10:18 in the morning the republic was proclaimed in the Durbar Hall of Government House and Dr. Rajendra Prasad took the oath as the first President. In the afternoon he rode in a horse-drawn carriage to the Irwin Amphitheatre, where about 3,000 troops and police paraded; Indonesia's President Sukarno was the chief guest."
 tags: ["republic-day", "constitution", "rajendra-prasad", "delhi", "national-festival", "1950"]
-series: { id: naye-bharat-ka-nirman, order: 11 }
+series: { id: naye-bharat-ka-nirman, order: 12 }
 sources:
   - title: "Republic Day (India) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Republic_Day_(India)

@@ -7,7 +7,7 @@ kaun: ["Rakhaldas Banerji", "John Marshall", "Kashinath Narayan Dikshit", "Ernes
 kahan: ["Mohenjo-daro", "Larkana, Sindh", "Indus River", "Harappa"]
 saar: "Mohenjo-daro, on the Indus in Pakistan's Sindh province, is the largest and best-preserved city of the Harappan civilisation, flourishing around 2500 BCE. The city was divided into a high citadel and a lower town below, with straight streets, baked-brick houses, hundreds of wells and covered drains. The Great Bath on the citadel, waterproofed with bitumen, is among the oldest public water tanks in the world. In 1980 UNESCO declared it South Asia's first World Heritage Site."
 tags: ["indus-valley", "harappan", "mohenjodaro", "great-bath", "urban-planning", "sindh", "unesco"]
-series: { id: sabhyata-ki-shuruaat, order: 13 }
+series: { id: sabhyata-ki-shuruaat, order: 16 }
 sources:
   - title: "Mohenjo-daro — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mohenjo-daro

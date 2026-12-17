@@ -22,7 +22,7 @@ const articleDates = (lang) => {
 const DATES = { hi: articleDates('hi'), en: articleDates('en') };
 
 /** Utility pages that should not be indexed (also marked noindex in the page). */
-const NOINDEX = ['/khoj/', '/en/khoj/', '/404/', '/en/404/'];
+const NOINDEX = ['/khoj/', '/en/khoj/', '/404/', '/en/404/', '/suno/', '/en/suno/'];
 
 export default defineConfig({
   site: SITE,

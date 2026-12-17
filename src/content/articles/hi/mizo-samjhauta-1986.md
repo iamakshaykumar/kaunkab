@@ -7,7 +7,7 @@ kaun: [लालडेंगा, राजीव गांधी, आर. डी
 kahan: [मिज़ोरम, आइज़ोल, नई दिल्ली, लुशाई हिल्स]
 saar: 30 जून 1986 को नई दिल्ली में भारत सरकार, मिज़ोरम सरकार और मिज़ो नेशनल फ़्रंट (MNF) के बीच मिज़ो शांति समझौता हुआ। इससे 1966 में शुरू हुआ लगभग बीस साल लंबा सशस्त्र विद्रोह समाप्त हुआ और MNF ने हथियार डालकर संविधान के दायरे में राजनीति करना स्वीकार किया। बदले में 20 फ़रवरी 1987 को मिज़ोरम भारत का 23वाँ राज्य बना और लालडेंगा उसके मुख्यमंत्री बने। इसे भारत के सबसे सफल शांति समझौतों में गिना जाता है।
 tags: [mizoram, mizo-accord, purvottar, laldenga, rajiv-gandhi, shanti-samjhauta]
-series: { id: badalta-bharat, order: 40 }
+series: { id: badalta-bharat, order: 45 }
 sources:
   - title: "Mizoram Peace Accord — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mizoram_Peace_Accord

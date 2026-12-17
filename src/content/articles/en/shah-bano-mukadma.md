@@ -7,7 +7,7 @@ kaun: ["Shah Bano Begum", "Mohammed Ahmed Khan", "Chief Justice Y. V. Chandrachu
 kahan: ["Indore", "New Delhi", "Supreme Court"]
 saar: "In 1978, 62-year-old Shah Bano of Indore was divorced by her lawyer husband, after which she sought maintenance under Section 125 of the Code of Criminal Procedure. On 23 April 1985 a five-judge bench of the Supreme Court unanimously ruled in her favour. The judgment set off a fierce nationwide debate, and in 1986 the Rajiv Gandhi government passed the Muslim Women (Protection of Rights on Divorce) Act. The case remains a key reference point in debates on personal law, women's rights and a uniform civil code."
 tags: ["shah-bano", "supreme-court", "personal-law", "womens-rights", "rajiv-gandhi", "law"]
-series: { id: badalta-bharat, order: 39 }
+series: { id: badalta-bharat, order: 44 }
 sources:
   - title: "Mohd. Ahmed Khan v. Shah Bano Begum — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mohd._Ahmed_Khan_v._Shah_Bano_Begum

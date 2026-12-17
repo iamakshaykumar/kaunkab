@@ -7,7 +7,7 @@ kaun: ["Khwaja Moinuddin Chishti", "Bahauddin Zakariya", "Abdul Qadir Gilani", "
 kahan: ["Ajmer", "Delhi", "Multan", "Uch", "Lahore", "Sirhind", "Pakpattan"]
 saar: "From the end of the twelfth century several silsilas, or master-disciple lineages, of Sufi saints spread in India, of which the Chishti, Suhrawardi, Qadiri and Naqshbandi were the most prominent. The Chishti saints were known for keeping away from the court, for simplicity and for sama (music); the Suhrawardis for closeness to rulers and well-organised khanqahs; the Qadiris for names such as Mian Mir of Lahore and Dara Shikoh; and the Naqshbandis for their emphasis on the sharia and for Shaikh Ahmad Sirhindi. Through khanqahs, langars and dargahs these orders left a deep mark on Indian society, language and music."
 tags: ["sufi", "chishti", "suhrawardi", "qadiri", "naqshbandi", "medieval", "religion"]
-series: { id: bhakti-aur-sufi, order: 11 }
+series: { id: bhakti-aur-sufi, order: 12 }
 sources:
   - title: "Sufism in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sufism_in_India

@@ -7,7 +7,7 @@ kaun: [शाहजहाँ, "सईद गिलानी (बेबादल 
 kahan: [दिल्ली, "लाल क़िला (दीवान-ए-ख़ास)", करनाल, काबुल, लाहौर, लंदन]
 saar: शाहजहाँ ने अपने राज्याभिषेक के बाद एक ऐसा रत्नजड़ित सिंहासन बनवाया जो बाद में 'तख़्त-ए-ताऊस' यानी मयूर सिंहासन कहलाया और 1635 में पहली बार दरबार में सजा। 1739 में नादिर शाह यह तख़्त और प्रसिद्ध हीरा कोहिनूर दोनों ईरान ले गया। तख़्त कुछ ही वर्षों में ग़ायब हो गया, पर कोहिनूर अफ़ग़ान शासकों और महाराजा रणजीत सिंह से होता हुआ 1849 की लाहौर संधि के बाद ब्रिटिश ताज तक पहुँचा। आज भी इसके स्वामित्व पर कई देशों के दावे हैं।
 tags: [mughal, shahjahan, kohinoor, peacock-throne, nadir-shah, ranjit-singh, delhi]
-series: { id: mughal-shikhar-aur-patan, order: 10 }
+series: { id: mughal-shikhar-aur-patan, order: 14 }
 sources:
   - title: "Peacock Throne — Wikipedia"
     url: https://en.wikipedia.org/wiki/Peacock_Throne

@@ -7,7 +7,7 @@ kaun: [महात्मा गांधी, सरोजिनी नायड
 kahan: [धरासणा, "वलसाड, गुजरात", कराडी, दांडी]
 saar: दांडी में नमक क़ानून तोड़ने के बाद गांधीजी ने गुजरात के धरासणा नमक कारख़ाने पर अहिंसक धावे की घोषणा की, पर 4–5 मई 1930 की रात उन्हें गिरफ़्तार कर लिया गया। उनके बाद अब्बास तैयबजी और फिर सरोजिनी नायडू ने सत्याग्रहियों का नेतृत्व किया। 21 मई 1930 को पुलिस ने कारख़ाने की ओर बढ़ते निहत्थे सत्याग्रहियों पर लाठियाँ बरसाईं, पर किसी ने हाथ तक नहीं उठाया। अमेरिकी पत्रकार वेब मिलर की रिपोर्ट ने इस घटना को पूरी दुनिया तक पहुँचा दिया और ब्रिटिश शासन की नैतिक साख को गहरी चोट लगी।
 tags: [swatantrata-sangram, gandhi, satyagraha, namak-satyagraha, gujarat, sarojini-naidu]
-series: { id: azadi-ki-raah, order: 27 }
+series: { id: azadi-ki-raah, order: 32 }
 sources:
   - title: "Dharasana Satyagraha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dharasana_Satyagraha

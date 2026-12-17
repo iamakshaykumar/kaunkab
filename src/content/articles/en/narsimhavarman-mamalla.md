@@ -7,7 +7,7 @@ kaun: ["Narasimhavarman I", "Mahendravarman I", "Pulakeshin II", "Paranjothi (Si
 kahan: ["Kanchipuram", "Vatapi (Badami)", "Manimangalam", "Mamallapuram", "Sri Lanka"]
 saar: "The Pallava king Narasimhavarman I (about 630–668 CE), avenging the defeat of his father Mahendravarman, captured the Chalukya capital Vatapi (Badami) in 642 CE, after which he was called 'Vatapikonda'. The campaign was led by the general Paranjothi, and the Chalukya king Pulakeshin II probably died in its course. His victory inscription can still be seen on a rock at Badami. The seaside town of Mamallapuram takes its name from his title 'Mamalla' (great wrestler)."
 tags: ["pallava", "narasimhavarman", "vatapi", "badami", "chalukya", "kanchipuram", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 19 }
+series: { id: prachin-dakshin-bharat, order: 24 }
 sources:
   - title: "Narasimhavarman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Narasimhavarman_I

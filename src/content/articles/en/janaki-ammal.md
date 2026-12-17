@@ -7,7 +7,7 @@ kaun: ["E. K. Janaki Ammal", "C. D. Darlington", "Jawaharlal Nehru", "C. A. Barb
 kahan: ["Thalassery", "Madras", "University of Michigan", "Coimbatore", "London", "Wisley (England)", "Allahabad", "Silent Valley"]
 saar: "Born in Thalassery in Kerala, Edavaleth Kakkat Janaki Ammal was among the first Indian women to earn a doctorate in botany in the United States. At the Sugarcane Breeding Station in Coimbatore she contributed, through hybridisation, to producing sugarcane varieties that were sweeter and higher-yielding under Indian conditions. In England she co-authored the famous chromosome reference 'Chromosome Atlas of Cultivated Plants', and in 1951 she returned at Nehru's invitation to reorganise the Botanical Survey of India. To the end of her life she championed native plants and the protection of forests such as Silent Valley."
 tags: ["science", "botany", "sugarcane", "women-scientists", "kerala", "botanical-survey"]
-series: { id: vigyan-kala-aur-khel, order: 16 }
+series: { id: vigyan-kala-aur-khel, order: 17 }
 sources:
   - title: "Janaki Ammal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Janaki_Ammal

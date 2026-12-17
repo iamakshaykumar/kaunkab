@@ -7,7 +7,7 @@ kaun: ["Shivaji", "Inayat Khan", "Virji Vora", "George Oxenden", "Shaista Khan",
 kahan: ["Surat", "Gujarat", "Vani-Dindori (Nashik)", "Rajgad", "Pune"]
 saar: "In the seventeenth century Surat was the richest port of the Mughal Empire, from which Hajj pilgrims sailed and where European companies had their factories. In January 1664 Shivaji suddenly descended on Surat and extracted wealth from the city for several days, while the Mughal governor Inayat Khan hid in the castle. In October 1670 he raided Surat a second time and on the way back defeated a Mughal army at Vani-Dindori. Historians see these raids as economic warfare against the Mughals, but also record that they caused heavy losses to the ordinary residents and merchants of Surat."
 tags: ["maratha", "shivaji", "surat", "mughal", "aurangzeb", "gujarat", "trade"]
-series: { id: maratha-shakti, order: 6 }
+series: { id: maratha-shakti, order: 7 }
 sources:
   - title: "Sack of Surat — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sack_of_Surat

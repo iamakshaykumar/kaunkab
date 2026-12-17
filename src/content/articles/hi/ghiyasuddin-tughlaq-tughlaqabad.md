@@ -7,7 +7,7 @@ kaun: [ग़यासुद्दीन तुग़लक़, ख़ुसर�
 kahan: [तुग़लक़ाबाद, दिल्ली, दीपालपुर, वारंगल, बंगाल, तिरहुत]
 saar: ग़ाज़ी मलिक नाम का एक सीमांत सेनापति 1320 में ख़ुसरो ख़ान को हराकर ग़यासुद्दीन तुग़लक़ के नाम से दिल्ली का सुल्तान बना और तुग़लक़ वंश की नींव रखी। उसने दिल्ली के दक्षिण में पत्थर की विशाल दीवारों वाला क़िला-नगर तुग़लक़ाबाद बसाना शुरू किया। 1325 में बंगाल अभियान से लौटते समय एक लकड़ी के मंडप के गिरने से उसकी मृत्यु हो गई। उसका ढलवाँ दीवारों वाला मक़बरा और निज़ामुद्दीन औलिया से जुड़ी किंवदंतियाँ आज भी तुग़लक़ाबाद की पहचान हैं।
 tags: [delhi-sultanate, tughlaq, tughlaqabad, delhi, architecture, fort]
-series: { id: dilli-saltanat-ki-kahani, order: 16 }
+series: { id: dilli-saltanat-ki-kahani, order: 19 }
 sources:
   - title: "Ghiyath al-Din Tughluq — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq

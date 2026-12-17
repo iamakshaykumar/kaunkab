@@ -11,7 +11,7 @@ saar: "The main role in integrating the princely states was played by Home Minis
 description: "Sardar Patel and V. P. Menon led the integration of about 562/565 princely states in 1947–49: the Instrument of Accession, Junagadh, Hyderabad and Kashmir."
 wikidata: Q3519674
 tags: ["independence", "sardar-patel", "integration", "modern-india"]
-series: { id: naye-bharat-ka-nirman, order: 5 }
+series: { id: naye-bharat-ka-nirman, order: 6 }
 sources:
   - title: "V. P. Menon — The Story of the Integration of the Indian States"
     url: https://archive.org/details/TheStoryOfTheIntegrationOfTheIndianStatesByV.P.Menon

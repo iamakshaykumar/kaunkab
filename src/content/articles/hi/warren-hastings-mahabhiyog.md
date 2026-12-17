@@ -7,7 +7,7 @@ kaun: [वॉरेन हेस्टिंग्स, एडमंड बर्
 kahan: [वेस्टमिंस्टर हॉल, लंदन, कलकत्ता, बनारस, अवध]
 saar: बंगाल के पहले गवर्नर-जनरल वॉरेन हेस्टिंग्स 1785 में इंग्लैंड लौटे, तो एडमंड बर्क के नेतृत्व में उन पर भ्रष्टाचार, ज़ुल्म और सत्ता के दुरुपयोग के आरोप लगे। 13 फ़रवरी 1788 को लंदन के वेस्टमिंस्टर हॉल में हाउस ऑफ़ लॉर्ड्स के सामने उनका महाभियोग-मुक़दमा शुरू हुआ, जो रुक-रुककर सात साल चला। अप्रैल 1795 में वे सभी आरोपों से बरी हुए, पर मुक़दमे ने उन्हें आर्थिक रूप से तोड़ दिया। यह मुक़दमा इस सवाल का प्रतीक बना कि भारत में अंग्रेज़ अधिकारियों की जवाबदेही किसके प्रति है।
 tags: [company-raj, warren-hastings, impeachment, edmund-burke, bengal, east-india-company]
-series: { id: company-raj, order: 20 }
+series: { id: company-raj, order: 22 }
 sources:
   - title: "Impeachment of Warren Hastings — Wikipedia"
     url: https://en.wikipedia.org/wiki/Impeachment_of_Warren_Hastings

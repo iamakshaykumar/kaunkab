@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Kameshwar Singh", "Syama Prasad Mookerjee", "Charan 
 kahan: ["New Delhi", "Patna", "Uttar Pradesh", "Bihar", "Madras", "Madhya Pradesh"]
 saar: "After independence the states passed laws to end the zamindari system inherited from British times — that is, the intermediaries between the cultivator and the government. When the Patna High Court declared Bihar's land reform law unconstitutional in March 1951, the Nehru government had the First Constitutional Amendment passed on 18 June 1951. By adding Articles 31A and 31B and the Ninth Schedule, it shielded 13 zamindari abolition laws from challenge in court, and it also added new restrictions on freedom of expression and special provisions for backward classes. To this day the amendment is central to the debate on the relationship between Parliament and the judiciary."
 tags: ["zamindari", "land-reform", "constitution", "amendment", "nehru", "farmers"]
-series: { id: naye-bharat-ka-nirman, order: 9 }
+series: { id: naye-bharat-ka-nirman, order: 10 }
 sources:
   - title: "First Amendment of the Constitution of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Amendment_of_the_Constitution_of_India

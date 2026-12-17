@@ -7,7 +7,7 @@ kaun: ["Satyanarayana", "Dharmanarayana", "Dhirnarayan", "Suhungmung", "Deori pr
 kahan: ["Sadiya", "Tinsukia, Assam", "Lakhimpur", "Dhemaji", "Arunachal Pradesh", "Tamreswari temple"]
 saar: "Centred on Sadiya at the eastern edge of Assam, the Chutia kingdom was a major power on the north bank of the Brahmaputra in the fourteenth and fifteenth centuries. Its kings' copper plates and coins, and the 1442 inscription of the Tamreswari temple, are the firmest evidence for this kingdom. After a long struggle with the Ahom kingdom, King Suhungmung annexed it to his kingdom in 1523–24. Through Chutia artisans, gunmakers and Deori priests, its legacy merged into Ahom Assam."
 tags: ["chutia", "sadiya", "assam", "ahom", "northeast", "dynasty"]
-series: { id: kshetriya-shaktiyan, order: 11 }
+series: { id: kshetriya-shaktiyan, order: 13 }
 sources:
   - title: "Chutia Kingdom — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chutia_Kingdom

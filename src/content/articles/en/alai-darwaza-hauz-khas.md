@@ -7,7 +7,7 @@ kaun: ["Alauddin Khalji", "Balban", "Firoz Shah Tughlaq", "Iltutmish", "Qutbuddi
 kahan: ["Qutb complex, Mehrauli", "Hauz Khas, Delhi", "Siri", "Mehrauli Archaeological Park"]
 saar: "With the Delhi Sultanate a new building technique came to India — the 'true arch' and the dome, held up by lime mortar and wedge-shaped stones. Its first example appears in the tomb of Balban of about 1287, and in 1311 it took a complete and beautiful form in Alauddin Khalji's Alai Darwaza. Alauddin built a huge reservoir called the Hauz-i-Alai for the city of Siri, which Firoz Shah Tughlaq later had cleaned, building a madrasa and his own tomb on its banks. These buildings tell the story of a meeting of Indian craftsmanship and West Asian technique."
 tags: ["delhi-sultanate", "architecture", "alai-darwaza", "hauz-khas", "qutb-complex", "delhi"]
-series: { id: dilli-saltanat-ki-kahani, order: 13 }
+series: { id: dilli-saltanat-ki-kahani, order: 16 }
 sources:
   - title: "Alai Darwaza — Wikipedia"
     url: https://en.wikipedia.org/wiki/Alai_Darwaza

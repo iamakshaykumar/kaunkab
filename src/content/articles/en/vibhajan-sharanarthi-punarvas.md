@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Kshitish Chandra Neogy", "Kamaladevi Chattopadhyay",
 kahan: ["Delhi", "Kurukshetra", "Faridabad", "Nilokheri", "Ulhasnagar", "Kolkata", "Dandakaranya"]
 saar: "After the Partition of 1947 about 14.5 million people crossed the border, and the 1951 Census counted about 7.3 million displaced persons in India. The new government set up a Ministry of Relief and Rehabilitation and ran vast camps such as Kurukshetra and Delhi's Kingsway Camp, then built new settlements such as Faridabad, Nilokheri, Ulhasnagar and Delhi's Lajpat Nagar. The experiences of the Punjabi and Sindhi refugees from West Pakistan and the Bengali refugees from East Bengal were quite different. The work went on through the 1950s, and on the eastern border even beyond."
 tags: ["partition", "refugees", "rehabilitation", "delhi", "punjab", "bengal", "1947"]
-series: { id: naye-bharat-ka-nirman, order: 6 }
+series: { id: naye-bharat-ka-nirman, order: 7 }
 sources:
   - title: "Partition of India — Wikipedia (Resettlement of refugees, 1947–1951)"
     url: https://en.wikipedia.org/wiki/Partition_of_India

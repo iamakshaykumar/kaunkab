@@ -7,7 +7,7 @@ kaun: ["Vigraharaja IV (Visaladeva)", "Arnoraja", "Jagaddeva", "Somadeva", "Kuma
 kahan: ["Ajmer (Ajayameru)", "Delhi", "Hansi", "Bisalpur", "Topra, Haryana", "Chittor"]
 saar: "Vigraharaja IV, also called Visaladeva, was the Chahamana (Chauhan) ruler of Ajmer from about 1150 to 1164 CE and is counted among the most powerful kings of the dynasty. He took Delhi and Hansi from the Tomaras, fought the Chaulukyas of Gujarat and held back Turkic invasions from the north-west. He was himself a Sanskrit playwright — his 'Harakeli Nataka' was found carved on stone slabs in Ajmer. The centre of Sanskrit learning at Ajmer that later became the Adhai Din Ka Jhonpra is associated with him."
 tags: ["chauhan", "chahamana", "ajmer", "delhi", "sanskrit-drama", "rajasthan"]
-series: { id: harsh-se-tarain, order: 31 }
+series: { id: harsh-se-tarain, order: 36 }
 sources:
   - title: "Vigraharaja IV — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vigraharaja_IV

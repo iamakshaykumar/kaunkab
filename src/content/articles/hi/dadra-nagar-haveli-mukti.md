@@ -7,7 +7,7 @@ kaun: [फ़्रांसिस मस्कारेन्हस, विम�
 kahan: [दादरा, नरोली, सिलवासा, दमन, गोवा, खानवेल]
 saar: दादरा और नगर हवेली गुजरात और महाराष्ट्र की सीमा पर पुर्तगालियों के दो छोटे भूभाग थे, जो चारों ओर से भारतीय क्षेत्र से घिरे थे। जुलाई–अगस्त 1954 में गोवा के स्वतंत्रता संगठनों, आरएसएस और अन्य स्वयंसेवकों तथा स्थानीय आदिवासियों ने यहाँ की पुर्तगाली चौकियों पर कब्ज़ा कर लिया और 2 अगस्त 1954 को सिलवासा मुक्त हुआ। सात साल तक 'वरिष्ठ पंचायत' ने इसे स्वतंत्र रूप से चलाया और 1961 में दसवें संविधान संशोधन से यह भारत का केंद्रशासित प्रदेश बना।
 tags: [dadra-nagar-haveli, purtgali, mukti-sangram, silvassa, goa, naya-bharat]
-series: { id: naye-bharat-ka-nirman, order: 21 }
+series: { id: naye-bharat-ka-nirman, order: 23 }
 sources:
   - title: "Annexation of Dadra and Nagar Haveli — Wikipedia"
     url: https://en.wikipedia.org/wiki/Annexation_of_Dadra_and_Nagar_Haveli

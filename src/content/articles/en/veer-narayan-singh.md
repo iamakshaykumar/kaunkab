@@ -7,7 +7,7 @@ kaun: ["Veer Narayan Singh", "Ram Rai", "Captain Smith", "Surendra Sai"]
 kahan: ["Sonakhan", "Raipur", "Jaistambh Chowk, Raipur", "Kasdol", "Sambalpur", "Baloda Bazar"]
 saar: "Veer Narayan Singh was a Binjhwar Adivasi zamindar of Sonakhan in Chhattisgarh. During the famine of 1856 he had a hoarding trader's grain distributed among starving peasants, for which the British arrested him and put him in Raipur jail. In 1857 he got out of jail, returned to Sonakhan and confronted the British army with about 500 companions. He was hanged in Raipur on 10 December 1857, and today he is remembered as Chhattisgarh's first martyr."
 tags: ["revolt-of-1857", "chhattisgarh", "adivasi", "sonakhan", "raipur", "famine"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 20 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 25 }
 sources:
   - title: "Veer Narayan Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Veer_Narayan_Singh

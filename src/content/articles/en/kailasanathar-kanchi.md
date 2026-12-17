@@ -7,7 +7,7 @@ kaun: ["Narasimhavarman II (Rajasimha)", "Mahendravarman III", "Vikramaditya II"
 kahan: ["Kanchipuram", "Mamallapuram", "Pattadakal", "Thanjavur"]
 saar: "The Kailasanatha temple at Kanchipuram in Tamil Nadu was built around 700 CE by the Pallava king Narasimhavarman II 'Rajasimha'. It counts among the earliest large temples in South India built by joining blocks of stone rather than cutting a cave. Its enclosure wall holds 58 small shrines, finely carved sandstone sculptures and remains of paintings. The Chalukya king Vikramaditya II left the temple unharmed even after conquering Kanchi, and it became the model for many later temples."
 tags: ["pallava", "rajasimha", "kanchipuram", "temple-architecture", "dravida-style", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 21 }
+series: { id: prachin-dakshin-bharat, order: 26 }
 sources:
   - title: "Kailasanathar Temple, Kanchipuram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram

@@ -7,7 +7,7 @@ kaun: ["Keladi Chennamma", "Somashekara Nayaka", "Basavappa Nayaka", "Chhatrapat
 kahan: ["Keladi", "Ikkeri", "Bidanur (Nagara)", "Sagara", "Jinji", "Kundapur"]
 saar: "Keladi Chennamma was the queen of the Keladi Nayaka kingdom of Karnataka, who took charge of the government after the death of her husband Somashekara Nayaka and ruled from about 1672 to 1696. In 1689, when Shivaji's younger son Rajaram was fleeing the Mughals towards Jinji, Chennamma gave him shelter and sent him on safely. Aurangzeb's army then marched on Keladi, but the queen's forces resisted stoutly and in the end the kingdom survived through a settlement."
 tags: ["keladi", "karnataka", "chennamma", "rajaram", "aurangzeb", "women-rulers"]
-series: { id: kshetriya-shaktiyan, order: 34 }
+series: { id: kshetriya-shaktiyan, order: 40 }
 sources:
   - title: "Keladi Chennamma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Keladi_Chennamma

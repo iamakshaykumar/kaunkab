@@ -7,7 +7,7 @@ kaun: ["Raskhan (Sayyid Ibrahim)", "Goswami Vitthalnath", "Vallabhacharya", "Shr
 kahan: ["Mahaban", "Gokul", "Vrindavan", "Mathura", "Delhi", "Pihani, Hardoi"]
 saar: "Raskhan's real name is said to have been Sayyid Ibrahim; he was a Muslim from a Pathan family who, immersed in devotion to Krishna, became a poet of Braj. According to tradition he was initiated by Goswami Vitthalnath at Gokul and joined the Pushtimarg. 'Sujan Raskhan' and 'Premvatika' are his best-known works, and his savaiyas are still sung in Braj today. His samadhi (tomb) is at Mahaban near Mathura."
 tags: ["bhakti", "krishna", "braj", "poetry", "pushtimarg", "mughal", "uttar-pradesh"]
-series: { id: bhakti-aur-sufi, order: 38 }
+series: { id: bhakti-aur-sufi, order: 43 }
 sources:
   - title: "Raskhan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Raskhan

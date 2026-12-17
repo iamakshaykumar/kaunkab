@@ -7,7 +7,7 @@ kaun: ["Ali Muhammad Khan", "Hafiz Rahmat Khan", "Daud Khan", "Najib-ud-Daula", 
 kahan: ["Rohilkhand", "Bareilly", "Aonla", "Pilibhit", "Miranpur Katra", "Rampur", "Lal Dang"]
 saar: "As Mughal power weakened in the eighteenth century, Rohillas of Afghan origin built their own state in the Katehr region east of the Ganga, which came to be called Rohilkhand. Ali Muhammad Khan laid its foundation and received the title of Nawab in 1737; after his death in 1748, Hafiz Rahmat Khan was the kingdom's guardian-ruler for about twenty-five years. On 23 April 1774, Hafiz Rahmat Khan was killed at Miranpur Katra fighting the combined army of Awadh and the East India Company, and Rohilkhand was annexed to Awadh, while Rampur survived as a small princely state."
 tags: ["rohilla", "rohilkhand", "bareilly", "rampur", "awadh", "warren-hastings"]
-series: { id: kshetriya-shaktiyan, order: 36 }
+series: { id: kshetriya-shaktiyan, order: 43 }
 sources:
   - title: "Rohilla — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rohilla

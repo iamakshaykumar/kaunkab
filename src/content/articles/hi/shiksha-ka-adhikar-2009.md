@@ -8,7 +8,7 @@ kahan: [भारत, नई दिल्ली]
 saar: निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009 ने 6 से 14 वर्ष के हर बच्चे को पास के स्कूल में मुफ़्त प्राथमिक शिक्षा का क़ानूनी अधिकार दिया। यह 2002 के 86वें संविधान संशोधन से जुड़े अनुच्छेद 21A को लागू करने वाला क़ानून था और 1 अप्रैल 2010 से प्रभावी हुआ। निजी स्कूलों में कमज़ोर वर्गों के बच्चों के लिए 25% सीटें, स्कूलों के न्यूनतम मानक और शिक्षक-छात्र अनुपात इसके मुख्य प्रावधान थे। नामांकन तो लगभग सार्वभौमिक हुआ, पर पढ़ाई की गुणवत्ता पर बहस आज भी जारी है।
 description: 6 से 14 साल के हर बच्चे को मुफ़्त और अनिवार्य शिक्षा — RTE अधिनियम 2009 का इतिहास, प्रावधान, अदालती फ़ैसले और असर।
 tags: [rte, shiksha, maulik-adhikar, samvidhan, bachche, kanoon, swatantra-bharat]
-series: { id: ikkisvi-sadi-ka-bharat, order: 14 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
 sources:
   - title: "Right of Children to Free and Compulsory Education Act, 2009 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Right_of_Children_to_Free_and_Compulsory_Education_Act,_2009

@@ -7,7 +7,7 @@ kaun: ["Syama Prasad Mukherjee", "Ashutosh Mukherjee", "A. K. Fazlul Huq", "Jawa
 kahan: ["Calcutta", "London", "New Delhi", "Lakhanpur, Jammu", "Srinagar"]
 saar: "Born in Calcutta in 1901, Syama Prasad Mukherjee became, at 33, the youngest Vice-Chancellor of the University of Calcutta. He was Finance Minister of Bengal, president of the Hindu Mahasabha, and then Minister of Industry and Supply in Nehru's first cabinet. After resigning in protest against the Nehru–Liaquat Pact of 1950, he founded the Bharatiya Jana Sangh in 1951. Arrested in May 1953 for entering Jammu and Kashmir without a permit in protest against its special arrangements, he died in custody on 23 June 1953, and the circumstances of his death are still debated."
 tags: ["syama-prasad-mukherjee", "jana-sangh", "hindu-mahasabha", "bengal", "kashmir", "article-370", "politics"]
-series: { id: aazadi-ke-nayak, order: 17 }
+series: { id: aazadi-ke-nayak, order: 22 }
 sources:
   - title: "Syama Prasad Mukherjee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syama_Prasad_Mukherjee

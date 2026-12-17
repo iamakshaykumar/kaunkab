@@ -8,7 +8,7 @@ kaun: ["Humayun", "Akbar", "Jahangir", "Mir Sayyid Ali", "Abd al-Samad", "Basawa
 kahan: ["Kabul", "Agra", "Fatehpur Sikri", "Lahore"]
 saar: Mughal painting began with two Persian masters from Iran who joined Humayun — Mir Sayyid Ali and Abd al-Samad — and in Akbar's workshop became a new style through the blending of Indian and Persian traditions. Refined through huge projects like the Hamzanama, this art reached its peak under Jahangir in realistic portraits and nature studies.
 tags: ["mughal-empire", "painting", "art", "akbar", "jahangir"]
-series: { id: mughal-shikhar-aur-patan, order: 4 }
+series: { id: mughal-shikhar-aur-patan, order: 5 }
 sources:
   - title: "Mughal painting — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mughal_painting

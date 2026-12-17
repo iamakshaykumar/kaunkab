@@ -7,7 +7,7 @@ kaun: ["Charles Napier", "Lord Ellenborough", "James Outram", "Mir Nasir Khan Ta
 kahan: ["Sindh", "Hyderabad (Sindh)", "Miani", "Dubba", "Karachi", "Khairpur"]
 saar: "From 1783 Sindh was ruled by the Talpur Amirs, of Baloch origin, with whom the East India Company had made treaties for trade and passage along the Indus. After the Afghan war Governor-General Ellenborough sent Charles Napier to Sindh, who imposed harsh new terms and defeated the Amirs' armies at Miani on 17 February 1843 and at Dubba (Hyderabad) on 24 March. Sindh was annexed to the Bombay Presidency. Even several British officials of the time called the annexation unjust."
 tags: ["company-raj", "sindh", "talpur", "napier", "karachi", "east-india-company", "war"]
-series: { id: company-raj, order: 35 }
+series: { id: company-raj, order: 40 }
 sources:
   - title: "Battle of Miani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Miani

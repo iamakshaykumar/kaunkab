@@ -7,7 +7,7 @@ kaun: ["Subrahmanyan Chandrasekhar", "C. V. Raman", "Arthur Eddington", "Ralph F
 kahan: ["Lahore", "Madras (Chennai)", "Cambridge", "Chicago", "Yerkes Observatory"]
 saar: "Born in Lahore in 1910, Subrahmanyan Chandrasekhar calculated in 1930, at only 19 and aboard a ship bound for England, that the mass of a 'white dwarf' star cannot exceed a certain limit (about 1.4 Suns). This is now called the 'Chandrasekhar limit'. In 1935 Arthur Eddington publicly ridiculed it, but it was later proved correct. Chandrasekhar, who worked for about six decades at the University of Chicago, received the Nobel Prize in Physics in 1983."
 tags: ["vigyan", "khagol-vigyan", "chandrasekhar-limit", "nobel", "bhautiki", "vaigyanik"]
-series: { id: vigyan-kala-aur-khel, order: 18 }
+series: { id: vigyan-kala-aur-khel, order: 19 }
 sources:
   - title: "Subrahmanyan Chandrasekhar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar

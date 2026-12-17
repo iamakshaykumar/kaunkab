@@ -7,7 +7,7 @@ kaun: ["Yaduraya", "Raja Wodeyar I", "Kanthirava Narasaraja I", "Chikka Devaraja
 kahan: ["Mysore", "Srirangapatna", "Melukote", "Bengaluru", "Vijayanagara", "Nanjangud"]
 saar: "The Wodeyars of Mysore were at first minor vassals of the Vijayanagara Empire, but after that empire weakened in 1565 they gradually became an independent power. Raja Wodeyar I (1578–1617) made Srirangapatna his capital and, according to tradition, began the Mysore Dasara in 1610. Kanthirava Narasaraja I repelled an attack from Bijapur and issued his own coins, while Chikka Devaraja Wodeyar (1673–1704) greatly expanded the kingdom, built an administration of eighteen departments and brought Bengaluru into Mysore."
 tags: ["mysore", "wodeyar", "karnataka", "srirangapatna", "vijayanagara", "dasara"]
-series: { id: kshetriya-shaktiyan, order: 29 }
+series: { id: kshetriya-shaktiyan, order: 34 }
 sources:
   - title: "Kingdom of Mysore — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kingdom_of_Mysore

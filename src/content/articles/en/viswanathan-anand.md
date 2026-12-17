@@ -8,7 +8,7 @@ kahan: ["Mayiladuthurai", "Chennai", "Manila", "New Delhi", "Tehran", "Mexico Ci
 saar: "Born in Mayiladuthurai in Tamil Nadu and raised in Chennai, Viswanathan Anand learned chess from his mother at the age of six and in 1987 became World Junior Champion and India's first grandmaster. In 2000 he won the FIDE World Championship, and from 2007 to 2013 he was the undisputed world champion, defending his title during that time against Kramnik, Topalov and Gelfand. In 2013 in Chennai he lost to Magnus Carlsen. The first Khel Ratna awardee and the first sportsperson to receive the Padma Vibhushan, Anand is regarded as the father of the chess wave in India."
 description: "The story of Viswanathan Anand: from 'Lightning Kid' to India's first grandmaster, five world titles, the matches with Carlsen and India's chess revolution."
 tags: ["viswanathan-anand", "chess", "world-chess-championship", "grandmaster", "tamil-nadu", "sport", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 38 }
+series: { id: vigyan-kala-aur-khel, order: 45 }
 sources:
   - title: "Viswanathan Anand — Wikipedia"
     url: https://en.wikipedia.org/wiki/Viswanathan_Anand

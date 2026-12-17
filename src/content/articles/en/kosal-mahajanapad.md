@@ -7,7 +7,7 @@ kaun: ["Mahakosala", "Prasenajit (Pasenadi)", "Vidudabha", "Bimbisara", "Ajatash
 kahan: ["Shravasti", "Saketa", "Ayodhya", "Kashi", "Kapilavastu", "Rajagriha"]
 saar: "Kosala was one of the most powerful of the sixteen Mahajanapadas of the sixth and fifth centuries BCE, with Shravasti as its capital. King Mahakosala conquered Kashi and married his daughter to Bimbisara of Magadha. His son Prasenajit was a famous lay follower of the Buddha, but at the end of his reign his son Vidudabha seized the throne. Soon afterwards Ajatashatru's Magadha absorbed Kosala."
 tags: ["mahajanapada", "kosala", "shravasti", "prasenajit", "magadha", "buddhism", "uttar-pradesh"]
-series: { id: vaidik-se-magadh, order: 18 }
+series: { id: vaidik-se-magadh, order: 19 }
 sources:
   - title: "Kosala — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kosala

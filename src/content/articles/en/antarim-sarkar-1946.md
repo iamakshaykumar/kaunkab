@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Vallabhbhai Patel", "Liaquat Ali Khan", "Lord Wavell
 kahan: ["Viceroy's House, New Delhi", "Calcutta"]
 saar: "Under the Cabinet Mission plan, on 2 September 1946 the Viceroy's Executive Council was turned into an interim government of Indian leaders, in which Jawaharlal Nehru, as its Vice-President, played what was almost the role of prime minister. The Muslim League at first stayed out and joined on 26 October 1946; Liaquat Ali Khan became Finance Member. The constant tussle between the Congress and the League inside the shared government showed how hard it was to govern together. This government lasted until 15 August 1947, when India and Pakistan became two independent dominions."
 tags: ["freedom-struggle", "nehru", "patel", "muslim-league", "cabinet-mission", "partition"]
-series: { id: azadi-ki-raah, order: 51 }
+series: { id: azadi-ki-raah, order: 56 }
 sources:
   - title: "Interim Government of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Interim_Government_of_India

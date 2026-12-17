@@ -7,7 +7,7 @@ kaun: ["Laldenga", "Rajiv Gandhi", "R. D. Pradhan", "Lalkhama", "Lal Thanhawla",
 kahan: ["Mizoram", "Aizawl", "New Delhi", "Lushai Hills"]
 saar: "On 30 June 1986 the Mizo Peace Accord was signed in New Delhi between the Government of India, the Government of Mizoram and the Mizo National Front (MNF). It ended an armed insurgency of nearly twenty years that had begun in 1966, and the MNF laid down its arms and agreed to do politics within the framework of the Constitution. In return, on 20 February 1987 Mizoram became India's 23rd state and Laldenga became its Chief Minister. It is counted among India's most successful peace agreements."
 tags: ["mizoram", "mizo-accord", "northeast", "laldenga", "rajiv-gandhi", "peace-accord"]
-series: { id: badalta-bharat, order: 40 }
+series: { id: badalta-bharat, order: 45 }
 sources:
   - title: "Mizoram Peace Accord — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mizoram_Peace_Accord

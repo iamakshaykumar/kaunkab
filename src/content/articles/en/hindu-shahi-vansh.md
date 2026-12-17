@@ -7,7 +7,7 @@ kaun: ["Kallar", "Bhimadeva", "Jayapala", "Anandapala", "Trilochanapala", "Bhima
 kahan: ["Kabul", "Udabhandapura (Hund, Pakistan)", "Peshawar", "Lamghan", "Nandana", "Lahore", "Gandhara"]
 saar: "The Hindu Shahi dynasty ruled the lands of Kabul, Gandhara and Punjab from about 822 to 1026; its capitals were first Kabul and then Udabhandapura (today's Hund) on the bank of the Indus. With the rise of Ghazni, Jayapala (c. 964–1001) had to fight repeated wars with Sabuktigin and then Mahmud of Ghazni, and he died after the defeat at Peshawar in 1001. His son Anandapala and his descendants kept up the struggle for about twenty-five more years, but by 1026 the kingdom had been absorbed into the Ghaznavid empire."
 tags: ["hindu-shahi", "jayapala", "anandapala", "gandhara", "mahmud-of-ghazni", "punjab"]
-series: { id: harsh-se-tarain, order: 14 }
+series: { id: harsh-se-tarain, order: 15 }
 sources:
   - title: "Hindu Shahis — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hindu_Shahis

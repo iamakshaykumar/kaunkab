@@ -7,7 +7,7 @@ kaun: ["Sucheta Kripalani", "J. B. Kripalani", "Mahatma Gandhi", "Jawaharlal Neh
 kahan: ["Ambala", "Delhi", "Varanasi", "Noakhali", "Lucknow", "New Delhi"]
 saar: "Born in Ambala in 1908, Sucheta Kripalani taught constitutional history at Banaras Hindu University and became active in the movement after her marriage to Acharya J. B. Kripalani in 1936. During the Quit India Movement she worked underground; in 1946 she went to Noakhali with Gandhi and became a member of the Constituent Assembly, where she sang 'Vande Mataram' at the midnight session of 14 August 1947. In October 1963 she became Chief Minister of Uttar Pradesh — the first woman chief minister of any Indian state."
 tags: ["sucheta-kriplani", "women", "uttar-pradesh", "quit-india", "constituent-assembly", "chief-minister"]
-series: { id: aazadi-ke-nayak, order: 20 }
+series: { id: aazadi-ke-nayak, order: 25 }
 sources:
   - title: "Sucheta Kripalani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sucheta_Kriplani

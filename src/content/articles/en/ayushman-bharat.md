@@ -7,7 +7,7 @@ kaun: ["Narendra Modi", "Arun Jaitley", "J. P. Nadda", "National Health Authorit
 kahan: ["Jangla, Bijapur (Chhattisgarh)", "Ranchi, Jharkhand", "India"]
 saar: "Ayushman Bharat was announced in the February 2018 budget. It had two pillars — Health and Wellness Centres (now Ayushman Arogya Mandirs) for primary health care in villages and towns, and the Pradhan Mantri Jan Arogya Yojana (PM-JAY), which gives poor families cashless insurance of up to 5 lakh rupees a year for hospital treatment. The first centre opened in Bijapur on 14 April 2018 and PM-JAY was launched from Ranchi on 23 September 2018. It is called the world's largest government health assurance scheme, although it has also been criticised over private hospital participation, rates and fraud."
 tags: ["health", "scheme", "insurance", "poverty", "ayushman", "twenty-first-century"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 31 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 36 }
 sources:
   - title: "Ayushman Bharat Yojana — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ayushman_Bharat_Yojana

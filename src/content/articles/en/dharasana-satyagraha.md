@@ -7,7 +7,7 @@ kaun: ["Mahatma Gandhi", "Sarojini Naidu", "Abbas Tyabji", "Kasturba Gandhi", "M
 kahan: ["Dharasana", "Valsad, Gujarat", "Karadi", "Dandi"]
 saar: "After breaking the salt law at Dandi, Gandhi announced a non-violent raid on the Dharasana salt works in Gujarat, but he was arrested on the night of 4–5 May 1930. After him, Abbas Tyabji and then Sarojini Naidu led the satyagrahis. On 21 May 1930 the police rained lathi blows on unarmed satyagrahis advancing towards the salt works, yet not one of them raised a hand. The American journalist Webb Miller's report carried the event to the whole world and dealt a heavy blow to the moral standing of British rule."
 tags: ["freedom-struggle", "gandhi", "satyagraha", "salt-satyagraha", "gujarat", "sarojini-naidu"]
-series: { id: azadi-ki-raah, order: 27 }
+series: { id: azadi-ki-raah, order: 32 }
 sources:
   - title: "Dharasana Satyagraha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dharasana_Satyagraha

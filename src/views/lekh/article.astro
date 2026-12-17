@@ -10,8 +10,8 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import EditLink from '../../components/EditLink.astro';
 import MarkRead from '../../components/MarkRead.astro';
 import Ornament from '../../components/Ornament.astro';
-import StoryPlayer from '../../components/StoryPlayer.astro';
-import { findAudio } from '../../lib/audio';
+import ArticleVideo from '../../components/ArticleVideo.astro';
+import { findVideo } from '../../lib/videos';
 import { articleUrl, editUrl, getArticles, getSeriesArticles, slugOf, type Article } from '../../lib/content';
 import { crossLinksFor } from '../../lib/crossLinks';
 import { relatedArticles } from '../../lib/related';
@@ -62,7 +62,8 @@ const slug = slugOf(article);
 const imgPath = d.image?.src ?? findImage(`lekh/${slug}`);
 const imgMd = findImage(`lekh/${slug}-md`);
 const imgSm = findImage(`lekh/${slug}-sm`);
-const story = findAudio(slug);
+// the article's video: its own `youtube:` field, else the channel video made from it
+const video = d.youtube ? { id: d.youtube, sec: findVideo(slug)?.id === d.youtube ? findVideo(slug)?.sec : undefined } : findVideo(slug);
 const bannerSrcset = imgPath && imgMd && imgSm ? `${imgSm} 640w, ${imgMd} 960w, ${imgPath} 1600w` : undefined;
 const bannerSizes = '(max-width: 1000px) 100vw, 840px';
 const site = siteBase(Astro.site);
@@ -98,15 +99,16 @@ const jsonLd = {
       ...(translated ? (lang === 'en' ? { translationOfWork: { '@id': `${otherUrl}#article` } } : { workTranslation: { '@id': `${otherUrl}#article` } }) : {}),
       ...(d.series ? { position: d.series.order } : {}),
       isAccessibleForFree: true,
-      ...(story
+      ...(video
         ? {
-            audio: {
-              '@type': 'AudioObject',
-              name: lang === 'en' ? `${d.title} (Hindi narration)` : `${d.title} — ऑडियो`,
-              description: lang === 'en' ? 'Audio narration of this article in Hindi (AI voice).' : 'इस लेख का हिंदी में ऑडियो वाचन (AI आवाज़)।',
-              contentUrl: abs(story.src, site),
-              encodingFormat: 'audio/mpeg',
-              duration: `PT${story.seconds}S`,
+            video: {
+              '@type': 'VideoObject',
+              name: lang === 'en' ? `${d.title} (video, in Hindi)` : `${d.title} — वीडियो`,
+              description: d.description ?? d.saar,
+              thumbnailUrl: [abs(imgPath ?? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`, site)],
+              embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`,
+              url: `https://www.youtube.com/watch?v=${video.id}`,
+              ...(video.sec ? { duration: `PT${video.sec}S` } : {}),
               uploadDate: published,
               inLanguage: 'hi',
             },
@@ -147,15 +149,7 @@ const jsonLd = {
   <div class="progress-bar" aria-hidden="true"><span></span></div>
   <article class="container" data-pagefind-body>
     <ArticleHeader article={article} readingMinutes={readingMinutes} srcset={bannerSrcset} sizes={bannerSizes} series={series ? { title: series.data.title, id: d.series!.id } : undefined}>
-      {story && <StoryPlayer audio={story} title={d.title} />}
-      {d.youtube && (
-        <figure class="video" data-pagefind-ignore>
-          <div class="video-box">
-            <iframe src={`https://www.youtube-nocookie.com/embed/${d.youtube}`} title={s(`वीडियो: ${d.title}`, `Video: ${d.title}`)} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <figcaption>{s('यह वीडियो इसी लेख से बनाया गया है।', 'This video was made from this article.')} <a href={`https://youtu.be/${d.youtube}`} rel="noopener">{s('YouTube पर देखें', 'Watch on YouTube')}</a></figcaption>
-        </figure>
-      )}
+      {video && <ArticleVideo id={video.id} sec={video.sec} title={d.title} poster={imgMd ?? imgPath} />}
     </ArticleHeader>
 
     <div class="layout">
@@ -221,10 +215,6 @@ const jsonLd = {
 <style>
   .progress-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 30; }
   .progress-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--accent)); transform: scaleX(0); transform-origin: 0 50%; }
-  .video { margin: 0 0 2.5rem; }
-  .video-box { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); background: #000; }
-  .video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .video figcaption { font-size: .9rem; color: var(--muted); margin-top: .6rem; }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 4rem; align-items: start; }
   .main { min-width: 0; }
   .see-also { margin: 2.5rem 0 0; padding: 1.1rem 1.4rem; background: var(--bg-alt); border-left: 3px solid var(--gold); font-family: var(--font-ui); font-size: 1rem; line-height: 1.6; }

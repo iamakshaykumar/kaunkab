@@ -8,7 +8,7 @@ kahan: ["Mumbai", "Wankhede Stadium", "Mirpur (Dhaka)", "Bengaluru", "Ahmedabad"
 saar: "On 2 April 2011, at Mumbai's Wankhede Stadium, India beat Sri Lanka by six wickets to win the Cricket World Cup for the second time — 28 years after 1983. Captain Mahendra Singh Dhoni scored 91 not out and finished the match with a six, while Gautam Gambhir added 97 runs. All-rounder Yuvraj Singh, with 362 runs and 15 wickets, became 'Player of the Tournament'. India became the first host nation to win the final on its own soil, and Sachin Tendulkar's dream of winning the World Cup came true in his sixth World Cup."
 description: "Dhoni's six, Gambhir's 97 and Yuvraj's all-round play — the full story of India's second World Cup win in 2011."
 tags: ["cricket", "world-cup", "dhoni", "tendulkar", "yuvraj-singh", "sport", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 17 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
 sources:
   - title: "2011 Cricket World Cup final — Wikipedia"
     url: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final

@@ -7,7 +7,7 @@ kaun: ["Raghuji Bhonsle", "Chhatrapati Shahu", "Bhaskar Ram Kolhatkar", "Alivard
 kahan: ["Nagpur", "Berar", "Deogarh", "Bengal", "Odisha", "Cuttack", "Katwa", "Trichinopoly"]
 saar: "Raghuji Bhonsle (about 1695–1755) was a Maratha commander whom Chhatrapati Shahu made 'Senasahibsubah', giving him the right to campaign in the east. He established his dominance over the Gond kingdom of Deogarh, made Nagpur his centre, and is regarded as the founder of the Bhonsle kingdom of Nagpur. From 1742 to 1751 his armies repeatedly attacked Bengal, raids remembered in Bengal as the 'Bargi' raids. Under the treaty of 1751 Odisha came under Maratha control and Bengal agreed to pay an annual chauth."
 tags: ["maratha", "nagpur", "bhonsle", "bengal", "odisha", "bargi", "alivardi-khan"]
-series: { id: maratha-shakti, order: 15 }
+series: { id: maratha-shakti, order: 19 }
 sources:
   - title: "Raghoji I Bhonsle — Wikipedia"
     url: https://en.wikipedia.org/wiki/Raghoji_I_Bhonsle

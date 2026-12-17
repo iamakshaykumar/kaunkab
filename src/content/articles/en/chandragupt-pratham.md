@@ -7,7 +7,7 @@ kaun: ["Chandragupta I", "Kumaradevi", "Ghatotkacha", "Gupta (Shri Gupta)", "Sam
 kahan: ["Magadha", "Pataliputra", "Vaishali", "Prayaga", "Saketa (Ayodhya)"]
 saar: "Chandragupta I was the first ruler of the Gupta dynasty to assume the grand title of 'Maharajadhiraja'. His marriage to the Licchavi princess Kumaradevi raised the power and prestige of the Guptas, and his son Samudragupta proudly called himself 'Licchavi-dauhitra'. Most historians link the Gupta era, whose first year falls in 319–320 CE, to his accession. Information about his time is very limited, so scholars differ on the extent of his kingdom and the length of his reign."
 tags: ["gupta", "era", "licchavi", "coins", "magadha", "ancient-india"]
-series: { id: maurya-se-gupta, order: 18 }
+series: { id: maurya-se-gupta, order: 19 }
 sources:
   - title: "Chandragupta I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chandragupta_I

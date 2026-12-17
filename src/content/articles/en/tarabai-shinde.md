@@ -7,7 +7,7 @@ kaun: ["Tarabai Shinde", "Bapuji Hari Shinde", "Jyotirao Phule", "Savitribai Phu
 kahan: ["Buldhana", "Berar", "Pune", "Surat"]
 saar: "Born in Buldhana in Berar, Tarabai Shinde (c. 1850–1910) wrote a pamphlet in Marathi in 1882 called 'Stri Purush Tulana', often described as the first feminist text of modern India. It was written in response to the sentence passed on Vijayalakshmi, a young widow of Surat, and a newspaper article about her. In it Tarabai raised sharp questions about patriarchy, caste, the scriptures and men's double standards. Society opposed it, Jyotirao Phule praised it, and almost a hundred years later, in 1975, it was republished."
 tags: ["tarabai-shinde", "stri-purush-tulana", "feminism", "women", "satyashodhak-samaj", "marathi-literature", "reform"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 26 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
 sources:
   - title: "Tarabai Shinde — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tarabai_Shinde

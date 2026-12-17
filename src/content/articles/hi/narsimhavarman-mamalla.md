@@ -7,7 +7,7 @@ kaun: [नरसिंहवर्मन प्रथम, महेंद्र�
 kahan: [काँचीपुरम, "वातापी (बादामी)", मणिमंगलम, मामल्लपुरम, श्रीलंका]
 saar: पल्लव राजा नरसिंहवर्मन प्रथम (लगभग 630–668 ई.) ने अपने पिता महेंद्रवर्मन की हार का बदला लेते हुए 642 ई. में चालुक्यों की राजधानी वातापी (बादामी) पर क़ब्ज़ा किया, जिसके बाद उन्हें 'वातापीकोंड' कहा गया। इस अभियान का नेतृत्व सेनापति परंजोति ने किया और इसी दौरान चालुक्य राजा पुलकेशिन द्वितीय की संभवतः मृत्यु हुई। बादामी की चट्टान पर आज भी उनका विजय-अभिलेख है। 'मामल्ल' (महान मल्ल) उपाधि से ही समुद्र-तट के नगर मामल्लपुरम का नाम पड़ा।
 tags: [pallava, narasimhavarman, vatapi, badami, chalukya, kanchipuram, tamilnadu]
-series: { id: prachin-dakshin-bharat, order: 19 }
+series: { id: prachin-dakshin-bharat, order: 24 }
 sources:
   - title: "Narasimhavarman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Narasimhavarman_I

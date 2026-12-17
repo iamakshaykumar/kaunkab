@@ -7,7 +7,7 @@ kaun: [सुरेंद्रनाथ बनर्जी, आनंदमो�
 kahan: [कलकत्ता, सिलहट, लंदन, पूना, अहमदाबाद, बैरकपुर]
 saar: सुरेंद्रनाथ बनर्जी (1848–1925) ने 26 जुलाई 1876 को आनंदमोहन बोस के साथ कलकत्ता में इंडियन एसोसिएशन की स्थापना की, जिसे भारत का पहला खुले तौर पर राष्ट्रवादी राजनीतिक संगठन माना जाता है। 1877 में आईसीएस परीक्षा की अधिकतम आयु 21 से 19 किए जाने के विरोध में उन्होंने पूरे उत्तर और पश्चिम भारत का दौरा किया और पहले अखिल भारतीय लोकप्रिय नेता बने। एसोसिएशन के राष्ट्रीय सम्मेलन 1886 में कांग्रेस में विलीन हो गए, और सुरेंद्रनाथ दो बार कांग्रेस अध्यक्ष बने। उदारवादी धारा के इस नेता को 'राष्ट्रगुरु' कहा गया।
 tags: [surendranath-banerjee, indian-association, rashtravad, congress, bengal, ics, naram-dal]
-series: { id: sudhar-aur-rashtriya-chetna, order: 14 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 18 }
 sources:
   - title: "Surendranath Banerjee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Surendranath_Banerjee

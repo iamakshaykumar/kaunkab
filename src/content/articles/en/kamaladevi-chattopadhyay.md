@@ -7,7 +7,7 @@ kaun: ["Kamaladevi Chattopadhyay", "Harindranath Chattopadhyay", "Margaret Cousi
 kahan: ["Mangaluru", "Chennai", "London", "Mumbai", "Faridabad", "New Delhi"]
 saar: "Born in Mangaluru in 1903, Kamaladevi Chattopadhyay became in 1926 the first Indian woman to contest an election to the Madras Legislative Council, and was a founding member of the All India Women's Conference. In the 1930 Salt Satyagraha she was in the team that made salt in Bombay, and she went to jail many times. After independence she helped establish Faridabad for Partition refugees, and through the All India Handicrafts Board, the Crafts Council and the Sangeet Natak Akademi she gave new life to Indian handicrafts, handlooms and theatre."
 tags: ["kamaladevi-chattopadhyay", "women", "handicrafts", "salt-satyagraha", "theatre", "freedom-movement"]
-series: { id: aazadi-ke-nayak, order: 18 }
+series: { id: aazadi-ke-nayak, order: 23 }
 sources:
   - title: "Kamaladevi Chattopadhyay — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kamaladevi_Chattopadhyay

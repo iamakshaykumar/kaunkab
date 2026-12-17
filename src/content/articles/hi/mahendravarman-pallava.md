@@ -7,7 +7,7 @@ kaun: [महेंद्रवर्मन प्रथम, सिंहवि�
 kahan: [काँचीपुरम, मंडगपट्टु, महेंद्रवाडी, मामंडूर, पल्लावरम, तिरुचिरापल्ली, पुल्ललूर]
 saar: पल्लव राजा महेंद्रवर्मन प्रथम (लगभग 590–630 ई.) ने काँची से राज करते हुए युद्ध के साथ-साथ कला और साहित्य में भी नाम कमाया। उन्होंने संस्कृत का हास्य नाटक 'मत्तविलास प्रहसन' लिखा और तमिल प्रदेश में चट्टानें काटकर मंदिर बनाने की परंपरा शुरू की, जिसका प्रमाण मंडगपट्टु का प्रसिद्ध अभिलेख है। बादामी के चालुक्य राजा पुलकेशिन द्वितीय से उनका संघर्ष हुआ। परंपरा के अनुसार वे शैव संत अप्पर के प्रभाव में जैन धर्म छोड़कर शैव बने।
 tags: [pallava, mahendravarman, kanchipuram, sanskrit-natak, gufa-mandir, tamilnadu]
-series: { id: prachin-dakshin-bharat, order: 17 }
+series: { id: prachin-dakshin-bharat, order: 22 }
 sources:
   - title: "Mahendravarman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahendravarman_I

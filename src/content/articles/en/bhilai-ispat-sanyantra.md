@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Rajendra Prasad", "P. C. Mahalanobis"]
 kahan: ["Bhilai (Chhattisgarh)", "Rourkela (Odisha)", "Durgapur (West Bengal)", "Soviet Union", "West Germany", "Britain"]
 saar: "Emphasising heavy industry in the Second Five-Year Plan, the Government of India set up three large steel plants in the public sector — Bhilai with Soviet help, Rourkela with West German help and Durgapur with British help. Each had an initial capacity of about one million tonnes a year, and the first blast furnaces at Bhilai and Rourkela started in 1959. Along with steel, these plants also created new industrial towns, although the displacement of the Adivasi families who gave up their land is also part of their history."
 tags: ["steel", "bhilai", "rourkela", "durgapur", "public-sector", "five-year-plan", "new-india"]
-series: { id: naye-bharat-ka-nirman, order: 20 }
+series: { id: naye-bharat-ka-nirman, order: 22 }
 sources:
   - title: "Bhilai Steel Plant — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhilai_Steel_Plant

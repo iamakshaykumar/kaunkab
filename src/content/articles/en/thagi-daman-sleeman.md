@@ -7,7 +7,7 @@ kaun: ["William Henry Sleeman", "Feringhea", "Lord William Bentinck", "Philip Me
 kahan: ["Jabalpur", "Sagar", "Central India", "Bundelkhand", "Lucknow"]
 saar: "In the early nineteenth century the British called 'Thugs' the gangs on the roads of central and northern India who befriended travellers, strangled them and robbed them. In the 1830s the Company official William Henry Sleeman ran a major campaign against these gangs with the help of informers (approvers); the Thuggee Department was formed in 1835, and an 1836 law made mere membership of a Thug gang a crime. By 1839 Sleeman declared thuggee almost extinct. Today historians debate how far 'thuggee' was a real organised cult and how far an image shaped by colonial assumptions."
 tags: ["company-raj", "thuggee", "sleeman", "police", "central-india", "colonial-law"]
-series: { id: company-raj, order: 31 }
+series: { id: company-raj, order: 35 }
 sources:
   - title: "Thuggee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thuggee

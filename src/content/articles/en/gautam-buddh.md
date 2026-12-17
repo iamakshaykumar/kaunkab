@@ -7,7 +7,7 @@ kaun: ["Siddhartha Gautama", "Suddhodana", "Maya Devi", "Mahaprajapati Gautami",
 kahan: ["Lumbini", "Kapilavastu", "Bodh Gaya", "Sarnath", "Rajagriha", "Shravasti", "Vaishali", "Kushinagar"]
 saar: "Siddhartha Gautama, a prince of the Shakya clan, was born at Lumbini (today in Nepal). Leaving home at the age of 29, he practised for years and at 35 attained awakening at Bodh Gaya, becoming known as 'the Buddha'. After his first sermon at Sarnath he taught the Middle Way for about 45 years, wandering across the Ganga valley, and at the age of 80 attained the mahaparinirvana at Kushinagar. Scholars disagree about his exact dates — the traditional date is 563–483 BCE, while many historians prefer about 480–400 BCE."
 tags: ["buddha", "buddhism", "lumbini", "bodh-gaya", "sarnath", "kushinagar"]
-series: { id: vaidik-se-magadh, order: 21 }
+series: { id: vaidik-se-magadh, order: 24 }
 sources:
   - title: "Gautama Buddha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gautama_Buddha

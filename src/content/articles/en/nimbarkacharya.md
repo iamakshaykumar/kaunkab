@@ -7,7 +7,7 @@ kaun: ["Nimbarkacharya", "Srinivasacharya", "Keshava Kashmiri Bhatta", "Shri Bha
 kahan: ["Mathura", "Vrindavan", "Govardhan", "Salemabad (Nimbark Tirth)", "Ajmer"]
 saar: "Nimbarkacharya was the founder of Dvaitadvaita or 'Svabhavika Bhedabheda' Vedanta, according to which the soul and the world are both different and non-different from Brahman. Scholars disagree sharply about his date — estimates range from the seventh to the thirteenth century, while tradition regards him as very ancient. He is counted among the earliest teachers to give the paired worship of Radha and Krishna a formal place in Vedanta. His Nimbarka Sampradaya is one of the four principal sampradayas of Vaishnavism and is still active in the Braj region and Rajasthan."
 tags: ["nimbarka", "dvaitadvaita", "vedanta", "vaishnav", "radha-krishna", "vrindavan", "bhakti"]
-series: { id: bhakti-aur-sufi, order: 12 }
+series: { id: bhakti-aur-sufi, order: 13 }
 sources:
   - title: "Nimbarkacharya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nimbarkacharya

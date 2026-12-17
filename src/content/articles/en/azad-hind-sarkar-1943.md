@@ -7,7 +7,7 @@ kaun: ["Subhas Chandra Bose", "Rash Behari Bose", "Lakshmi Swaminathan (Sahgal)"
 kahan: ["Singapore", "Port Blair, Andaman", "Rangoon", "Tokyo", "Ross Island (Netaji Subhas Chandra Bose Island)"]
 saar: "On 21 October 1943, at the Cathay Cinema Hall in Singapore, Subhas Chandra Bose proclaimed the Provisional Government of 'Azad Hind', of which he was head of state, prime minister and minister of war and foreign affairs. This government was recognised by nine states — Japan, Germany and their allies — and in November 1943 Japan handed over nominal administration of the Andaman and Nicobar Islands to it. On 30 December 1943 Bose hoisted the tricolour in Port Blair, although real control of the islands remained with the Japanese military. Historians regard it variously as a government dependent on Japan and as an inspiring symbol of the freedom struggle."
 tags: ["azad-hind", "subhas-chandra-bose", "ina", "andaman", "port-blair", "singapore", "world-war-ii"]
-series: { id: azadi-ki-raah, order: 41 }
+series: { id: azadi-ki-raah, order: 46 }
 sources:
   - title: "Provisional Government of Free India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Provisional_Government_of_Free_India

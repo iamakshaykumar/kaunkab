@@ -7,7 +7,7 @@ kaun: ["Akbar", "Rodolfo Acquaviva", "Antoni de Montserrat", "Francisco Henrique
 kahan: ["Fatehpur Sikri", "Goa", "Lahore", "Cuncolim"]
 saar: "In 1579 Akbar asked the Portuguese at Goa to send priests learned in Christianity, and early in 1580 the first mission of three Jesuits reached Fatehpur Sikri. They took part in the religious debates of the Ibadat Khana, presented the emperor with a Bible and taught Prince Murad. Akbar honoured them but did not adopt Christianity, and in 1583 the mission returned. Through later missions the Jesuits remained at the Mughal court into Jahangir's reign."
 tags: ["mughal", "akbar", "jesuit", "christianity", "ibadat-khana", "fatehpur-sikri", "goa", "portuguese"]
-series: { id: mughal-samrajya-ka-uday, order: 23 }
+series: { id: mughal-samrajya-ka-uday, order: 26 }
 sources:
   - title: "Rodolfo Acquaviva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rodolfo_Acquaviva

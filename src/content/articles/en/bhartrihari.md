@@ -7,7 +7,7 @@ kaun: ["Bhartrihari", "Patanjali", "Yijing", "Helaraja", "Punyaraja", "Gorakhnat
 kahan: ["Ujjayini", "Malwa", "Kashmir"]
 saar: "Two completely different kinds of work are linked to the name Bhartrihari — the 'Shatakatraya', with a hundred verses each on ethics, love and renunciation, and the 'Vakyapadiya', a serious treatise on the philosophy of language. In the Vakyapadiya he set out the theory of 'sphota' and 'shabda-brahman', which deeply influenced Indian thinking about language. Modern scholars place Bhartrihari the grammarian in about the fifth century, while they disagree on whether the poet and the grammarian were the same person. Folk tradition makes him a king of Ujjain and a brother of Vikramaditya, for which there is no historical evidence."
 tags: ["sanskrit", "philosophy", "grammar", "poetry", "ujjain"]
-series: { id: prachin-gyan-aur-kala, order: 21 }
+series: { id: prachin-gyan-aur-kala, order: 25 }
 sources:
   - title: "Bhartṛhari — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhartrhari

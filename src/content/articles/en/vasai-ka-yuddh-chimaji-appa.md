@@ -7,7 +7,7 @@ kaun: ["Chimaji Appa", "Peshwa Bajirao I", "Malharrao Holkar", "Ranoji Shinde", 
 kahan: ["Vasai (Bassein)", "Thane", "Salsette", "Arnala", "Mahim", "Vajreshwari", "Goa"]
 saar: "From the sixteenth century Vasai (Bassein) was the largest centre of Portuguese power in the North Konkan. From 1737 Chimaji Appa, the younger brother of Peshwa Bajirao, isolated Vasai by capturing posts such as Thane, Salsette, Arnala and Mahim. In a hard siege that ran from February 1739 the Marathas breached the walls with mines, and on 16 May 1739 the Portuguese garrison surrendered on honourable terms. This victory brought the North Konkan coast under Maratha control."
 tags: ["maratha", "chimaji-appa", "vasai", "portuguese", "konkan", "maharashtra", "battle"]
-series: { id: maratha-shakti, order: 23 }
+series: { id: maratha-shakti, order: 28 }
 sources:
   - title: "Battle of Vasai — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Vasai

@@ -7,7 +7,7 @@ kaun: ["Bhagat Singh", "Batukeshwar Dutt", "Vithalbhai Patel", "Sir George Schus
 kahan: ["Delhi", "Council House (today's Samvidhan Sadan)", "Lahore", "Andaman"]
 saar: "On 8 April 1929 Bhagat Singh and Batukeshwar Dutt of the Hindustan Socialist Republican Association threw two low-power bombs from the visitors' gallery onto empty benches in the Central Legislative Assembly in Delhi, shouted 'Inquilab Zindabad' and showered leaflets. The protest was against repressive laws such as the Public Safety Bill and the Trade Disputes Bill, and the aim was not to kill anyone but to be arrested and turn the court into a platform for their ideas. In June 1929 both were sentenced to life imprisonment. The event is among the best-known that made the revolutionary movement a subject of discussion across the country."
 tags: ["bhagat-singh", "batukeshwar-dutt", "hsra", "revolutionary", "delhi", "central-legislative-assembly"]
-series: { id: krantikari-andolan, order: 26 }
+series: { id: krantikari-andolan, order: 30 }
 sources:
   - title: "Batukeshwar Dutt — Wikipedia"
     url: https://en.wikipedia.org/wiki/Batukeshwar_Dutt

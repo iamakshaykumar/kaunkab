@@ -7,7 +7,7 @@ kaun: ["D. V. Sharma", "Sanjay Kumar Manjul", "Asko Parpola", "Michael Witzel"]
 kahan: ["Sinauli, Baghpat", "Ganga-Yamuna Doab", "Western Uttar Pradesh"]
 saar: "The village of Sinauli in Baghpat district, Uttar Pradesh, made headlines in 2005 when farmers levelling a field found ancient graves; excavations by the Archaeological Survey of India uncovered more than a hundred burials. The 2018 excavation found legged wooden coffins covered with copper sheets, copper helmets, swords, a shield and three full-sized wheeled vehicles, which the excavators called 'chariots'. These finds of about 2000 BCE are thought to be linked to the Ochre Coloured Pottery and Copper Hoard culture. Scholars sharply debate whether the vehicles were horse-drawn war chariots or carts."
 tags: ["bronze-age", "sinauli", "burials", "chariot", "copper-hoard", "ochre-coloured-pottery", "uttarpradesh", "archaeology"]
-series: { id: sabhyata-ki-shuruaat, order: 16 }
+series: { id: sabhyata-ki-shuruaat, order: 21 }
 sources:
   - title: "Sinauli — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sinauli

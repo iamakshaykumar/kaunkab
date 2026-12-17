@@ -7,7 +7,7 @@ kaun: ["Renya Mutaguchi", "Kotoku Sato", "William Slim", "Subhas Chandra Bose", 
 kahan: ["Imphal, Manipur", "Kohima, Nagaland", "Moirang", "Palel", "Dimapur", "Chindwin River"]
 saar: "Between March and July 1944 Japan's Fifteenth Army attacked India from Burma under 'Operation U-Go', besieging Imphal in Manipur and assaulting Kohima in the Naga Hills. Units of the Indian National Army also took part in the campaign, and on 14 April 1944 the tricolour was hoisted at Moirang. Through the defence of Kohima and supply by air, British and Indian troops defeated the offensive; the siege was broken on 22 June and on 3 July the Japanese called off the campaign. It was the biggest defeat of the Japanese army up to that time, and it is regarded as the turning point of the Burma campaign."
 tags: ["imphal", "kohima", "world-war-ii", "ina", "manipur", "nagaland", "northeast-india"]
-series: { id: azadi-ki-raah, order: 44 }
+series: { id: azadi-ki-raah, order: 49 }
 sources:
   - title: "Battle of Imphal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Imphal

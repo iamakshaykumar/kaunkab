@@ -7,7 +7,7 @@ kaun: ["Warren Hastings", "East India Company", "Opium Agents", "Lin Zexu", "Sci
 kahan: ["Patna", "Ghazipur", "Benares", "Calcutta", "Malwa", "Bombay", "Canton (China)"]
 saar: "In 1773 Warren Hastings established the East India Company's monopoly over the opium of Bengal and Bihar, and from 1797 production passed directly into the hands of government 'Opium Agencies'. Opium made in the factories of Patna and Ghazipur was auctioned in Calcutta and went to China, while Malwa opium was exported from Bombay on payment of a 'pass' duty. This trade led to the Opium Wars with China and became a major source of income for British India. After the 1907 agreement, exports to China were gradually reduced and came to an end within a few years."
 tags: ["opium", "company-raj", "bihar", "malwa", "china", "trade", "colonial-economy"]
-series: { id: company-raj, order: 14 }
+series: { id: company-raj, order: 15 }
 sources:
   - title: "Bengal Opium: a study in continuity — Engelsberg Ideas"
     url: https://engelsbergideas.com/essays/bengal-opium-a-study-in-continuity/

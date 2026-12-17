@@ -9,7 +9,7 @@ kahan: ["Delhi", "Daulatabad", "Tughlaqabad", "Agra", "Panipat"]
 saar: "The Delhi Sultanate was the state ruled from Delhi between 1206 and 1526 by five successive dynasties (Mamluk, Khilji, Tughlaq, Sayyid and Lodi); it was founded by Qutb-ud-din Aibak and ended when Babur defeated Ibrahim Lodi at the First Battle of Panipat. The period saw the iqta system, Persian administration, the Qutb Minar and the growth of Hindavi literature."
 description: "The Delhi Sultanate (1206–1526): five dynasties from Aibak to Ibrahim Lodi, key sultans, iqta administration, architecture and its end at Panipat."
 tags: ["empire", "delhi", "sultanate"]
-series: { id: dilli-saltanat-ki-kahani, order: 1 }
+series: { id: dilli-saltanat-ki-kahani, order: 2 }
 sources:
   - title: "NCERT, Our Pasts-II (Class 7), Chapter 3: The Delhi Sultans"
   - title: "NCERT, Themes in Indian History Part II (Class 12), Chapter: Through the Eyes of Travellers (Ibn Battuta's account)"

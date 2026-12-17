@@ -7,7 +7,7 @@ kaun: [केळदि चेन्नम्मा, सोमशेखर ना
 kahan: [केळदि, इक्केरी, बिदनूर (नगर), सागर, जिंजी, कुंदापुर]
 saar: केळदि चेन्नम्मा कर्नाटक के केळदि नायक राज्य की रानी थीं, जिन्होंने पति सोमशेखर नायक की मृत्यु के बाद लगभग 1672 से 1696 तक शासन सँभाला। 1689 में जब शिवाजी के छोटे बेटे राजाराम मुग़लों से बचते हुए जिंजी की ओर भाग रहे थे, तब चेन्नम्मा ने उन्हें शरण दी और आगे सुरक्षित भेजा। इसके बाद औरंगज़ेब की सेना ने केळदि पर चढ़ाई की, पर रानी की सेना ने उसका डटकर सामना किया और अंततः समझौते से राज्य बचा रहा।
 tags: [keladi, karnataka, chennamma, rajaram, aurangzeb, women-rulers]
-series: { id: kshetriya-shaktiyan, order: 34 }
+series: { id: kshetriya-shaktiyan, order: 40 }
 sources:
   - title: "Keladi Chennamma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Keladi_Chennamma

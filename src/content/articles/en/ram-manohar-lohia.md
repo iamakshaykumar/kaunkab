@@ -7,7 +7,7 @@ kaun: ["Ram Manohar Lohia", "Jayaprakash Narayan", "Usha Mehta", "Julião Meneze
 kahan: ["Akbarpur (Ambedkar Nagar)", "Berlin", "Bombay", "Lahore Fort", "Margao, Goa", "Farrukhabad", "Kannauj"]
 saar: "Ram Manohar Lohia (1910–1967) was a socialist leader born in Akbarpur in Uttar Pradesh, who earned a doctorate in economics in Berlin and took part in founding the Congress Socialist Party in 1934. In the Quit India Movement he worked underground with the secret Congress Radio and was imprisoned in the Lahore Fort; his meeting at Margao on 18 June 1946 gave new energy to the Goa liberation movement. After independence he was known for his sharp ideas on caste, language, gender equality and economic inequality, and for the strategy of 'non-Congressism', which broke the Congress monopoly in several states in 1967."
 tags: ["freedom-struggle", "socialism", "lohia", "quit-india", "goa-liberation", "politics"]
-series: { id: aazadi-ke-nayak, order: 21 }
+series: { id: aazadi-ke-nayak, order: 26 }
 sources:
   - title: "Ram Manohar Lohia — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ram_Manohar_Lohia

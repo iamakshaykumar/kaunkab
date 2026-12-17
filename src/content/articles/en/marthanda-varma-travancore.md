@@ -7,7 +7,7 @@ kaun: ["Marthanda Varma", "Ramayyan Dalawa", "Ettuveettil Pillamar", "Eustachius
 kahan: ["Venad", "Thiruvananthapuram", "Padmanabhapuram", "Colachel", "Kollam", "Kayamkulam", "Ambalappuzha"]
 saar: "Marthanda Varma, who came to the throne in 1729, turned the small southern Kerala state of Venad into powerful Travancore. He first broke the power of rebellious nobles and rival claimants at home, then conquered many neighbouring principalities and defeated the Dutch at Colachel in 1741. In 1750 he dedicated his kingdom to the family deity Sri Padmanabha and ruled as 'Padmanabha Dasa'. By his death in 1758 Travancore stretched from Kanyakumari to the borders of Kochi."
 tags: ["travancore", "kerala", "marthanda-varma", "venad", "padmanabhaswamy", "dutch"]
-series: { id: kshetriya-shaktiyan, order: 37 }
+series: { id: kshetriya-shaktiyan, order: 44 }
 sources:
   - title: "Marthanda Varma — Wikipedia"
     url: https://en.wikipedia.org/wiki/Marthanda_Varma

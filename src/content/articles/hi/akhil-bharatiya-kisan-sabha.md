@@ -7,7 +7,7 @@ kaun: [स्वामी सहजानंद सरस्वती, एन. �
 kahan: [लखनऊ, फ़ैज़पुर, बिहटा, "पटना, बिहार", संयुक्त प्रांत]
 saar: अप्रैल 1936 में कांग्रेस के लखनऊ अधिवेशन के समय अखिल भारतीय किसान सभा बनी, जिसके पहले अध्यक्ष बिहार के किसान नेता स्वामी सहजानंद सरस्वती थे। अगस्त 1936 के किसान घोषणा-पत्र में ज़मींदारी प्रथा के उन्मूलन और ग्रामीण क़र्ज़ों की माफ़ी की माँग की गई। 1937–38 में बिहार का बकाश्त आंदोलन इसका सबसे प्रसिद्ध संघर्ष बना। बाद में संगठन में समाजवादियों और कम्युनिस्टों का प्रभाव बढ़ा और 1942 के आसपास यह कम्युनिस्ट पार्टी के प्रभाव में चला गया।
 tags: [kisan-sabha, sahajanand-saraswati, peasants, zamindari, bihar, freedom-struggle]
-series: { id: azadi-ki-raah, order: 31 }
+series: { id: azadi-ki-raah, order: 36 }
 sources:
   - title: "All India Kisan Sabha — Wikipedia"
     url: https://en.wikipedia.org/wiki/All_India_Kisan_Sabha

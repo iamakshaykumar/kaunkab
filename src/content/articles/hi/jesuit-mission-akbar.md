@@ -7,7 +7,7 @@ kaun: [अकबर, रोडोल्फ़ो अक्वाविवा, �
 kahan: [फ़तेहपुर सीकरी, गोवा, लाहौर, कुंकोलिम]
 saar: 1579 में अकबर ने गोवा के पुर्तगालियों से ईसाई धर्म के जानकार पादरी भेजने का अनुरोध किया, और 1580 की शुरुआत में तीन जेसुइटों का पहला मिशन फ़तेहपुर सीकरी पहुँचा। इबादतख़ाने की धार्मिक बहसों में उन्होंने भाग लिया, बादशाह को बाइबिल भेंट की और शहज़ादे मुराद को पढ़ाया। अकबर ने उनका सम्मान किया, पर ईसाई धर्म नहीं अपनाया, और 1583 में मिशन लौट गया। बाद के मिशनों के साथ जेसुइट मुग़ल दरबार में जहाँगीर के समय तक बने रहे।
 tags: [mughal, akbar, jesuit, christianity, ibadat-khana, fatehpur-sikri, goa, portuguese]
-series: { id: mughal-samrajya-ka-uday, order: 23 }
+series: { id: mughal-samrajya-ka-uday, order: 26 }
 sources:
   - title: "Rodolfo Acquaviva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rodolfo_Acquaviva

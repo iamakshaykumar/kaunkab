@@ -7,7 +7,7 @@ kaun: ["Madan Mohan Malaviya", "Annie Besant", "Maharaja Rameshwar Singh (Darbha
 kahan: ["Varanasi", "Prayagraj", "Kamachha (Varanasi)", "Delhi"]
 saar: "Pandit Madan Mohan Malaviya, born in Prayagraj in 1861, made public his idea of a great Hindu university during the Benares session of the Congress in 1905. Joining hands with Annie Besant's Central Hindu College and raising donations from princes and ordinary people, the university was created under the Banaras Hindu University Act of 1915. On 4 February 1916, the day of Vasant Panchami, the Viceroy Lord Hardinge laid its foundation stone. Today BHU is counted among the largest residential universities in Asia."
 tags: ["malaviya", "bhu", "varanasi", "education", "national-movement", "university"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 42 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 48 }
 sources:
   - title: "Madan Mohan Malaviya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Madan_Mohan_Malaviya

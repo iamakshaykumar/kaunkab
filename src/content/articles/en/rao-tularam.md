@@ -7,7 +7,7 @@ kaun: ["Rao Tula Ram", "Rao Gopal Dev", "Rao Kishan Singh", "Rao Ram Lal", "Baha
 kahan: ["Rewari", "Rampura (Rewari)", "Nasibpur (Narnaul)", "Delhi", "Ahirwal", "Kabul"]
 saar: "Rao Tula Ram was the Rao of Rampura near Rewari in the Ahirwal region of Haryana. In May 1857 he seized Rewari and removed the British administration, raised his own army and arms workshop, and sent help to the Delhi emperor Bahadur Shah Zafar. On 16 November 1857 a fierce battle was fought between his army and a British force at Nasibpur near Narnaul, in which the British commander Colonel Gerrard was killed but the field remained with the British. After this he left to seek help abroad and died in Kabul in 1863."
 tags: ["revolt-of-1857", "haryana", "rewari", "ahirwal", "narnaul", "nasibpur"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 29 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 34 }
 sources:
   - title: "Rao Tula Ram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rao_Tula_Ram

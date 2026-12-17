@@ -7,7 +7,7 @@ kaun: ["Har Gobind Khorana", "Robert Holley", "Marshall Nirenberg", "Vladimir Pr
 kahan: ["Raipur (near Multan)", "Lahore", "Liverpool", "Cambridge", "Vancouver", "Madison, Wisconsin", "Massachusetts Institute of Technology (MIT)"]
 saar: "Born in a small village in Punjab, Har Gobind Khorana used chemistry to explain how the 'letters' written in DNA and RNA give the instructions for making proteins. For this work he received the 1968 Nobel Prize in Medicine together with Robert Holley and Marshall Nirenberg. In the 1970s his team built the first artificial gene in the laboratory, which later strengthened the foundations of biotechnology. He died in the United States in 2011."
 tags: ["science", "nobel", "genetics", "dna", "punjab", "khorana"]
-series: { id: vigyan-kala-aur-khel, order: 32 }
+series: { id: vigyan-kala-aur-khel, order: 35 }
 sources:
   - title: "Har Gobind Khorana — Wikipedia"
     url: https://en.wikipedia.org/wiki/Har_Gobind_Khorana

@@ -7,7 +7,7 @@ kaun: ["E. M. S. Namboodiripad", "C. Achutha Menon", "K. R. Gouri", "Joseph Mund
 kahan: ["Thiruvananthapuram", "Kerala", "Angamaly", "New Delhi"]
 saar: "In the first election of the newly formed state of Kerala in 1957, the Communist Party of India emerged as the largest party, and on 5 April 1957 E. M. S. Namboodiripad became Chief Minister. His government took major steps such as land reform and the Education Bill, against which the Church, the Nair Service Society, the Muslim League and the Congress launched the 'Vimochana Samaram' (Liberation Struggle). On 31 July 1959 the Centre dismissed this government under Article 356, a decision that is debated to this day."
 tags: ["kerala", "communist", "ems-namboodiripad", "land-reform", "article-356", "vimochana-samaram", "new-india"]
-series: { id: naye-bharat-ka-nirman, order: 24 }
+series: { id: naye-bharat-ka-nirman, order: 28 }
 sources:
   - title: "First E. M. S. Namboodiripad ministry — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_E._M._S._Namboodiripad_ministry

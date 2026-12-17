@@ -7,7 +7,7 @@ kaun: ["Mahatma Gandhi", "Nirmal Kumar Bose", "Pyarelal", "Sushila Nayar", "Manu
 kahan: ["Noakhali", "Tippera (Comilla)", "Chaumuhani", "Srirampur", "Jayag", "Bihar"]
 saar: "In October 1946 terrible communal violence against the Hindu minority took place in the Noakhali and Tippera districts of East Bengal, with killings, arson, forced conversions and abductions. The 77-year-old Mahatma Gandhi arrived there in November 1946 and for about four months went from village to village trying to reduce fear, the urge for revenge and mistrust. In January–February 1947 he walked barefoot through about 47 villages. His peace mission could not prevent partition, but it became a great example of non-violent courage in the face of communal violence."
 tags: ["freedom-struggle", "gandhi", "communal-violence", "bengal", "peace", "partition"]
-series: { id: azadi-ki-raah, order: 52 }
+series: { id: azadi-ki-raah, order: 57 }
 sources:
   - title: "Noakhali riots — Wikipedia"
     url: https://en.wikipedia.org/wiki/Noakhali_riots

@@ -7,7 +7,7 @@ kaun: [क़ुतुबुद्दीन ऐबक, मुहम्मद ग
 kahan: [लाहौर, दिल्ली, अजमेर, निशापुर, ग़ज़नी, कालिंजर]
 saar: "क़ुतुबुद्दीन ऐबक बचपन में ग़ुलाम के रूप में बिका, मुहम्मद ग़ोरी का भरोसेमंद सेनापति बना और 1192 के बाद भारत में ग़ोरी इलाक़ों का प्रबंधक रहा। 1206 में ग़ोरी की हत्या के बाद उसने लाहौर में सत्ता सँभाली और उसे दिल्ली सल्तनत का पहला सुल्तान माना जाता है। नवंबर 1210 में लाहौर में चौगान खेलते हुए घोड़े से गिरकर उसकी मृत्यु हुई।"
 tags: [dilli-saltanat, mamluk-vansh, sultan, ghori, vastukala, punjab]
-series: { id: dilli-saltanat-ki-kahani, order: 2 }
+series: { id: dilli-saltanat-ki-kahani, order: 3 }
 sources:
   - title: "Qutb ud-Din Aibak — Wikipedia"
     url: https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak

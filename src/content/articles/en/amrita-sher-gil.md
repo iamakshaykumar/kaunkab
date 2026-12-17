@@ -7,7 +7,7 @@ kaun: ["Amrita Sher-Gil", "Umrao Singh Sher-Gil", "Marie Antoinette Gottesmann",
 kahan: ["Budapest", "Shimla", "Paris", "Ajanta", "Saraya", "Lahore"]
 saar: "Born in Budapest in 1913, Amrita Sher-Gil was the daughter of a Punjabi Sikh scholar and a Hungarian singer. After training in Paris she returned to India at the end of 1934 and painted the lives of ordinary people, especially women, in a new modern style. Works inspired by Ajanta and Indian miniatures, such as 'Bride's Toilet' and 'Brahmacharis', became her signature. She died in Lahore in 1941 at only 28, but today her works are declared 'National Art Treasures'."
 tags: ["chitrakala", "amrita-sher-gil", "adhunik-kala", "mahila", "lahore", "shimla"]
-series: { id: vigyan-kala-aur-khel, order: 19 }
+series: { id: vigyan-kala-aur-khel, order: 20 }
 sources:
   - title: "Amrita Sher-Gil — Wikipedia"
     url: https://en.wikipedia.org/wiki/Amrita_Sher-Gil

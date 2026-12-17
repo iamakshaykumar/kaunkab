@@ -7,7 +7,7 @@ kaun: ["Jagjivan Ram", "Madan Mohan Malaviya", "Jawaharlal Nehru", "Indira Gandh
 kahan: ["Chandwa, Arrah (Bhojpur)", "Varanasi", "Calcutta", "Patna", "Sasaram", "New Delhi"]
 saar: "Born in 1908 in the village of Chandwa near Arrah in Bihar, Jagjivan Ram faced caste discrimination from childhood and became associated with organisations such as the All India Depressed Classes League to fight for Dalit rights. He went to jail twice during the freedom struggle and in 1946 became the youngest minister in Nehru's interim government. As a Union minister for more than thirty years he held ministries such as labour, railways, agriculture and defence; he was Defence Minister during the 1971 war and became Deputy Prime Minister in 1979."
 tags: ["jagjivan-ram", "dalit", "equality", "congress", "defence-minister", "bihar", "war-1971"]
-series: { id: aazadi-ke-nayak, order: 19 }
+series: { id: aazadi-ke-nayak, order: 24 }
 sources:
   - title: "Jagjivan Ram — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jagjivan_Ram

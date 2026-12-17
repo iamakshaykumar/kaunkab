@@ -7,7 +7,7 @@ kaun: ["Swami Sahajanand Saraswati", "N. G. Ranga", "Jayaprakash Narayan", "Ram 
 kahan: ["Lucknow", "Faizpur", "Bihta", "Patna, Bihar", "United Provinces"]
 saar: "The All India Kisan Sabha was formed in April 1936 at the time of the Lucknow session of the Congress, with the Bihar peasant leader Swami Sahajanand Saraswati as its first president. The Kisan Manifesto of August 1936 demanded the abolition of the zamindari system and the cancellation of rural debts. The Bakasht movement in Bihar in 1937–38 became its best-known struggle. Later the influence of socialists and communists grew in the organisation, and around 1942 it came under the influence of the Communist Party."
 tags: ["kisan-sabha", "sahajanand-saraswati", "peasants", "zamindari", "bihar", "freedom-struggle"]
-series: { id: azadi-ki-raah, order: 31 }
+series: { id: azadi-ki-raah, order: 36 }
 sources:
   - title: "All India Kisan Sabha — Wikipedia"
     url: https://en.wikipedia.org/wiki/All_India_Kisan_Sabha

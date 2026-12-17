@@ -7,7 +7,7 @@ kaun: [कश्मीरी पंडित, जगमोहन, फ़ार�
 kahan: [कश्मीर घाटी, श्रीनगर, जम्मू, दिल्ली]
 saar: 1989 के अंत में कश्मीर घाटी में सशस्त्र उग्रवाद तेज़ हुआ और कई कश्मीरी पंडितों की निशाना बनाकर हत्याएँ हुईं। 19 जनवरी 1990 के आसपास से, धमकियों और असुरक्षा के माहौल में, घाटी के अधिकांश पंडित परिवार जम्मू, दिल्ली और देश के दूसरे हिस्सों में चले गए। पलायन करने वालों और मारे गए लोगों की संख्या पर अलग-अलग आकलन हैं, और इसके कारणों तथा ज़िम्मेदारी पर आज भी बहस है। तीन दशक से अधिक बाद भी अधिकांश विस्थापित परिवार घाटी नहीं लौट पाए हैं।
 tags: [kashmir, kashmiri-pandit, visthapan, ugravad, jammu-kashmir]
-series: { id: badalta-bharat, order: 41 }
+series: { id: badalta-bharat, order: 47 }
 sources:
   - title: "Exodus of Kashmiri Hindus — Wikipedia"
     url: https://en.wikipedia.org/wiki/Exodus_of_Kashmiri_Hindus

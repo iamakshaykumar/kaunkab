@@ -8,7 +8,7 @@ kahan: ["India", "New Delhi"]
 saar: "The Right of Children to Free and Compulsory Education Act, 2009 gave every child aged 6 to 14 the legal right to free elementary education in a nearby school. It was the law that implemented Article 21A, linked to the 86th Constitutional Amendment of 2002, and it came into force on 1 April 2010. Its main provisions were 25% of seats in private schools for children from weaker sections, minimum standards for schools, and a pupil-teacher ratio. Enrolment became almost universal, but the debate over the quality of learning continues today."
 description: "Free and compulsory education for every child aged 6 to 14 — the history, provisions, court rulings and impact of the RTE Act 2009."
 tags: ["rte", "education", "fundamental-rights", "constitution", "children", "law", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 14 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
 sources:
   - title: "Right of Children to Free and Compulsory Education Act, 2009 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Right_of_Children_to_Free_and_Compulsory_Education_Act,_2009

@@ -7,7 +7,7 @@ kaun: ["Rudra Pratap Singh", "Madhukar Shah", "Rani Ganesh Kunwari", "Bir Singh 
 kahan: ["Orchha", "Betwa river", "Niwari, Madhya Pradesh", "Jhansi", "Datia", "Tikamgarh"]
 saar: "Set on the bank of the Betwa river, Orchha was founded as his capital in 1531 by the Bundela Rajput king Rudra Pratap Singh. In Madhukar Shah's time the tradition of Ram Raja began here, and Bir Singh Deo, on the strength of his friendship with Jahangir, raised Orchha to its peak and built structures such as the Jahangir Mahal. After Jhujhar Singh's rebellion the Mughals captured Orchha in 1635, and in 1783 the capital moved to Tikamgarh. Today its palaces, temples and chhatris are the finest examples of Bundela architecture."
 tags: ["orchha", "bundela", "bundelkhand", "architecture", "mughal", "madhya-pradesh"]
-series: { id: kshetriya-shaktiyan, order: 21 }
+series: { id: kshetriya-shaktiyan, order: 26 }
 sources:
   - title: "Orchha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Orchha

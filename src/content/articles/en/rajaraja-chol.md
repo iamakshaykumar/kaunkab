@@ -7,7 +7,7 @@ kaun: ["Rajaraja Chola I", "Sundara Chola", "Kundavai", "Aditya Karikala", "Utta
 kahan: ["Thanjavur", "Kandalur Salai", "Anuradhapura", "Polonnaruwa", "Vengi", "Nagapattinam", "Maldives"]
 saar: "Born Arulmozhi Varman, Rajaraja Chola I ruled from 985 to 1014 CE and made the Chola kingdom the greatest power in south India. He extended his influence over the Chera and Pandya kingdoms, the northern part of Sri Lanka and the Maldives, and forged marriage ties with the Eastern Chalukyas of Vengi. In about 1000 CE he had a wide-ranging survey of land carried out and reorganised taxation and administration afresh. The Brihadeeswarar temple of Thanjavur, completed in 1010, is his most famous legacy."
 tags: ["chola", "rajaraja", "thanjavur", "tamilnadu", "navy", "srilanka", "administration"]
-series: { id: dakshin-ke-rajvansh, order: 8 }
+series: { id: dakshin-ke-rajvansh, order: 9 }
 sources:
   - title: "Rajaraja I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rajaraja_I

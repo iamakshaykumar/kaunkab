@@ -7,7 +7,7 @@ kaun: ["Jahanara Begum", "Shah Jahan", "Mumtaz Mahal", "Dara Shikoh", "Aurangzeb
 kahan: ["Ajmer", "Agra", "Shahjahanabad", "Srinagar", "Surat", "Nizamuddin, Delhi"]
 saar: "Jahanara Begum, the eldest surviving child of Shah Jahan and Mumtaz Mahal, became 'Padshah Begum' at the age of seventeen after her mother's death in 1631 and was counted among the most powerful women of the empire. She was initiated into the Qadiri Sufi order and wrote 'Mu'nis al-Arwah', a biography of Khwaja Moinuddin Chishti. Buildings such as the Jama Masjid of Agra and the caravanserai of Chandni Chowk are linked to her name. In the war of succession she sided with Dara, then served her father for eight years in Agra Fort, and she died in Delhi in 1681."
 tags: ["mughal", "jahanara", "shahjahan", "sufi", "women", "architecture", "chandni-chowk", "agra"]
-series: { id: mughal-shikhar-aur-patan, order: 5 }
+series: { id: mughal-shikhar-aur-patan, order: 8 }
 sources:
   - title: "Jahanara Begum — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jahanara_Begum

@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Liaquat Ali Khan", "Syama Prasad Mookerjee", "Kshiti
 kahan: ["New Delhi", "East Bengal (East Pakistan)", "West Bengal", "Assam", "Tripura", "Kolkata"]
 saar: "On 8 April 1950 in New Delhi, India's Prime Minister Jawaharlal Nehru and Pakistan's Prime Minister Liaquat Ali Khan signed an agreement on the security and rights of minorities, also known as the 'Delhi Pact'. It came against the backdrop of communal violence and large-scale migration in the two Bengals in 1949–50. Both governments promised minorities full equality of citizenship, set up minority commissions and pledged the return of refugees' property. Syama Prasad Mookerjee and K. C. Neogy resigned from the Union cabinet in protest against the pact, and its success is still debated today."
 tags: ["india-pakistan", "minorities", "bengal", "refugees", "nehru", "treaty"]
-series: { id: naye-bharat-ka-nirman, order: 10 }
+series: { id: naye-bharat-ka-nirman, order: 11 }
 sources:
   - title: "Liaquat–Nehru Pact — Wikipedia"
     url: https://en.wikipedia.org/wiki/Liaquat%E2%80%93Nehru_Pact

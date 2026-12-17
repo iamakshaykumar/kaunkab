@@ -8,7 +8,7 @@ kahan: ["Dumraon", "Varanasi", "Calcutta", "Red Fort, Delhi", "Edinburgh"]
 saar: "Born in Dumraon in Bihar, Qamaruddin, who later became known as Ustad Bismillah Khan, carried the shehnai — once confined to weddings and temples — to the great stage of classical music. The 1937 Calcutta music conference brought him recognition, and on the morning of independence, 15 August 1947, he played the shehnai at Delhi's Red Fort. His deep attachment to the Ganga and Banaras kept him away from the glamour of foreign lands, yet after the 1966 Edinburgh Festival he was heard all over the world. He received the Bharat Ratna in 2001, and national mourning was declared on his death on 21 August 2006."
 description: "The story of Ustad Bismillah Khan: from Dumraon to Banaras, the shehnai at the Red Fort in 1947, Ganga-Jamuni culture and the Bharat Ratna."
 tags: ["bismillah-khan", "shehnai", "music", "varanasi", "hindustani-classical-music", "bharat-ratna", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 26 }
+series: { id: vigyan-kala-aur-khel, order: 27 }
 sources:
   - title: "Bismillah Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bismillah_Khan

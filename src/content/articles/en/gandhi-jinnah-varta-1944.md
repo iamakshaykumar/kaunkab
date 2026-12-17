@@ -7,7 +7,7 @@ kaun: ["C. Rajagopalachari", "Mahatma Gandhi", "Muhammad Ali Jinnah", "Lord Wave
 kahan: ["Malabar Hill, Bombay", "Madras", "Punjab", "Bengal"]
 saar: "In 1944 the Congress leader C. Rajagopalachari put forward a proposal to break the deadlock between the Congress and the Muslim League, which came to be called the Rajaji formula or C.R. formula. It provided that after the war, the question of separation would be decided in Muslim-majority districts by a plebiscite of all adults. Taking this as his basis, Gandhi held talks with Jinnah in Bombay for about three weeks in September 1944. Jinnah rejected it as a 'maimed, mutilated and moth-eaten Pakistan', and the talks failed."
 tags: ["freedom-struggle", "gandhi", "jinnah", "rajaji", "muslim-league", "partition"]
-series: { id: azadi-ki-raah, order: 43 }
+series: { id: azadi-ki-raah, order: 48 }
 sources:
   - title: "C. R. formula — Wikipedia"
     url: https://en.wikipedia.org/wiki/C._R._formula

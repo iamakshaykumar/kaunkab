@@ -7,7 +7,7 @@ kaun: ["Maharaja Duleep Singh", "Maharani Jind Kaur", "John Login", "Queen Victo
 kahan: ["Lahore", "Fatehgarh (Farrukhabad)", "Elveden (Suffolk)", "Aden", "Paris", "St Petersburg"]
 saar: "Maharaja Duleep Singh (1838–1893) was the last Maharaja of the Sikh Empire. He came to the throne in 1843 at the age of five, and at ten, in 1849, the British annexed Punjab and deposed him; the Koh-i-Noor was also taken from him. In 1853 he became a Christian, in 1854 he went to England and was a favourite of Queen Victoria, but later he turned back towards his heritage. In 1886 he readopted Sikhism, was stopped at Aden while trying to return to India, and died in obscurity in Paris in 1893."
 tags: ["sikh", "sikh-empire", "duleep-singh", "koh-i-noor", "british-raj", "exile"]
-series: { id: sikh-itihas, order: 20 }
+series: { id: sikh-itihas, order: 23 }
 sources:
   - title: "Duleep Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Duleep_Singh

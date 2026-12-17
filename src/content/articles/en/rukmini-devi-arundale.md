@@ -7,7 +7,7 @@ kaun: ["Rukmini Devi Arundale", "George Arundale", "Anna Pavlova", "Meenakshisun
 kahan: ["Madurai", "Adyar, Madras", "Besant Nagar, Chennai", "Kalakshetra"]
 saar: "Born in Madurai and raised in the milieu of the Theosophical Society, Rukmini Devi performed 'sadir' in public in 1935, a dance then considered taboo in elite society because of its link with the devadasi tradition. In January 1936, with her husband George Arundale, she founded Kalakshetra in Madras, where dance, music and crafts came to be taught in the gurukul way. She made changes to the costume, staging and themes of Bharatanatyam, which still draw both praise and criticism. As a member of the Rajya Sabha she played a key role in the Prevention of Cruelty to Animals Act, 1960."
 tags: ["dance", "bharatanatyam", "kalakshetra", "chennai", "women", "animal-welfare"]
-series: { id: vigyan-kala-aur-khel, order: 17 }
+series: { id: vigyan-kala-aur-khel, order: 18 }
 sources:
   - title: "Rukmini Devi Arundale — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rukmini_Devi_Arundale

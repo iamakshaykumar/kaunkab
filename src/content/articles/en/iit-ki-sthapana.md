@@ -7,7 +7,7 @@ kaun: ["Nalini Ranjan Sarkar", "Bidhan Chandra Roy", "Jawaharlal Nehru", "Maulan
 kahan: ["Kharagpur", "Hijli", "Kolkata", "Bombay", "Madras", "Kanpur", "Delhi"]
 saar: "To train engineers for industry and science after independence, the Sarkar Committee of 1946 recommended higher technical institutions on the model of MIT. From this, the first Indian Institute of Technology (IIT) began at Kharagpur, in the building that had once been the British Hijli Detention Camp; Maulana Azad formally inaugurated it on 18 August 1951. A 1956 law made it an institution of national importance, and between 1958 and 1961 new IITs opened in Bombay, Madras, Kanpur and Delhi."
 tags: ["iit", "education", "science", "kharagpur", "nehru", "new-india"]
-series: { id: naye-bharat-ka-nirman, order: 16 }
+series: { id: naye-bharat-ka-nirman, order: 18 }
 sources:
   - title: "Indian Institute of Technology Kharagpur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur

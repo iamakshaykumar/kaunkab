@@ -7,7 +7,7 @@ kaun: ["Lord Auckland", "Dost Mohammad Khan", "Shah Shuja", "Wazir Akbar Khan", 
 kahan: ["Kabul", "Kandahar", "Ghazni", "Jalalabad", "Gandamak", "Bolan Pass", "Khyber Pass"]
 saar: "Fearing Russia's growing influence, the East India Company invaded Afghanistan in 1838 to remove Amir Dost Mohammad Khan and place its own ally Shah Shuja on the throne. Kabul was occupied in 1839, but in 1841 an Afghan uprising broke out. In January 1842 the British-Indian army retreating from Kabul was almost entirely destroyed on the way. After a punitive campaign the British withdrew and Dost Mohammad became Amir again, so the war proved a costly failure for the Company."
 tags: ["company-raj", "afghanistan", "great-game", "kabul", "east-india-company", "war"]
-series: { id: company-raj, order: 34 }
+series: { id: company-raj, order: 38 }
 sources:
   - title: "First Anglo-Afghan War — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Anglo-Afghan_War

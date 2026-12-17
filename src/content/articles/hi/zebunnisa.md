@@ -7,7 +7,7 @@ kaun: [ज़ेबुन्निसा, औरंगज़ेब, दिलर
 kahan: [दौलताबाद, दिल्ली, सलीमगढ़ क़िला, सिकंदरा, लाहौर]
 saar: ज़ेबुन्निसा मुग़ल बादशाह औरंगज़ेब और दिलरस बानो बेगम की सबसे बड़ी संतान थीं। बचपन में ही क़ुरआन कंठस्थ करने वाली यह शहज़ादी फ़ारसी, अरबी, दर्शन और खगोल की जानकार थीं और 'मख़फ़ी' (छिपी हुई) उपनाम से कविता लिखती थीं। उन्होंने एक बड़ा पुस्तकालय बनाया और विद्वानों को संरक्षण दिया। जीवन के अंतिम लगभग बीस वर्ष वे दिल्ली के सलीमगढ़ क़िले में नज़रबंद रहीं और 1702 में उनकी मृत्यु हुई।
 tags: [mughal, zebunnisa, aurangzeb, poetry, persian, women, makhfi, delhi]
-series: { id: mughal-shikhar-aur-patan, order: 11 }
+series: { id: mughal-shikhar-aur-patan, order: 15 }
 sources:
   - title: "Zeb-un-Nissa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Zeb-un-Nissa

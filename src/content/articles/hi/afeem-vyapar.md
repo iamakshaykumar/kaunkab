@@ -7,7 +7,7 @@ kaun: [वॉरेन हेस्टिंग्स, ईस्ट इंडि
 kahan: [पटना, ग़ाज़ीपुर, बनारस, कलकत्ता, मालवा, बंबई, कैंटन (चीन)]
 saar: 1773 में वॉरेन हेस्टिंग्स ने बंगाल-बिहार की अफ़ीम पर ईस्ट इंडिया कंपनी का एकाधिकार कायम किया और 1797 से उत्पादन सीधे सरकारी 'अफ़ीम एजेंसियों' के हाथ में आ गया। पटना और ग़ाज़ीपुर के कारख़ानों में बनी अफ़ीम कलकत्ता में नीलाम होकर चीन जाती थी, जबकि मालवा की अफ़ीम बंबई से 'पास' शुल्क देकर निर्यात होती थी। इस व्यापार ने चीन से अफ़ीम युद्ध करवाए और ब्रिटिश भारत की आमदनी का बड़ा स्रोत बना। 1907 के समझौते के बाद चीन को निर्यात धीरे-धीरे घटाया गया और कुछ वर्षों में बंद हुआ।
 tags: [afeem, company-raj, bihar, malwa, china, vyapar, aupniveshik-arthvyavastha]
-series: { id: company-raj, order: 14 }
+series: { id: company-raj, order: 15 }
 sources:
   - title: "Bengal Opium: a study in continuity — Engelsberg Ideas"
     url: https://engelsbergideas.com/essays/bengal-opium-a-study-in-continuity/

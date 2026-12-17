@@ -7,7 +7,7 @@ kaun: ["James Prinsep", "Christian Lassen", "Charles Wilkins", "George Turnour",
 kahan: ["Kolkata", "Varanasi", "Sanchi", "Allahabad (Prayagraj)", "Delhi", "Sri Lanka"]
 saar: "Brahmi is the oldest readable script of India, in which Ashoka's inscriptions were written, but until the early nineteenth century no one could read it. James Prinsep, an officer of the Calcutta Mint and secretary of the Asiatic Society, deciphered it between 1834 and 1838 with the help of a statistical study of the letters, bilingual coins and the donation inscriptions of Sanchi. In 1837 the identification of the word 'danam' became the decisive link. After this 'Devanampiya Piyadasi' was identified as the emperor Ashoka, and a great door to India's ancient history opened."
 tags: ["brahmi", "script", "prinsep", "ashoka", "inscriptions", "asiatic-society", "archaeology"]
-series: { id: maurya-samrajya-ki-kahani, order: 19 }
+series: { id: maurya-samrajya-ki-kahani, order: 22 }
 sources:
   - title: "James Prinsep — Wikipedia"
     url: https://en.wikipedia.org/wiki/James_Prinsep

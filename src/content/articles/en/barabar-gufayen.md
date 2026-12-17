@@ -7,7 +7,7 @@ kaun: ["Ashoka", "Dasharatha Maurya", "Makkhali Gosala", "Anantavarman Maukhari"
 kahan: ["Barabar Hill", "Nagarjuni Hill", "Jehanabad", "Gaya", "Bihar"]
 saar: "The seven caves in the Barabar and Nagarjuni hills of Bihar's Jehanabad district are India's oldest surviving caves cut out of rock. Three of them were donated by Ashoka in the 12th and 19th years of his reign, and three by his grandson Dasharatha, to ascetics of the Ajivika sect. Cut into hard granite, the inner walls of these caves shine like glass, and the doorway of the Lomas Rishi cave became the model for later Indian cave architecture. These caves also bear witness to the religious tolerance of the Mauryan state and to a sect that has since vanished, the Ajivikas."
 tags: ["maurya", "ashoka", "cave-architecture", "ajivika", "bihar", "jehanabad"]
-series: { id: maurya-samrajya-ki-kahani, order: 14 }
+series: { id: maurya-samrajya-ki-kahani, order: 15 }
 sources:
   - title: "Barabar Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Barabar_Caves

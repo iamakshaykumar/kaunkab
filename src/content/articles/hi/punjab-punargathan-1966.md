@@ -7,7 +7,7 @@ kaun: [मास्टर तारा सिंह, संत फ़तेह �
 kahan: [पंजाब, हरियाणा, चंडीगढ़, हिमाचल प्रदेश, अमृतसर, खरड़]
 saar: पंजाबी सूबा आंदोलन ने पंजाबी भाषा के आधार पर अलग राज्य की माँग की, जिसे 1950 के दशक में कई बार ठुकराया गया। 1965 के युद्ध के बाद केंद्र ने संसदीय समिति और फिर न्यायमूर्ति जे. सी. शाह के नेतृत्व में सीमा आयोग बनाया। पंजाब पुनर्गठन अधिनियम, 1966 के तहत 1 नवंबर 1966 को पंजाबीभाषी पंजाब और हिंदीभाषी हरियाणा अलग राज्य बने, पहाड़ी क्षेत्र हिमाचल प्रदेश को मिले और चंडीगढ़ केंद्रशासित प्रदेश बना। चंडीगढ़ और नदी-जल जैसे विवाद आज तक बने हुए हैं।
 tags: [punjab, haryana, punjabi-suba, bhashai-rajya, chandigarh, akali-dal, swatantra-bharat]
-series: { id: badalta-bharat, order: 35 }
+series: { id: badalta-bharat, order: 36 }
 sources:
   - title: "Punjab Reorganisation Act, 1966 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Punjab_Reorganisation_Act,_1966

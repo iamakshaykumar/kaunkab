@@ -7,7 +7,7 @@ kaun: [कोंगणिवर्मा माधव, दुर्विनी�
 kahan: [गंगवाडी, कोलार, तलकाड, श्रवणबेलगोला, तक्कोलम, कावेरी नदी]
 saar: पश्चिमी गंग वंश ने लगभग 350 से 1004 ई. तक दक्षिण कर्नाटक के 'गंगवाडी' क्षेत्र पर राज किया, पहले कोलार से और फिर कावेरी किनारे तलकाड से। ये कभी पल्लवों से लड़े, कभी बादामी के चालुक्यों और राष्ट्रकूटों के सहयोगी रहे, और 949 ई. के तक्कोलम युद्ध में चोलों के विरुद्ध निर्णायक भूमिका निभाई। गंग राजाओं ने जैन धर्म को विशेष संरक्षण दिया; उनके मंत्री चावुंडराय ने श्रवणबेलगोला में गोमटेश्वर (बाहुबली) की विशाल प्रतिमा बनवाई। लगभग 1004 ई. में चोलों ने तलकाड जीतकर इस वंश का राज समाप्त कर दिया।
 tags: [ganga, gangavadi, talakad, karnataka, jain-dharm, shravanabelagola, prachin-dakshin]
-series: { id: prachin-dakshin-bharat, order: 13 }
+series: { id: prachin-dakshin-bharat, order: 17 }
 sources:
   - title: "Western Ganga dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Western_Ganga_dynasty

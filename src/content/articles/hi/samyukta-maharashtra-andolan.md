@@ -7,7 +7,7 @@ kaun: [यशवंतराव चव्हाण, मोरारजी दे
 kahan: [बंबई, अहमदाबाद, पुणे, "हुतात्मा चौक (फ़्लोरा फ़ाउंटेन)", नागपुर, बेलगाम]
 saar: 1956 के राज्य पुनर्गठन के बाद भी बंबई मराठी और गुजराती बोलने वालों का एक साझा द्विभाषी राज्य रहा, जिससे दोनों ओर असंतोष फैला। मराठीभाषियों ने बंबई शहर सहित संयुक्त महाराष्ट्र की माँग उठाई और गुजरातीभाषियों ने इंदुलाल याज्ञिक के नेतृत्व में महागुजरात की। पुलिस फ़ायरिंग में बंबई में लगभग 106 और अहमदाबाद में कई छात्र मारे गए। अंततः बंबई पुनर्गठन अधिनियम, 1960 के तहत 1 मई 1960 को महाराष्ट्र और गुजरात दो अलग राज्य बने।
 tags: [samyukta-maharashtra, mahagujarat, bhashai-rajya, bombay, maharashtra, gujarat, swatantra-bharat]
-series: { id: naye-bharat-ka-nirman, order: 23 }
+series: { id: naye-bharat-ka-nirman, order: 26 }
 sources:
   - title: "Samyukta Maharashtra Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Samyukta_Maharashtra_Movement

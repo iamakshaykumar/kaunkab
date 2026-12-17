@@ -7,7 +7,7 @@ kaun: ["Abhinavagupta", "Vasugupta", "Somananda", "Utpaladeva", "Lakshmanagupta"
 kahan: ["Srinagar", "Kashmir", "Beerwah, Budgam", "Kannauj", "Jalandhar"]
 saar: "Abhinavagupta, who lived in Kashmir from about 950 to 1016 CE, is counted among India's greatest philosophers and aestheticians. He gave Kashmir Shaivism (Trika and Pratyabhijna) a systematic form in vast works such as the 'Tantraloka'. His commentary on Bharata's Natyashastra, the 'Abhinavabharati', and his 'Locana' on Anandavardhana's Dhvanyaloka set the direction of Indian rasa theory. He gave shanta rasa a philosophical foundation, and the end of his life is tied to a legend of vanishing into a cave."
 tags: ["kashmir", "philosophy", "shaivism", "abhinavagupta", "rasa-theory", "sanskrit"]
-series: { id: harsh-se-tarain, order: 21 }
+series: { id: harsh-se-tarain, order: 23 }
 sources:
   - title: "Abhinavagupta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abhinavagupta

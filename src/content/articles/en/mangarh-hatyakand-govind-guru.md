@@ -7,7 +7,7 @@ kaun: ["Govind Guru", "Punja Dhirji (Punja Pargi)", "Rajgiri Gosain"]
 kahan: ["Mangarh hill", "Banswara", "Santrampur (Sunth)", "Dungarpur", "Idar", "Kamboi (Gujarat)", "Vagad"]
 saar: "Govind Guru was a social reformer of the Adivasi region on the Rajasthan-Gujarat border who, through the 'Samp Sabha' and the Bhagat movement, spread a message of temperance, farming and self-respect among the Bhils. As conflict with the princely states and British rule grew, thousands of followers gathered in October 1913 on Mangarh hill, on the border of Banswara and Sunth. On 17 November 1913 British and princely-state forces attacked the hill, killing a large number of people; estimates of the dead vary greatly. It is called the 'Adivasi Jallianwala', and today Mangarh Dham is a major memorial site."
 tags: ["adivasi", "bhil", "rajasthan", "gujarat", "banswara", "massacre"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 36 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 41 }
 sources:
   - title: "Mangarh massacre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mangarh_massacre

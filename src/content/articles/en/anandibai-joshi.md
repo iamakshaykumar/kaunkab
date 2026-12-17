@@ -7,7 +7,7 @@ kaun: ["Anandibai Joshi", "Gopalrao Joshi", "Theodicia Carpenter", "Rachel Bodle
 kahan: ["Kalyan", "Kolkata", "Serampore", "Philadelphia", "Kolhapur", "Pune", "Poughkeepsie (New York)"]
 saar: "Born in Kalyan on 31 March 1865, Anandibai Joshi was married at the age of nine, and at fourteen her newborn son died within ten days for lack of medical care. This grief gave her the resolve to become a doctor, and in 1883 she went alone to America to study at the Woman's Medical College of Pennsylvania. On 11 March 1886 she received the M.D. degree, making her one of the first Indian women to earn a degree in Western medicine. On returning to India she was appointed at Kolhapur, but because of tuberculosis she died on 26 February 1887 at the age of only 21."
 tags: ["women", "medicine", "womens-education", "maharashtra", "social-reform", "doctor"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 36 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 42 }
 sources:
   - title: "Anandi Gopal Joshi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi

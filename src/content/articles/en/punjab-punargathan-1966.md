@@ -7,7 +7,7 @@ kaun: ["Master Tara Singh", "Sant Fateh Singh", "Hukam Singh", "J. C. Shah", "In
 kahan: ["Punjab", "Haryana", "Chandigarh", "Himachal Pradesh", "Amritsar", "Kharar"]
 saar: "The Punjabi Suba movement demanded a separate state on the basis of the Punjabi language, a demand rejected several times in the 1950s. After the 1965 war the Centre set up a parliamentary committee and then a boundary commission headed by Justice J. C. Shah. Under the Punjab Reorganisation Act, 1966, Punjabi-speaking Punjab and Hindi-speaking Haryana became separate states on 1 November 1966, the hill areas went to Himachal Pradesh and Chandigarh became a Union Territory. Disputes such as Chandigarh and river waters remain to this day."
 tags: ["punjab", "haryana", "punjabi-suba", "linguistic-states", "chandigarh", "akali-dal", "independent-india"]
-series: { id: badalta-bharat, order: 35 }
+series: { id: badalta-bharat, order: 36 }
 sources:
   - title: "Punjab Reorganisation Act, 1966 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Punjab_Reorganisation_Act,_1966

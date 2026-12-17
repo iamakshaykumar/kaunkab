@@ -7,7 +7,7 @@ kaun: ["Birbhan", "Aurangzeb", "Saqi Mustaid Khan", "Jagjivandas", "Guru Ghasida
 kahan: ["Narnaul", "Bairat", "Delhi", "Mahendragarh district, Haryana", "Mewat"]
 saar: "In 1672 peasants, artisans and labourers of the Satnami sect around Narnaul (in present-day Haryana) rose against Mughal authority. Beginning with a quarrel with a Mughal foot soldier in a field, the struggle spread so far that the Satnamis seized Narnaul and set up their own administration. Aurangzeb crushed it by sending a large army with artillery, and thousands of Satnamis were killed. Historians regard it mainly as a peasant revolt in which religious and social identity were also involved."
 tags: ["mughal", "aurangzeb", "satnami", "peasant-revolt", "narnaul", "haryana"]
-series: { id: mughal-shikhar-aur-patan, order: 16 }
+series: { id: mughal-shikhar-aur-patan, order: 21 }
 sources:
   - title: "Satnampanth — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satnampanth

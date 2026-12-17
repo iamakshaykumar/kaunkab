@@ -7,7 +7,7 @@ kaun: [के. कस्तूरीरंगन, टी. एस. आर. सु
 kahan: [नई दिल्ली, भारत]
 saar: 29 जुलाई 2020 को केंद्रीय मंत्रिमंडल ने राष्ट्रीय शिक्षा नीति 2020 को मंज़ूरी दी, जिसने 1986 की शिक्षा नीति की जगह ली। के. कस्तूरीरंगन की अध्यक्षता वाली समिति के मसौदे पर आधारित इस नीति ने स्कूली ढाँचे को 10+2 से 5+3+3+4 में बदला, पाँचवीं कक्षा तक मातृभाषा में पढ़ाई पर ज़ोर दिया और उच्च शिक्षा में बहु-प्रवेश व बहु-निकास वाली चार वर्षीय डिग्री का रास्ता खोला। भाषा नीति और केंद्र-राज्य संबंधों को लेकर कुछ राज्यों ने इस पर आपत्तियाँ भी उठाईं।
 tags: [shiksha, nep-2020, education-policy, kasturirangan, ikkisvi-sadi]
-series: { id: ikkisvi-sadi-ka-bharat, order: 42 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 47 }
 sources:
   - title: "National Education Policy 2020 — Wikipedia"
     url: https://en.wikipedia.org/wiki/National_Education_Policy_2020

@@ -7,7 +7,7 @@ kaun: ["Peshwa Bajirao I", "Nizam-ul-Mulk Asaf Jah I", "Chhatrapati Shahu", "Sam
 kahan: ["Palkhed", "Aurangabad", "Pune", "Khandesh", "Burhanpur", "Gujarat", "Mungi-Shevgaon"]
 saar: "In 1727–28 Nizam-ul-Mulk of Hyderabad backed Sambhaji II of Kolhapur instead of Chhatrapati Shahu and stopped paying chauth to the Marathas. Instead of a head-on clash, Peshwa Bajirao I used fast cavalry to ravage the Nizam's territories and then trapped him near Palkhed, west of Aurangabad, in country cut off from water and supplies. In the Treaty of Mungi-Shevgaon of 6 March 1728 the Nizam accepted Shahu as the sole Maratha king and recognised the Maratha right to chauth and sardeshmukhi in the Deccan. The campaign is regarded as a classic example of military mobility."
 tags: ["maratha", "bajirao", "nizam", "palkhed", "deccan", "maharashtra", "battle"]
-series: { id: maratha-shakti, order: 22 }
+series: { id: maratha-shakti, order: 27 }
 sources:
   - title: "Baji Rao I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Baji_Rao_I

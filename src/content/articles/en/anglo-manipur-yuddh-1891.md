@@ -7,7 +7,7 @@ kaun: ["Tikendrajit Singh", "Kulachandra Singh", "Surachandra Singh", "Thangal G
 kahan: ["Manipur", "Imphal", "Kangla", "Khongjom", "Kohima", "Silchar", "Tamu"]
 saar: "In 1890, after a power struggle in Manipur's royal family in which the senapati Tikendrajit played a role, King Surachandra Singh left the throne and Kulachandra Singh became king. In March 1891 the Chief Commissioner of Assam, Quinton, came to Imphal to arrest Tikendrajit, but in the clash Quinton, Grimwood and several British officers were killed. After this a British army coming from three directions captured Imphal on 27 April 1891, following the Battle of Khongjom. On 13 August 1891 Tikendrajit and Thangal General were publicly hanged, and Manipur came under British subordination as a princely state."
 tags: ["manipur", "northeast", "british-raj", "khongjom", "imphal", "war"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 34 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 39 }
 sources:
   - title: "Anglo-Manipur War — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anglo-Manipur_War

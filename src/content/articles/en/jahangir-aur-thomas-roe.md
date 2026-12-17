@@ -7,7 +7,7 @@ kaun: ["Jahangir", "Sir Thomas Roe", "Prince Khurram (Shah Jahan)", "Asaf Khan",
 kahan: ["Surat", "Ajmer", "Mandu", "Ahmedabad", "Agra"]
 saar: "In 1615 Sir Thomas Roe, ambassador of King James I of England, reached Surat and in January 1616 met the Mughal emperor Jahangir at Ajmer. After about three years of effort no formal treaty was signed, but English trade at Surat gained protection — an early step in the East India Company's journey in India."
 tags: ["mughal-empire", "east-india-company", "trade", "foreign-travellers", "surat"]
-series: { id: mughal-shikhar-aur-patan, order: 2 }
+series: { id: mughal-shikhar-aur-patan, order: 3 }
 sources:
   - title: "Thomas Roe — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thomas_Roe

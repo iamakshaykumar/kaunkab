@@ -7,7 +7,7 @@ kaun: ["Mahendravarman I", "Simhavishnu", "Narasimhavarman I", "Pulakeshin II", 
 kahan: ["Kanchipuram", "Mandagapattu", "Mahendravadi", "Mamandur", "Pallavaram", "Tiruchirappalli", "Pullalur"]
 saar: "The Pallava king Mahendravarman I (about 590–630 CE), ruling from Kanchi, made his name not only in war but also in art and literature. He wrote the Sanskrit comic play 'Mattavilasa Prahasana' and began the tradition of cutting temples out of rock in the Tamil country, as the famous Mandagapattu inscription shows. He clashed with the Chalukya king Pulakeshin II of Badami. According to tradition, he gave up Jainism and became a Shaiva under the influence of the Shaiva saint Appar."
 tags: ["pallava", "mahendravarman", "kanchipuram", "sanskrit-drama", "cave-temples", "tamil-nadu"]
-series: { id: prachin-dakshin-bharat, order: 17 }
+series: { id: prachin-dakshin-bharat, order: 22 }
 sources:
   - title: "Mahendravarman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahendravarman_I

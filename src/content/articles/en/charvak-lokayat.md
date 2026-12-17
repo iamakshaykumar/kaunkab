@@ -7,7 +7,7 @@ kaun: ["Brihaspati", "Ajita Kesakambali", "Jayarashi Bhatta", "Madhava-Vidyarany
 kahan: ["Magadha", "Kosala", "Vijayanagara", "Fatehpur Sikri"]
 saar: "Charvaka or Lokayata was the materialist philosophy of ancient India, which accepted only pratyaksha (knowledge through the senses) as a valid means of knowledge. It rejected the soul, rebirth, the fruits of karma, the afterlife and the usefulness of Vedic ritual, and held that the world is made of four elements — earth, water, fire and air. Its own original texts are almost entirely lost, so we know it mostly from the writings of its opponents. Modern scholars hold that calling it merely an 'eat, drink and be merry' philosophy is an incomplete picture created by its opponents."
 tags: ["philosophy", "charvaka", "lokayata", "materialism", "nastika", "ancient-india"]
-series: { id: vaidik-se-magadh, order: 17 }
+series: { id: vaidik-se-magadh, order: 18 }
 sources:
   - title: "Charvaka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Charvaka

@@ -7,7 +7,7 @@ kaun: ["Dilras Banu Begum", "Aurangzeb", "Azam Shah", "Ataullah", "Hanspat Rai"]
 kahan: ["Aurangabad", "Chhatrapati Sambhajinagar, Maharashtra", "Agra", "Khuldabad"]
 saar: "The Bibi ka Maqbara at Aurangabad (today's Chhatrapati Sambhajinagar) was built in memory of Aurangzeb's first wife Dilras Banu Begum (Rabia-ud-Daurani), who died in 1657. Because its design resembles the Taj Mahal, it is called the 'Taj of the Deccan'. According to the inscription on its entrance, its architect was Ataullah and its engineer Hanspat Rai. Whether the credit for building it belongs to Prince Azam Shah or to Aurangzeb himself, and exactly when it was built, are questions on which sources disagree."
 tags: ["mughal", "aurangzeb", "tomb", "architecture", "aurangabad", "maharashtra", "charbagh", "asi"]
-series: { id: mughal-shikhar-aur-patan, order: 15 }
+series: { id: mughal-shikhar-aur-patan, order: 20 }
 sources:
   - title: "Bibi Ka Maqbara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara

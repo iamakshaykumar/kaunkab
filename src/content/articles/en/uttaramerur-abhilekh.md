@@ -7,7 +7,7 @@ kaun: ["Parantaka I", "Nandivarman II", "Dantivarman", "Rajiv Gandhi"]
 kahan: ["Uttaramerur (Uthiramerur)", "Kanchipuram", "Vaikunta Perumal Temple", "Tondaimandalam"]
 saar: "On the walls of the Vaikunta Perumal temple in the village of Uttaramerur, in Tamil Nadu's Kanchipuram district, are carved two famous inscriptions from the time of the Chola king Parantaka I, generally dated to 919 and 921 CE. They describe in detail the rules for choosing members of the committees of the village's Brahmin assembly, the qualifications and disqualifications of candidates, and a palm-leaf ticket system called 'kudavolai'. This system was not universal democracy in today's sense, but it is counted among India's oldest written examples of local self-government, accountability and anti-corruption rules."
 tags: ["chola", "tamil-nadu", "inscription", "village-assembly", "local-self-government", "kanchipuram"]
-series: { id: dakshin-ke-rajvansh, order: 5 }
+series: { id: dakshin-ke-rajvansh, order: 6 }
 sources:
   - title: "Uthiramerur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Uttaramerur

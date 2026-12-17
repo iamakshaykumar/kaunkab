@@ -7,7 +7,7 @@ kaun: ["Iltutmish", "Balban", "Alauddin Khalji", "Ghiyasuddin Tughlaq", "Muhamma
 kahan: ["Delhi", "Ganga-Yamuna Doab", "Badaun", "Multan", "Bengal"]
 saar: "The iqta was the backbone of the Delhi Sultanate's administrative and military system: an official was given the right to collect the revenue of an area in place of a salary. The official who received an iqta was called a muqti or wali; he maintained troops from that income and sent the balance to the centre. The system took root under Iltutmish, Balban and Alauddin kept it under tight control, and under Firoz Shah Tughlaq it again grew loose and almost hereditary. Many of its elements later appear in the Mughal jagir system."
 tags: ["delhi-sultanate", "iqta", "administration", "revenue", "economy", "agrarian-history"]
-series: { id: dilli-saltanat-ki-kahani, order: 5 }
+series: { id: dilli-saltanat-ki-kahani, order: 7 }
 sources:
   - title: "Iqta' — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iqta%27

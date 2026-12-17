@@ -7,7 +7,7 @@ kaun: ["Chanda Pradyota", "Udayana", "Vasavadatta", "Jivaka", "Mahakatyayana (Ma
 kahan: ["Ujjayini", "Mahishmati", "Vidisha", "Kaushambi", "Pratishthana", "Rajagriha"]
 saar: "Avanti was a powerful Mahajanapada spread over today's Malwa region, with Ujjayini on the Shipra river as its main capital. Its king Chanda Pradyota, a contemporary of the Buddha, is famous for his fierce temper and for the stories linked with King Udayana of Vatsa. Ujjayini lay on the trade route linking north India with the Deccan. Around the fourth century BCE Shishunaga's Magadha conquered Avanti, and later, in the Mauryan period, it became the capital of the western province."
 tags: ["mahajanapada", "avanti", "ujjain", "malwa", "chanda-pradyota", "madhya-pradesh", "trade-routes"]
-series: { id: vaidik-se-magadh, order: 16 }
+series: { id: vaidik-se-magadh, order: 17 }
 sources:
   - title: "Avanti (India) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Avanti_(India)

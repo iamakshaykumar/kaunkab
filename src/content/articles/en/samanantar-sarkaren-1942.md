@@ -7,7 +7,7 @@ kaun: ["Chittu Pandey", "Satish Chandra Samanta", "Matangini Hazra", "Ajoy Mukhe
 kahan: ["Ballia, Uttar Pradesh", "Tamluk, Midnapore", "Satara, Maharashtra", "Sangli, Maharashtra"]
 saar: "After the arrest of the Quit India leaders in August 1942, people in several areas removed the British administration and set up their own 'national governments'. In Ballia a government lasting a few days was formed under Chittu Pandey; in Tamluk in Midnapore the 'Tamralipta Jatiya Sarkar' ran from December 1942 to August 1944; and in Satara Nana Patil's 'Prati Sarkar' remained active until 1946. These governments ran their own courts, volunteer corps and relief arrangements. They show that the 1942 movement was not only a protest but also an experiment in self-rule."
 tags: ["freedom-struggle", "quit-india", "1942", "ballia", "tamluk", "satara"]
-series: { id: azadi-ki-raah, order: 39 }
+series: { id: azadi-ki-raah, order: 44 }
 sources:
   - title: "Tamralipta Jatiya Sarkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tamralipta_Jatiya_Sarkar

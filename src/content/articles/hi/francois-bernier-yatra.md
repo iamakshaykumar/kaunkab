@@ -7,7 +7,7 @@ kaun: [फ़्रांस्वा बर्नियर, ज्याँ-ब
 kahan: [सूरत, दिल्ली, आगरा, कश्मीर, गोलकुंडा, पेरिस]
 saar: सत्रहवीं सदी में कई यूरोपीय यात्री मुग़ल भारत आए, जिनमें फ़्रांसीसी चिकित्सक फ़्रांस्वा बर्नियर और रत्न-व्यापारी ज्याँ-बैप्टिस्ट तावर्निये सबसे प्रसिद्ध हैं। बर्नियर ने लगभग 1658 से 1669 तक भारत में रहकर उत्तराधिकार युद्ध, औरंगज़ेब के दरबार और कश्मीर यात्रा का आँखों देखा वर्णन लिखा। तावर्निये ने हीरों की खानों, व्यापार मार्गों और शाही ख़ज़ाने का वर्णन किया। इनके वृत्तांत क़ीमती स्रोत हैं, पर इनमें यूरोपीय पूर्वाग्रह भी झलकते हैं।
 tags: [mughal, travellers, bernier, tavernier, aurangzeb, shahjahan, kashmir]
-series: { id: mughal-shikhar-aur-patan, order: 12 }
+series: { id: mughal-shikhar-aur-patan, order: 16 }
 sources:
   - title: "François Bernier — Wikipedia"
     url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Bernier

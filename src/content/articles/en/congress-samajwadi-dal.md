@@ -7,7 +7,7 @@ kaun: ["Jayaprakash Narayan", "Acharya Narendra Deva", "Minoo Masani", "Ram Mano
 kahan: ["Patna", "Bombay", "Nashik", "Ramgarh", "Hazaribagh"]
 saar: "In 1934 young Congressmen released from jail formed a socialist party within the Congress itself — the Congress Socialist Party. Its foundation was laid in Patna on 17 May 1934, and on 22–23 October 1934 the all-India party was formed in Bombay, with Acharya Narendra Deva as president and Jayaprakash Narayan as general secretary. The party tried to organise peasants and workers and to give the Congress a more radical direction, and its leaders played a major role in the Quit India Movement. In 1948 it separated from the Congress and became the Socialist Party."
 tags: ["congress-socialist-party", "socialism", "jayaprakash-narayan", "narendra-deva", "lohia", "freedom-struggle"]
-series: { id: azadi-ki-raah, order: 30 }
+series: { id: azadi-ki-raah, order: 35 }
 sources:
   - title: "Congress Socialist Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Socialist_Party

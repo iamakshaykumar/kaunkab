@@ -7,7 +7,7 @@ kaun: ["Iltutmish", "Ruknuddin Firoz", "Razia Sultan", "Muizuddin Bahram", "Nasi
 kahan: ["Delhi", "Badaun", "Bathinda", "Awadh"]
 saar: "The Turkan-i-Chahalgani, or 'the Forty', was the group of Iltutmish's Turkic slave-nobles who for about thirty years after his death (1236) made and unmade the throne of Delhi at will. Sultans such as Ruknuddin, Razia, Bahram and Masud were removed from the throne amid the struggles of these nobles. Balban, who came from this very group, broke the power of 'the Forty' after becoming Sultan. Our information on the group comes mainly from Ziauddin Barani, and some historians believe the word 'Forty' was more a symbol than an exact number."
 tags: ["delhi-sultanate", "chahalgani", "iltutmish", "balban", "razia-sultan", "nobility"]
-series: { id: dilli-saltanat-ki-kahani, order: 7 }
+series: { id: dilli-saltanat-ki-kahani, order: 10 }
 sources:
   - title: "Chihalgani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chihalgani

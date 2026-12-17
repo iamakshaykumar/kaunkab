@@ -60,7 +60,7 @@ const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
       {d.image?.credit && <figcaption>{d.image.credit}</figcaption>}
     </figure>
   )}
-  <!-- the audio player comes after the lead and banner, so the summary stays one extractable answer block -->
+  <!-- the video comes after the lead and banner, so the summary stays one extractable answer block -->
   <slot />
 </header>
 

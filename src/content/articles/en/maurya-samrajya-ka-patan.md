@@ -7,7 +7,7 @@ kaun: ["Ashoka", "Kunala", "Dasharatha Maurya", "Samprati", "Shalishuka", "Briha
 kahan: ["Pataliputra", "Ujjain", "Kashmir", "Gandhara", "Kalinga", "Bactria"]
 saar: "After Ashoka's death in about 232 BCE, the vast Maurya empire fell apart within about fifty years. The Puranas and the Buddhist and Jain texts disagree about the names and order of his successors, but it is clear that the distant provinces broke away one after another and that Greek invasions began in the north-west. In about 185 BCE the general Pushyamitra Shunga killed the last Mauryan emperor, Brihadratha, during a review of the army. Historians have offered many theories about the causes of the decline — weak successors, an over-centralised administration, economic strain, Ashoka's policies — and no single cause is universally accepted."
 tags: ["maurya", "decline", "brihadratha", "pushyamitra", "shunga", "pataliputra"]
-series: { id: maurya-samrajya-ki-kahani, order: 18 }
+series: { id: maurya-samrajya-ki-kahani, order: 21 }
 sources:
   - title: "Brihadratha Maurya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brihadratha_Maurya

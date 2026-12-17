@@ -7,7 +7,7 @@ kaun: [जहाँगीर, अकबर, ख़ुसरो, नूरजह�
 kahan: [फ़तेहपुर सीकरी, आगरा, लाहौर, कश्मीर, कांगड़ा, क़ंधार]
 saar: अकबर के पुत्र सलीम 1605 में 'नूरुद्दीन मुहम्मद जहाँगीर' के नाम से बादशाह बने। उनका 22 वर्ष का शासन न्याय की सोने की ज़ंजीर, आत्मकथा 'तुज़ुक-ए-जहाँगीरी' और प्रकृति व चित्रकला के प्रति गहरी रुचि के लिए याद किया जाता है — पर बेटे ख़ुसरो के विद्रोह, गुरु अर्जन देव की शहादत और अंतिम वर्षों के दरबारी संघर्ष भी इसी दौर का हिस्सा हैं।
 tags: [mughal-samrajya, jahangir, prashasan, chitrakala, agra]
-series: { id: mughal-shikhar-aur-patan, order: 1 }
+series: { id: mughal-shikhar-aur-patan, order: 2 }
 sources:
   - title: "Jahangir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jahangir

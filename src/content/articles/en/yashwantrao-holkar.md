@@ -7,7 +7,7 @@ kaun: ["Yashwantrao Holkar", "Peshwa Bajirao II", "Daulatrao Shinde", "General G
 kahan: ["Indore", "Pune", "Hadapsar", "Mukundra Pass, Kota", "Delhi", "Deeg", "Bharatpur", "Rajghat (Beas river)", "Bhanpura"]
 saar: "Yashwantrao Holkar (1776–1811) of the Holkar house of Indore defeated the combined army of the Peshwa and Shinde at the battle of Hadapsar in 1802, after which the fleeing Peshwa concluded the Treaty of Vasai with the British. In 1804–05 Yashwantrao fought the East India Company almost single-handed — he forced Monson's army into retreat and four British assaults failed at Bharatpur, although he was defeated at Deeg and Farrukhabad. In the Treaty of Rajghat of December 1805 he got back most of his territories."
 tags: ["maratha", "holkar", "indore", "british", "anglo-maratha-war", "bharatpur", "madhya-pradesh"]
-series: { id: maratha-shakti, order: 31 }
+series: { id: maratha-shakti, order: 36 }
 sources:
   - title: "Yashwantrao Holkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Yashwantrao_Holkar

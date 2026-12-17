@@ -7,7 +7,7 @@ kaun: ["Pilaji Rao Gaekwad", "Damaji Rao Gaekwad", "Malharrao Gaekwad", "Sayajir
 kahan: ["Baroda (Vadodara)", "Songadh", "Dabhoi", "Ahmedabad", "Patan", "Gujarat"]
 saar: "The Gaekwad family rose in the early eighteenth century along with Maratha expansion into Gujarat. Pilaji Rao Gaekwad made Songadh his base around 1721, and his son Damaji took Baroda around 1734, which later became the dynasty's capital. Amid changing relations with the Peshwas and then the British, Baroda came to be counted among the richest princely states of India. In the time of Sayajirao Gaekwad III (1875–1939) it became famous for compulsory primary education, libraries and social reforms, and in 1949 it merged into the Indian Union."
 tags: ["maratha", "gaekwad", "baroda", "vadodara", "gujarat", "princely-state", "sayajirao"]
-series: { id: maratha-shakti, order: 21 }
+series: { id: maratha-shakti, order: 26 }
 sources:
   - title: "Gaekwad dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gaekwad_dynasty

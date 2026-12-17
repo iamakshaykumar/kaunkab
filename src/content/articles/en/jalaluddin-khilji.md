@@ -7,7 +7,7 @@ kaun: ["Jalaluddin Firuz Khilji", "Alauddin Khilji (Ali Gurshasp)", "Qaiqabad", 
 kahan: ["Kilokhri", "Delhi", "Kara-Manikpur", "Ranthambore", "Jhain", "Devagiri"]
 saar: "In 1290 the elderly general Jalaluddin Khilji removed the last rulers of Balban's line and founded the Khalji dynasty in the Delhi Sultanate, an event historians call the 'Khalji Revolution'. Becoming sultan at about seventy, Jalaluddin was known as a gentle ruler who forgave even rebels. He repelled a Mongol invasion but abandoned the siege of Ranthambore. In July 1296 at Kara-Manikpur, his nephew and son-in-law Alauddin had him killed."
 tags: ["delhi-sultanate", "khilji", "medieval", "mongol", "politics", "delhi"]
-series: { id: dilli-saltanat-ki-kahani, order: 12 }
+series: { id: dilli-saltanat-ki-kahani, order: 15 }
 sources:
   - title: "Jalal-ud-Din Khalji — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jalal_ud_din_Firuz_Khalji

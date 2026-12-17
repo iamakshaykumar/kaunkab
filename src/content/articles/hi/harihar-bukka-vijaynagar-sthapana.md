@@ -7,7 +7,7 @@ kaun: [हरिहर प्रथम, बुक्क राय प्रथ�
 kahan: [विजयनगर, आनेगोंदी, कंपिली, तुंगभद्रा नदी, शृंगेरी, मदुरै]
 saar: 1336 में संगम परिवार के भाइयों हरिहर और बुक्क ने तुंगभद्रा नदी के किनारे एक नए राज्य की नींव रखी, जो आगे चलकर विजयनगर साम्राज्य बना। दिल्ली सल्तनत के आक्रमणों से दक्षिण के पुराने राजवंश टूट चुके थे, और इसी शून्य में यह नई शक्ति उभरी। भाइयों की उत्पत्ति और संत विद्यारण्य की भूमिका पर इतिहासकारों में मतभेद है। बुक्क के समय तक राज्य होयसल क्षेत्र, मदुरै सल्तनत और तटीय इलाकों तक फैल चुका था।
 tags: [vijayanagara, sangama, harihara, bukka, hampi, karnataka, delhi-sultanate, vidyaranya]
-series: { id: dakshin-ke-rajvansh, order: 16 }
+series: { id: dakshin-ke-rajvansh, order: 20 }
 sources:
   - title: "Harihara I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Harihara_I

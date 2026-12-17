@@ -7,7 +7,7 @@ kaun: ["Sister Nivedita (Margaret Elizabeth Noble)", "Swami Vivekananda", "Sarad
 kahan: ["Dungannon (Ireland)", "London", "Calcutta", "Bagbazar", "Darjeeling"]
 saar: "Margaret Noble, a teacher born in Ireland in 1867, met Swami Vivekananda in London in 1895 and came to India in 1898, where she was given the name 'Nivedita'. In November 1898 she opened a school for girls in Bagbazar, Calcutta, and nursed the sick during the plague epidemic of 1899. After Vivekananda's death she was active in the national movement, Swadeshi, and in encouraging Indian art and science. She died in Darjeeling on 13 October 1911."
 tags: ["nivedita", "vivekananda", "women-education", "bengal", "nationalism", "art"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 37 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 43 }
 sources:
   - title: "Sister Nivedita — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sister_Nivedita

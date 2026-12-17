@@ -11,7 +11,7 @@ saar: "देशी रियासतों के एकीकरण में
 description: "देशी रियासतों के एकीकरण में प्रमुख भूमिका सरदार पटेल और वी.पी. मेनन ने निभाई। लगभग 562/565 रियासतें, विलय पत्र, जूनागढ़, हैदराबाद और कश्मीर (1947–49)।"
 wikidata: Q3519674
 tags: [swatantrata, sardar-patel, ekikaran, adhunik-bharat]
-series: { id: naye-bharat-ka-nirman, order: 5 }
+series: { id: naye-bharat-ka-nirman, order: 6 }
 sources:
   - title: "वी. पी. मेनन — द स्टोरी ऑफ द इंटीग्रेशन ऑफ द इंडियन स्टेट्स (The Integration of the Indian States)"
     url: https://archive.org/details/TheStoryOfTheIntegrationOfTheIndianStatesByV.P.Menon

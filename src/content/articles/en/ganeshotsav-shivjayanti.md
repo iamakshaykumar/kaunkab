@@ -7,7 +7,7 @@ kaun: ["Bal Gangadhar Tilak", "Bhausaheb Rangari", "Krishnajipant Khasgiwale", "
 kahan: ["Pune", "Gwalior", "Bombay", "Raigad Fort", "Hira Baug", "Mahad"]
 saar: "In the Peshwa era the Ganesh festival in Pune was held under state patronage, but under British rule it shrank to the home. In 1892 Bhausaheb Rangari installed the first public Ganesh idol in Pune, and from 1893 Bal Gangadhar Tilak, through 'Kesari', turned it into a large collective festival. In 1895 Tilak led a campaign to restore Shivaji's samadhi on Raigad and from 1896 began the Shivaji festival. These festivals brought people together across the walls of caste and carried nationalism to ordinary people, although their religious colouring was also criticised."
 tags: ["ganeshotsav", "shiv-jayanti", "tilak", "pune", "maharashtra", "nationalism", "festivals"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 41 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 47 }
 sources:
   - title: "Ganesh Chaturthi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ganesh_Chaturthi

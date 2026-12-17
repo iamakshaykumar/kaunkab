@@ -7,7 +7,7 @@ kaun: ["Lord Wellesley", "John Borthwick Gilchrist", "Lallu Lal", "Sadal Mishra"
 kahan: ["Calcutta", "Fort William", "Serampore", "Haileybury"]
 saar: "In 1800 Governor-General Lord Wellesley founded Fort William College in Calcutta so that new English officers arriving from England could learn Indian languages, law and history. In John Gilchrist's Hindustani department, Lallu Lal produced 'Prem Sagar', Sadal Mishra 'Nasiketopakhyan' and Mir Amman 'Bagh-o-Bahar', prose works counted among the early milestones of Khari Boli Hindi and Urdu prose. The college also played a large role in the development of Bengali prose. In 1854 the college was formally closed."
 tags: ["company-raj", "fort-william-college", "hindi-prose", "urdu", "kolkata", "education"]
-series: { id: company-raj, order: 24 }
+series: { id: company-raj, order: 26 }
 sources:
   - title: "Fort William College — Wikipedia"
     url: https://en.wikipedia.org/wiki/Fort_William_College

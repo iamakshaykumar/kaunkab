@@ -7,7 +7,7 @@ kaun: [सुब्रह्मण्यन चंद्रशेखर, सी.
 kahan: [लाहौर, मद्रास (चेन्नई), कैम्ब्रिज, शिकागो, यर्कीज़ वेधशाला]
 saar: 1910 में लाहौर में जन्मे सुब्रह्मण्यन चंद्रशेखर ने 1930 में, केवल 19 वर्ष की आयु में, इंग्लैंड जाते जहाज़ पर यह गणना की कि एक 'श्वेत वामन' तारे का द्रव्यमान एक निश्चित सीमा (लगभग 1.4 सूर्य) से अधिक नहीं हो सकता। इसे आज 'चंद्रशेखर सीमा' कहते हैं। 1935 में आर्थर एडिंग्टन ने इसका सार्वजनिक रूप से मज़ाक उड़ाया, पर बाद में यह सही साबित हुई। शिकागो विश्वविद्यालय में लगभग छह दशक काम करने वाले चंद्रशेखर को 1983 में भौतिकी का नोबेल पुरस्कार मिला।
 tags: [vigyan, khagol-vigyan, chandrasekhar-limit, nobel, bhautiki, vaigyanik]
-series: { id: vigyan-kala-aur-khel, order: 18 }
+series: { id: vigyan-kala-aur-khel, order: 19 }
 sources:
   - title: "Subrahmanyan Chandrasekhar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar

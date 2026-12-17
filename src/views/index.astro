@@ -10,8 +10,9 @@ import { byPublishedDesc, getArticles, getSeriesArticles, getSeriesList, slugOf 
 import { formatYear } from '../lib/dates';
 import { langFromUrl, localize, pick, ui } from '../i18n';
 import { findImage } from '../lib/images';
-import { findAudio } from '../lib/audio';
+import { totalVideoSeconds } from '../lib/videos';
 import { ERAS, eraRangeLabel } from '../lib/eras';
+import { storyPool } from '../lib/storyPool';
 const lang = langFromUrl(Astro.url);
 const t = ui(lang);
 const tr = pick(lang);
@@ -34,31 +35,10 @@ const span = articles.length
   : '';
 const repo = 'https://github.com/iamakshaykumar/kaunkab';
 
-// hero: per-era counts for the timeline ribbon, total audio, and a pool of stories for "आज की कहानी"
+// hero: per-era counts for the timeline ribbon, total video, and a pool of stories for "आज की कहानी"
 const eraStats = ERAS.map((e) => ({ ...e, n: articles.filter((a) => a.data.era === e.id).length }));
-const withAudio = articles.flatMap((a) => {
-  const slug = slugOf(a);
-  const audio = findAudio(slug);
-  const img = findImage(`lekh/${slug}-sm`) ?? findImage(`lekh/${slug}`);
-  return audio && img ? [{ a, slug, audio, img }] : [];
-});
-const audioHours = Math.round(articles.reduce((n, a) => n + (findAudio(slugOf(a))?.seconds ?? 0), 0) / 3600);
-const POOL = 60;
-const step = Math.max(1, Math.floor(withAudio.length / POOL));
-const heroPicks = withAudio
-  .filter((_, i) => i % step === 0)
-  .slice(0, POOL)
-  .map(({ a, slug, audio, img }) => ({
-    t: a.data.title,
-    s: a.data.saar,
-    y: formatYear(a.data.kab.start, lang),
-    e: a.data.era,
-    h: `${P}/lekh/${slug}/`,
-    i: img,
-    a: audio.src,
-    m: Math.max(1, Math.round(audio.seconds / 60)),
-    k: slug,
-  }));
+const videoHours = Math.round(totalVideoSeconds() / 3600);
+const heroPicks = storyPool(articles, lang);
 const pick0 = heroPicks[0];
 const eraLabel: Record<string, string> = Object.fromEntries(ERAS.map((e) => [e.id, lang === 'en' ? e.labelEn : e.label]));
 
@@ -118,12 +98,12 @@ const jsonLd = {
         <p class="eyebrow rise" style="--d: 0">{tr("ओपन सोर्स · मुफ़्त · स्रोतों के साथ", "Open source · Free · With sources")}</p>
         <h1 class="rise" style="--d: 1">{tr("भारत का इतिहास,", "India's history —")}<br /><span>{tr("कौन, कब, कहाँ", "who, when, where")}</span></h1>
         <div class="rise" style="--d: 2"><Ornament light align="left" /></div>
-        <p class="lead rise" style="--d: 3">{tr("सिंधु घाटी से इक्कीसवीं सदी तक — सरल हिंदी में, स्रोतों के साथ लिखी कहानियाँ। पढ़ें, सुनें और हर लेख के अंत में छोटा क्विज़ खेलें।", "From the Indus Valley to the twenty-first century — stories in simple English, with sources. Read, listen to the Hindi narration, and take a short quiz at the end of every article.")}</p>
+        <p class="lead rise" style="--d: 3">{tr("सिंधु घाटी से इक्कीसवीं सदी तक — सरल हिंदी में, स्रोतों के साथ लिखी कहानियाँ। पढ़ें, वीडियो देखें और हर लेख के अंत में छोटा क्विज़ खेलें।", "From the Indus Valley to the twenty-first century — stories in simple English, with sources. Read, watch the videos (in Hindi), and take a short quiz at the end of every article.")}</p>
         <div class="cta rise" style="--d: 4">
           <a class="btn btn-primary btn-lg" href={L("/timeline/")}>{tr(`${t.timeline} देखें →`, `Explore the ${t.timeline} →`)}</a>
-          <a class="btn btn-ghost-light btn-lg" href={L("/suno/")}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
-            {t.audiobook}
+          <a class="btn btn-ghost-light btn-lg" href={L("/dekho/")}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor"/></svg>
+            {t.videos}
           </a>
           <a class="btn btn-ghost-light btn-lg btn-icon" href={L("/khoj/")} aria-label={t.search} title={t.search}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -133,7 +113,7 @@ const jsonLd = {
         <p class="hero-facts rise" style="--d: 5">
           <span><b>{articles.length}</b> {tr("लेख", "articles")}</span>
           <span><b>{seriesList.length}</b> {tr("शृंखलाएँ", "series")}</span>
-          {audioHours > 0 && <span><b>{audioHours}+</b> {tr("घंटे ऑडियो", "hours of audio")}</span>}
+          {videoHours > 0 && <span><b>{videoHours}+</b> {tr("घंटे वीडियो", "hours of video")}</span>}
           <span class="wide">{span}</span>
         </p>
       </div>
@@ -153,16 +133,13 @@ const jsonLd = {
             <h2><a href={pick0.h} data-st-title>{pick0.t}</a></h2>
             <p class="st-saar" data-st-saar>{pick0.s}</p>
             <div class="st-actions">
-              <button type="button" class="st-play" data-st-play data-src={pick0.a} aria-label={tr("यह कहानी सुनें", "Listen to this story")}>
+              <button type="button" class="st-play" data-st-play data-v={pick0.v} aria-label={tr("इस कहानी का वीडियो देखें", "Watch this story's video")}>
                 <svg class="i-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-                <svg class="i-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
-                <span>{tr("सुनें", "Listen")} · <span data-st-min>{pick0.m}</span> {tr("मिनट", "min")}</span>
+                <span>{tr("वीडियो देखें", "Watch")} · <span data-st-min>{pick0.m}</span> {tr("मिनट", "min")}</span>
               </button>
               <a class="st-read" href={pick0.h} data-st-read>{tr("पूरा पढ़ें →", "Read more →")}</a>
             </div>
-            <span class="st-prog" aria-hidden="true"><span data-st-prog></span></span>
           </div>
-          <audio preload="none" data-st-audio></audio>
           <script type="application/json" data-hero-picks set:html={JSON.stringify(heroPicks)} />
         </aside>
       )}
@@ -278,18 +255,16 @@ const jsonLd = {
 
 <script>
   // "आज की कहानी": same story for everyone on a given day, rotating through the pool
+  import { pickStory } from '../lib/daily';
   const card = document.querySelector<HTMLElement>('[data-hero-story]');
   if (card) {
-    type Pick = { t: string; s: string; y: string; e: string; h: string; i: string; a: string; m: number; k: string };
+    type Pick = { t: string; s: string; y: string; e: string; h: string; i: string; v: string; m: number; k: string };
     const picks: Pick[] = JSON.parse(card.querySelector('[data-hero-picks]')!.textContent || '[]');
     const ERA: Record<string, string> = document.documentElement.lang === 'en'
       ? { prachin: 'Ancient', madhyakaal: 'Medieval', adhunik: 'Modern' }
       : { prachin: 'प्राचीन', madhyakaal: 'मध्यकाल', adhunik: 'आधुनिक' };
     const q = <T extends HTMLElement = HTMLElement>(s: string) => card.querySelector<T>(s)!;
-    const now = new Date();
-    const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
-    const p = picks[day % picks.length];
-    const au = q<HTMLAudioElement>('[data-st-audio]');
+    const p = pickStory(picks, new Date());
     const play = q<HTMLButtonElement>('[data-st-play]');
     if (p) {
       q<HTMLImageElement>('[data-st-img]').src = p.i;
@@ -304,20 +279,21 @@ const jsonLd = {
       q<HTMLAnchorElement>('[data-st-read]').href = p.h;
       q('[data-st-saar]').textContent = p.s;
       q('[data-st-min]').textContent = String(p.m);
-      play.dataset.src = p.a;
+      play.dataset.v = p.v;
     }
-    const bar = q('[data-st-prog]');
+    // the video plays in place of the picture; nothing from YouTube loads before the click
     play.addEventListener('click', () => {
-      if (!au.src) au.src = play.dataset.src!;
-      if (au.paused) au.play().catch(() => {});
-      else au.pause();
-    });
-    const sync = () => card.classList.toggle('playing', !au.paused);
-    au.addEventListener('play', sync);
-    au.addEventListener('pause', sync);
-    au.addEventListener('ended', sync);
-    au.addEventListener('timeupdate', () => {
-      if (au.duration) bar.style.width = `${(au.currentTime / au.duration) * 100}%`;
+      const media = q('.st-media');
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${play.dataset.v}?autoplay=1&rel=0&playsinline=1&iv_load_policy=3`;
+      f.title = q('[data-st-title]').textContent || '';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.className = 'st-frame';
+      media.replaceWith(f);
+      card.classList.add('playing');
+      play.hidden = true;
+      f.focus();
     });
   }
 </script>
@@ -416,11 +392,8 @@ const jsonLd = {
   }
   .st-play:hover { transform: scale(1.04); filter: brightness(1.08); }
   .st-play:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .st-play .i-pause, .playing .st-play .i-play { display: none; }
-  .playing .st-play .i-pause { display: block; }
   .st-read { font-size: .9rem; font-weight: 700; text-decoration: none; }
-  .st-prog { display: block; height: 3px; margin-top: .7rem; background: var(--border); }
-  .st-prog span { display: block; height: 100%; width: 0; background: var(--accent); }
+  .st-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 
   /* ---- era ribbon: the site's timeline in one line ---- */
   .ribbon { margin-top: clamp(1.75rem, 3.5vw, 2.5rem); }
@@ -472,6 +445,8 @@ const jsonLd = {
     /* compact horizontal story card */
     .story { display: grid; grid-template-columns: 108px 1fr; gap: .75rem; padding: .6rem; margin-top: .4rem; }
     .st-media { aspect-ratio: auto; height: 100%; min-height: 96px; }
+    .story.playing { display: block; }
+    .story.playing .st-frame { margin-bottom: .6rem; }
     .st-year { font-size: .8rem; padding: .1rem .45rem; }
     .st-body { padding: .1rem 0 0; }
     .story h2 { font-size: 1rem; margin: .1rem 0 .2rem; }
@@ -479,7 +454,6 @@ const jsonLd = {
     .st-actions { margin-top: .4rem; }
     .st-play { min-height: 38px; padding: .3rem .8rem .3rem .6rem; font-size: .85rem; }
     .st-read { font-size: .82rem; }
-    .st-prog { margin-top: .5rem; }
     .ribbon a { grid-template-columns: 1fr; padding-right: .5rem; }
     .r-dot { grid-row: auto; margin-bottom: .45rem; width: 18px; height: 18px; }
     .r-label { font-size: 1rem; }

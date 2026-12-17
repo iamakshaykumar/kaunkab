@@ -1,5 +1,5 @@
 /**
- * Video lessons from the two YouTube playlists (ancient + medieval).
+ * Video lessons from the YouTube channel, in three reels (ancient, medieval, modern).
  * The raw list lives in videos.json; refresh it with `node scripts/sync-videos.mjs`.
  * Each video is tied to the article it was made from, which supplies the
  * title in the page language, the summary, the date and the image.
@@ -11,8 +11,8 @@ import { findImage } from './images';
 import type { Era } from './eras';
 import type { Lang } from '../i18n';
 
-export type Reel = 'prachin' | 'madhyakaal';
-export const REELS: Reel[] = ['prachin', 'madhyakaal'];
+export type Reel = 'prachin' | 'madhyakaal' | 'adhunik';
+export const REELS: Reel[] = ['prachin', 'madhyakaal', 'adhunik'];
 
 interface RawVideo {
   id: string;
@@ -36,10 +36,21 @@ export interface Video {
   img?: string;
 }
 
+/** an article's video, if one has been made: YouTube id and length in seconds */
+const bySlug = new Map<string, { id: string; sec: number }>();
+for (const r of REELS) for (const v of data[r]?.videos ?? []) if (v.article && !bySlug.has(v.article)) bySlug.set(v.article, { id: v.id, sec: v.duration });
+export const findVideo = (slug: string) => bySlug.get(slug);
+export const totalVideoSeconds = () => [...bySlug.values()].reduce((n, v) => n + v.sec, 0);
+
 export const playlistUrl = (reel: Reel) => `https://www.youtube.com/playlist?list=${data[reel].playlist}`;
 
 function band(y: number, lang: Lang): string {
   if (y < -1000) return lang === 'en' ? 'Before 1000 BCE' : '1000 ई.पू. से पहले';
+  // the twentieth century and after is dense, so it goes by decade
+  if (y >= 1900) {
+    const d = Math.floor(y / 10) * 10;
+    return lang === 'en' ? `${d}s` : `${d} का दशक`;
+  }
   const c = y < 0 ? Math.ceil(-y / 100) : Math.floor((y - 1) / 100) + 1;
   if (lang === 'en') {
     const sfx = c % 100 >= 11 && c % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' } as Record<number, string>)[c % 10] ?? 'th';

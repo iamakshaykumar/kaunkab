@@ -7,7 +7,7 @@ kaun: ["William Lambton", "George Everest", "Andrew Scott Waugh", "Radhanath Sik
 kahan: ["Madras (St Thomas Mount)", "Kanyakumari", "Hinganghat", "Dehradun", "Calcutta", "Himalaya"]
 saar: "The work of measuring India with scientific precision, begun by William Lambton near Madras in 1802, continued for about 70 years as the 'Great Trigonometrical Survey' and was completed in 1871. George Everest saw through the 'Great Arc' stretching from the south to the Himalaya, and the Calcutta mathematician Radhanath Sikdar calculated in 1852 the height of 'Peak XV', which was later declared the highest mountain in the world. The survey laid the foundation of India's modern maps, although one of its major purposes was also to help the Company's rule and expansion."
 tags: ["company-raj", "science", "survey", "everest", "mathematics", "survey-of-india"]
-series: { id: company-raj, order: 25 }
+series: { id: company-raj, order: 27 }
 sources:
   - title: "Great Trigonometrical Survey — Wikipedia"
     url: https://en.wikipedia.org/wiki/Great_Trigonometrical_Survey

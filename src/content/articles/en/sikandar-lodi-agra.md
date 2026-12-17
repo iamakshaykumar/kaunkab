@@ -7,7 +7,7 @@ kaun: ["Sikandar Lodi", "Bahlul Lodi", "Barbak Shah", "Husain Shah Sharqi", "Raj
 kahan: ["Agra", "Delhi", "Bayana", "Jaunpur", "Gwalior", "Sikandra", "Lodi Garden, Delhi"]
 saar: "Sikandar Lodi (reigned 1489–1517) was the most successful Sultan of the Lodi dynasty, who strengthened the Sultanate again as far as Jaunpur and Bihar. To control the areas of Gwalior, Dholpur and Bayana he refounded Agra on the Yamuna around 1504 and gradually made it his capital. Despite a terrible earthquake in 1505 the city kept growing and later became the capital of the Mughal Empire. Sikandar was a patron of learning and poetry, but his religious policy is regarded as harsh."
 tags: ["delhi-sultanate", "lodi", "agra", "sikandar-lodi", "uttar-pradesh", "city-history"]
-series: { id: dilli-saltanat-ki-kahani, order: 23 }
+series: { id: dilli-saltanat-ki-kahani, order: 28 }
 sources:
   - title: "Sikandar Lodi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sikandar_Lodi

@@ -7,7 +7,7 @@ kaun: ["Konganivarma Madhava", "Durvinita", "Sripurusha", "Shivamara II", "Butug
 kahan: ["Gangavadi", "Kolar", "Talakad", "Shravanabelagola", "Takkolam", "Kaveri River"]
 saar: "The Western Ganga dynasty ruled the 'Gangavadi' region of southern Karnataka from about 350 to 1004 CE, first from Kolar and then from Talakad on the bank of the Kaveri. At times they fought the Pallavas, at times they were allies of the Chalukyas of Badami and of the Rashtrakutas, and they played a decisive role against the Cholas in the Battle of Takkolam in 949 CE. The Ganga kings gave special patronage to Jainism; their minister Chavundaraya had the colossal image of Gommateshwara (Bahubali) made at Shravanabelagola. Around 1004 CE the Cholas conquered Talakad and ended the dynasty's rule."
 tags: ["ganga", "gangavadi", "talakad", "karnataka", "jainism", "shravanabelagola", "ancient-south-india"]
-series: { id: prachin-dakshin-bharat, order: 13 }
+series: { id: prachin-dakshin-bharat, order: 17 }
 sources:
   - title: "Western Ganga dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Western_Ganga_dynasty

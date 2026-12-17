@@ -7,7 +7,7 @@ kaun: ["Jatindra Nath Das", "Bhagat Singh", "Batukeshwar Dutt", "Kiran Chandra D
 kahan: ["Calcutta", "Lahore", "Borstal Jail", "Mymensingh", "Agra"]
 saar: "Born in Calcutta, Jatindra Nath Das (Jatin Das) was the bomb expert of the Hindustan Socialist Republican Association. Arrested in 1929 in the Lahore Conspiracy Case, he began a hunger strike on 13 July demanding equal treatment for political prisoners. On the 63rd day, 13 September 1929, he died in Lahore's Borstal Jail at the age of 24. His last journey from Lahore to Calcutta became an enormous display of public grief and anger."
 tags: ["revolutionary", "hsra", "hunger-strike", "lahore", "kolkata", "political-prisoners"]
-series: { id: krantikari-andolan, order: 22 }
+series: { id: krantikari-andolan, order: 24 }
 sources:
   - title: "Jatindra Nath Das — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jatindra_Nath_Das

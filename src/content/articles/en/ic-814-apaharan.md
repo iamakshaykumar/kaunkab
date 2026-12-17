@@ -7,7 +7,7 @@ kaun: ["Captain Devi Sharan", "Rupin Katyal", "Jaswant Singh", "Atal Bihari Vajp
 kahan: ["Kathmandu", "Amritsar", "Lahore", "Dubai", "Kandahar", "New Delhi"]
 saar: "On 24 December 1999, Indian Airlines flight IC-814 from Kathmandu to Delhi was hijacked by five masked hijackers linked to Harkat-ul-Mujahideen. The aircraft went via Amritsar, Lahore and Dubai to Kandahar in Taliban-ruled Afghanistan, where the passengers were held hostage for about a week. On 31 December the Government of India released three terrorists, Masood Azhar, Omar Saeed Sheikh and Mushtaq Zargar, in exchange for the passengers. The decision is still counted among the most difficult and debated episodes in India's security policy."
 tags: ["terrorism", "hijacking", "kandahar", "taliban", "vajpayee", "security"]
-series: { id: badalta-bharat, order: 45 }
+series: { id: badalta-bharat, order: 51 }
 sources:
   - title: "Indian Airlines Flight 814 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Airlines_Flight_814

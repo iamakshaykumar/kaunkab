@@ -7,7 +7,7 @@ kaun: ["Shayara Bano", "J. S. Khehar", "Kurian Joseph", "Rohinton Fali Nariman",
 kahan: ["Supreme Court", "Parliament House", "Kashipur, Uttarakhand", "New Delhi"]
 saar: "The practice of ending a marriage instantly by saying 'talaq' three times at once, talaq-e-biddat, was declared unconstitutional by a five-judge bench of the Supreme Court on 22 August 2017 by a 3-2 majority. The case began with petitions by several women and organisations, including Shayara Bano of Uttarakhand. Parliament then passed the Muslim Women (Protection of Rights on Marriage) Act in July 2019, which made such talaq void and a punishable offence, with up to three years in jail for the husband. Supporters called it a victory for women's rights, while critics questioned turning a civil matter into a criminal one."
 tags: ["supreme-court", "constitution", "womens-rights", "personal-law", "parliament", "judiciary"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 30 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 34 }
 sources:
   - title: "Triple talaq in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Triple_talaq_in_India

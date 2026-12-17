@@ -7,7 +7,7 @@ kaun: ["Bulleh Shah (Abdullah Shah)", "Shah Muhammad Darwaish", "Shah Inayat Qad
 kahan: ["Uch", "Pandoke", "Kasur", "Lahore"]
 saar: "Bulleh Shah (c. 1680–1757), whose real name was Abdullah Shah, is among the most popular Sufi poets of the Punjabi language. Born into a Sayyid family, he took as his teacher the Qadiri saint Shah Inayat of Lahore, who came from the Arain (farming) community, which his family objected to. His kafis carry the notes of divine love, criticism of caste and religious hypocrisy, and human equality. His dargah is in Kasur (Pakistan), and lines of his such as 'Bulla ki jaana main kaun' are still sung today in everything from qawwali to rock music."
 tags: ["sufi", "qadiri", "punjab", "punjabi-literature", "kafi", "kasur"]
-series: { id: bhakti-aur-sufi, order: 41 }
+series: { id: bhakti-aur-sufi, order: 47 }
 sources:
   - title: "Bulleh Shah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bulleh_Shah

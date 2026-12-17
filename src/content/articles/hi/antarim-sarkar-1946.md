@@ -7,7 +7,7 @@ kaun: [जवाहरलाल नेहरू, वल्लभभाई पट
 kahan: ["वायसराय भवन, नई दिल्ली", कलकत्ता]
 saar: कैबिनेट मिशन योजना के तहत 2 सितंबर 1946 को वायसराय की कार्यकारी परिषद को भारतीय नेताओं की अंतरिम सरकार में बदल दिया गया, जिसके उपाध्यक्ष के रूप में जवाहरलाल नेहरू ने लगभग प्रधानमंत्री की भूमिका निभाई। मुस्लिम लीग पहले अलग रही और 26 अक्टूबर 1946 को शामिल हुई; लियाक़त अली ख़ान वित्त सदस्य बने। साझा सरकार के भीतर कांग्रेस और लीग के बीच लगातार खींचतान ने यह दिखा दिया कि मिलकर शासन करना कितना कठिन है। यह सरकार 15 अगस्त 1947 तक चली, जब भारत और पाकिस्तान दो स्वतंत्र डोमिनियन बने।
 tags: [swatantrata-sangram, nehru, patel, muslim-league, cabinet-mission, vibhajan]
-series: { id: azadi-ki-raah, order: 51 }
+series: { id: azadi-ki-raah, order: 56 }
 sources:
   - title: "Interim Government of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Interim_Government_of_India

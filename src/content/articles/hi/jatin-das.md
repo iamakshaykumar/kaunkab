@@ -7,7 +7,7 @@ kaun: [जतींद्र नाथ दास, भगत सिंह, बट
 kahan: [कलकत्ता, लाहौर, बोर्स्टल जेल, मैमनसिंह, आगरा]
 saar: कलकत्ता में जन्मे जतींद्र नाथ दास (जतिन दास) हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन के बम-विशेषज्ञ थे। 1929 में लाहौर षड्यंत्र केस में गिरफ़्तार होकर उन्होंने 13 जुलाई से राजनीतिक क़ैदियों के साथ बराबरी के व्यवहार की माँग पर भूख हड़ताल शुरू की। 63वें दिन, 13 सितंबर 1929 को 24 वर्ष की उम्र में लाहौर की बोर्स्टल जेल में उनकी मृत्यु हो गई। उनकी अंतिम यात्रा लाहौर से कलकत्ता तक जन-आक्रोश और शोक का विशाल प्रदर्शन बन गई।
 tags: [krantikari, hsra, bhook-hadtal, lahore, kolkata, rajnitik-qaidi]
-series: { id: krantikari-andolan, order: 22 }
+series: { id: krantikari-andolan, order: 24 }
 sources:
   - title: "Jatindra Nath Das — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jatindra_Nath_Das

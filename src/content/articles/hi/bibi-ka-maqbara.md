@@ -7,7 +7,7 @@ kaun: [दिलरस बानो बेगम, औरंगज़ेब, आ�
 kahan: [औरंगाबाद, "छत्रपति संभाजीनगर, महाराष्ट्र", आगरा, ख़ुल्दाबाद]
 saar: औरंगाबाद (आज का छत्रपति संभाजीनगर) का बीबी का मक़बरा औरंगज़ेब की पहली पत्नी दिलरस बानो बेगम (राबिया-उद-दौरानी) की याद में बना है, जिनकी मृत्यु 1657 में हुई। ताजमहल से मिलती-जुलती बनावट के कारण इसे 'दक्कन का ताज' कहा जाता है। प्रवेश-द्वार के अभिलेख के अनुसार इसके वास्तुकार अताउल्लाह और अभियंता हंसपत राय थे। इसे बनवाने का श्रेय शहज़ादे आज़म शाह को दिया जाए या स्वयं औरंगज़ेब को, और यह ठीक कब बना — इन प्रश्नों पर स्रोतों में मतभेद है।
 tags: [mughal, aurangzeb, tomb, architecture, aurangabad, maharashtra, charbagh, asi]
-series: { id: mughal-shikhar-aur-patan, order: 15 }
+series: { id: mughal-shikhar-aur-patan, order: 20 }
 sources:
   - title: "Bibi Ka Maqbara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara

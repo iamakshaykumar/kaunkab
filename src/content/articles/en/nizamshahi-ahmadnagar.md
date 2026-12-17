@@ -7,7 +7,7 @@ kaun: ["Malik Ahmad Nizam Shah", "Burhan Nizam Shah I", "Shah Tahir", "Hussain N
 kahan: ["Ahmednagar", "Junnar", "Daulatabad", "Berar", "Khirki (Aurangabad)", "Farah Bagh"]
 saar: "In 1490, as the Bahmani Sultanate was breaking up, Malik Ahmad declared independence and founded the Nizam Shahi dynasty, and in 1494 he built the city of Ahmednagar. This sultanate took part in the battle of Talikota in 1565 and reached its greatest extent by conquering Berar in 1574. In 1600 the Mughals took the fort of Ahmednagar, but the Habshi general Malik Ambar held the Mughals back for nearly three decades. The sultanate came to an end in 1636 and its territory was divided between the Mughals and Bijapur."
 tags: ["nizam-shahi", "ahmednagar", "deccan-sultanates", "malik-ambar", "chand-bibi", "mughal", "maharashtra", "bahmani"]
-series: { id: dakshin-ke-rajvansh, order: 22 }
+series: { id: dakshin-ke-rajvansh, order: 28 }
 sources:
   - title: "Ahmadnagar Sultanate — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate

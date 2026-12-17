@@ -7,7 +7,7 @@ kaun: ["Navtej Singh Johar", "Dipak Misra", "Rohinton Fali Nariman", "A. M. Khan
 kahan: ["Supreme Court", "New Delhi", "Delhi High Court"]
 saar: "On 6 September 2018 a five-judge Constitution Bench of the Supreme Court unanimously ruled that Section 377 of the Indian Penal Code cannot criminalise consensual same-sex relations between adults. The court overturned the 2013 Suresh Kumar Koushal judgment and said that such criminalisation violates the rights to equality, dignity, privacy and expression. The part of the section that punishes non-consensual acts, acts involving minors and acts with animals remained. Questions such as marriage and adoption stayed outside the scope of this judgment."
 tags: ["supreme-court", "constitution", "section-377", "lgbtq", "rights", "judiciary"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 32 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 37 }
 sources:
   - title: "Navtej Singh Johar v. Union of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Navtej_Singh_Johar_v._Union_of_India

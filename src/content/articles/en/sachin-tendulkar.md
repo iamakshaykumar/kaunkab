@@ -8,7 +8,7 @@ kahan: ["Mumbai", "Karachi", "Manchester", "Sharjah", "Gwalior", "Mirpur"]
 saar: "Born in Mumbai, Sachin Tendulkar made his Test debut in Karachi in 1989 at just 16 and remained the pivot of Indian batting for the next 24 years. He is the highest run-scorer in international cricket (34,357) and the only batsman to have scored a hundred international centuries; in 2010 he also hit the first double century in ODI history. After playing in six World Cups, in 2011 he became part of a World Cup-winning team. On retiring after his 200th Test in November 2013, he became the first sportsperson to receive the Bharat Ratna."
 description: "The story of Sachin Tendulkar: from Shivaji Park to Karachi 1989, Desert Storm, the first ODI double century, the 2011 World Cup, the 100th century and the Bharat Ratna."
 tags: ["sachin-tendulkar", "cricket", "mumbai", "world-cup-2011", "bharat-ratna", "sport", "biography"]
-series: { id: vigyan-kala-aur-khel, order: 39 }
+series: { id: vigyan-kala-aur-khel, order: 46 }
 sources:
   - title: "Sachin Tendulkar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sachin_Tendulkar

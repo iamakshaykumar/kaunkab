@@ -7,7 +7,7 @@ kaun: ["Surendranath Banerjee", "Ananda Mohan Bose", "Krishna Mohan Banerjee", "
 kahan: ["Calcutta", "Sylhet", "London", "Poona", "Ahmedabad", "Barrackpore"]
 saar: "Surendranath Banerjee (1848–1925) founded the Indian Association in Calcutta on 26 July 1876 together with Ananda Mohan Bose; it is regarded as India's first openly nationalist political organisation. In 1877, protesting the reduction of the maximum age for the ICS examination from 21 to 19, he toured the whole of northern and western India and became the first leader with an all-India following. The Association's national conferences merged with the Congress in 1886, and Surendranath twice became Congress president. This leader of the moderate stream was called 'Rashtraguru'."
 tags: ["surendranath-banerjee", "indian-association", "nationalism", "congress", "bengal", "ics", "moderates"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 14 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 18 }
 sources:
   - title: "Surendranath Banerjee — Wikipedia"
     url: https://en.wikipedia.org/wiki/Surendranath_Banerjee

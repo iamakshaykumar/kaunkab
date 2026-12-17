@@ -7,7 +7,7 @@ kaun: ["Khorapha", "Detsung", "Suhungmung", "Meghanarayan", "Tamradhwaj", "Rudra
 kahan: ["Dimapur, Nagaland", "Maibang, Dima Hasao", "Khaspur, Cachar", "Dhansiri valley", "Silchar"]
 saar: "The Dimasa Kachari kingdom was a major medieval kingdom of northeast India, whose capital moved over time from Dimapur to Maibang and then to Khaspur in the plains of Cachar. Dimapur was abandoned after an Ahom attack in 1536; mushroom-like stone pillars still stand there today. From Maibang the kings ruled from the Dhansiri valley to Cachar, but they kept struggling against Ahom, Koch, Jaintia and Burmese pressure. In 1832 the British annexed its plains, which today form the Cachar and Dima Hasao areas of Assam."
 tags: ["dimasa", "kachari", "dimapur", "maibang", "assam", "northeast"]
-series: { id: kshetriya-shaktiyan, order: 20 }
+series: { id: kshetriya-shaktiyan, order: 25 }
 sources:
   - title: "Dimasa Kingdom — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dimasa_Kingdom

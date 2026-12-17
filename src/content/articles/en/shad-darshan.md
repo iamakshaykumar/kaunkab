@@ -7,7 +7,7 @@ kaun: ["Akshapada Gautama", "Kanada", "Kapila", "Ishvarakrishna", "Patanjali", "
 kahan: ["Mithila", "Varanasi", "Taxila"]
 saar: "In the Indian tradition the six philosophies that accept the authority of the Vedas are called the 'Shad-darshana' or astika philosophies — Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Vedanta. They are understood in three pairs: Nyaya-Vaisheshika emphasise logic and atoms, Sankhya-Yoga emphasise prakriti-purusha and spiritual practice, and Mimamsa-Vedanta emphasise the interpretation of the Vedas. Each school is credited with a root sutra text and a founder, and they hold different views on the means of knowledge (pramanas). The count of 'six schools' itself became fixed only in the later medieval period."
 tags: ["philosophy", "nyaya", "vaisheshika", "sankhya", "yoga", "mimamsa", "vedanta", "indian-philosophy"]
-series: { id: vaidik-se-magadh, order: 27 }
+series: { id: vaidik-se-magadh, order: 30 }
 sources:
   - title: "Hindu philosophy — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hindu_philosophy

@@ -8,7 +8,7 @@ kahan: ["Kedarnath", "Rambara", "Gaurikund", "Chorabari Tal", "Mandakini River",
 saar: "On 16 and 17 June 2013, torrential rain from an unusually early monsoon in Uttarakhand and the bursting of Chorabari Tal above Kedarnath caused a terrible flood in the Mandakini valley. A large part of Kedarnath town, Rambara and Gaurikund was swept away; official figures treated about 6,000 people as dead or missing, most of them pilgrims. The Army, Air Force, ITBP and NDRF evacuated more than a lakh people. The temple survived, and the disaster became a major example in the debate over unplanned construction and climate risk in the Himalaya."
 description: "The Kedarnath flood of 16–17 June 2013 — Chorabari Tal bursts, thousands die, a huge rescue effort follows, the Bhim Shila, and the story of reconstruction."
 tags: ["kedarnath", "uttarakhand", "flood", "disaster", "himalaya", "environment", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 20 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
 sources:
   - title: "2013 North India floods — Wikipedia"
     url: https://en.wikipedia.org/wiki/2013_North_India_floods

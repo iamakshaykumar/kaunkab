@@ -7,7 +7,7 @@ kaun: ["Nara Narayan", "Chilarai", "Meghamukdam", "Alauddin Husain Shah", "The A
 kahan: ["Nilachal Hill", "Guwahati, Assam", "Kamarupa", "Brahmaputra River", "Cooch Behar"]
 saar: "The Kamakhya temple, on Nilachal Hill in Guwahati, Assam, is the temple of the goddess Kamakhya and is counted among the oldest and holiest Shakti peethas of the Shakta tradition. Its sanctum holds no idol, but a yoni-shaped cleft in the rock kept moist by the water of an underground spring. The old temple was probably destroyed in the late 15th century during the invasion of the Bengal sultan Husain Shah, and it was rebuilt in 1565 in the time of the Koch king Nara Narayan and his brother Chilarai. Later the Ahom kings added new parts to it, and today the Ambubachi Mela is held here every year."
 tags: ["kamakhya", "shakti-peetha", "assam", "guwahati", "koch", "ahom", "tantra", "temple"]
-series: { id: mandir-sthapatya, order: 23 }
+series: { id: mandir-sthapatya, order: 29 }
 sources:
   - title: "Kamakhya Temple — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kamakhya_Temple

@@ -7,7 +7,7 @@ kaun: [मलिक अहमद निज़ाम शाह, बुरहा�
 kahan: [अहमदनगर, जुन्नर, दौलताबाद, बरार, "खिड़की (औरंगाबाद)", फ़राह बाग़]
 saar: 1490 में बहमनी सल्तनत के बिखराव के समय मलिक अहमद ने स्वतंत्रता घोषित कर निज़ामशाही वंश की स्थापना की और 1494 में अहमदनगर शहर बसाया। इस सल्तनत ने 1565 में तालीकोटा के युद्ध में भाग लिया और 1574 में बरार को जीतकर अपना सबसे बड़ा विस्तार पाया। 1600 में मुग़लों ने अहमदनगर का क़िला जीत लिया, पर हब्शी सेनापति मलिक अंबर ने लगभग तीन दशक तक मुग़लों को रोके रखा। 1636 में सल्तनत का अंत हुआ और उसका इलाका मुग़लों और बीजापुर में बँट गया।
 tags: [nizam-shahi, ahmednagar, deccan-sultanates, malik-ambar, chand-bibi, mughal, maharashtra, bahmani]
-series: { id: dakshin-ke-rajvansh, order: 22 }
+series: { id: dakshin-ke-rajvansh, order: 28 }
 sources:
   - title: "Ahmadnagar Sultanate — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate

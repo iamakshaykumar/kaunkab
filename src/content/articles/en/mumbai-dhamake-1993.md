@@ -7,7 +7,7 @@ kaun: ["Dawood Ibrahim", "Tiger Memon", "Yakub Memon", "Judge P. D. Kode", "Shar
 kahan: ["Mumbai", "Bombay Stock Exchange", "Zaveri Bazaar", "Air India Building", "Raigad"]
 saar: "On the afternoon of 12 March 1993, within about two hours, 12 bombs exploded in Bombay (today's Mumbai), killing 257 people and injuring about 1,400. The Bombay Stock Exchange, the Air India Building, markets, hotels and cinemas were targeted. Investigators named the gang of crime boss Dawood Ibrahim and Tiger Memon as the chief architects of the conspiracy. It became one of India's longest terrorism trials, in which 100 people were convicted in 2006–07, and Yakub Memon was hanged in 2015."
 tags: ["mumbai", "terrorism", "bomb-blasts", "tada", "justice", "maharashtra"]
-series: { id: badalta-bharat, order: 43 }
+series: { id: badalta-bharat, order: 49 }
 sources:
   - title: "1993 Bombay bombings — Wikipedia"
     url: https://en.wikipedia.org/wiki/1993_Bombay_bombings

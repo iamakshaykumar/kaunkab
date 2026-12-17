@@ -7,7 +7,7 @@ kaun: ["Shahu Maharaj", "Anandibai", "Sir Stuart Fraser", "Narayan Bhat", "Dr. B
 kahan: ["Kagal", "Kolhapur", "Rajkot", "Mangaon", "Mumbai"]
 saar: "Born in 1874 into the Ghatge family of Kagal, Yeshwantrao was adopted by the Kolhapur royal family in 1884 and took the throne in 1894 as Shahu Chhatrapati. On 26 July 1902 he ordered that 50 per cent of government posts in his state be reserved for the backward classes, which is counted among the earliest reservation policies in India. He passed laws on hostels, free and compulsory primary education, widow remarriage and inter-caste marriage, and supported the young Ambedkar. He died in 1922."
 tags: ["shahu-maharaj", "kolhapur", "reservation", "social-reform", "maharashtra", "ambedkar"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 38 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 44 }
 sources:
   - title: "Shahu of Kolhapur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shahu_of_Kolhapur

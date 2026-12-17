@@ -7,7 +7,7 @@ kaun: ["B. B. Lal", "Alexander Cunningham", "R. C. Gaur", "J. P. Joshi", "Jim Sh
 kahan: ["Hastinapur", "Ahichchhatra, Bareilly", "Atranjikhera", "Bhagwanpura", "Jakhera", "Mathura", "Kurukshetra", "Ganga-Yamuna Doab"]
 saar: "Painted Grey Ware is an Iron Age culture of North India, named after its fine grey pottery painted in black with lines, dots and circles. Between about 1200 and 600 BCE it spread from the Ghaggar-Hakra valley to the Ganga-Yamuna Doab, and more than one and a half thousand of its sites are known. Excavations at sites such as Hastinapur and Ahichchhatra linked it to the Kuru-Panchala region of the Later Vedic period. In this period the Ganga plain shows the use of iron, rice cultivation and the rise of large villages."
 tags: ["iron-age", "painted-grey-ware", "vedic-period", "hastinapur", "ahichchhatra", "uttarpradesh", "archaeology"]
-series: { id: sabhyata-ki-shuruaat, order: 19 }
+series: { id: sabhyata-ki-shuruaat, order: 24 }
 sources:
   - title: "Painted Grey Ware culture — Wikipedia"
     url: https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture

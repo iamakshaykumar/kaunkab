@@ -7,7 +7,7 @@ kaun: ["Ziauddin Barani", "Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Alauddi
 kahan: ["Baran (Bulandshahr)", "Delhi", "Nizamuddin Dargah"]
 saar: "Ziauddin Barani (c. 1285–1357) is among the most important historians of the Delhi Sultanate. A court companion (nadim) of Muhammad bin Tughlaq for seventeen years, Barani completed the 'Tarikh-i-Firoz Shahi' in 1357, covering the history from Balban to the sixth year of Firoz Shah Tughlaq. Most of our information about Alauddin's market controls and Muhammad bin Tughlaq's experiments comes from him. But his writing is deeply shaped by his own religious and social ideology, so historians read it with care."
 tags: ["delhi-sultanate", "barani", "historiography", "persian-literature", "tughlaq", "sources"]
-series: { id: dilli-saltanat-ki-kahani, order: 11 }
+series: { id: dilli-saltanat-ki-kahani, order: 14 }
 sources:
   - title: "Ziauddin Barani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ziauddin_Barani

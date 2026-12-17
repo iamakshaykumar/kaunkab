@@ -12,3 +12,9 @@ audio-human/video/*/out/
 video/
 audio-human/
 seoooo/
+# Android app (separate git repo)
+kaunkab-android/
+
+# story audio (removed from the site; kept locally, not in git)
+public/audio/
+audio-store/

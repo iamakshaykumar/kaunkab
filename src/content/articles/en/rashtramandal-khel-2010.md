@@ -8,7 +8,7 @@ kahan: ["New Delhi", "Jawaharlal Nehru Stadium", "Commonwealth Games Village", "
 saar: "From 3 to 14 October 2010 the 19th Commonwealth Games were held in New Delhi — the first time in India. Among more than 4,000 athletes from 71 nations and territories, India won 101 medals including 38 golds, its best performance ever, and took second place in the medal table. Before the Games, construction delays, the collapse of a footbridge and allegations of corruption raised questions about the country's image, and the head of the organising committee, Suresh Kalmadi, was arrested in 2011. Infrastructure such as the metro, flyovers and the airport became the lasting legacy of these Games."
 description: "The 2010 Delhi Commonwealth Games — India's 101 medals, a grand opening, controversies over preparations, corruption allegations and a lasting impact on Delhi."
 tags: ["commonwealth-games", "delhi-2010", "sport", "delhi", "corruption", "independent-india"]
-series: { id: ikkisvi-sadi-ka-bharat, order: 15 }
+series: { id: ikkisvi-sadi-ka-bharat, order: 17 }
 sources:
   - title: "2010 Commonwealth Games — Wikipedia"
     url: https://en.wikipedia.org/wiki/2010_Commonwealth_Games

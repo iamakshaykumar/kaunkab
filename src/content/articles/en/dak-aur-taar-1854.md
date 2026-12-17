@@ -7,7 +7,7 @@ kaun: ["Lord Dalhousie", "William O'Shaughnessy", "Bartle Frere"]
 kahan: ["Calcutta", "Diamond Harbour", "Agra", "Bombay", "Madras", "Karachi (Sindh)"]
 saar: "On 1 October 1854 the Post Office in India was constituted as an all-India department, a uniform postal rate came into force across the country and the first all-India postage stamps were issued. In the same period the telegraph lines laid under William O'Shaughnessy linked cities such as Calcutta, Agra, Bombay and Madras, and the telegraph service was opened to the public. These reforms of Governor-General Dalhousie transformed communication in India, although their basic aim was to strengthen the Company's administration, trade and army."
 tags: ["company-raj", "post", "telegraph", "india-post", "dalhousie", "communication"]
-series: { id: company-raj, order: 38 }
+series: { id: company-raj, order: 43 }
 sources:
   - title: "India Post — Wikipedia"
     url: https://en.wikipedia.org/wiki/India_Post

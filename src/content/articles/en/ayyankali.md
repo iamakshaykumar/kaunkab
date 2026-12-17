@@ -7,7 +7,7 @@ kaun: ["Ayyankali", "Panchami", "Sree Moolam Thirunal", "Indira Gandhi"]
 kahan: ["Venganoor", "Thiruvananthapuram", "Balaramapuram", "Ooruttambalam", "Perinad", "Travancore"]
 saar: "Ayyankali (1863–1941) was a leader of the Pulaya community of the princely state of Travancore (today's Kerala), who fought for the right to walk on roads, study in schools and dress with dignity. In 1893 he openly challenged caste restrictions by driving a bullock cart (villuvandi) along a road reserved for the upper castes. In 1907 he founded the Sadhujana Paripalana Sangham and led a strike of agricultural labourers for the schooling of Dalit children. From 1911 he was a member of Travancore's Sree Moolam Popular Assembly."
 tags: ["ayyankali", "dalit", "pulaya", "kerala", "travancore", "education", "anti-caste", "reform"]
-series: { id: sudhar-aur-rashtriya-chetna, order: 35 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 40 }
 sources:
   - title: "Ayyankali — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ayyankali

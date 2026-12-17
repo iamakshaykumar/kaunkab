@@ -7,7 +7,7 @@ kaun: ["Ramanujacharya", "Pillai Lokacharya", "Vedanta Desika", "Kumara Kampana"
 kahan: ["Srirangam", "Tiruchirappalli, Tamil Nadu", "Kaveri River", "Kollidam River", "Tirupati", "Gingee"]
 saar: "The Ranganathaswamy temple stands on Srirangam, an island between the Kaveri and Kollidam rivers near Tiruchirappalli in Tamil Nadu, and is regarded as the foremost of Vishnu's 108 Divya Desams. Spread over about 155 acres, the temple has seven prakarams (enclosure walls) and 21 gopurams, including the Rajagopuram, about 73 metres high, completed in 1987. During the invasions by Delhi Sultanate armies in the early 14th century, devotees wandered for decades carrying the festival image, which was reinstalled in 1371 in the Vijayanagara period. The Cholas, Pandyas, Hoysalas, Vijayanagara and the Nayakas all gave the temple its present form."
 tags: ["srirangam", "vaishnava", "divya-desam", "gopuram", "tamilnadu", "vijayanagara", "ramanuja", "temple"]
-series: { id: mandir-sthapatya, order: 19 }
+series: { id: mandir-sthapatya, order: 25 }
 sources:
   - title: "Ranganathaswamy Temple, Srirangam — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam

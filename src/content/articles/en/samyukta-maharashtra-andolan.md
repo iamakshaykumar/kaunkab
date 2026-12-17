@@ -7,7 +7,7 @@ kaun: ["Yashwantrao Chavan", "Morarji Desai", "Indulal Yagnik", "S. A. Dange", "
 kahan: ["Bombay", "Ahmedabad", "Pune", "Hutatma Chowk (Flora Fountain)", "Nagpur", "Belgaum"]
 saar: "Even after the 1956 reorganisation of states, Bombay remained a shared bilingual state of Marathi and Gujarati speakers, which bred discontent on both sides. Marathi speakers demanded a united Maharashtra including the city of Bombay, and Gujarati speakers, led by Indulal Yagnik, demanded Mahagujarat. Police firing killed about 106 people in Bombay and several students in Ahmedabad. Finally, under the Bombay Reorganisation Act, 1960, Maharashtra and Gujarat became two separate states on 1 May 1960."
 tags: ["samyukta-maharashtra", "mahagujarat", "linguistic-states", "bombay", "maharashtra", "gujarat", "independent-india"]
-series: { id: naye-bharat-ka-nirman, order: 23 }
+series: { id: naye-bharat-ka-nirman, order: 26 }
 sources:
   - title: "Samyukta Maharashtra Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Samyukta_Maharashtra_Movement

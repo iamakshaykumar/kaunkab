@@ -7,7 +7,7 @@ kaun: ["Madhvacharya (Vasudeva, Purnaprajna, Anandatirtha)", "Achyutapreksha", "
 kahan: ["Pajaka", "Udupi", "Badrinath", "Dwarka", "Tulunadu"]
 saar: "The thirteenth-century philosopher Madhvacharya was born as Vasudeva in the village of Pajaka near Udupi. Refuting Shankaracharya's Advaita, he founded Dvaita Vedanta (Tattvavada), according to which Vishnu alone is the independent reality, while souls and the world are eternally distinct from him and dependent on him. According to tradition he installed the image of Sri Krishna at Udupi and established eight mathas, which still take turns to manage the worship of the temple. He deeply influenced the Haridasa devotional tradition of Karnataka."
 tags: ["dvaita", "vedanta", "udupi", "karnataka", "vaishnav", "philosophy", "bhakti"]
-series: { id: bhakti-aur-sufi, order: 14 }
+series: { id: bhakti-aur-sufi, order: 15 }
 sources:
   - title: "Madhvacharya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Madhvacharya

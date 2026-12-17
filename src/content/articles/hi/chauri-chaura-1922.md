@@ -8,7 +8,7 @@ kahan: [चौरी चौरा, गौरी बाज़ार, "गोर�
 saar: 4 फ़रवरी 1922 को गोरखपुर ज़िले के चौरी चौरा में पुलिस की गोलीबारी से भड़की भीड़ ने थाने में आग लगा दी, जिसमें 22 पुलिसकर्मी मारे गए। हिंसा से आहत महात्मा गांधी ने 12 फ़रवरी 1922 को पूरे देश में असहयोग आंदोलन स्थगित कर दिया। बाद के मुक़दमे में 19 लोगों को फाँसी दी गई।
 description: 4 फ़रवरी 1922 का चौरी चौरा कांड, थाने में आगज़नी, गांधीजी द्वारा असहयोग आंदोलन की वापसी, मुक़दमा और 19 फाँसियाँ।
 tags: [chauri-chaura, asahyog-andolan, mahatma-gandhi, gorakhpur, swatantrata-sangram, "1922"]
-series: { id: azadi-ki-raah, order: 24 }
+series: { id: azadi-ki-raah, order: 27 }
 sources:
   - title: "Chauri Chaura incident — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chauri_Chaura_incident

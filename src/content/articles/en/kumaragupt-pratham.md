@@ -7,7 +7,7 @@ kaun: ["Kumaragupta I (Mahendraditya)", "Chandragupta II", "Dhruvadevi", "Skanda
 kahan: ["Pataliputra", "Nalanda", "Mandsaur (Dashapura)", "Bilsad", "Damodarpur", "Bayana"]
 saar: "Kumaragupta I, the son of Chandragupta II and Dhruvadevi, ruled the Gupta Empire from about 415 to 455 CE — nearly forty years. The empire, stretching from Gujarat to Bengal, remained stable and prosperous in his time; at least 18 inscriptions of his reign survive, along with more types of gold coins than any other Gupta king issued. Most scholars identify the king 'Shakraditya', whom Xuanzang names as the builder of the first monastery at Nalanda, with Kumaragupta I. In his final years crises such as the Pushyamitras and the Hunas had begun to appear."
 tags: ["gupta", "nalanda", "coins", "inscriptions", "ashvamedha", "ancient-india"]
-series: { id: maurya-se-gupta, order: 28 }
+series: { id: maurya-se-gupta, order: 30 }
 sources:
   - title: "Kumaragupta I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kumaragupta_I

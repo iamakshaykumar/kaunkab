@@ -7,7 +7,7 @@ kaun: ["Jawaharlal Nehru", "Harvey Slocum", "Sir Louis Dane"]
 kahan: ["Bhakra (Bilaspur, Himachal Pradesh)", "Nangal (Punjab)", "Sutlej River", "Gobind Sagar", "Haryana", "Rajasthan"]
 saar: "The Bhakra Dam on the Sutlej River was among independent India's largest early projects. Work began in 1948, thousands of Indian workers built it under the supervision of the American engineer Harvey Slocum, and on 22 October 1963 Nehru dedicated it to the nation. It was in the context of this project that Nehru called dams and factories the 'temples of modern India'. It gave Punjab, Haryana and Rajasthan irrigation and electricity, but the drowning of hundreds of villages also attached a bitter story of displacement to it."
 tags: ["bhakra-nangal", "dam", "irrigation", "electricity", "nehru", "punjab", "himachal", "new-india"]
-series: { id: naye-bharat-ka-nirman, order: 8 }
+series: { id: naye-bharat-ka-nirman, order: 9 }
 sources:
   - title: "Bhakra Dam — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhakra_Dam

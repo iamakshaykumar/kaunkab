@@ -7,7 +7,7 @@ kaun: ["Rajaraja II", "Kulottunga III", "Sekkizhar", "The 63 Nayanars"]
 kahan: ["Darasuram", "Kumbakonam", "Thanjavur district, Tamil Nadu", "Gangaikondacholapuram"]
 saar: "The Airavatesvara temple is a Shiva temple at Darasuram near Kumbakonam in Tamil Nadu, built in the mid-12th century by the Chola king Rajaraja II (reigned c. 1146–1173). It is smaller than the vast temples of Thanjavur and Gangaikondacholapuram, but is famous for its fine sculpture, its chariot-shaped mandapa and its 'singing steps'. The stories of the 63 Nayanar Shaiva saints are carved on its walls. In 2004 it was added to the UNESCO World Heritage list as part of the 'Great Living Chola Temples' group."
 tags: ["chola", "temple", "darasuram", "kumbakonam", "tamilnadu", "unesco", "architecture", "shaiva"]
-series: { id: mandir-sthapatya, order: 15 }
+series: { id: mandir-sthapatya, order: 19 }
 sources:
   - title: "Airavatesvara Temple — Wikipedia"
     url: https://en.wikipedia.org/wiki/Airavatesvara_Temple

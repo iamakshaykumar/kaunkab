@@ -7,7 +7,7 @@ kaun: [भगिनी निवेदिता (मार्गरेट एल
 kahan: [डंगैनन (आयरलैंड), लंदन, कलकत्ता, बागबाज़ार, दार्जिलिंग]
 saar: आयरलैंड में 1867 में जन्मी शिक्षिका मार्गरेट नोबल 1895 में लंदन में स्वामी विवेकानंद से मिलीं और 1898 में भारत आ गईं, जहाँ उन्हें 'निवेदिता' नाम मिला। नवंबर 1898 में उन्होंने कलकत्ता के बागबाज़ार में लड़कियों का स्कूल खोला और 1899 की प्लेग महामारी में रोगियों की सेवा की। विवेकानंद की मृत्यु के बाद वे राष्ट्रीय आंदोलन, स्वदेशी, भारतीय कला और विज्ञान को प्रोत्साहन देने में सक्रिय रहीं। 13 अक्टूबर 1911 को दार्जिलिंग में उनका निधन हुआ।
 tags: [nivedita, vivekanand, stri-shiksha, bengal, rashtravad, kala]
-series: { id: sudhar-aur-rashtriya-chetna, order: 37 }
+series: { id: sudhar-aur-rashtriya-chetna, order: 43 }
 sources:
   - title: "Sister Nivedita — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sister_Nivedita

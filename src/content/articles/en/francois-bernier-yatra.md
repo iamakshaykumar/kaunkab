@@ -7,7 +7,7 @@ kaun: ["François Bernier", "Jean-Baptiste Tavernier", "Shah Jahan", "Aurangzeb"
 kahan: ["Surat", "Delhi", "Agra", "Kashmir", "Golconda", "Paris"]
 saar: "In the seventeenth century many European travellers came to Mughal India, the most famous of them being the French physician François Bernier and the gem merchant Jean-Baptiste Tavernier. Bernier lived in India from about 1658 to 1669 and wrote eyewitness accounts of the war of succession, Aurangzeb's court and the journey to Kashmir. Tavernier described the diamond mines, trade routes and the imperial treasury. Their accounts are valuable sources, but they also reveal European prejudices."
 tags: ["mughal", "travellers", "bernier", "tavernier", "aurangzeb", "shahjahan", "kashmir"]
-series: { id: mughal-shikhar-aur-patan, order: 12 }
+series: { id: mughal-shikhar-aur-patan, order: 16 }
 sources:
   - title: "François Bernier — Wikipedia"
     url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Bernier

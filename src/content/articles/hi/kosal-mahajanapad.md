@@ -7,7 +7,7 @@ kaun: [महाकोसल, प्रसेनजित (पसेनदि), 
 kahan: [श्रावस्ती, साकेत, अयोध्या, काशी, कपिलवस्तु, राजगृह]
 saar: कोसल ईसा पूर्व छठी-पाँचवीं सदी के सोलह महाजनपदों में सबसे शक्तिशाली राज्यों में था, जिसकी राजधानी श्रावस्ती थी। राजा महाकोसल ने काशी को जीता और अपनी बेटी का विवाह मगध के बिंबिसार से किया। उनके पुत्र प्रसेनजित बुद्ध के प्रसिद्ध उपासक थे, पर उनके शासन के अंत में बेटे विडूडभ ने गद्दी छीन ली। कुछ ही समय बाद अजातशत्रु के मगध ने कोसल को अपने में मिला लिया।
 tags: [mahajanapad, kosal, shravasti, prasenajit, magadh, bauddh, uttar-pradesh]
-series: { id: vaidik-se-magadh, order: 18 }
+series: { id: vaidik-se-magadh, order: 19 }
 sources:
   - title: "Kosala — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kosala

@@ -7,7 +7,7 @@ kaun: ["Maniram Dewan (Maniram Dutta Baruah)", "Piyali Baruah", "Kandarpeswar Si
 kahan: ["Jorhat", "Sivasagar", "Nazira", "Cinnamara", "Calcutta", "Rangpur"]
 saar: "Maniram Dutta Baruah, known as Maniram Dewan, was an Assamese nobleman who worked first as an official under the British and then as Dewan of the Assam Tea Company. Having learned tea cultivation, he set up his own garden at Cinnamara near Jorhat, and he is counted among the first Indian tea planters of Assam. In 1857 he planned to restore Kandarpeswar Singha of the Ahom dynasty to the throne and spread the revolt to Assam, but the plot was discovered. On 26 February 1858 he and Piyali Baruah were hanged at Jorhat."
 tags: ["assam", "tea", "maniram-dewan", "1857", "ahom", "jorhat"]
-series: { id: angrezon-ke-viruddh-vidroh, order: 6 }
+series: { id: angrezon-ke-viruddh-vidroh, order: 7 }
 sources:
   - title: "Maniram Dewan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maniram_Dewan

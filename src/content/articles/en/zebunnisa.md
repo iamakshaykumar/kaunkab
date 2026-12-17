@@ -7,7 +7,7 @@ kaun: ["Zeb-un-Nissa", "Aurangzeb", "Dilras Banu Begum", "Jahanara Begum", "Sula
 kahan: ["Daulatabad", "Delhi", "Salimgarh Fort", "Sikandra", "Lahore"]
 saar: "Zeb-un-Nissa was the eldest child of the Mughal emperor Aurangzeb and Dilras Banu Begum. A princess who learned the Quran by heart in childhood, she was versed in Persian, Arabic, philosophy and astronomy and wrote poetry under the pen name 'Makhfi' (the hidden one). She built a large library and patronised scholars. For roughly the last twenty years of her life she was confined in Delhi's Salimgarh Fort, and she died in 1702."
 tags: ["mughal", "zebunnisa", "aurangzeb", "poetry", "persian", "women", "makhfi", "delhi"]
-series: { id: mughal-shikhar-aur-patan, order: 11 }
+series: { id: mughal-shikhar-aur-patan, order: 15 }
 sources:
   - title: "Zeb-un-Nissa — Wikipedia"
     url: https://en.wikipedia.org/wiki/Zeb-un-Nissa

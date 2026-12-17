@@ -7,7 +7,7 @@ kaun: ["Maha Manikya", "Dharma Manikya I", "Ratna Manikya I", "Dhanya Manikya", 
 kahan: ["Tripura", "Udaipur (Rangamati)", "Agartala", "Kailashahar", "Chittagong"]
 saar: "The Manikya dynasty ruled Tripura from about 1400 to 1949, making it one of the longest-lasting dynasties in India. The dynasty's court history, the 'Rajmala', was written in Bengali verse, and its first part was composed in the 15th century under Dharma Manikya I. In the sixteenth century the kingdom stretched from the Garo Hills to the Bay of Bengal; later it came under the influence of the Mughals and then the British. In 1949 Queen Kanchan Prabha Devi signed the agreement merging Tripura with India."
 tags: ["tripura", "manikya", "rajmala", "agartala", "northeast", "dynasty"]
-series: { id: kshetriya-shaktiyan, order: 12 }
+series: { id: kshetriya-shaktiyan, order: 14 }
 sources:
   - title: "Manikya dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Manikya_dynasty

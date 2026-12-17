@@ -7,7 +7,7 @@ kaun: [निकोलो दे कोंती, अब्दुर रज़�
 kahan: ["विजयनगर (हम्पी)", "कालीकट (कोझिकोड)", गोवा, हेरात, वेनिस]
 saar: पंद्रहवीं और सोलहवीं सदी में इटली, फ़ारस और पुर्तगाल से आए कई यात्री विजयनगर की राजधानी पहुँचे और उसके विशाल आकार, किलेबंदी, बाज़ारों और उत्सवों का वर्णन किया। निकोलो दे कोंती (लगभग 1420), अब्दुर रज़्ज़ाक़ (1443), डोमिंगो पाइश (लगभग 1520) और फ़र्नाओ नूनिज़ (1535–37) के वृत्तांत आज हम्पी के खंडहरों को समझने के सबसे महत्वपूर्ण स्रोतों में हैं। इतिहासकार इन्हें मूल्यवान मानते हैं, पर उनकी अतिशयोक्तियों और सीमाओं को भी ध्यान में रखते हैं।
 tags: [vijayanagara, hampi, travellers, abdur-razzaq, domingo-paes, nuniz, niccolo-de-conti, krishnadevaraya, karnataka]
-series: { id: dakshin-ke-rajvansh, order: 20 }
+series: { id: dakshin-ke-rajvansh, order: 24 }
 sources:
   - title: "Niccolò de' Conti — Wikipedia"
     url: https://en.wikipedia.org/wiki/Niccol%C3%B2_de%27_Conti

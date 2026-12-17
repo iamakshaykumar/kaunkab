@@ -7,7 +7,7 @@ kaun: ["Lakshmi Sahgal (Swaminathan)", "Subhas Chandra Bose", "Janaki Thevar", "
 kahan: ["Singapore", "Rangoon", "Bangkok", "Maymyo", "Malaya", "Kanpur"]
 saar: "In July 1943 Subhas Chandra Bose announced in Singapore the formation of a women's regiment of the Indian National Army and named it the Rani of Jhansi Regiment after Rani Lakshmibai, the heroine of 1857. Its command went to Dr. Lakshmi Swaminathan of Madras — 'Captain Lakshmi' — and most of its soldiers were teenage girls of Indian origin from the rubber plantations of Malaya. The regiment received military training and did nursing and relief work in Burma during the Imphal campaign, but it did not go into direct combat. After independence Lakshmi Sahgal remained active in Kanpur as a doctor, social worker and left-wing leader."
 tags: ["rani-jhansi-regiment", "lakshmi-sahgal", "ina", "azad-hind", "women-in-history", "world-war-ii"]
-series: { id: azadi-ki-raah, order: 42 }
+series: { id: azadi-ki-raah, order: 47 }
 sources:
   - title: "Rani of Jhansi Regiment — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rani_of_Jhansi_Regiment
