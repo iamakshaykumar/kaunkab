@@ -3,6 +3,8 @@ title: गुरु हर राय और गुरु हरकृष्ण �
 era: madhyakaal
 kab: { start: 1644, end: 1664, label: "1644–1664 ई. (दोनों गुरुओं का गुरुगद्दी काल)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गुरु हर राय, गुरु हरकृष्ण, गुरु हरगोबिंद, बाबा गुरदित्ता, राम राय, दारा शिकोह, औरंगज़ेब, मिर्ज़ा राजा जय सिंह, गुरु तेग बहादुर]
 kahan: [कीरतपुर साहिब, दिल्ली, "बंगला साहिब (दिल्ली)", बकाला, देहरादून]
 saar: "गुरु हर राय (1630–1661) 1644 में चौदह वर्ष की आयु में सिखों के सातवें गुरु बने। उन्होंने गुरु हरगोबिंद की सेना बनाए रखी पर युद्ध से बचते रहे, कीरतपुर में औषधियों का बाग़ और पशुशाला रखी, और अपने बड़े पुत्र राम राय को गुरबाणी का अर्थ बदलने पर उत्तराधिकार से वंचित कर दिया। उनके छोटे पुत्र गुरु हरकृष्ण लगभग पाँच वर्ष की आयु में आठवें गुरु बने और 1664 में दिल्ली में चेचक के रोगियों की सेवा करते हुए स्वयं इस रोग से चल बसे।"
@@ -16,6 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Guru_Har_Krishan
   - title: "Gurdwara Bangla Sahib — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gurudwara_Bangla_Sahib
+  - title: "Guru Har Rai — SikhiWiki"
+    url: https://www.sikhiwiki.org/index.php/Guru_Har_Rai
+  - title: "Guru Har Krishan — SikhiWiki"
+    url: https://www.sikhiwiki.org/index.php/Guru_Har_Krishan_Sahib_Ji
+  - title: "Sri Guru Har Krishan Ji — SGPC, Amritsar"
+    url: https://sgpc.net/?p=306
 image:
   src: /images/lekh/guru-har-rai-aur-guru-harkrishan.webp
   alt: "करतारपुर बीड़ में रखा एक पुराना लघुचित्र — सफ़ेद चोगे और धारीदार पायजामे में छड़ी लिए गुरु हर राय, और उनके पीछे नारंगी वस्त्रों में चँवर डुलाते बालक गुरु हरकृष्ण"

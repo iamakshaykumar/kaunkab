@@ -3,9 +3,13 @@ title: "Abhinavagupta — Master of Kashmir Shaivism and the Theory of Rasa"
 era: madhyakaal
 kab: { start: 950, end: 1016, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abhinavagupta", "Vasugupta", "Somananda", "Utpaladeva", "Lakshmanagupta", "Shambhunatha", "Kshemaraja"]
 kahan: ["Srinagar", "Kashmir", "Beerwah, Budgam", "Kannauj", "Jalandhar"]
 saar: "Abhinavagupta, who lived in Kashmir from about 950 to 1016 CE, is counted among India's greatest philosophers and aestheticians. He gave Kashmir Shaivism (Trika and Pratyabhijna) a systematic form in vast works such as the 'Tantraloka'. His commentary on Bharata's Natyashastra, the 'Abhinavabharati', and his 'Locana' on Anandavardhana's Dhvanyaloka set the direction of Indian rasa theory. He gave shanta rasa a philosophical foundation, and the end of his life is tied to a legend of vanishing into a cave."
+description: "Abhinavagupta (c. 950 to 1016 CE) systematised Kashmir Shaivism in the Tantraloka and set out the theory of rasa in his commentary on the Natyashastra."
+seoTitle: "Abhinavagupta: Kashmir Shaivism and Rasa Theory"
 tags: ["kashmir", "philosophy", "shaivism", "abhinavagupta", "rasa-theory", "sanskrit"]
 series: { id: harsh-se-tarain, order: 23 }
 sources:

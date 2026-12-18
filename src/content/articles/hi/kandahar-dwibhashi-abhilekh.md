@@ -3,11 +3,14 @@ title: कंधार का द्विभाषी अभिलेख — �
 era: prachin
 kab: { start: -260, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अशोक, चंद्रगुप्त मौर्य, सेल्यूकस प्रथम, उम्बेर्तो शेराटो]
 kahan: ["कंधार, अफ़ग़ानिस्तान", "चेहल ज़ीना (चिल ज़ीना)", अराकोसिया, काबुल संग्रहालय, तक्षशिला]
 saar: "1958 में अफ़ग़ानिस्तान के कंधार के पास चेहल ज़ीना की चट्टान पर अशोक का एक अभिलेख मिला, जो प्राकृत या ब्राह्मी में नहीं, बल्कि यूनानी और अरामी भाषाओं में लिखा है। लगभग 260 ईसा पूर्व का यह अभिलेख अशोक के सबसे पुराने ज्ञात अभिलेखों में है और बताता है कि राजा ने अभिषेक के दस साल बाद लोगों को 'धम्म' का मार्ग दिखाया। यूनानी पाठ में धम्म के लिए 'यूसेबिया' (धर्मपरायणता) शब्द चुना गया है। यह अभिलेख दिखाता है कि मौर्य साम्राज्य की पश्चिमी सीमा पर यूनानी और ईरानी भाषी लोग भी अशोक की प्रजा थे।"
+description: "1958 में कंधार के पास मिला अशोक का यूनानी-अरामी अभिलेख लगभग 260 ईसा पूर्व का है। इसमें अभिषेक के दस साल बाद धम्म का संदेश और पश्चिमी सीमा झलकती है।"
 tags: [ashoka, maurya, abhilekh, kandahar, afghanistan, yunani]
-series: { id: maurya-samrajya-ki-kahani, order: 16 }
+series: { id: maurya-samrajya-ki-kahani, order: 18 }
 sources:
   - title: "Kandahar Bilingual Rock Inscription — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription

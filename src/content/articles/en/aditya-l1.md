@@ -3,6 +3,8 @@ title: "Aditya-L1 — India's First Mission to the Sun"
 era: adhunik
 kab: { start: 2023, end: 2024, month: 9, day: 2, label: "2 September 2023 – 6 January 2024" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["ISRO", "Nigar Shaji", "S. Somanath", "Indian Institute of Astrophysics", "IUCAA", "Physical Research Laboratory"]
 kahan: ["Sriharikota", "Satish Dhawan Space Centre", "Lagrange point L1", "Bengaluru", "Pune", "Ahmedabad"]
 saar: "Aditya-L1 is India's first space-based solar mission. ISRO launched it from Sriharikota on 2 September 2023 on the PSLV-C57 rocket. After a journey of about four months, on 6 January 2024 it was placed in a halo orbit around the first Sun–Earth Lagrange point (L1), about 1.5 million kilometres from Earth, from where it watches the Sun without interruption. It carries seven scientific instruments."

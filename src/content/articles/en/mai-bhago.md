@@ -3,9 +3,13 @@ title: Mai Bhago and the Chali Mukte — The Forty Sikhs Who Returned at Khidran
 era: madhyakaal
 kab: { start: 1705, end: 1708, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mai Bhago (Mata Bhag Kaur)", "Guru Gobind Singh", "Bhai Mahan Singh", "Bhai Mallo Shah", "Bhai Nidhan Singh", "Chali Mukte"]
 kahan: ["Jhabal Kalan (Tarn Taran)", "Anandpur Sahib", "Khidrana (Sri Muktsar Sahib)", "Talwandi Sabo", "Nanded (Hazur Sahib)", "Janwada (Bidar)"]
 saar: "Mai Bhago, also called Mata Bhag Kaur, was a Sikh woman from the village of Jhabal in the Majha region. During the long siege of Anandpur, forty Sikhs had written a 'bedava' and left Guru Gobind Singh; Mai Bhago shamed them and brought them back to the Guru's service. Fighting the Mughal army at the pool of Khidrana (today Sri Muktsar Sahib), these forty were martyred, and the Guru tore up the bedava, calling them the 'Chali Mukte'. Mai Bhago survived though wounded and later served among the Guru's bodyguards."
+description: "Mai Bhago shamed forty Sikhs who had abandoned Guru Gobind Singh at Anandpur into returning. They fell at Khidrana di Dhab and were called the Chali Mukte."
+seoTitle: "Mai Bhago and the Forty Liberated Ones (Chali Mukte)"
 tags: ["sikh", "women", "muktsar", "guru-gobind-singh", "khalsa", "punjab"]
 series: { id: sikh-itihas, order: 14 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Vikram Samvat and Shaka Samvat"
 era: prachin
 kab: { start: -57, label: "57 BCE (the starting year of the Vikram Samvat)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vikramaditya (tradition)", "Kalakacharya", "Chashtana", "Rudrasimha I", "Chandragupta I", "Meghnad Saha"]
 kahan: ["Ujjain", "Malwa", "India", "Nepal"]
 saar: "Many eras were used to count years in India. The Vikram Samvat counts from 57 BCE and is still used in festivals and the panchang; the Shaka Samvat begins in 78 CE and has been the basis of India's national calendar since 1957. Other eras such as the Gupta era (319–320 CE) also help in understanding the dates of inscriptions."
+description: "Vikram Samvat counts from 57 BCE and Shaka Samvat from 78 CE; the Shaka era is the base of India's national calendar since 1957. Other eras are covered too."
 tags: ["chronology", "samvat", "panchang", "inscriptions", "gupta", "malwa", "ancient-india"]
 series: { id: maurya-se-gupta, order: 9 }
 sources:

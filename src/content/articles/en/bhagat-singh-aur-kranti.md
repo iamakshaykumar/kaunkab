@@ -4,9 +4,12 @@ seoTitle: "Bhagat Singh and the Revolutionaries (1928–31)"
 era: adhunik
 kab: { start: 1928, end: 1931, month: 3, day: 23 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhagat Singh", "Chandrashekhar Azad", "Sukhdev Thapar", "Shivaram Rajguru", "Batukeshwar Dutt", "Jatin Das"]
 kahan: ["Lahore", "Delhi (Central Assembly)", "Feroz Shah Kotla", "Kanpur"]
 saar: "The HSRA, formed in 1928 under the leadership of Chandrashekhar Azad and Bhagat Singh, gave the freedom struggle the immortal slogan 'Inquilab Zindabad' and a socialist ideology. On 23 March 1931 Bhagat Singh, Sukhdev and Rajguru made history by cheerfully kissing the hangman's noose."
+description: "Azad and Bhagat Singh formed the HSRA in 1928, popularising 'Inquilab Zindabad'. Bhagat Singh, Sukhdev and Rajguru were hanged on 23 March 1931."
 tags: ["freedom-struggle", "bhagat-singh", "revolution", "hsra"]
 series: { id: krantikari-andolan, order: 15 }
 sources:

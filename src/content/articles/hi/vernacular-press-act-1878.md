@@ -1,8 +1,11 @@
 ---
 title: वर्नाक्यूलर प्रेस एक्ट 1878 — भारतीय भाषाओं के अख़बारों पर लगाम
+seoTitle: "वर्नाक्यूलर प्रेस एक्ट 1878: कारण, प्रावधान, निरसन"
 era: adhunik
 kab: { start: 1878, end: 1882, month: 3, day: 14, label: "14 मार्च 1878 – 1882" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लॉर्ड लिटन, लॉर्ड रिपन, शिशिर कुमार घोष, मोतीलाल घोष, सुरेंद्रनाथ बनर्जी, द्वारकानाथ विद्याभूषण]
 kahan: [कलकत्ता, बंगाल, "ब्रिटिश भारत"]
 saar: 14 मार्च 1878 को वायसराय लॉर्ड लिटन की परिषद ने वर्नाक्यूलर प्रेस एक्ट पारित किया, जो केवल भारतीय भाषाओं के अख़बारों पर लागू होता था। इसके तहत ज़िला मजिस्ट्रेट प्रकाशकों से ज़मानत ले सकता था, आपत्तिजनक सामग्री पर ज़मानत ज़ब्त कर सकता था और उसके फ़ैसले के विरुद्ध अदालत में अपील नहीं हो सकती थी। अंग्रेज़ी अख़बार इससे मुक्त थे, इसलिए इसे भेदभावपूर्ण 'गैगिंग एक्ट' कहा गया। लॉर्ड रिपन के समय 1882 में यह क़ानून रद्द हुआ।
@@ -16,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Amrita_Bazar_Patrika
   - title: "George Robinson, 1st Marquess of Ripon — Wikipedia"
     url: https://en.wikipedia.org/wiki/George_Robinson,_1st_Marquess_of_Ripon
+  - title: "Vernacular Press Act, 1878 — Vajiram & Ravi"
+    url: https://vajiramandravi.com/upsc-exam/vernacular-press-act/
+  - title: "Bipan Chandra et al., India's Struggle for Independence (Penguin, 1988)"
 image:
   src: /images/lekh/vernacular-press-act-1878.webp
   alt: "वायसराय लॉर्ड लिटन का उन्नीसवीं सदी का उत्कीर्ण चित्र — घनी दाढ़ी, लंबा कोट और हाथ में मुड़ा हुआ काग़ज़"

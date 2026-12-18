@@ -4,6 +4,8 @@ seoTitle: "Raja Ravi Varma (1848–1906): Painter"
 era: adhunik
 kab: { start: 1848, end: 1906, month: 4, day: 29, label: "29 April 1848 – 2 October 1906" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raja Ravi Varma", "C. Raja Raja Varma", "Ayilyam Thirunal", "Theodore Jensen", "Fritz Schleicher"]
 kahan: ["Kilimanoor (Kerala)", "Thiruvananthapuram", "Ghatkopar (Bombay)", "Malavli (near Lonavala)", "Baroda"]
 saar: "Born at Kilimanoor in Kerala, Raja Ravi Varma (1848–1906) created a new artistic tradition by combining the European oil-painting style with Indian subjects. His paintings of episodes from the Ramayana and Mahabharata, of heroines such as Shakuntala and Damayanti, and of gods and goddesses became hugely popular. His lithographic press, started in Bombay in 1894, made cheap colour prints (oleographs) of these paintings and carried them into ordinary homes, changing Indian visual culture for ever."

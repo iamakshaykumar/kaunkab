@@ -3,9 +3,13 @@ title: "The Keeladi Excavations — A Sangam-Age Urban Settlement on the Vaigai"
 era: prachin
 kab: { start: -580, end: 100, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["K. Amarnath Ramakrishna", "Archaeological Survey of India", "Tamil Nadu State Department of Archaeology", "T. Udhayachandran"]
 kahan: ["Keeladi", "Sivaganga district", "Madurai", "Vaigai River", "Konthagai, Agaram and Manalur"]
 saar: "Excavations running since 2015 at the village of Keeladi (Keezhadi) on the bank of the Vaigai River, about 12 kilometres from Madurai in Tamil Nadu's Sivaganga district, have uncovered brick buildings, wells, drains, ornaments and thousands of objects. Pottery found here carries people's names inscribed in the Tamil-Brahmi script. A 2019 report of the Tamil Nadu Archaeology Department dated one sample to about 580 BCE, starting a new debate on the history of urbanisation and literacy in South India. Scholars still disagree about these dates and how to interpret them."
+description: "Digs since 2015 at Keeladi near Madurai found brick buildings, wells and pottery with Tamil-Brahmi writing, showing a Sangam-age urban settlement on the Vaigai."
+seoTitle: "Keeladi Excavations: Sangam-Age City on the Vaigai"
 tags: ["keeladi", "sangam", "tamil-brahmi", "archaeology", "tamil-nadu", "madurai", "vaigai"]
 series: { id: prachin-dakshin-bharat, order: 1 }
 sources:

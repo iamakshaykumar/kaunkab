@@ -3,9 +3,12 @@ title: "Bahadur Shah Zafar — The Last Mughal Emperor"
 era: adhunik
 kab: { start: 1837, end: 1862, month: 11, day: 7, label: "1837–1857 (reign); died: 7 November 1862" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bahadur Shah Zafar", "Akbar Shah II", "Zinat Mahal", "William Hodson", "Mirza Mughal", "Ibrahim Zauq", "Mirza Ghalib"]
 kahan: ["Delhi", "Red Fort", "Humayun's Tomb", "Rangoon (Yangon, Myanmar)"]
 saar: "Bahadur Shah Zafar, who came to the throne in 1837, was an emperor in name only, his authority confined to the Red Fort. In May 1857 the rebel sepoys declared him their leader. After the fall of Delhi he was captured on 20 September 1857, tried in the Red Fort in 1858 and exiled to Rangoon, where he died on 7 November 1862. He was also a sensitive Urdu poet."
+description: "Bahadur Shah Zafar, emperor from 1837, became the rebels' leader in May 1857. He was captured on 20 September 1857, exiled to Rangoon and died there in 1862."
 tags: ["mughal-empire", "revolt-of-1857", "freedom-struggle", "british-rule", "delhi", "literature"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 22 }
 sources:

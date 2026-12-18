@@ -3,9 +3,13 @@ title: "The Liberation of Dadra and Nagar Haveli — The End of Portuguese Rule 
 era: adhunik
 kab: { start: 1954, end: 1961 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Francis Mascarenhas", "Viman Sardesai", "Raja Wakankar", "Prabhakar Sinari", "Appasaheb Karmalkar", "Virgílio Fidalgo"]
 kahan: ["Dadra", "Naroli", "Silvassa", "Daman", "Goa", "Khanvel"]
 saar: "Dadra and Nagar Haveli were two small Portuguese territories on the border of Gujarat and Maharashtra, surrounded on all sides by Indian territory. In July–August 1954, Goan freedom organisations, RSS and other volunteers and local Adivasis took over the Portuguese posts there, and Silvassa was liberated on 2 August 1954. For seven years a 'Varishta Panchayat' ran it independently, and in 1961 it became a Union Territory of India through the Tenth Constitutional Amendment."
+description: "In July-August 1954, Goan organisations, volunteers and local tribals seized Portuguese posts and freed Dadra and Nagar Haveli. Read the full story."
+seoTitle: "Liberation of Dadra and Nagar Haveli (1954)"
 tags: ["dadra-nagar-haveli", "portuguese", "liberation-struggle", "silvassa", "goa", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 23 }
 sources:

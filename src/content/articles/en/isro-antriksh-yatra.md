@@ -1,12 +1,15 @@
 ---
 title: "India's Space Journey: From Thumba to Aryabhata (1962–1984)"
-seoTitle: "India's Space Journey: Thumba to Aryabhata"
 era: adhunik
 kab: { start: 1963, end: 1984, month: 11, day: 21, label: "1962–1984" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vikram Sarabhai", "Homi Bhabha", "Jawaharlal Nehru", "H. G. S. Murthy", "A. P. J. Abdul Kalam", "Udupi Ramachandra Rao", "Rakesh Sharma"]
 kahan: ["Thumba (Thiruvananthapuram, Kerala)", "Sriharikota (Andhra Pradesh)", "Kapustin Yar (Soviet Union)", "Bengaluru", "Ahmedabad"]
 saar: "The Indian National Committee for Space Research (INCOSPAR), formed in 1962 on Vikram Sarabhai's initiative, launched its first rocket from Thumba in Kerala on 21 November 1963. ISRO was formed in 1969, the first satellite Aryabhata reached space in 1975, the indigenous SLV-3 placed the Rohini satellite in orbit in 1980, and in 1984 Rakesh Sharma became the first Indian to go to space."
+description: "From INCOSPAR (1962) and the first Thumba rocket (21 November 1963) to ISRO (1969), Aryabhata (1975), SLV-3 (1980) and Rakesh Sharma's 1984 flight."
+seoTitle: "India's Space Journey: Thumba to Aryabhata"
 tags: ["independent-india", "isro", "space", "science", "vikram-sarabhai", "aryabhata-satellite", "thumba"]
 series: { id: badalta-bharat, order: 5 }
 sources:

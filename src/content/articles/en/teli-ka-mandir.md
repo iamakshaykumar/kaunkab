@@ -3,9 +3,12 @@ title: Teli ka Mandir — Gwalior Fort's Unique Barrel-Roofed Temple
 era: madhyakaal
 kab: { start: 750, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gurjara-Pratihara dynasty", "Mihira Bhoja", "Iltutmish", "Major Keith", "Alexander Cunningham"]
 kahan: ["Gwalior Fort", "Gwalior (Gopagiri)", "Madhya Pradesh"]
 saar: "Standing inside Gwalior Fort, the Teli ka Mandir dates from about the 8th century and counts among the tallest structures on the fort hill. Its sanctum is rectangular and its roof ends in a long, rounded barrel or boat-like (valabhi) vault, which is rare in north India. It carries signs of all three traditions — Shaiva, Vaishnava and Shakta. It was damaged in the attack of 1232, and in 1881–83 the British officer Major Keith had it repaired."
+description: "Gwalior Fort's Teli ka Mandir dates from about the 8th century. Its long, rounded valabhi roof is rare in north India, and it is among the fort's tallest."
 tags: ["temple", "architecture", "gwalior", "pratihara", "madhya-pradesh", "nagara"]
 series: { id: mandir-sthapatya, order: 5 }
 sources:

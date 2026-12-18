@@ -3,9 +3,13 @@ title: "The Somnath Temple — Destructions, Rebuildings and the New Temple of 1
 era: madhyakaal
 kab: { start: 1026, end: 1951 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahmud of Ghazni", "Bhima I", "Kumarapala", "Ahilyabai Holkar", "Sardar Vallabhbhai Patel", "K. M. Munshi", "Dr. Rajendra Prasad"]
 kahan: ["Prabhas Patan, Gujarat", "Veraval", "Saurashtra", "Junagadh"]
 saar: "Located at Prabhas Patan on the coast of Gujarat, Somnath is regarded as the first of the twelve jyotirlingas of Shiva. From Mahmud of Ghazni's attack in 1026 to Aurangzeb's order of 1706, the temple was broken down several times and each time rose again in some form. Around 1783 Ahilyabai Holkar built a new temple nearby. After independence, on Sardar Patel's initiative, a new temple was built with public contributions, in which President Rajendra Prasad consecrated the jyotirlinga on 11 May 1951."
+description: "Somnath at Prabhas Patan, Gujarat, is counted the first of Shiva's twelve jyotirlingas. Broken from 1026 and often rebuilt, a new temple was consecrated in 1951."
+seoTitle: "Somnath Temple: 1026 Attack, Rebuilding and 1951"
 tags: ["somnath", "jyotirlinga", "gujarat", "temple-architecture", "sardar-patel", "reconstruction"]
 series: { id: mandir-sthapatya, order: 14 }
 sources:

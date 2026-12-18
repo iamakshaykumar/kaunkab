@@ -3,6 +3,8 @@ title: "The India-US Civil Nuclear Agreement (2005–2008)"
 era: adhunik
 kab: { start: 2005, end: 2008, month: 7, day: 18, label: "18 July 2005 (joint statement) – 10 October 2008 (agreement signed)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Manmohan Singh", "George W. Bush", "Pranab Mukherjee", "Condoleezza Rice", "Left Front", "Nuclear Suppliers Group"]
 kahan: ["Washington", "Hyderabad House, New Delhi", "Vienna (IAEA and NSG)", "Lok Sabha"]
 saar: "On 18 July 2005 Prime Minister Manmohan Singh and US President George W. Bush agreed on civil nuclear cooperation. Under it India agreed to separate its civil and military nuclear facilities and place its civil reactors under international safeguards, and in return the way opened for international trade in nuclear fuel and technology with India. After political upheaval, including the withdrawal of support by the Left parties and a confidence vote in the Lok Sabha, the Nuclear Suppliers Group (NSG) granted India a special waiver on 6 September 2008, and the '123 Agreement' was signed on 10 October 2008."

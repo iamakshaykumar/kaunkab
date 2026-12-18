@@ -3,9 +3,12 @@ title: "Banda Singh Bahadur (1708–1716)"
 era: madhyakaal
 kab: { start: 1708, end: 1716 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Banda Singh Bahadur", "Guru Gobind Singh", "Wazir Khan", "Farrukhsiyar", "Ajay Singh"]
 kahan: ["Nanded", "Samana", "Chappar Chiri", "Sirhind", "Lohgarh", "Gurdas Nangal", "Delhi"]
 saar: "After meeting Guru Gobind Singh at Nanded in 1708, the Bairagi ascetic Madho Das became 'Banda Singh Bahadur', returned to Punjab and challenged Mughal power. Conquering Sirhind in 1710, he made Lohgarh his capital, issued his own coins and gave peasants rights to the land. In 1716 he was executed in Delhi."
+description: "After meeting Guru Gobind Singh in 1708, Madho Das became Banda Singh Bahadur. He took Sirhind in 1710, made Lohgarh his capital and was executed in 1716."
 tags: ["sikh-history", "mughal-empire", "punjab", "peasants", "sirhind"]
 series: { id: sikh-itihas, order: 15 }
 sources:

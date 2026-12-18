@@ -3,9 +3,13 @@ title: "Potti Sriramulu and Andhra State — A Fast That Changed India's Map"
 era: adhunik
 kab: { start: 1952, end: 1953 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Potti Sriramulu", "Jawaharlal Nehru", "Tanguturi Prakasam", "Bulusu Sambamurti", "Pattabhi Sitaramayya", "Mahatma Gandhi"]
 kahan: ["Madras", "Kurnool", "Nellore", "Vijayawada", "Anakapalle", "Rayalaseema", "Coastal Andhra"]
 saar: "On 19 October 1952 the Gandhian activist Potti Sriramulu began a fast unto death in Madras demanding a separate Telugu-speaking Andhra state, and he died about 58 days later in December 1952. Because of the fierce agitation that followed his death, Nehru announced the creation of Andhra State on 19 December 1952. Andhra State came into being on 1 October 1953 with Kurnool as its capital, and it is regarded as the first state of independent India formed on the basis of language."
+description: "Potti Sriramulu's fast unto death (19 October-15 December 1952) and the creation of Andhra State on 1 October 1953, the first state formed on linguistic lines."
+seoTitle: "Potti Sriramulu and Andhra State (1952-53): Fast, Outcome"
 tags: ["andhra", "potti-sriramulu", "language", "states", "hunger-strike", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 20 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Andhra_movement
   - title: "Sribagh Pact — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sribagh_Pact
+  - title: "Jairam Ramesh: What the history of India's states can teach us about dividing Uttar Pradesh — Scroll.in"
+    url: https://scroll.in/article/909436/jairam-ramesh-a-potted-history-of-reorganising-indias-states-and-why-uttar-pradesh-should-be-next
 image:
   src: /images/lekh/potti-sriramulu-andhra.webp
   alt: "A black-and-white photograph of Potti Sriramulu from about the 1930s: the face of a thin man with short hair, a shawl wrapped round his shoulders, looking straight ahead"

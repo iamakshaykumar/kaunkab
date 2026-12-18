@@ -3,9 +3,13 @@ title: "The Interim Government (September 1946) — The First Government of Indi
 era: adhunik
 kab: { start: 1946, month: 9, day: 2, end: 1947 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Vallabhbhai Patel", "Liaquat Ali Khan", "Lord Wavell", "Lord Mountbatten", "Rajendra Prasad", "Jogendra Nath Mandal", "Muhammad Ali Jinnah"]
 kahan: ["Viceroy's House, New Delhi", "Calcutta"]
 saar: "Under the Cabinet Mission plan, on 2 September 1946 the Viceroy's Executive Council was turned into an interim government of Indian leaders, in which Jawaharlal Nehru, as its Vice-President, played what was almost the role of prime minister. The Muslim League at first stayed out and joined on 26 October 1946; Liaquat Ali Khan became Finance Member. The constant tussle between the Congress and the League inside the shared government showed how hard it was to govern together. This government lasted until 15 August 1947, when India and Pakistan became two independent dominions."
+seoTitle: "Interim Government of 1946: Nehru, Muslim League, Outcome"
+description: "The Interim Government of 2 September 1946: Nehru's Indian-led cabinet, the Muslim League joining on 26 October, and Congress-League friction until 1947."
 tags: ["freedom-struggle", "nehru", "patel", "muslim-league", "cabinet-mission", "partition"]
 series: { id: azadi-ki-raah, order: 56 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Direct_Action_Day
   - title: "Liaquat Ali Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Liaquat_Ali_Khan
+  - title: "Remembering the time Nehru and Jinnah were forced to work together a year before independence — Scroll.in"
+    url: https://scroll.in/video/321/remembering-the-time-nehru-and-jinnah-were-forced-to-work-together-a-year-before-independence
 image:
   src: /images/lekh/antarim-sarkar-1946.webp
   alt: "2 September 1946, New Delhi: members of the Interim Government in white dhoti-kurta, achkan and Gandhi caps standing in a row on the steps outside the Council Room of Viceroy's House just before the swearing-in (black-and-white photograph)"

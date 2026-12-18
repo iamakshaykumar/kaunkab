@@ -3,9 +3,13 @@ title: "The Adil Shahis of Bijapur — From Yusuf Adil Shah to Ibrahim II"
 era: madhyakaal
 kab: { start: 1490, end: 1627 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yusuf Adil Shah", "Ismail Adil Shah", "Ibrahim Adil Shah I", "Ali Adil Shah I", "Chand Bibi", "Ibrahim Adil Shah II", "Firishta", "Krishnadevaraya"]
 kahan: ["Bijapur", "Goa", "Raichur", "Talikota", "Nauraspur", "Ibrahim Rauza"]
 saar: "Yusuf Adil Shah, a governor of the Bahmani Sultanate, laid the foundation of the independent Adil Shahi sultanate at Bijapur around 1490. This dynasty fought Vijayanagara and the Portuguese, took part in the battle of Talikota in 1565 and saw several swings between Shia and Sunni policies. In the time of Ibrahim Adil Shah II (1580–1627) Bijapur became a great centre of music, the Dakhni language, painting and architecture. The sultanate came to an end with Aurangzeb's conquest in 1686."
+seoTitle: "Adil Shahi Sultanate of Bijapur (1490-1686): History"
+description: "The Adil Shahi sultanate of Bijapur (c. 1490-1686): from Yusuf Adil Shah to Ibrahim II, Talikota, Dakhni culture, Ibrahim Rauza and Aurangzeb's conquest."
 tags: ["adil-shahi", "bijapur", "deccan-sultanates", "ibrahim-adil-shah-ii", "talikota", "karnataka", "bahmani", "dakhni"]
 series: { id: dakshin-ke-rajvansh, order: 27 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ali_Adil_Shah_I
   - title: "Ibrahim Adil Shah II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ibrahim_Adil_Shah_II
+  - title: "Ibrahim Rauza, Vijayapura — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/karnataka/vijayapura/ibrahim-rauza
+  - title: "Vijayapura Fort — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/karnataka/vijayapura/vijayapura-fort
 image:
   src: /images/lekh/adilshahi-bijapur.webp
   alt: "The Ibrahim Rauza at Bijapur: rounded, clipped green bushes on both sides of a red gravel path, in front a gateway with two tall minarets, and to its left the tomb with a large dome and to its right the mosque with a smaller dome"

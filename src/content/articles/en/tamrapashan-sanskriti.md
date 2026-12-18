@@ -1,12 +1,15 @@
 ---
 title: Chalcolithic Cultures — The Farming Villages of Ahar, Malwa and Jorwe
-seoTitle: "Chalcolithic Cultures: Ahar, Malwa, Jorwe"
 era: prachin
 kab: { start: -2000, end: -700, circa: true, label: "c. 2000 – 700 BCE (dates differ for each culture; some sites are even older)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["H. D. Sankalia", "M. K. Dhavalikar", "Z. D. Ansari"]
 kahan: ["Ahar and Gilund (Rajasthan)", "Navdatoli and Kayatha (Madhya Pradesh)", "Inamgaon and Daimabad (Maharashtra)"]
 saar: "Alongside and after the Harappan cities, farming communities that used copper as well as stone tools flourished in western and central India. The Ahar-Banas culture of Rajasthan, the Malwa culture of Madhya Pradesh and the Jorwe culture of Maharashtra are leading examples of these 'Chalcolithic' cultures."
+seoTitle: "Chalcolithic Cultures: Ahar, Malwa, Jorwe"
+description: "Chalcolithic cultures of India: Ahar-Banas in Rajasthan, Malwa in Madhya Pradesh and Jorwe in Maharashtra, farming villages using copper and stone."
 tags: ["chalcolithic", "archaeology", "agriculture", "rajasthan", "maharashtra", "madhya-pradesh", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 20 }
 sources:

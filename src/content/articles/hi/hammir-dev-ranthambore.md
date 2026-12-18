@@ -3,9 +3,12 @@ title: हम्मीरदेव चौहान और रणथंभौर 
 era: madhyakaal
 kab: { start: 1283, end: 1301, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [हम्मीरदेव चौहान, जैत्रसिंह, अलाउद्दीन ख़िलजी, जलालुद्दीन ख़िलजी, उलुग ख़ाँ, नुसरत ख़ाँ, मुहम्मद शाह (मंगोल), रतिपाल, रणमल, रंगदेवी, अमीर ख़ुसरो, नयचंद्र सूरि]
 kahan: ["रणथंभौर (सवाई माधोपुर, राजस्थान)", झाइन, मालवा, दिल्ली, हिंदूवाट घाटी]
 saar: रणथंभौर के चौहान राजा हम्मीरदेव (लगभग 1283–1301) ने दिल्ली के ख़िलजी सुल्तानों का डटकर सामना किया। जलालुद्दीन ख़िलजी के हमले विफल रहे, पर 1299 में विद्रोही मंगोल सैनिकों को शरण देने के बाद अलाउद्दीन ख़िलजी ने रणथंभौर को घेर लिया। महीनों के घेरे, अकाल और अपने सेनापतियों के दलबदल के बाद जुलाई 1301 में हम्मीर अंतिम युद्ध में मारे गए और क़िला सल्तनत के हाथ चला गया।
+description: "हम्मीरदेव चौहान और रणथंभौर का घेरा: मंगोल शरणार्थियों को शरण, अलाउद्दीन ख़िलजी का आक्रमण, भीषण अकाल और जुलाई 1301 में क़िले का पतन।"
 tags: [hammir-dev, ranthambore, chauhan-vansh, alauddin-khilji, dilli-saltanat, rajasthan, rajput]
 series: { id: kshetriya-shaktiyan, order: 4 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1301)
   - title: "Ranthambore Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ranthambore_Fort
+  - title: "Hill Forts of Rajasthan — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/247
+  - title: "K. S. Lal, History of the Khaljis, 1290-1320 (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.98691
 image:
   src: /images/lekh/hammir-dev-ranthambore.webp
   alt: "रणथंभौर राष्ट्रीय उद्यान के जंगल से दिखता रणथंभौर का क़िला: ऊँची चट्टानी पहाड़ी की चोटी पर फैली पत्थर की लंबी प्राचीर और गोल बुर्ज, नीचे सूखी झाड़ियाँ और हरे पेड़"

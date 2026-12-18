@@ -3,11 +3,15 @@ title: Abdul Qadir Badauni — The Critical Historian of Akbar's Court
 era: madhyakaal
 kab: { start: 1540, end: 1615, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abdul Qadir Badauni", "Akbar", "Abu'l-Fazl", "Faizi", "Jahangir", "Raja Man Singh"]
 kahan: ["Badaun", "Fatehpur Sikri", "Agra", "Haldighati", "Lahore"]
 saar: "Abdul Qadir Badauni (1540–c. 1615) was a scholar, translator and historian at Akbar's court. At Akbar's command he translated the Ramayana into Persian and also took part in translating the Mahabharata (the Razmnama). But his most famous work is the 'Muntakhab-ut-Tawarikh', which he wrote in secret and in which he sharply criticised Akbar's religious policies. Read alongside Abu'l-Fazl's official history, the 'Akbarnama', it shows another picture of Akbar's age."
+description: "Abdul Qadir Badauni (1540 to c. 1615), a scholar at Akbar's court, translated the Ramayana into Persian and wrote the critical Muntakhab-ut-Tawarikh."
+seoTitle: "Abdul Qadir Badauni (1540–c. 1615): Akbar's Critic"
 tags: ["mughal", "akbar", "historian", "persian", "literature", "translation"]
-series: { id: mughal-samrajya-ka-uday, order: 17 }
+series: { id: mughal-samrajya-ka-uday, order: 18 }
 sources:
   - title: "Abdul Qadir Badayuni — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abdul_Qadir_Badayuni

@@ -3,9 +3,12 @@ title: भास के नाटक — स्वप्नवासवदत्
 era: prachin
 kab: { start: 100, end: 300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [भास, कालिदास, राजशेखर, टी. गणपति शास्त्री, उदयन, वासवदत्ता, यौगंधरायण, पद्मावती]
 kahan: [त्रिवेंद्रम (तिरुवनंतपुरम), केरल, "उज्जयिनी (अवंति)", "कौशांबी (वत्स)", "मगध"]
 saar: भास संस्कृत के सबसे पुराने ज्ञात नाटककारों में हैं, जिनका नाम कालिदास ने स्वयं आदर से लिया था, पर उनके नाटक सदियों तक खोए रहे। बीसवीं सदी की शुरुआत में त्रिवेंद्रम के विद्वान टी. गणपति शास्त्री को केरल में ताड़पत्र पांडुलिपियों में तेरह नाटक मिले, जिन्हें उन्होंने 1912 से 'त्रिवेंद्रम संस्कृत ग्रंथमाला' में भास के नाम से प्रकाशित किया। इनमें 'स्वप्नवासवदत्तम्' सबसे प्रसिद्ध है, और 'ऊरुभंग' व 'कर्णभार' संस्कृत के दुर्लभ दुखांत नाटक हैं। इन नाटकों के लेखक और समय को लेकर विद्वानों में आज भी मतभेद है।
+description: "भास के नाटक: 1912 से प्रकाशित तेरह नाटकों की पांडुलिपियाँ जो टी. गणपति शास्त्री को त्रिवेंद्रम में मिलीं, स्वप्नवासवदत्तम्, ऊरुभंग और लेखक-काल पर बहस।"
 tags: [natak, sanskrit, sahitya, kerala, koodiyattam]
 series: { id: prachin-gyan-aur-kala, order: 13 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Svapnavasavadattam
   - title: "T. Ganapati Sastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/T._Ganapati_Sastri
+  - title: "Bhasa — Sahapedia"
+    url: http://www.sahapedia.org/bhasa
+  - title: "Bhasa: A Literary Rebel of the Ancient World — Live History India"
+    url: https://www.livehistoryindia.com/story/history-daily/bhasa
 image:
   src: /images/lekh/bhas-ke-natak.webp
   alt: "कूडियाट्टम की प्रस्तुति 'बालिवधम्' का दृश्य: सुनहरे मुकुट, लाल-सफ़ेद गोल आभामंडल, हरे चेहरे पर सफ़ेद-लाल रंग-सज्जा और भूरे रोएँदार वस्त्रों में एक वानर पात्र के रूप में अभिनेता, बाईं ओर जलता हुआ पीतल का दीपक, और पीछे काले पर्दे के आगे बड़े मिट्टी के मिझावु ढोल बजाते कलाकार"

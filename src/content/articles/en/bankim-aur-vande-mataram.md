@@ -3,9 +3,12 @@ title: "Bankim Chandra, Anandamath and 'Vande Mataram'"
 era: adhunik
 kab: { start: 1882, end: 1950 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bankim Chandra Chattopadhyay", "Rabindranath Tagore", "Aurobindo Ghose", "Rajendra Prasad"]
 kahan: ["Kanthalpara (Naihati, West Bengal)", "Calcutta (Kolkata)", "Bengal"]
 saar: "The Bengali novelist Bankim Chandra Chattopadhyay wrote the song 'Vande Mataram' in the 1870s and included it in his 1882 novel 'Anandamath'. In the Swadeshi movement the song became a slogan of freedom, and on 24 January 1950 the Constituent Assembly gave its first two stanzas equal honour with the national anthem 'Jana Gana Mana'."
+description: "Bankim Chandra Chatterjee wrote 'Vande Mataram' and included it in Anandamath (1882); it became a Swadeshi slogan and won equal honour with the anthem in 1950."
 tags: ["vande-mataram", "bengali-literature", "bengal-renaissance", "nationalism", "freedom-struggle", "bengal"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 11 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Vande_Mataram
   - title: "Anandamath — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anandamath
+  - title: "Constituent Assembly Debates, 24 January 1950 (statement on the National Anthem) — Indian Kanoon"
+    url: https://indiankanoon.org/doc/1810361/
 image:
   src: /images/lekh/bankim-aur-vande-mataram.webp
   alt: "An old black-and-white portrait of Bankim Chandra Chattopadhyay — wearing a striped round turban and a dark robe, looking straight ahead"

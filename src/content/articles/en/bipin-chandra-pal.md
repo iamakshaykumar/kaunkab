@@ -3,6 +3,8 @@ title: "Bipin Chandra Pal — the 'Pal' of 'Lal-Bal-Pal'"
 era: adhunik
 kab: { start: 1858, end: 1932, month: 11, day: 7, label: "7 November 1858 – 20 May 1932" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bipin Chandra Pal", "Lala Lajpat Rai", "Bal Gangadhar Tilak", "Aurobindo Ghose", "Mahatma Gandhi", "V. O. Chidambaram Pillai"]
 kahan: ["Poil (Sylhet, now Bangladesh)", "Calcutta", "Lahore", "Madras", "Buxar jail", "London"]
 saar: "Born on 7 November 1858 in Sylhet (now Bangladesh), Bipin Chandra Pal was a fiery orator, journalist and social reformer, counted with Lala Lajpat Rai and Bal Gangadhar Tilak in the Extremist trio 'Lal-Bal-Pal'. In opposition to the Partition of Bengal he preached swadeshi, boycott and national education. In 1907 he was jailed for six months for refusing to testify against Aurobindo Ghose in the 'Bande Mataram' case. He died in Calcutta on 20 May 1932."

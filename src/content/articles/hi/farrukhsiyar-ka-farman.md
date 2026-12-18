@@ -3,11 +3,15 @@ title: फ़र्रुख़सियर का फ़रमान (1717) —
 era: madhyakaal
 kab: { start: 1717 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [फ़र्रुख़सियर, जॉन सरमन, विलियम हैमिल्टन, ख़्वाजा सरहद, मुर्शिद क़ुली ख़ाँ, सैयद अब्दुल्ला ख़ाँ]
 kahan: [दिल्ली, कलकत्ता, मुर्शिदाबाद, बंगाल, बंबई, मद्रास]
 saar: 1717 में मुग़ल बादशाह फ़र्रुख़सियर ने अंग्रेज़ ईस्ट इंडिया कंपनी को फ़रमान देकर बंगाल में केवल 3,000 रुपये सालाना के बदले बिना चुंगी व्यापार की छूट दी। आगे चलकर इसी छूट के दुरुपयोग ने बंगाल के नवाबों और कंपनी के बीच टकराव की ज़मीन तैयार की।
+description: "1717 में मुग़ल बादशाह फ़र्रुख़सियर ने ईस्ट इंडिया कंपनी को बंगाल में 3,000 रुपये सालाना के बदले बिना चुंगी व्यापार की छूट दी, जो आगे टकराव की जड़ बनी।"
+seoTitle: "फ़र्रुख़सियर का फ़रमान (1717): कंपनी को बंगाल में छूट"
 tags: [east-india-company, mughal-samrajya, bangal, vyapar, farrukhsiyar, angrezi-shasan]
-series: { id: mughal-shikhar-aur-patan, order: 26 }
+series: { id: mughal-shikhar-aur-patan, order: 27 }
 sources:
   - title: "Farrukh Siyar's Farman — Banglapedia"
     url: https://en.banglapedia.org/index.php/Farrukh_Siyar%E2%80%99s_Farman

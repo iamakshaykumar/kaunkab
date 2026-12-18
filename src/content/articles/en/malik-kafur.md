@@ -3,9 +3,12 @@ title: "Malik Kafur's Southern Campaigns (1308–1311)"
 era: madhyakaal
 kab: { start: 1308, end: 1311, label: "1308–1311 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Malik Kafur", "Alauddin Khalji", "Ramachandra", "Prataparudra", "Veera Ballala III", "Sundara Pandya", "Vira Pandya", "Amir Khusrau"]
 kahan: ["Devagiri", "Warangal", "Dwarasamudra", "Madurai", "Khambhat", "Delhi"]
 saar: "Between 1308 and 1311, Alauddin Khalji's commander Malik Kafur raided the territories of the Yadavas of Devagiri, the Kakatiyas of Warangal, the Hoysalas of Dwarasamudra and the Pandyas of Madurai. The aim of these campaigns was not to conquer the south directly, but to collect huge wealth and annual tribute from its kings."
+description: "From 1308 to 1311 Alauddin Khalji's general Malik Kafur raided Devagiri, Warangal, Dwarasamudra and Madurai. The goal was treasure and tribute, not conquest."
 tags: ["malik-kafur", "khalji-dynasty", "delhi-sultanate", "south-india", "deccan", "war"]
 series: { id: dilli-saltanat-ki-kahani, order: 18 }
 sources:

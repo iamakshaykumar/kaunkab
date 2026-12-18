@@ -1,14 +1,17 @@
 ---
 title: "Maharaja Suraj Mal — Bharatpur and the Rise of Jat Power (1755–1763)"
-seoTitle: "Maharaja Suraj Mal of Bharatpur"
 era: madhyakaal
 kab: { start: 1755, end: 1763 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharaja Suraj Mal", "Badan Singh", "Jawahar Singh", "Safdarjung", "Khanderao Holkar", "Sadashivrao Bhau", "Najib-ud-Daula"]
 kahan: ["Bharatpur", "Deeg", "Kumher", "Agra", "Govardhan, Mathura", "Hindon River"]
 saar: "Suraj Mal, son of Badan Singh, made Bharatpur a major power of North India in the mid-eighteenth century. His Lohagarh fort was considered unconquerable, in 1761 he captured the fort of Agra, and he gave shelter to Maratha soldiers returning after Panipat. On 25 December 1763 he died in a clash with the Rohillas near the Hindon River."
+description: "Suraj Mal made Bharatpur a major power in the mid-1700s. Learn about Lohagarh fort, the 1761 capture of Agra, and his death near the Hindon on 25 December 1763."
+seoTitle: "Maharaja Suraj Mal (1755–1763): Bharatpur and Jat Power"
 tags: ["jat", "bharatpur", "rajasthan", "mughal-decline", "maratha", "war"]
-series: { id: mughal-shikhar-aur-patan, order: 32 }
+series: { id: mughal-shikhar-aur-patan, order: 33 }
 sources:
   - title: "Suraj Mal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Suraj_Mal

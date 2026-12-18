@@ -3,6 +3,8 @@ title: गुप्त काल
 era: prachin
 kab: { start: 320, end: 550, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [चंद्रगुप्त प्रथम, समुद्रगुप्त, चंद्रगुप्त द्वितीय, कुमारगुप्त प्रथम, स्कंदगुप्त, कालिदास, आर्यभट, हरिषेण, फ़ाह्यान]
 kahan: [पाटलिपुत्र, उज्जैन, प्रयाग, नालंदा, देवगढ़, उदयगिरि]

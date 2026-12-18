@@ -4,6 +4,8 @@ seoTitle: "Queen Victoria's Proclamation and 1858 Act"
 era: adhunik
 kab: { start: 1858, end: 1858, month: 11, day: 1, label: "2 August – 1 November 1858" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Queen Victoria", "Lord Canning", "Lord Stanley", "Lord Palmerston", "Lord Derby"]
 kahan: ["Allahabad", "London", "Calcutta"]
 saar: "After the revolt of 1857, the British Parliament passed the Government of India Act on 2 August 1858, which ended the rule of the East India Company and placed the government of India directly in the hands of the British Crown. On 1 November 1858, at a durbar in Allahabad, Lord Canning read out Queen Victoria's Proclamation, which promised not to annex the princely states, not to interfere in religious matters and not to discriminate in appointments to office."

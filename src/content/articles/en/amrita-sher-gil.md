@@ -3,9 +3,12 @@ title: "Amrita Sher-Gil — Pioneer of Modern Indian Painting"
 era: adhunik
 kab: { start: 1913, end: 1941 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amrita Sher-Gil", "Umrao Singh Sher-Gil", "Marie Antoinette Gottesmann", "Victor Egan", "Indira Sher-Gil"]
 kahan: ["Budapest", "Shimla", "Paris", "Ajanta", "Saraya", "Lahore"]
 saar: "Born in Budapest in 1913, Amrita Sher-Gil was the daughter of a Punjabi Sikh scholar and a Hungarian singer. After training in Paris she returned to India at the end of 1934 and painted the lives of ordinary people, especially women, in a new modern style. Works inspired by Ajanta and Indian miniatures, such as 'Bride's Toilet' and 'Brahmacharis', became her signature. She died in Lahore in 1941 at only 28, but today her works are declared 'National Art Treasures'."
+description: "Amrita Sher-Gil (1913 to 1941), born in Budapest and trained in Paris, returned to India in 1934 and painted ordinary people, mainly women, in a modern style."
 tags: ["chitrakala", "amrita-sher-gil", "adhunik-kala", "mahila", "lahore", "shimla"]
 series: { id: vigyan-kala-aur-khel, order: 20 }
 sources:

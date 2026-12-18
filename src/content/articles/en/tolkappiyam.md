@@ -3,9 +3,12 @@ title: Tolkappiyam — The Oldest Tamil Grammar
 era: prachin
 kab: { start: -150, end: 500, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tolkappiyar", "Agastya", "Ilampuranar", "Naccinarkkiniyar", "Kamil Zvelebil", "Iravatham Mahadevan"]
 kahan: ["Tamilakam", "Madurai", "Pandya kingdom", "South India"]
 saar: "The Tolkappiyam is the oldest surviving grammar of the Tamil language and the oldest long work in Tamil. Its three books explain letters and pronunciation, words and sentences, and the subjects and metres of poetry. Its date is much disputed: scholars place its older parts between the last centuries BCE and the early centuries CE, and its final form around the 5th century. Its ideas, such as akam-puram and the five 'tinai', are the key to understanding Sangam poetry."
+description: "The Tolkappiyam is the oldest surviving Tamil grammar. Its three books treat sounds, words and sentences, and poetics and metre; its date is hotly disputed."
 tags: ["tamil", "grammar", "sangam", "literature", "tamil-nadu", "south-india"]
 series: { id: prachin-dakshin-bharat, order: 10 }
 sources:

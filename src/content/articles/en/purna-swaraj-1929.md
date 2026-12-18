@@ -3,9 +3,12 @@ title: "The Lahore Session and Purna Swaraj (1929–1930)"
 era: adhunik
 kab: { start: 1929, end: 1930, month: 12, day: 31 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Mahatma Gandhi", "Motilal Nehru", "Subhas Chandra Bose", "Lord Irwin"]
 kahan: ["Lahore", "Banks of the Ravi River"]
 saar: "At the Lahore session in December 1929, under the presidency of Jawaharlal Nehru, the Congress declared 'Purna Swaraj', that is, complete independence, as its goal. On 26 January 1930 the first Independence Day was celebrated across the country."
+description: "At Lahore in December 1929, under Nehru, the Congress declared 'Purna Swaraj' its goal. The first Independence Day was celebrated on 26 January 1930."
 tags: ["freedom-struggle", "congress", "nehru", "purna-swaraj"]
 series: { id: azadi-ki-raah, order: 16 }
 sources:

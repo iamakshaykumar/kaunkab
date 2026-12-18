@@ -4,11 +4,14 @@ seoTitle: "Sayyid Brothers: Mughal Kingmakers (1713–1720)"
 era: madhyakaal
 kab: { start: 1713, end: 1720 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sayyid Hasan Ali Khan (Abdullah Khan)", "Sayyid Husain Ali Khan", "Farrukhsiyar", "Jahandar Shah", "Muhammad Shah", "Nizam-ul-Mulk", "Balaji Vishwanath"]
 kahan: ["Delhi", "Agra", "Deccan", "Hasanpur", "Barha (Upper Doab)"]
 saar: "The Sayyid brothers of Barha, Abdullah Khan and Husain Ali Khan, placed Farrukhsiyar on the throne in 1713 and then deposed and killed him in 1719. These 'kingmakers', who made and unmade emperors for seven years, were defeated in 1720 by an alliance of Muhammad Shah and the Turani nobles."
+description: "The Sayyid brothers Abdullah Khan and Husain Ali Khan enthroned Farrukhsiyar in 1713 and killed him in 1719; Muhammad Shah defeated them in 1720."
 tags: ["mughal-empire", "mughal-decline", "delhi", "maratha", "farrukhsiyar", "sayyid-brothers"]
-series: { id: mughal-shikhar-aur-patan, order: 24 }
+series: { id: mughal-shikhar-aur-patan, order: 25 }
 sources:
   - title: "Sayyid brothers — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sayyid_brothers

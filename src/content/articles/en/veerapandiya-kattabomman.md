@@ -4,9 +4,12 @@ seoTitle: "Veerapandiya Kattabomman and the Polygar Wars"
 era: adhunik
 kab: { start: 1799, month: 10, day: 16 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Veerapandiya Kattabomman", "Oomaidurai", "Jackson (Collector of Tirunelveli)", "Major John Bannerman", "Vijaya Raghunatha Tondaiman", "Ettappan (Ettayapuram)", "Marudu brothers"]
 kahan: ["Panchalankurichi (Thoothukudi district)", "Ramanathapuram", "Tirunelveli", "Pudukkottai", "Kayathar"]
 saar: "Veerapandiya Kattabomman, the palayakkarar (polygar) of Panchalankurichi in Tamil Nadu, refused to pay tax to the East India Company and challenged its authority. In 1799 the army of Major Bannerman besieged his fort; he escaped, but was captured with the help of the king of Pudukkottai and hanged at Kayathar on 16 October 1799. After him his brother Oomaidurai fought the Second Polygar War."
+description: "Veerapandiya Kattabomman, polygar of Panchalankurichi, refused to pay tribute to the Company. He was captured in 1799 and hanged on 16 October 1799."
 tags: ["tamil-nadu", "british-rule", "east-india-company", "rebellion", "polygar", "freedom-struggle"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 6 }
 sources:

@@ -3,9 +3,13 @@ title: Jivaka Komarabhacca — The Great Physician of the Buddha's Time
 era: prachin
 kab: { start: -500, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jivaka Komarabhacca", "Prince Abhaya", "Bimbisara", "Gautama Buddha", "Ajatashatru", "Chanda Pradyota", "Devadatta"]
 kahan: ["Rajagriha", "Taxila", "Saketa", "Ujjain", "Jivaka's mango grove"]
 saar: "Jivaka Komarabhacca was a physician contemporary with the Buddha, whose stories are found in the Pali Vinaya Pitaka. According to tradition, this child, left on a rubbish heap after birth, was raised by Prince Abhaya, and he studied medicine for seven years at Taxila. On his return he became royal physician to King Bimbisara and also physician to the Buddha and the monastic sangha. He gifted his mango grove at Rajagriha to the sangha, and today he is revered as the 'father doctor' in Thailand's traditional medicine."
+description: "Jivaka Komarabhacca was the Buddha-era physician. Trained at Taxila, he served King Bimbisara and the Buddha and Sangha, as the Pali texts record."
+seoTitle: "Jivaka Komarabhacca: Physician of the Buddha's Time"
 tags: ["jivaka", "medicine", "buddha", "magadh", "taxila", "ayurveda"]
 series: { id: vaidik-se-magadh, order: 31 }
 sources:

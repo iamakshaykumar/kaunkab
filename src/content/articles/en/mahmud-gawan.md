@@ -4,6 +4,8 @@ seoTitle: "Mahmud Gawan: Bahmani Vizier, Madrasa of Bidar"
 era: madhyakaal
 kab: { start: 1411, end: 1481, label: "1411–1481 CE (madrasa completed in 1472)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahmud Gawan", "Humayun Shah Bahmani", "Nizam Shah Bahmani", "Makhdumah-i-Jahan", "Muhammad Shah III", "Malik Hasan Bahri", "Yusuf Adil Khan", "Afanasy Nikitin"]
 kahan: ["Gawan (Gilan, Iran)", "Dabhol", "Bidar", "Goa", "Belgaum"]
 saar: "Mahmud Gawan (1411–1481) was a merchant-scholar from Gilan in Iran who became vizier of the Bahmani Sultanate and was the real power behind the government from about 1466 to 1481. In his time the sultanate expanded as far as Goa, the provinces were reorganised, and the grand madrasa he built at Bidar, with a library of about 3,000 manuscripts, was completed in 1472. Because of court factionalism and a forged letter, the sultan had him executed on 5 April 1481."

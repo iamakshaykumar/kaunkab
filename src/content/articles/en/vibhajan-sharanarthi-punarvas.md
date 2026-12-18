@@ -1,11 +1,15 @@
 ---
 title: "Refugees of Partition — From Camps to New Settlements (1947–1950s)"
+seoTitle: "Partition Refugees and Rehabilitation in India, 1947-1950s"
 era: adhunik
 kab: { start: 1947, end: 1958 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Kshitish Chandra Neogy", "Kamaladevi Chattopadhyay", "S. K. Dey", "C. Rajagopalachari", "Bidhan Chandra Roy"]
 kahan: ["Delhi", "Kurukshetra", "Faridabad", "Nilokheri", "Ulhasnagar", "Kolkata", "Dandakaranya"]
 saar: "After the Partition of 1947 about 14.5 million people crossed the border, and the 1951 Census counted about 7.3 million displaced persons in India. The new government set up a Ministry of Relief and Rehabilitation and ran vast camps such as Kurukshetra and Delhi's Kingsway Camp, then built new settlements such as Faridabad, Nilokheri, Ulhasnagar and Delhi's Lajpat Nagar. The experiences of the Punjabi and Sindhi refugees from West Pakistan and the Bengali refugees from East Bengal were quite different. The work went on through the 1950s, and on the eastern border even beyond."
+description: "Partition refugees (1947-1950s): camps like Kurukshetra, the Rehabilitation Ministry, settlements like Faridabad and Lajpat Nagar, and differing experiences."
 tags: ["partition", "refugees", "rehabilitation", "delhi", "punjab", "bengal", "1947"]
 series: { id: naye-bharat-ka-nirman, order: 7 }
 sources:
@@ -19,6 +23,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Dandakaranya_Project
   - title: "Faridabad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Faridabad
+  - title: "Partition of 1947 and the transformation of the Haryana region — Haryana.com"
+    url: https://www.haryana.com/history/partition-1947-transforms-haryana
+  - title: "Deborah Sutton, 'Masjids, monuments and refugees in the Partition city of Delhi, 1947-1959', Urban History 50(3), 2023"
+    url: https://www.cambridge.org/core/journals/urban-history/article/masjids-monuments-and-refugees-in-the-partition-city-of-delhi-19471959/72CF91AB4678C508FE897F92284442B2
+  - title: "Vazira Fazila-Yacoobali Zamindar, The Long Partition and the Making of Modern South Asia (Columbia University Press, 2007)"
 image:
   src: /images/lekh/vibhajan-sharanarthi-punarvas.webp
   alt: "A black-and-white photograph from 1947: at the Kotla refugee camp in Delhi, several women with white dupattas over their heads stand in front of a thatched shelter, while children sitting and standing on the ground in front smile"

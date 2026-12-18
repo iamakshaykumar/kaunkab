@@ -3,9 +3,13 @@ title: "Shashanka, King of Gauda — Harsha's Rival and Bengal's First Great Kin
 era: prachin
 kab: { start: 600, end: 637, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shashanka", "Harshavardhana", "Rajyavardhana", "Devagupta", "Grahavarman", "Rajyashri", "Bhaskaravarman", "Banabhatta", "Xuanzang"]
 kahan: ["Karnasuvarna", "Gauda", "Rohtasgarh", "Kannauj", "Medinipur, Bengal", "Odisha"]
 saar: "Shashanka was king of Gauda (Bengal) at the beginning of the seventh century, with his capital at Karnasuvarna (in today's Murshidabad district). He is regarded as the first great independent ruler of Bengal, whose kingdom extended to parts of Bihar and Odisha. Because he was linked to the death of Rajyavardhana, Harshavardhana's elder brother, he became Harsha's bitter rival. Much of what we know about him comes from the writings of his opponents, so historians examine his image with care."
+description: "Shashanka ruled Gauda (Bengal) from Karnasuvarna in the early seventh century; linked to the death of Rajyavardhana, he was Harshavardhana's bitter rival."
+seoTitle: "Shashanka of Gauda: Harsha's Rival and Bengal's King"
 tags: ["shashanka", "gauda", "bengal", "harshavardhana", "karnasuvarna", "post-gupta-period"]
 series: { id: harsh-se-tarain, order: 4 }
 sources:

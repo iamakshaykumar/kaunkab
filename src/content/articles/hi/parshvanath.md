@@ -3,9 +3,12 @@ title: पार्श्वनाथ — तेईसवें तीर्थ�
 era: prachin
 kab: { start: -877, end: -777, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [पार्श्वनाथ, अश्वसेन, वामा देवी, कमठ, धरणेंद्र, पद्मावती, केशी, गौतम (इंद्रभूति), महावीर]
 kahan: [वाराणसी, अहिच्छत्र, "सम्मेद शिखर (पारसनाथ पहाड़ी)", श्रावस्ती]
 saar: पार्श्वनाथ जैन धर्म के चौबीस तीर्थंकरों में तेईसवें हैं और विद्वान उन्हें सबसे पहला ऐसा तीर्थंकर मानते हैं जो संभवतः ऐतिहासिक व्यक्ति थे। जैन परंपरा के अनुसार उनका जन्म वाराणसी के राजा अश्वसेन और रानी वामा के घर हुआ और उन्होंने 100 वर्ष की आयु में सम्मेद शिखर पर निर्वाण पाया; इतिहासकार उन्हें लगभग 8वीं-7वीं सदी ईसा पूर्व में रखते हैं। उनका 'चातुर्याम धर्म' — अहिंसा, सत्य, अस्तेय और अपरिग्रह — महावीर से पहले जैन परंपरा का आधार था। उनकी प्रतिमाएँ सिर के ऊपर फैले नाग-फन से तुरंत पहचानी जाती हैं।
+description: "पार्श्वनाथ, जैन धर्म के तेईसवें तीर्थंकर: जन्म-कथा, चातुर्याम धर्म, सम्मेद शिखर पर निर्वाण और उनके ऐतिहासिक होने पर विद्वानों का मत।"
 tags: [jain-dharm, tirthankar, parshvanath, varanasi, jharkhand, shraman]
 series: { id: vaidik-se-magadh, order: 10 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Shikharji
   - title: "Ahichchhatra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahichchhatra
+  - title: "Hermann Jacobi (trans.), Jaina Sutras, Part I (Sacred Books of the East, vol. 22) — Internet Archive/Sacred Texts"
+    url: https://www.sacred-texts.com/jai/sbe22/index.htm
 image:
   src: /images/lekh/parshvanath.webp
   alt: "ध्यान-मुद्रा में पद्मासन लगाकर बैठे पार्श्वनाथ की छोटी कांस्य प्रतिमा, सिर के ऊपर फैला कई फनों वाला नाग-छत्र, आसन के दोनों ओर खड़े परिचारक और आधार पर खुदा लेख"

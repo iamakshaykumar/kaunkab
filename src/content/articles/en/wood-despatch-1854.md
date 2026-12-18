@@ -1,11 +1,15 @@
 ---
 title: "Wood's Despatch (1854) — Modern Education in India and the First Universities"
+seoTitle: "Wood's Despatch 1854: Recommendations, 1857 Universities"
 era: adhunik
 kab: { start: 1854, end: 1857, month: 7, day: 19 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Charles Wood", "Lord Dalhousie", "Bankim Chandra Chattopadhyay", "Jadunath Bose"]
 kahan: ["Calcutta", "Bombay", "Madras", "London"]
 saar: "On 19 July 1854 Charles Wood, President of the Board of Control, sent Governor-General Dalhousie a long letter on education, known as 'Wood's Despatch'. It recommended a connected system of education from primary school to university, an education department in every province, grants to private schools, women's education and teacher training. On this basis India's first modern universities were founded in 1857 at Calcutta, Bombay and Madras, on the model of the University of London. This system gave rise to a new educated middle class, although it remained mainly urban and English-centred."
+description: "Wood's Despatch (19 July 1854): the plan for education from primary school to university that led to the Calcutta, Bombay and Madras universities in 1857."
 tags: ["company-raj", "education", "university", "wood-despatch", "calcutta-university", "dalhousie"]
 series: { id: company-raj, order: 44 }
 sources:
@@ -17,6 +21,9 @@ sources:
     url: https://en.wikipedia.org/wiki/University_of_Mumbai
   - title: "University of Madras — Wikipedia"
     url: https://en.wikipedia.org/wiki/University_of_Madras
+  - title: "Wood's Despatch 1854: Recommendations and Significance — Digitally Learn"
+    url: https://digitallylearn.com/history/woods-despatch-1854/
+  - title: "Syed Nurullah and J. P. Naik, A History of Education in India (During the British Period) (Macmillan, 1943)"
 image:
   src: /images/lekh/wood-despatch-1854.webp
   alt: "An unfinished oil portrait of Charles Wood: against a brown background the young Wood, with curly hair and side-whiskers, looks to the right, wearing a coat with a high black collar and resting one hand forward; on both sides is a blurred extension of the same picture"

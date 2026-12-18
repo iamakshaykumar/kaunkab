@@ -3,9 +3,13 @@ title: Sayajirao Gaekwad III — The Reformer Maharaja of Baroda
 era: adhunik
 kab: { start: 1863, end: 1939, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sayajirao Gaekwad III", "Maharani Jamnabai", "Malhar Rao Gaekwad", "Sir T. Madhava Rao", "F. A. H. Elliot", "B. R. Ambedkar", "Raja Ravi Varma"]
 kahan: ["Baroda (Vadodara)", "Kavlana (Nashik)", "Amreli", "Delhi", "Bombay"]
 saar: "Born Gopalrao into an ordinary farming family in Nashik, he was adopted in 1875 and became Sayajirao Gaekwad III, Maharaja of Baroda. In a reign of about 64 years he introduced free and compulsory primary education across the state in 1906, built a network of libraries and founded the Bank of Baroda. He passed laws against child marriage and untouchability and helped the young B. R. Ambedkar with his studies. After an incident at the 1911 Delhi Durbar the British never fully trusted him again."
+description: "Sayajirao Gaekwad III ruled Baroda for about 64 years from 1875, introduced free compulsory primary education in 1906 and founded the Bank of Baroda."
+seoTitle: "Sayajirao Gaekwad III of Baroda: Reforms and Reign"
 tags: ["baroda", "gaekwad", "education", "reform", "princely-state", "gujarat"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 41 }
 sources:

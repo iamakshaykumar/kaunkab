@@ -1,11 +1,15 @@
 ---
 title: "The Great Trigonometrical Survey — Lambton, Everest and Radhanath Sikdar"
+seoTitle: "Great Trigonometrical Survey: Lambton, Everest, Sikdar"
 era: adhunik
 kab: { start: 1802, end: 1871 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["William Lambton", "George Everest", "Andrew Scott Waugh", "Radhanath Sikdar", "James Walker", "Nain Singh Rawat", "Kishen Singh Rawat"]
 kahan: ["Madras (St Thomas Mount)", "Kanyakumari", "Hinganghat", "Dehradun", "Calcutta", "Himalaya"]
 saar: "The work of measuring India with scientific precision, begun by William Lambton near Madras in 1802, continued for about 70 years as the 'Great Trigonometrical Survey' and was completed in 1871. George Everest saw through the 'Great Arc' stretching from the south to the Himalaya, and the Calcutta mathematician Radhanath Sikdar calculated in 1852 the height of 'Peak XV', which was later declared the highest mountain in the world. The survey laid the foundation of India's modern maps, although one of its major purposes was also to help the Company's rule and expansion."
+description: "The Great Trigonometrical Survey (1802-1871): Lambton, Everest and Radhanath Sikdar, the height of 'Peak XV' in 1852 and the foundation of India's modern maps."
 tags: ["company-raj", "science", "survey", "everest", "mathematics", "survey-of-india"]
 series: { id: company-raj, order: 27 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/George_Everest
   - title: "Radhanath Sikdar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Radhanath_Sikdar
+  - title: "Mapping India — The Royal Society"
+    url: https://royalsociety.org/blog/2023/09/mapping-india/
+  - title: "Mount Everest — Nature, 1933"
+    url: https://www.nature.com/articles/131010a0
 image:
   src: /images/lekh/mahan-trikonmitiya-sarvekshan.webp
   alt: "The 1870 index chart of the Great Trigonometrical Survey: chains of triangles running north-south and east-west spread like a net over the map of India; on both sides is a blurred extension of the same map"

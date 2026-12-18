@@ -3,9 +3,12 @@ title: "E. K. Janaki Ammal — The Botanist Who Sweetened Sugarcane"
 era: adhunik
 kab: { start: 1897, end: 1984 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["E. K. Janaki Ammal", "C. D. Darlington", "Jawaharlal Nehru", "C. A. Barber"]
 kahan: ["Thalassery", "Madras", "University of Michigan", "Coimbatore", "London", "Wisley (England)", "Allahabad", "Silent Valley"]
 saar: "Born in Thalassery in Kerala, Edavaleth Kakkat Janaki Ammal was among the first Indian women to earn a doctorate in botany in the United States. At the Sugarcane Breeding Station in Coimbatore she contributed, through hybridisation, to producing sugarcane varieties that were sweeter and higher-yielding under Indian conditions. In England she co-authored the famous chromosome reference 'Chromosome Atlas of Cultivated Plants', and in 1951 she returned at Nehru's invitation to reorganise the Botanical Survey of India. To the end of her life she championed native plants and the protection of forests such as Silent Valley."
+description: "E. K. Janaki Ammal, among the first Indian women with a US botany doctorate, helped breed sweeter, higher-yielding sugarcane hybrids at Coimbatore."
 tags: ["science", "botany", "sugarcane", "women-scientists", "kerala", "botanical-survey"]
 series: { id: vigyan-kala-aur-khel, order: 17 }
 sources:

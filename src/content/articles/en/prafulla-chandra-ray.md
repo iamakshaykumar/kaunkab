@@ -3,9 +3,13 @@ title: "Acharya Prafulla Chandra Ray — Father of Indian Chemistry and Bengal C
 era: adhunik
 kab: { start: 1861, end: 1944 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Prafulla Chandra Ray", "Alexander Crum Brown", "Meghnad Saha", "Satyendra Nath Bose", "Nil Ratan Dhar", "Jnan Chandra Ghosh"]
 kahan: ["Raruli-Katipara", "Khulna", "Kolkata", "Edinburgh", "Maniktala"]
 saar: "Prafulla Chandra Ray (1861–1944) is called the 'father of Indian chemistry'. After a doctorate from Edinburgh he began teaching at Presidency College, Calcutta, where in 1896 he discovered mercurous nitrite. In 1892, with a capital of only 700 rupees, he started 'Bengal Chemical Works', counted among India's first pharmaceutical companies. He wrote 'A History of Hindu Chemistry', taught scientists such as Meghnad Saha, and even donated his salary for research."
+description: "Prafulla Chandra Ray (1861-1944), called the father of Indian chemistry, founded Bengal Chemical Works in 1892 and wrote A History of Hindu Chemistry."
+seoTitle: "Prafulla Chandra Ray (1861-1944): Life, Bengal Chemicals"
 tags: ["vigyan", "rasayan", "bengal-chemicals", "swadeshi", "kolkata", "vaigyanik"]
 series: { id: vigyan-kala-aur-khel, order: 9 }
 sources:

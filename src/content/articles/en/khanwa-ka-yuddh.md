@@ -3,9 +3,12 @@ title: "Battle of Khanwa — Rana Sanga and Babur"
 era: madhyakaal
 kab: { start: 1527, month: 3, day: 16 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rana Sanga", "Babur", "Mahmud Lodi", "Hasan Khan Mewati", "Medini Rai", "Ustad Ali Quli"]
 kahan: ["Khanwa (Bharatpur, Rajasthan)", "Fatehpur Sikri", "Bayana", "Kalpi"]
 saar: "In March 1527 a decisive battle was fought at Khanwa, near Fatehpur Sikri, between the Rajput-Afghan alliance led by Rana Sanga of Mewar and Babur's army. Babur's cannon, matchlocks and well-planned battle formation decided the conflict, and the foundation of Mughal power in northern India was made firm."
+description: "In March 1527 at Khanwa Babur defeated Rana Sanga's Rajput-Afghan alliance. Planned use of cannon and guns decided it and secured Mughal power in north India."
 tags: ["mewar", "rajput", "mughal-empire", "war", "babur"]
 series: { id: mughal-samrajya-ka-uday, order: 4 }
 sources:

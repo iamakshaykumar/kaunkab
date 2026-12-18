@@ -3,6 +3,8 @@ title: "The Bhopal Gas Tragedy (1984)"
 era: adhunik
 kab: { start: 1984, month: 12, day: 2, label: "Night of 2–3 December 1984" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Union Carbide India Limited", "Union Carbide Corporation", "Warren Anderson", "Bhopal's gas victims", "Supreme Court of India"]
 kahan: ["Bhopal", "Madhya Pradesh", "Pithampur (Dhar district)"]
 saar: "On the night of 2–3 December 1984, about 40 tonnes of poisonous methyl isocyanate (MIC) gas leaked from tank E610 of Union Carbide India Limited's pesticide factory in Bhopal. The Madhya Pradesh government later confirmed 3,787 deaths linked to the gas, while other estimates are much higher, and lakhs of people were affected. It is regarded as the world's worst industrial disaster. The fight over compensation, punishment of those responsible and disposal of the toxic waste went on for decades."

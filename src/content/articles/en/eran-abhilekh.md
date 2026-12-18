@@ -3,9 +3,13 @@ title: Eran — The Varaha Statue, the Budhagupta Pillar and the Bhanugupta Insc
 era: prachin
 kab: { start: 484, end: 510, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Samudragupta", "Budhagupta", "Matrivishnu", "Dhanyavishnu", "Toramana", "Bhanugupta", "Goparaja", "Alexander Cunningham"]
 kahan: ["Eran (Sagar district)", "Madhya Pradesh", "Bina river", "Malwa", "Vidisha"]
 saar: "Eran, on the banks of the Bina river in the Sagar district of Madhya Pradesh, was an important town of the Gupta period, called Airikina in ancient records. Here are found the Garuda pillar of Budhagupta's time dated 484–85 CE, a colossal Varaha statue bearing an inscription from the time of the Huna king Toramana, and the Bhanugupta-Goparaja inscription of 510 CE. Together the three tell the story of the last phase of the Gupta empire, the Huna invasion and a local family. The inscription of 510 CE is often called the oldest dated evidence of sati, although this interpretation is debated."
+description: "Eran in Sagar district was a Gupta town with a 484-85 CE Budhagupta pillar, a Varaha statue with Toramana's inscription, and the 510 CE Bhanugupta record."
+seoTitle: "Eran: Varaha, Budhagupta Pillar, Bhanugupta Inscription"
 tags: ["eran", "gupta", "inscription", "varaha", "huna", "toramana", "madhya-pradesh"]
 series: { id: maurya-se-gupta, order: 34 }
 sources:

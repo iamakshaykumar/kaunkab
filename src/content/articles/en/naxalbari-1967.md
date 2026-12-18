@@ -3,9 +3,13 @@ title: "The Naxalbari Uprising (1967) — The Village That Gave Us the Word 'Nax
 era: adhunik
 kab: { start: 1967, month: 5, day: 25 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Charu Majumdar", "Kanu Sanyal", "Jangal Santhal", "Sonam Wangdi", "Ajoy Mukherjee", "Jyoti Basu"]
 kahan: ["Naxalbari", "Darjeeling district", "Siliguri", "Bengai Jote", "Calcutta, West Bengal"]
 saar: "In May 1967, in the Naxalbari area of Darjeeling district in West Bengal, landless peasants, sharecroppers and Adivasis began seizing the land and grain of the big landowners (jotedars). On 25 May 1967 police firing in the village of Bengai Jote killed 11 people, most of them women, including two children. The uprising was crushed by July, but the ideas of leaders such as Charu Majumdar and Kanu Sanyal led to the formation of the CPI(ML) in 1969, and the 'Naxalite' movement spread to many parts of the country."
+description: "In May 1967 landless peasants in Naxalbari, Darjeeling, began seizing land. Police fired on 25 May, killing 11; the CPI (ML) formed in 1969."
+seoTitle: "Naxalbari Uprising 1967: Events and Origin of Naxalism"
 tags: ["naxalbari", "naxalism", "peasant-movement", "west-bengal", "communism", "independent-india"]
 series: { id: badalta-bharat, order: 37 }
 sources:

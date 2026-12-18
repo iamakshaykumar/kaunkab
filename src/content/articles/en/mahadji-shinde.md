@@ -1,12 +1,14 @@
 ---
 title: "Mahadji Shinde — The Revival of Maratha Power after Panipat"
-seoTitle: "Mahadji Shinde: Maratha Revival after Panipat"
 era: adhunik
 kab: { start: 1761, end: 1794 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahadji Shinde", "Shah Alam II", "Nana Phadnavis", "Peshwa Madhavrao II", "Ghulam Qadir", "Benoit de Boigne"]
 kahan: ["Ujjain", "Gwalior", "Delhi", "Salbai", "Wanawadi (Pune)"]
 saar: "Mahadji Shinde, who survived Panipat (1761) wounded, re-established Maratha dominance in North India over the next three decades. In 1771–72 he brought the Mughal emperor Shah Alam II back to Delhi, in 1782 he was the mediator in the Treaty of Salbai, and by raising a European-style army he became the most powerful figure in North India."
+description: "Mahadji Shinde survived Panipat (1761) and rebuilt Maratha power in the north, restoring Shah Alam II to Delhi in 1771–72 and mediating Salbai (1782)."
 tags: ["maratha", "peshwa", "mughal-empire", "delhi", "gwalior", "madhya-pradesh"]
 series: { id: maratha-shakti, order: 33 }
 sources:

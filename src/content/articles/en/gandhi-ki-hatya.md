@@ -1,12 +1,15 @@
 ---
 title: The Assassination of Mahatma Gandhi (30 January 1948)
-seoTitle: "Assassination of Mahatma Gandhi (1948)"
 era: adhunik
 kab: { start: 1948, end: 1949, month: 1, day: 30, label: "30 January 1948" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Nathuram Godse", "Narayan Apte", "Madanlal Pahwa", "Gopal Godse", "Vishnu Karkare", "Digambar Badge", "V. D. Savarkar", "Justice Atma Charan", "Justice Jivanlal Kapur"]
 kahan: ["Birla House (now Gandhi Smriti), New Delhi", "Red Fort, Delhi", "Raj Ghat", "Ambala Jail"]
 saar: "On the evening of 30 January 1948, 78-year-old Mahatma Gandhi was shot dead by Nathuram Godse while walking to a prayer meeting at Birla House in New Delhi. In the trial held at the Red Fort, Godse and Narayan Apte were sentenced to death and six others to life imprisonment. The Kapur Commission, set up in 1966, later re-examined the conspiracy and the lapses in security."
+description: "On 30 January 1948 Nathuram Godse shot Gandhi dead at Birla House, Delhi. Godse and Apte were hanged after the Red Fort trial; the Kapur Commission followed."
+seoTitle: "Assassination of Mahatma Gandhi (1948)"
 tags: ["gandhi", "gandhi-assassination", "birla-house", "independent-india", "kapur-commission", "nathuram-godse"]
 series: { id: naye-bharat-ka-nirman, order: 3 }
 sources:

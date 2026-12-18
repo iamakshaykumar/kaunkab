@@ -3,9 +3,12 @@ title: The Cabinet Mission (1946)
 era: adhunik
 kab: { start: 1946, month: 3, day: 24 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Pethick-Lawrence", "Sir Stafford Cripps", "A. V. Alexander", "Lord Wavell", "Jawaharlal Nehru", "Muhammad Ali Jinnah", "Mahatma Gandhi", "Maulana Abul Kalam Azad"]
 kahan: ["Delhi", "Shimla", "Calcutta"]
 saar: "On 24 March 1946, three members of the British Cabinet arrived in Delhi to find a way to transfer power. Their plan of 16 May 1946 set out the framework of a united India with a weak Centre, three groups of provinces and a Constituent Assembly. Agreement on the plan broke down, but from it came the Constituent Assembly and, in September 1946, the interim government under Nehru."
+description: "The Cabinet Mission reached India on 24 March 1946 and proposed a united India on 16 May. Talks failed, but a Constituent Assembly and interim government came."
 tags: ["cabinet-mission", "freedom-struggle", "constituent-assembly", "interim-government", "congress", "muslim-league"]
 series: { id: azadi-ki-raah, order: 54 }
 sources:

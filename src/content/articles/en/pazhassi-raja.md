@@ -4,9 +4,12 @@ seoTitle: "Pazhassi Raja's Struggle (1793–1805)"
 era: adhunik
 kab: { start: 1793, end: 1805 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kerala Varma Pazhassi Raja", "Edachena Kunkan", "Thalakkal Chanthu", "Arthur Wellesley", "Thomas Harvey Baber"]
 kahan: ["Kottayam (Malabar)", "Wayanad", "Periya Pass", "Panamaram", "Mavila Thodu (Pulpally)"]
 saar: "Kerala Varma, known as 'Pazhassi Raja', of the Kottayam royal family of northern Kerala, carried on a long guerrilla struggle against the East India Company from the forests of Wayanad from 1793 to 1805. He died on 30 November 1805 in an encounter with a Company detachment."
+description: "Pazhassi Raja Kerala Varma fought the East India Company in a guerrilla war from Wayanad's forests, 1793-1805. He died in an encounter on 30 November 1805."
 tags: ["pazhassi-raja", "kerala", "wayanad", "east-india-company", "guerrilla-war", "adivasi-resistance"]
 series: { id: company-raj, order: 23 }
 sources:

@@ -1,12 +1,14 @@
 ---
 title: Operation Polo — The Merger of Hyderabad with India (1948)
-seoTitle: "Operation Polo (1948): Hyderabad Merger"
 era: adhunik
 kab: { start: 1948, month: 9, day: 13, label: "13–18 September 1948" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mir Osman Ali Khan (Nizam)", "Qasim Razvi", "Mir Laiq Ali", "Sardar Vallabhbhai Patel", "Jawaharlal Nehru", "Jayanto Nath Chaudhuri", "Syed Ahmed El Edroos", "K. M. Munshi"]
 kahan: ["Hyderabad", "Secunderabad", "Solapur", "Vijayawada", "Telangana", "Marathwada"]
 saar: The Nizam of Hyderabad refused to join India in 1947. After the violence of the Razakars, the peasant revolt in Telangana and long failed negotiations, the Indian Army launched 'Operation Polo' on 13 September 1948, which the government called a 'police action'. On 17 September the Nizam declared a ceasefire and on 18 September the Hyderabad army surrendered.
+description: "After the Nizam refused to join India, the Army began Operation Polo on 13 September 1948. A ceasefire came on 17 September; Hyderabad's army surrendered next day."
 tags: ["operation-polo", "hyderabad", "integration-of-princely-states", "sardar-patel", "nizam", "razakar", "independent-india"]
 series: { id: naye-bharat-ka-nirman, order: 8 }
 sources:

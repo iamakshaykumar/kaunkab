@@ -3,9 +3,12 @@ title: Hemu Kalani — The Nineteen-Year-Old Martyr of Sukkur (1943)
 era: adhunik
 kab: { start: 1923, end: 1943, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hemu Kalani", "Pesumal Kalani", "Jethi Bai", "Dr Mangharam Kalani", "Jawaharlal Nehru"]
 kahan: ["Sukkur (Sindh)", "Hyderabad (Sindh)", "Sukkur Jail", "Durg", "Parliament House"]
 saar: "Hemu Kalani of Sukkur in Sindh was the leader of the student organisation 'Swaraj Sena'. During the Quit India Movement, in October 1942, he was caught removing the fishplates of a railway track; the aim was to stop a train carrying British troops. A military court sentenced him to death, and he refused an offer of mercy on condition that he name his comrades. On 21 January 1943, aged only 19, he was hanged in Sukkur Jail."
+description: "Hemu Kalani of Sukkur, Sindh, caught in 1942 unbolting rails during Quit India, refused to name comrades and was hanged on 21 January 1943 aged 19."
 tags: ["revolutionary", "sindh", "quit-india", "sukkur", "freedom-struggle"]
 series: { id: krantikari-andolan, order: 29 }
 sources:

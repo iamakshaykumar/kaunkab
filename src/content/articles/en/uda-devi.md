@@ -3,9 +3,12 @@ title: Uda Devi — The Heroine of Sikandar Bagh
 era: adhunik
 kab: { start: 1830, end: 1857, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Uda Devi Pasi", "Makka Pasi", "Begum Hazrat Mahal", "Wajid Ali Shah", "Sir Colin Campbell", "William Forbes-Mitchell"]
 kahan: ["Lucknow", "Sikandar Bagh", "Ujariyaon", "Chinhat", "Awadh"]
 saar: "Uda Devi was a woman of the Pasi community from Ujariyaon village near Lucknow, who took up arms against the British on the side of Awadh in the 1857 revolt. According to tradition she was linked to Begum Hazrat Mahal's women's unit, and her husband Makka Pasi had been killed in the battle of Chinhat. She is believed to be the woman who climbed a tree and fired on British soldiers in the battle of Sikandar Bagh on 16 November 1857, and who was finally shot. Sources disagree on the number of soldiers she killed and on many details."
+description: "Uda Devi, a Pasi woman of Ujariyaon near Lucknow, fought the British on Awadh's side in 1857. Tradition remembers her as the heroine of Sikandar Bagh."
 tags: ["vidroh", "sattavan", "lucknow", "awadh", "pasi", "dalit"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 16 }
 sources:

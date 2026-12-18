@@ -3,9 +3,13 @@ title: अखिल भारतीय किसान सभा (1936) — स�
 era: adhunik
 kab: { start: 1936, month: 4, day: 11 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [स्वामी सहजानंद सरस्वती, एन. जी. रंगा, जयप्रकाश नारायण, राम मनोहर लोहिया, ई. एम. एस. नंबूदिरीपाद, इंदुलाल याज्ञिक, राहुल सांकृत्यायन]
 kahan: [लखनऊ, फ़ैज़पुर, बिहटा, "पटना, बिहार", संयुक्त प्रांत]
 saar: अप्रैल 1936 में कांग्रेस के लखनऊ अधिवेशन के समय अखिल भारतीय किसान सभा बनी, जिसके पहले अध्यक्ष बिहार के किसान नेता स्वामी सहजानंद सरस्वती थे। अगस्त 1936 के किसान घोषणा-पत्र में ज़मींदारी प्रथा के उन्मूलन और ग्रामीण क़र्ज़ों की माफ़ी की माँग की गई। 1937–38 में बिहार का बकाश्त आंदोलन इसका सबसे प्रसिद्ध संघर्ष बना। बाद में संगठन में समाजवादियों और कम्युनिस्टों का प्रभाव बढ़ा और 1942 के आसपास यह कम्युनिस्ट पार्टी के प्रभाव में चला गया।
+seoTitle: "अखिल भारतीय किसान सभा 1936: स्थापना, नेता, माँगें"
+description: "अखिल भारतीय किसान सभा की स्थापना 11 अप्रैल 1936 को लखनऊ में हुई और स्वामी सहजानंद सरस्वती पहले अध्यक्ष बने। इसकी माँगें, बकाश्त आंदोलन और बाद की राजनीति।"
 tags: [kisan-sabha, sahajanand-saraswati, peasants, zamindari, bihar, freedom-struggle]
 series: { id: azadi-ki-raah, order: 36 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/N._G._Ranga
   - title: "Congress Socialist Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Socialist_Party
+  - title: "History — All India Kisan Sabha (official site)"
+    url: https://kisansabha.org/history/
 image:
   src: /images/lekh/akhil-bharatiya-kisan-sabha.webp
   alt: "सन 2000 का भारतीय डाक टिकट: अंडाकार चौखटे में मुंडित सिर वाले स्वामी सहजानंद सरस्वती का भूरे रंग का चित्र, ऊपर 'भारत INDIA' और मूल्य 3.00, नीचे हिंदी और अंग्रेज़ी में उनका नाम"

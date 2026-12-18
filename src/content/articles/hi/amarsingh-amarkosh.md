@@ -3,9 +3,12 @@ title: अमरसिंह और अमरकोश — संस्कृत
 era: prachin
 kab: { start: 500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अमरसिंह, विक्रमादित्य, क्षीरस्वामी, सर्वानंद, सुभूतिचंद्र, भानुजि दीक्षित]
 kahan: [उज्जयिनी, नेपाल, बंगाल, केरल, श्रीलंका]
 saar: अमरसिंह का 'अमरकोश', जिसका असली नाम 'नामलिंगानुशासन' है, संस्कृत का सबसे प्रसिद्ध पर्यायवाची शब्दकोश है। यह श्लोकों में लिखा गया है और तीन कांडों में बँटा है, ताकि इसे आसानी से याद किया जा सके। इसमें हर शब्द के पर्यायों के साथ उसका लिंग भी बताया गया है। अमरसिंह की तिथि निश्चित नहीं है, पर इस ग्रंथ पर चालीस से अधिक टीकाएँ लिखी गईं और सदियों तक यह भारत की पाठशालाओं में कंठस्थ कराया जाता रहा।
+description: "अमरसिंह का अमरकोश (नामलिंगानुशासन) संस्कृत का सबसे प्रसिद्ध पर्यायवाची कोश है: तीन कांड, श्लोकों में रचना, लिंग-निर्देश और चालीस से अधिक टीकाएँ।"
 tags: [sanskrit, shabdkosh, sahitya, vyakaran, gupta-kaal]
 series: { id: prachin-gyan-aur-kala, order: 26 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://hi.wikipedia.org/wiki/अमरकोश
   - title: "Abhidhānappadīpikā — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abhidhānappadīpikā
+  - title: "The Namalinganusasana (Amarakosha) of Amarasimha with the commentary of Kshirasvamin, ed. K. G. Oka (Poona, 1913) — Internet Archive"
+    url: https://archive.org/stream/namalinganusasan00amariala/namalinganusasan00amariala_djvu.txt
 image:
   src: /images/lekh/amarsingh-amarkosh.webp
   alt: "पीले पड़ चुके कागज़ की दो पट्टियों पर अमरकोश की हस्तलिखित पांडुलिपि: बीच में बड़े काले अक्षरों में संस्कृत श्लोक, जिनमें महीनों के नाम जैसे मार्गशीर्ष, पौष, माघ दिखते हैं, और पंक्तियों के ऊपर-नीचे छोटे अक्षरों में नेवारी भाषा की टीका"

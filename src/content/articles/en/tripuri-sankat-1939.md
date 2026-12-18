@@ -3,9 +3,13 @@ title: "The Tripuri Crisis (1939) — Bose Versus the Gandhian Camp and the Birt
 era: adhunik
 kab: { start: 1939, month: 3 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Subhas Chandra Bose", "Mahatma Gandhi", "Pattabhi Sitaramayya", "Govind Ballabh Pant", "Rajendra Prasad", "Sardar Vallabhbhai Patel", "Jawaharlal Nehru"]
 kahan: ["Tripuri (near Jabalpur)", "Calcutta", "Haripura", "Nagpur", "Rajkot"]
 saar: "In January 1939 Subhas Chandra Bose won the Congress presidency a second time, defeating the Gandhi-backed candidate Pattabhi Sitaramayya by 1580 votes to 1377. After this, 12 of the 15 members of the Working Committee resigned, and at the Tripuri session in March 1939 the Pant Resolution was passed, asking the president to form the Working Committee in accordance with Gandhi's wishes. When the deadlock could not be broken, Bose resigned on 29 April 1939 and in May 1939 formed the Forward Bloc within the Congress. The episode reveals deep differences over the strategy of the national movement."
+seoTitle: "Tripuri Crisis 1939: Bose vs Gandhi, Forward Bloc"
+description: "In January 1939 Subhas Bose beat Pattabhi Sitaramayya, 1580 to 1377, for a second Congress presidency. Twelve members resigned; the Forward Bloc followed."
 tags: ["tripuri", "subhas-chandra-bose", "forward-bloc", "congress", "gandhi", "madhya-pradesh", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 38 }
 sources:

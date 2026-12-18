@@ -3,9 +3,12 @@ title: हरिहर और बुक्क — विजयनगर की �
 era: madhyakaal
 kab: { start: 1336, end: 1377 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [हरिहर प्रथम, बुक्क राय प्रथम, संगम, विद्यारण्य, वीर बल्लाल तृतीय, कुमार कंपण, गंगादेवी, मुहम्मद बिन तुग़लक़]
 kahan: [विजयनगर, आनेगोंदी, कंपिली, तुंगभद्रा नदी, शृंगेरी, मदुरै]
 saar: 1336 में संगम परिवार के भाइयों हरिहर और बुक्क ने तुंगभद्रा नदी के किनारे एक नए राज्य की नींव रखी, जो आगे चलकर विजयनगर साम्राज्य बना। दिल्ली सल्तनत के आक्रमणों से दक्षिण के पुराने राजवंश टूट चुके थे, और इसी शून्य में यह नई शक्ति उभरी। भाइयों की उत्पत्ति और संत विद्यारण्य की भूमिका पर इतिहासकारों में मतभेद है। बुक्क के समय तक राज्य होयसल क्षेत्र, मदुरै सल्तनत और तटीय इलाकों तक फैल चुका था।
+description: "हरिहर और बुक्क ने 1336 में तुंगभद्रा किनारे विजयनगर की नींव रखी: संगम वंश, उत्पत्ति पर मतभेद, विद्यारण्य की भूमिका और शुरुआती विस्तार।"
 tags: [vijayanagara, sangama, harihara, bukka, hampi, karnataka, delhi-sultanate, vidyaranya]
 series: { id: dakshin-ke-rajvansh, order: 20 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bukka_Raya_I
   - title: "Vijayanagara Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vijayanagara_Empire
+  - title: "Robert Sewell, A Forgotten Empire (Vijayanagar) — Project Gutenberg"
+    url: https://www.gutenberg.org/ebooks/3310
+  - title: "Group of Monuments at Hampi — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/241
 image:
   src: /images/lekh/harihar-bukka-vijaynagar-sthapana.webp
   alt: "हम्पी की हेमकूट पहाड़ी पर ग्रेनाइट के चार खंभों वाला छोटा खुला मंडप, जिसके बीच से दूर विरूपाक्ष मंदिर का ऊँचा गोपुरम, मंदिर की लाल-सफ़ेद धारियों वाली दीवारें और पीछे पथरीली पहाड़ियाँ दिखती हैं"

@@ -1,11 +1,15 @@
 ---
 title: "William Sleeman and the Campaign Against 'Thuggee' — History and Controversy"
+seoTitle: "Sleeman and Thuggee: The 1830s Campaign and the Debate"
 era: adhunik
 kab: { start: 1830, end: 1839 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["William Henry Sleeman", "Feringhea", "Lord William Bentinck", "Philip Meadows Taylor"]
 kahan: ["Jabalpur", "Sagar", "Central India", "Bundelkhand", "Lucknow"]
 saar: "In the early nineteenth century the British called 'Thugs' the gangs on the roads of central and northern India who befriended travellers, strangled them and robbed them. In the 1830s the Company official William Henry Sleeman ran a major campaign against these gangs with the help of informers (approvers); the Thuggee Department was formed in 1835, and an 1836 law made mere membership of a Thug gang a crime. By 1839 Sleeman declared thuggee almost extinct. Today historians debate how far 'thuggee' was a real organised cult and how far an image shaped by colonial assumptions."
+description: "William Sleeman's campaign against 'thuggee' (1830s): who the Thugs were, the Thuggee Department of 1835, and how historians now debate the colonial story."
 tags: ["company-raj", "thuggee", "sleeman", "police", "central-india", "colonial-law"]
 series: { id: company-raj, order: 35 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/William_Henry_Sleeman
   - title: "Thuggee and Dacoity Department — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thuggee_and_Dacoity_Department
+  - title: "Thuggee — Savage Minds (2007)"
+    url: https://savageminds.org/2007/12/22/thuggee/
+  - title: "Kim A. Wagner, Thuggee: Banditry and the British in Early Nineteenth-Century India (Palgrave Macmillan, 2007)"
+  - title: "Mike Dash, Thug: The True Story of India's Murderous Cult (Granta, 2005)"
 image:
   src: /images/lekh/thagi-daman-sleeman.webp
   alt: "A black-and-white photograph from the 1850s: several captured Thug informers in turbans pinning down a man lying on the ground, demonstrating their method of strangling"

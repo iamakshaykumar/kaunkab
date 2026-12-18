@@ -4,9 +4,12 @@ seoTitle: "Kalidasa and Classical Sanskrit Literature"
 era: prachin
 kab: { start: 400, circa: true, label: "c. 4th–5th century CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kalidasa", "Chandragupta II (Vikramaditya)"]
 kahan: ["Ujjayini (Ujjain)", "Malwa"]
 saar: "Kalidasa is regarded as the most famous poet and dramatist of Sanskrit. His works such as Abhijnanashakuntalam, Meghaduta, Raghuvamsha and Kumarasambhava are linked to the Gupta period of about the 4th–5th century CE and remain a treasure of Indian literature today."
+description: "Kalidasa is Sanskrit's best-known poet-dramatist. Works like Shakuntalam, Meghaduta and Raghuvamsha are linked to the Gupta age, c. 4th-5th century."
 tags: ["literature", "sanskrit", "gupta", "kalidasa", "drama"]
 series: { id: maurya-se-gupta, order: 29 }
 sources:

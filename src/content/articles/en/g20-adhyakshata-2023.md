@@ -4,6 +4,8 @@ seoTitle: "India's G20 Presidency and Delhi Summit (2023)"
 era: adhunik
 kab: { start: 2023, end: 2023, month: 9, day: 9, label: "9–10 September 2023 (presidency: December 2022 to November 2023)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Amitabh Kant", "Azali Assoumani", "Luiz Inacio Lula da Silva", "Li Qiang", "Sergey Lavrov", "Joe Biden"]
 kahan: ["New Delhi", "Bharat Mandapam (Pragati Maidan)", "Rajghat", "Srinagar", "Bali", "Brazil"]
 saar: "India held the G20 presidency from 1 December 2022 to 30 November 2023 and made 'Vasudhaiva Kutumbakam — One Earth, One Family, One Future' its theme. More than 200 meetings were held in about 60 cities of the country. At the summit held at Bharat Mandapam in New Delhi on 9–10 September 2023, the African Union was made a permanent member of the G20 and the New Delhi Leaders' Declaration was adopted by consensus."

@@ -4,9 +4,12 @@ seoTitle: "Ramakrishna Mission (1897) and Ramakrishna"
 era: adhunik
 kab: { start: 1897, month: 5, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ramakrishna Paramahamsa", "Swami Vivekananda", "Sarada Devi", "Swami Brahmananda", "Swami Akhandananda", "Balaram Bose"]
 kahan: ["Kamarpukur (Hooghly district, Bengal)", "Dakshineswar", "Cossipore", "Baghbazar (Calcutta)", "Belur Math (Howrah)"]
 saar: "Swami Vivekananda, disciple of the Dakshineswar priest and saint Ramakrishna Paramahamsa, laid the foundation of the Ramakrishna Mission in Calcutta on 1 May 1897. This organisation, which joins renunciation with social service, has its headquarters at Belur Math on the Hooghly, and still carries out work in education, medicine and disaster relief."
+description: "Swami Vivekananda founded the Ramakrishna Mission in Calcutta on 1 May 1897. It joins renunciation with social service and is headquartered at Belur Math."
 tags: ["ramakrishna-mission", "vivekananda", "ramakrishna-paramahamsa", "social-reform", "indian-renaissance", "bengal"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 36 }
 sources:

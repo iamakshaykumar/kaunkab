@@ -1,11 +1,15 @@
 ---
 title: "The Dutch East India Company (VOC) in India — Pulicat, Chinsura and Cochin"
+seoTitle: "Dutch East India Company (VOC) in India: History, Forts"
 era: madhyakaal
 kab: { start: 1605, end: 1825, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dutch East India Company (VOC)", "Hendrik van Rheede", "Colonel Francis Forde", "Marthanda Varma", "The Raja of Cochin"]
 kahan: ["Pulicat", "Machilipatnam", "Nagapattinam", "Chinsura, Hooghly", "Cochin", "Surat", "Sadras"]
 saar: "The Dutch East India Company (VOC), formed in 1602, built factories on India's Coromandel coast from around 1605, and Fort Geldria at Pulicat became its first major centre. Later Dutch trade spread to Surat, to Chinsura in Bengal and to Cochin, taken from the Portuguese in 1663. The Dutch were mainly interested in spices and Indian cotton cloth, but in the eighteenth century their influence declined after defeats at Colachel and Chinsura and the growing power of the British. After the Anglo-Dutch Treaty of 1824, their last settlements in India were handed over to the British in 1825."
+description: "The history of the Dutch East India Company (VOC, 1602) in India: Pulicat, Chinsura and Cochin, the defeat at Colachel and the handover to Britain in 1825."
 tags: ["dutch", "voc", "pulicat", "chinsurah", "kochi", "trade", "company-raj"]
 series: { id: company-raj, order: 3 }
 sources:
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Dutch_Malabar
   - title: "Chinsurah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chinsurah
+  - title: "Dutch United East India Company — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dutch-united-east-india-company
+  - title: "Coromandel, Europeans and Maritime Trade — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/coromandel-europeans-and-maritime-trade
+  - title: "Nationaal Archief (The Hague), Inventory 1.11.06.11: digital duplicates of VOC archives in the Tamil Nadu Archives, Chennai"
+    url: https://www.nationaalarchief.nl/en/research/archive/1.11.06.11
 image:
   src: /images/lekh/dutch-east-india-company.webp
   alt: "An oil painting of 1665: the walled factory of the Dutch East India Company on the bank of the Hooghly river, with white buildings and gardens inside, a Dutch flag outside, ships on the river and, on the right, a gathering of people with tents, elephants and horses"

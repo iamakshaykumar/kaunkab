@@ -3,9 +3,13 @@ title: भिलाई, राउरकेला और दुर्गापु
 era: adhunik
 kab: { start: 1954, end: 1962, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जवाहरलाल नेहरू, राजेंद्र प्रसाद, पी. सी. महालनोबिस]
 kahan: ["भिलाई (छत्तीसगढ़)", "राउरकेला (ओडिशा)", "दुर्गापुर (पश्चिम बंगाल)", सोवियत संघ, पश्चिम जर्मनी, ब्रिटेन]
 saar: दूसरी पंचवर्षीय योजना में भारी उद्योग पर ज़ोर देते हुए भारत सरकार ने सार्वजनिक क्षेत्र में तीन बड़े इस्पात कारख़ाने लगाए — भिलाई सोवियत संघ की मदद से, राउरकेला पश्चिम जर्मनी की मदद से और दुर्गापुर ब्रिटेन की मदद से। तीनों की शुरुआती क्षमता लगभग दस लाख टन सालाना थी और 1959 में भिलाई और राउरकेला की पहली धमन भट्ठियाँ चालू हुईं। इन कारख़ानों ने इस्पात के साथ नए औद्योगिक शहर भी बसाए, हालाँकि ज़मीन देने वाले आदिवासी परिवारों के विस्थापन का सवाल भी इनके इतिहास का हिस्सा है।
+seoTitle: "भिलाई, राउरकेला, दुर्गापुर इस्पात कारख़ाने: इतिहास"
+description: "भिलाई (सोवियत), राउरकेला (जर्मनी) और दुर्गापुर (ब्रिटेन) के सार्वजनिक क्षेत्र के इस्पात कारख़ाने: दूसरी योजना, क्षमता, नए औद्योगिक शहर और विस्थापन।"
 tags: [ispat, bhilai, rourkela, durgapur, sarvajanik-kshetra, panchvarshiya-yojana, naya-bharat]
 series: { id: naye-bharat-ka-nirman, order: 22 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Durgapur_Steel_Plant
   - title: "Temples of modern India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Temples_of_modern_India
+  - title: "Second Five Year Plan (Planning Commission, 1956) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.124782
 image:
   src: /images/lekh/bhilai-ispat-sanyantra.webp
   alt: "दुर्गापुर इस्पात संयंत्र का विहंगम दृश्य: हरियाली के बीच धमन भट्ठियाँ, ऊँची चिमनियाँ, कूलिंग टावर और दूर तक फैली मोटी पाइपलाइनें"

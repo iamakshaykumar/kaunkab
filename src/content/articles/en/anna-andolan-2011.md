@@ -3,6 +3,8 @@ title: "The Anna Movement (2011) and the Lokpal Act"
 era: adhunik
 kab: { start: 2011, end: 2013, month: 4, day: 5, label: "5 April 2011 – 18 December 2013" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Anna Hazare", "Arvind Kejriwal", "Kiran Bedi", "Prashant Bhushan", "Shanti Bhushan", "Justice N. Santosh Hegde", "Manmohan Singh", "Pranab Mukherjee", "Baba Ramdev", "Pinaki Chandra Ghose"]
 kahan: ["Jantar Mantar (New Delhi)", "Ramlila Maidan (New Delhi)", "Tihar Jail", "Ralegan Siddhi (Maharashtra)", "Parliament House"]
 saar: "In April 2011 social activist Anna Hazare began a fast at Jantar Mantar in Delhi demanding a 'Jan Lokpal' law, which quickly became a nationwide anti-corruption movement. After his arrest in August 2011 and a 12-day fast at Ramlila Maidan, Parliament agreed to his main demands. After a long debate the Lokpal and Lokayuktas Bill was passed in December 2013 and became law on 1 January 2014."

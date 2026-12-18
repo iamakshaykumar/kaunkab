@@ -4,6 +4,8 @@ seoTitle: "Subramania Bharati (1882–1921): Mahakavi"
 era: adhunik
 kab: { start: 1882, end: 1921, month: 12, day: 11, label: "11 December 1882 – 11 September 1921" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Subramania Bharati", "Chellamma", "Sister Nivedita", "V. O. Chidambaram Pillai", "Aurobindo Ghose", "Annie Besant"]
 kahan: ["Ettayapuram (Thoothukudi)", "Varanasi", "Madras", "Puducherry (Pondicherry)", "Cuddalore", "Triplicane (Chennai)"]
 saar: "Born on 11 December 1882 at Ettayapuram in Tamil Nadu, Subramania Bharati was a pioneer of modern Tamil poetry, a journalist, a social reformer and a freedom fighter. Through papers such as 'Swadesamitran' and 'India' he spread the message of swadeshi. To escape arrest he had to live in French Pondicherry for about ten years from 1908. Because of his patriotic, women's-freedom and anti-caste poems written in simple language, he is called 'Mahakavi Bharathiyar'. He died in Chennai on 11 September 1921."

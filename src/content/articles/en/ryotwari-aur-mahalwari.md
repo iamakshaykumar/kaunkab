@@ -3,6 +3,8 @@ title: "The Ryotwari and Mahalwari Land Revenue Systems"
 era: adhunik
 kab: { start: 1820, end: 1833, label: "From 1820 (Ryotwari in Madras) to 1833 (revision of Mahalwari)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Thomas Munro", "Captain Alexander Read", "Holt Mackenzie", "Lord William Bentinck", "Robert Merttins Bird", "James Thomason", "Mountstuart Elphinstone"]
 kahan: ["Madras Presidency", "Baramahal (today's Salem–Dharmapuri region)", "Bombay Presidency", "North-Western Provinces (today's Uttar Pradesh)", "Punjab", "Parts of Central India"]
 saar: "After the Permanent Settlement of Bengal, the East India Company adopted new ways of collecting land revenue in other regions. Under the Ryotwari system associated with Thomas Munro in Madras and Bombay, revenue was taken directly from the cultivator (ryot), while in north India the regulations of 1822 and 1833 created the Mahalwari system, in which the whole village or 'mahal' was collectively responsible for revenue. In both, high rates of assessment pushed peasants towards debt and eviction."

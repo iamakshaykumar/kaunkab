@@ -4,9 +4,12 @@ seoTitle: "India-Rome Trade: Arikamedu and Muziris"
 era: prachin
 kab: { start: -30, end: 250, circa: true, label: "c. 30 BCE – 3rd century CE (peak: 1st–2nd century CE)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Augustus", "Pliny the Elder", "Strabo", "Mortimer Wheeler", "Vimala Begley"]
 kahan: ["Arikamedu (Puducherry)", "Muziris (Kerala)", "Bharuch (Gujarat)", "Pudukkottai (Tamil Nadu)", "Alexandria (Egypt)", "Berenike and Myos Hormos (Red Sea)"]
 saar: "After Egypt was added to the Roman Empire in 30 BCE, sea trade from the Red Sea to India grew rapidly. Using the monsoon winds, Roman-Egyptian ships came to ports such as Bharuch, Muziris and Arikamedu and carried away black pepper, spices, pearls, cloth and ivory. The Greek guidebook Periplus, the Muziris Papyrus kept in Vienna, the hoards of Roman coins found in south India and the excavations at Arikamedu are the main evidence of this trade."
+description: "After Egypt joined Rome in 30 BCE, sea trade with India grew. Ports like Arikamedu, Muziris and Bharuch exported pepper, spices, pearls, cloth and ivory."
 tags: ["rome", "trade", "maritime-trade", "sangam-age", "tamilakam", "kerala", "archaeology", "ancient-india"]
 series: { id: prachin-dakshin-bharat, order: 4 }
 sources:

@@ -3,9 +3,12 @@ title: Hemu and the Second Battle of Panipat (1556)
 era: madhyakaal
 kab: { start: 1556, month: 11, day: 5 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hemu (Hemchandra Vikramaditya)", "Akbar", "Bairam Khan", "Ali Quli Khan", "Adil Shah Suri", "Shadi Khan Kakkar", "Shah Quli Khan Mahram"]
 kahan: ["Panipat (Haryana)", "Delhi", "Tughlaqabad", "Agra", "Rewari", "Saudhapur"]
 saar: Hemu, general and wazir of the Sur dynasty, defeated the Mughals in October 1556, took Delhi and assumed the title 'Vikramaditya'. But in the Second Battle of Panipat on 5 November 1556 he was struck in the eye by an arrow and fainted, his army scattered and the Mughals won. This victory made the rule of the thirteen-year-old Akbar secure.
+description: "Hemu won Delhi in October 1556 and took the title Vikramaditya, but an arrow ended his bid at the Second Battle of Panipat on 5 November 1556, securing Akbar."
 tags: ["mughal", "sur-dynasty", "akbar", "panipat", "war", "haryana"]
 series: { id: mughal-samrajya-ka-uday, order: 7 }
 sources:

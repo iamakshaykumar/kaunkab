@@ -3,9 +3,12 @@ title: "Ahilyabai Holkar and the Good Governance of Malwa"
 era: adhunik
 kab: { start: 1767, end: 1795 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ahilyabai Holkar", "Malharrao Holkar", "Khanderao Holkar", "Maleerao Holkar", "Tukojirao Holkar"]
 kahan: ["Chondi (Maharashtra)", "Indore", "Maheshwar", "Kashi (Varanasi)", "Malwa"]
 saar: "After losing her husband, father-in-law and son, Ahilyabai Holkar took charge of the Holkar state of Malwa in 1767 and ruled from Maheshwar for about twenty-eight years. She is remembered even today for her just administration, her encouragement of trade and weaving, and for building temples, ghats and dharamshalas across the country, including the Kashi Vishwanath temple."
+description: "Ahilyabai Holkar took charge of Malwa in 1767 and ruled from Maheshwar for about 28 years, remembered for just rule, support to trade and temple building."
 tags: ["maratha", "holkar", "malwa", "heroine", "temple-building", "good-governance"]
 series: { id: maratha-shakti, order: 32 }
 sources:

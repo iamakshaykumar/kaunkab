@@ -3,11 +3,15 @@ title: बौद्ध धर्म का विदेशों में प�
 era: prachin
 kab: { start: -250, circa: true, label: "लगभग तीसरी शताब्दी ई.पू. से आगे" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अशोक, मोग्गलिपुत्त तिस्स, महिंद, संघमित्रा, "देवानांपिय तिस्स", कनिष्क, अन शिगाओ, कुमारजीव, पद्मसंभव, शांतरक्षित]
 kahan: [पाटलिपुत्र, "अनुराधपुर और मिहिंतले (श्रीलंका)", गांधार, "लुओयांग (चीन)", "साम्ये (तिब्बत)", सुवर्णभूमि]
 saar: "बुद्ध की शिक्षाएँ भारत की सीमाओं से निकलकर एशिया के बड़े हिस्से में फैलीं। अशोक के समय (तीसरी शताब्दी ई.पू.) महिंद श्रीलंका गए, ईसा की पहली-दूसरी शताब्दी में रेशम मार्ग से बौद्ध धर्म चीन पहुँचा, आठवीं शताब्दी में शांतरक्षित और पद्मसंभव तिब्बत गए, और समुद्री रास्तों से यह दक्षिण-पूर्व एशिया में फैला।"
+description: "अशोक के समय महिंद श्रीलंका गए और रेशम मार्ग से बौद्ध धर्म चीन पहुँचा। जानिए बौद्ध धर्म तिब्बत और दक्षिण-पूर्व एशिया तक कैसे और कब फैला।"
+seoTitle: "बौद्ध धर्म का विदेशों में प्रसार: चीन, तिब्बत, श्रीलंका"
 tags: [bauddh-dharm, ashok, maurya, resham-marg, china, tibbat, shrilanka, vyapar, prachin-bharat]
-series: { id: maurya-samrajya-ki-kahani, order: 17 }
+series: { id: maurya-samrajya-ki-kahani, order: 19 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)

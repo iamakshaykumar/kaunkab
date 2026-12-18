@@ -3,9 +3,12 @@ title: "Charvaka (Lokayata) — The Materialism of Ancient India"
 era: prachin
 kab: { start: -600, end: 1200, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Brihaspati", "Ajita Kesakambali", "Jayarashi Bhatta", "Madhava-Vidyaranya", "Kautilya", "Akbar"]
 kahan: ["Magadha", "Kosala", "Vijayanagara", "Fatehpur Sikri"]
 saar: "Charvaka or Lokayata was the materialist philosophy of ancient India, which accepted only pratyaksha (knowledge through the senses) as a valid means of knowledge. It rejected the soul, rebirth, the fruits of karma, the afterlife and the usefulness of Vedic ritual, and held that the world is made of four elements — earth, water, fire and air. Its own original texts are almost entirely lost, so we know it mostly from the writings of its opponents. Modern scholars hold that calling it merely an 'eat, drink and be merry' philosophy is an incomplete picture created by its opponents."
+description: "Charvaka (Lokayata) was ancient India's materialist school, accepting only perception as proof and rejecting soul, rebirth and ritual. Its ideas and critics."
 tags: ["philosophy", "charvaka", "lokayata", "materialism", "nastika", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 18 }
 sources:

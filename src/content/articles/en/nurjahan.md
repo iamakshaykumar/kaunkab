@@ -1,12 +1,14 @@
 ---
 title: Nur Jahan — The Mughal Empress Whose Name Was on the Coins
-seoTitle: "Nur Jahan: The Mughal Empress"
 era: madhyakaal
 kab: { start: 1611, end: 1627, label: "1611–1627 CE (as Jahangir's empress)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nur Jahan (Mehr-un-Nisa)", "Jahangir", "Mirza Ghiyas Beg (Itimad-ud-Daula)", "Asaf Khan", "Shah Jahan (Khurram)", "Mahabat Khan", "Shahryar", "Ladli Begum"]
 kahan: ["Kandahar", "Agra", "Lahore", "Kashmir"]
 saar: After her marriage to Jahangir in 1611, Mehr-un-Nisa became 'Nur Jahan' and came to be counted among the most influential figures of the Mughal court. Coins were struck in her name, royal farmans were issued, and the tomb she had built in Agra for her father Itimad-ud-Daula is a gem of Mughal architecture.
+description: "After marrying Jahangir in 1611, Mehrunnisa became Nur Jahan, the Mughal court's most influential figure. Coins were struck in her name; she built her father's tomb."
 tags: ["mughal-empire", "jahangir", "women-history", "architecture", "agra"]
 series: { id: mughal-shikhar-aur-patan, order: 4 }
 sources:

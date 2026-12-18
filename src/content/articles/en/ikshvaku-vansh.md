@@ -1,12 +1,15 @@
 ---
 title: The Andhra Ikshvaku Dynasty — Kings of Vijayapuri (Nagarjunakonda)
-seoTitle: "Andhra Ikshvaku Dynasty of Nagarjunakonda"
 era: prachin
 kab: { start: 225, end: 340, circa: true, label: "c. 225 – 340 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vasishthiputra Chantamula", "Chantisiri", "Virapurushadatta", "Ehuvala Chantamula", "Rudrapurushadatta"]
 kahan: ["Vijayapuri (Nagarjunakonda, Andhra Pradesh)", "Krishna River Valley", "Amaravati (Andhra Pradesh)"]
 saar: After the decline of the Satavahanas, in about the third century CE the Andhra Ikshvaku dynasty emerged in the valley of the Krishna river, with its capital at Vijayapuri (today's Nagarjunakonda). The kings performed Vedic sacrifices, but through the donations of the women of the royal family Vijayapuri became one of the largest Buddhist centres of South India. Its remains are today preserved on an island in the middle of the lake of the Nagarjuna Sagar dam.
+description: "After the Satavahanas, the Andhra Ikshvakus ruled from Vijayapuri (Nagarjunakonda) from the 3rd century CE; royal women's gifts made it a Buddhist hub."
+seoTitle: "Andhra Ikshvaku Dynasty: Vijayapuri, Nagarjunakonda"
 tags: ["ikshvaku", "andhra-pradesh", "south-india", "buddhism", "dynasty", "archaeology", "ancient-india"]
 series: { id: maurya-se-gupta, order: 17 }
 sources:

@@ -3,9 +3,13 @@ title: "Baba Farid — The Sufi of Pakpattan and His Verses in the Guru Granth S
 era: madhyakaal
 kab: { start: 1173, end: 1266, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Baba Farid (Fariduddin Ganjshakar)", "Qutbuddin Bakhtiyar Kaki", "Qarsum Bibi", "Nizamuddin Auliya", "Alauddin Sabir Kaliyari", "Jamaluddin Hansvi", "Guru Nanak", "Guru Arjan Dev"]
 kahan: ["Kothewal", "Multan", "Delhi", "Hansi", "Ajodhan (Pakpattan)", "Faridkot"]
 saar: "Fariduddin Ganjshakar, called Baba Farid or Shaikh Farid, was a thirteenth-century Chishti Sufi saint who was born near Multan and made Ajodhan (today's Pakpattan, Pakistan) his centre. He was the successor of Qutbuddin Bakhtiyar Kaki and the teacher of Nizamuddin Auliya. He is remembered as the first major poet of Punjabi, and the Adi Granth (Guru Granth Sahib) compiled by Guru Arjan Dev includes four of his shabads and 112 of his saloks. His dargah at Pakpattan and the town of Faridkot in India are still linked to his memory."
+description: "Baba Farid (Fariduddin Ganjshakar) was a thirteenth-century Chishti saint centred at Ajodhan (Pakpattan). His verses are included in the Guru Granth Sahib."
+seoTitle: "Baba Farid: Sufi of Pakpattan and Guru Granth Sahib"
 tags: ["sufi", "chishti", "punjab", "punjabi-literature", "guru-granth-sahib", "pakpattan"]
 series: { id: bhakti-aur-sufi, order: 9 }
 sources:

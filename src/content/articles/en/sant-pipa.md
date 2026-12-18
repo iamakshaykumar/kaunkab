@@ -3,9 +3,12 @@ title: Sant Pipa — The King of Gagron Who Became a Saint
 era: madhyakaal
 kab: { start: 1425, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Pipa", "Ramananda", "Sita (Sita Sahachari)", "Anantadas", "Nabhadas"]
 kahan: ["Gagron (Jhalawar)", "Kashi (Varanasi)", "Dwarka", "Toda", "Rajasthan"]
 saar: "Sant Pipa was a Rajput king of Gagron in Rajasthan around the fifteenth century, who gave up his kingdom and took initiation from the saint Ramananda of Kashi. With his queen Sita he wandered like an ordinary ascetic and regarded the service of devotees, ascetics and the poor as devotion itself. One of his hymns is included in the Guru Granth Sahib of the Sikhs. The dates of his life are disputed, and most of what we know comes from later devotional hagiographies."
+description: "Sant Pipa, king of Gagron in Rajasthan around the fifteenth century, gave up his throne for Ramananda's initiation; one hymn of his is in the Guru Granth Sahib."
 tags: ["bhakti", "sant", "ramanand", "gagron", "rajasthan", "gurugranthsahib"]
 series: { id: bhakti-aur-sufi, order: 30 }
 sources:

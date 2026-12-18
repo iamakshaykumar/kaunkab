@@ -3,6 +3,8 @@ title: दिल्ली सल्तनत
 era: madhyakaal
 kab: { start: 1206, end: 1526 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [क़ुतुबुद्दीन ऐबक, इल्तुतमिश, रज़िया सुल्तान, बलबन, अलाउद्दीन ख़िलजी, मुहम्मद बिन तुग़लक़, फ़िरोज़ शाह तुग़लक़, इब्राहिम लोदी]
 kahan: [दिल्ली, दौलताबाद, तुग़लक़ाबाद, आगरा, पानीपत]

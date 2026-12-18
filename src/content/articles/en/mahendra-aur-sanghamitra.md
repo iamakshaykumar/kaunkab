@@ -1,13 +1,17 @@
 ---
 title: "Mahinda and Sanghamitta — Ashoka's Son and Daughter Who Took Buddhism to Sri Lanka"
+seoTitle: "Mahinda and Sanghamitta: Buddhism in Sri Lanka"
 era: prachin
 kab: { start: -250, end: -203, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahendra (Mahinda)", "Sanghamitta", "Ashoka", "Devanampiya Tissa", "Moggaliputta Tissa", "Queen Anula", "Sumana"]
 kahan: ["Ujjain", "Vidisha", "Pataliputra", "Bodh Gaya", "Tamralipti", "Mihintale", "Anuradhapura"]
 saar: "According to Sri Lankan tradition, Emperor Ashoka's son Mahendra (Mahinda in Pali) reached Sri Lanka around the middle of the third century BCE with the message of Buddhism and converted King Devanampiya Tissa. His sister Sanghamitta brought a branch of the Bodhi tree of Bodh Gaya, which is worshipped today in Anuradhapura as the 'Jaya Sri Maha Bodhi', and she founded the order of nuns there. The story comes mainly from Sri Lanka's chronicles, the Dipavamsa and the Mahavamsa. The brother and sister are still remembered in Sri Lanka in the Poson and Unduvap full-moon festivals."
+description: "Ashoka's son Mahinda and daughter Sanghamitta: Buddhism in Sri Lanka in the third century BCE, the Bodhi tree branch, the nuns' order, tradition versus history."
 tags: ["maurya", "ashoka", "buddhism", "sri-lanka", "mahavamsa", "bhikkhuni"]
-series: { id: maurya-samrajya-ki-kahani, order: 19 }
+series: { id: maurya-samrajya-ki-kahani, order: 21 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi
   - title: "Major Rock Edicts of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Major_Rock_Edicts
+  - title: "Wilhelm Geiger (tr.), The Mahavamsa, or the Great Chronicle of Ceylon (Internet Archive)"
+    url: https://archive.org/details/mahavamsagreatch00geigrich
+  - title: "Walpola Rahula, History of Buddhism in Ceylon (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.57491
+  - title: "Sacred City of Anuradhapura — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/200
 image:
   src: /images/lekh/mahendra-aur-sanghamitra.webp
   alt: "A huge granite rock rising among dense green trees at Mihintale, Sri Lanka, with railed steps leading to its top; a reservoir and wide plains behind"

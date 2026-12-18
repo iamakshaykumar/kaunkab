@@ -3,9 +3,12 @@ title: "Salim Ali — The 'Birdman' of India"
 era: adhunik
 kab: { start: 1896, end: 1987 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Salim Ali", "Amiruddin Tyabji", "W. S. Millard", "Tehmina Ali", "Erwin Stresemann", "S. Dillon Ripley"]
 kahan: ["Bombay", "Burma", "Berlin", "Kihim", "Bharatpur", "Silent Valley", "Coimbatore"]
 saar: "Born in Bombay, Salim Ali turned a curiosity that began with a yellow-throated sparrow into a lifetime's work and laid the foundation of systematic bird surveys in India. His 'The Book of Indian Birds' (1941) and the ten-volume 'Handbook' written with S. Dillon Ripley are still basic texts of ornithology. Working with the Bombay Natural History Society, he spoke up for the protection of places such as Bharatpur and Silent Valley. He received the Padma Vibhushan and died in 1987."
+description: "Salim Ali, India's 'Birdman', pioneered bird surveys, wrote The Book of Indian Birds (1941) and campaigned to protect Bharatpur and Silent Valley until 1987."
 tags: ["science", "environment", "ornithology", "bnhs", "mumbai", "conservation"]
 series: { id: vigyan-kala-aur-khel, order: 16 }
 sources:

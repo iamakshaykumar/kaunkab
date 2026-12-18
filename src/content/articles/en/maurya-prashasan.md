@@ -3,11 +3,15 @@ title: "Mauryan Administration — Provinces, Officials, Spies and Revenue"
 era: prachin
 kab: { start: -322, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta Maurya", "Bindusara", "Ashoka", "Kautilya", "Megasthenes", "Pushyagupta"]
 kahan: ["Pataliputra", "Taxila", "Ujjayini", "Tosali", "Suvarnagiri", "Girnar, Saurashtra"]
 saar: "The Maurya Empire (about 322–185 BCE) for the first time bound such a large area of India into one administrative framework. Magadha was ruled directly from the capital Pataliputra, while in provinces such as Taxila, Ujjayini, Tosali and Suvarnagiri princes served as governors. Ashoka's inscriptions name officials such as the rajuka, pradeshika, yukta and mahamatra, Megasthenes describes the city administration and the army, and the Arthashastra gives a detailed picture of taxation and spies. But the date of the Arthashastra is disputed, so historians weigh each source carefully."
+description: "Mauryan administration (c. 322-185 BCE): Pataliputra and four provinces, rajuka officials, spies and revenue, from the Arthashastra and Ashoka's edicts."
+seoTitle: "Mauryan Administration: Provinces, Officials, Spies, Tax"
 tags: ["maurya", "administration", "arthashastra", "megasthenes", "ashoka", "inscriptions", "revenue"]
-series: { id: maurya-samrajya-ki-kahani, order: 12 }
+series: { id: maurya-samrajya-ki-kahani, order: 14 }
 sources:
   - title: "Maurya Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maurya_Empire
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indica_(Megasthenes)
   - title: "Edicts of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Edicts_of_Ashoka
+  - title: "NCERT, Themes in Indian History Part I, Chapter 2: Kings, Farmers and Towns"
+    url: https://ncert.nic.in/textbook/pdf/lehs102.pdf
+  - title: "Kautilya's Arthashastra (R. Shamasastry translation) — Internet Archive"
+    url: https://archive.org/details/kautilyas-arthashastra
 image:
   src: /images/lekh/maurya-prashasan.webp
   alt: "A black-and-white impression of Ashoka's First Separate Rock Edict carved on the rock at Dhauli in Odisha: about 26 lines of Brahmi letters showing white on a dark surface, line numbers at the edges, and 'DHAULI ROCK; LEFT COLUMN' written at the top"

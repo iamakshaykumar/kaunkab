@@ -3,9 +3,12 @@ title: "The 1971 War and the Liberation of Bangladesh"
 era: adhunik
 kab: { start: 1971, end: 1972, month: 12, day: 16, label: "3–16 December 1971" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Sheikh Mujibur Rahman", "Yahya Khan", "Zulfikar Ali Bhutto", "Lieutenant General Jagjit Singh Aurora", "Lieutenant General A. A. K. Niazi", "General Sam Manekshaw", "Air Commodore A. K. Khandker"]
 kahan: ["Dhaka (Ramna Race Course, now Suhrawardy Udyan)", "East Pakistan", "West Bengal", "Tripura", "Assam", "Shimla"]
 saar: "After the Awami League's victory in the 1970 election, power was not handed over, and the military crackdown in East Pakistan from 25 March 1971 sent millions of refugees to India. After Pakistan's air strikes on 3 December the India-Pakistan war broke out, and on 16 December 1971 Pakistan's Eastern Command surrendered in Dhaka to the joint command of India and Bangladesh. The Shimla Agreement of July 1972 set the framework for post-war relations."
+description: "A crackdown in East Pakistan sent millions of refugees to India in 1971. War began on 3 December and Dhaka's surrender on 16 December created Bangladesh."
 tags: ["bangladesh", "india-pakistan-war", "indira-gandhi", "mukti-bahini", "shimla-agreement", "independent-india"]
 series: { id: badalta-bharat, order: 13 }
 sources:

@@ -1,12 +1,15 @@
 ---
 title: Golconda and the Charminar — The Story of the Qutb Shahi Sultanate
-seoTitle: "Golconda, Charminar and the Qutb Shahis"
 era: madhyakaal
 kab: { start: 1518, end: 1687 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sultan Quli Qutb-ul-Mulk", "Ibrahim Quli Qutb Shah", "Muhammad Quli Qutb Shah", "Mir Momin Astarabadi", "Abul Hasan Tana Shah", "Aurangzeb"]
 kahan: ["Golconda", "Hyderabad (Telangana)", "Kollur", "Machilipatnam"]
 saar: "When the Bahmani Sultanate broke up, Sultan Quli laid the foundation of the Qutb Shahi Sultanate at Golconda in 1518. Rich from the diamond trade and sea ports, this kingdom founded Hyderabad and built the Charminar in 1591. In 1687, after an eight-month siege, Aurangzeb conquered Golconda."
+description: "Sultan Quli founded the Qutb Shahi Sultanate at Golconda in 1518; Hyderabad and the Charminar came in 1591. Aurangzeb took Golconda in 1687 after a siege."
+seoTitle: "Golconda, Charminar and the Qutb Shahis"
 tags: ["qutb-shahi", "deccan-sultanate", "golconda", "hyderabad", "architecture", "telangana"]
 series: { id: dakshin-ke-rajvansh, order: 32 }
 sources:

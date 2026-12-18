@@ -1,11 +1,15 @@
 ---
 title: भारत के सूफ़ी सिलसिले — चिश्ती, सुहरावर्दी, क़ादिरी और नक़्शबंदी
+seoTitle: "भारत के सूफ़ी सिलसिले: चिश्ती, सुहरावर्दी, क़ादिरी"
 era: madhyakaal
 kab: { start: 1193, end: 1762, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [ख़्वाजा मोइनुद्दीन चिश्ती, बहाउद्दीन ज़करिया, अब्दुल क़ादिर जीलानी, मियाँ मीर, ख़्वाजा बाक़ी बिल्लाह, शेख़ अहमद सरहिंदी, शाह वलीउल्लाह, दारा शिकोह]
 kahan: [अजमेर, दिल्ली, मुल्तान, उच, लाहौर, सरहिंद, पाकपट्टन]
 saar: बारहवीं सदी के अंत से भारत में सूफ़ी संतों के कई सिलसिले यानी गुरु-शिष्य परंपराएँ फैलीं, जिनमें चिश्ती, सुहरावर्दी, क़ादिरी और नक़्शबंदी सबसे प्रमुख थे। चिश्ती संत दरबार से दूरी, सादगी और समा (संगीत) के लिए जाने गए, सुहरावर्दी शासकों से निकटता और व्यवस्थित ख़ानक़ाहों के लिए, क़ादिरी लाहौर के मियाँ मीर और दारा शिकोह जैसे नामों के लिए, और नक़्शबंदी शरीअत पर ज़ोर और शेख़ अहमद सरहिंदी के लिए। इन सिलसिलों ने ख़ानक़ाह, लंगर और दरगाहों के ज़रिए भारतीय समाज, भाषा और संगीत पर गहरी छाप छोड़ी।
+description: "भारत के चार प्रमुख सूफ़ी सिलसिले: चिश्ती, सुहरावर्दी, क़ादिरी और नक़्शबंदी, उनके संस्थापक, प्रमुख संत, आपसी मतभेद और भारतीय समाज पर असर।"
 tags: [sufi, chishti, suhrawardi, qadiri, naqshbandi, madhyakaal, dharm]
 series: { id: bhakti-aur-sufi, order: 12 }
 sources:
@@ -21,6 +25,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ahmad_Sirhindi
   - title: "Mian Mir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mian_Mir
+  - title: "Sufi Movement in India: Silsilas, Saints, and Syncretic Culture — Anantam IAS"
+    url: https://anantamias.com/sufi-movement-india/
+  - title: "Richard M. Eaton, Essays on Islam and Indian History (Oxford University Press, 2000)"
+  - title: "NCERT, Themes in Indian History Part II, Chapter 6: Bhakti-Sufi Traditions"
 image:
   src: /images/lekh/sufi-silsile.webp
   alt: "सत्रहवीं सदी के मुग़ल एल्बम का पन्ना: सुनहरे फूलों वाले नीले-सुनहरे हाशिये के भीतर हल्की रेखाओं में बने छह पगड़ीधारी दाढ़ी वाले आध्यात्मिक गुरुओं के चेहरे, हर एक के पास फ़ारसी में नाम लिखा है"

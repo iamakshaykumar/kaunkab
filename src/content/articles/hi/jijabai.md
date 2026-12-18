@@ -3,9 +3,12 @@ title: जीजाबाई — शिवाजी की माँ और स�
 era: madhyakaal
 kab: { start: 1598, end: 1674 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जीजाबाई, शिवाजी, शहाजी भोसले, लखुजी जाधव, दादोजी कोंडदेव, संभाजी (शहाजी के पुत्र)]
 kahan: [सिंदखेड राजा, शिवनेरी, पुणे, राजगढ़, रायगढ़, पाचाड]
 saar: जीजाबाई का जन्म 1598 में विदर्भ के सिंदखेड में लखुजी जाधव के घर हुआ और बचपन में ही उनका विवाह शहाजी भोसले से हुआ। पति के दूर दक्षिण में रहने के कारण पुणे की जागीर और बालक शिवाजी की परवरिश की बड़ी ज़िम्मेदारी उन्हीं पर आई। 1666 में शिवाजी के आगरा जाने पर उन्होंने राज्य की देखरेख की। शिवाजी के राज्याभिषेक के कुछ ही दिन बाद, जून 1674 में रायगढ़ के नीचे पाचाड में उनका निधन हुआ।
+description: "जीजाबाई (1598–1674): सिंदखेड़ में जन्म, शाहजी से विवाह, शिवाजी का पालन-पोषण, 1666 में राज्य की देखरेख और राज्याभिषेक के बाद पचाड़ में निधन।"
 tags: [maratha, shivaji, jijabai, mahila, pune, raigad, maharashtra]
 series: { id: maratha-shakti, order: 2 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Shivaji
   - title: "Lal Mahal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lal_Mahal
+  - title: "Sivaji — Encyclopedia.com"
+    url: https://www.encyclopedia.com/people/history/south-asian-history-biographies/sivaji
+  - title: "Sindkhed Raja — Department of Tourism, Maharashtra"
+    url: https://maharashtratourism.gov.in/temple/sindkhed-raja/
 image:
   src: /images/lekh/jijabai.webp
   alt: "पाचाड (रायगढ़) में काले पत्थर की नुकीली मेहराब वाली छतरी के भीतर फूलमाला पहने जीजाबाई की सुनहरी अर्धप्रतिमा, सामने लाल रंग का तुलसी-वृंदावन"

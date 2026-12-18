@@ -3,9 +3,12 @@ title: "Rani Durgavati and the Valour of Gondwana"
 era: madhyakaal
 kab: { start: 1548, end: 1564, month: 6, day: 24 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Durgavati", "Dalpat Shah", "Vir Narayan", "Asaf Khan"]
 kahan: ["Garha-Mandla", "Jabalpur", "Singorgarh", "Narai Nala"]
 saar: "In the 16th century, Rani Durgavati, regent of Garha-Mandla (Gondwana), gave her kingdom an ideal rule of justice, prosperity and water conservation. On 24 June 1564, instead of bowing before the invading Mughal army, she made the immortal sacrifice of her life on the battlefield in defence of her motherland."
+description: "Rani Durgavati, regent of Garha-Mandla, ruled justly in the 16th century. On 24 June 1564 she died fighting the invading Mughal army rather than yield."
 tags: ["heroine", "gondwana", "madhya-pradesh", "war"]
 series: { id: kshetriya-shaktiyan, order: 29 }
 sources:

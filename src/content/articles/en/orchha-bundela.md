@@ -3,9 +3,13 @@ title: "Orchha — Rudra Pratap, Bir Singh Deo and Bundela Architecture"
 era: madhyakaal
 kab: { start: 1531, end: 1783 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rudra Pratap Singh", "Madhukar Shah", "Rani Ganesh Kunwari", "Bir Singh Deo", "Jahangir", "Keshavdas", "Rai Praveen", "Jhujhar Singh"]
 kahan: ["Orchha", "Betwa river", "Niwari, Madhya Pradesh", "Jhansi", "Datia", "Tikamgarh"]
 saar: "Set on the bank of the Betwa river, Orchha was founded as his capital in 1531 by the Bundela Rajput king Rudra Pratap Singh. In Madhukar Shah's time the tradition of Ram Raja began here, and Bir Singh Deo, on the strength of his friendship with Jahangir, raised Orchha to its peak and built structures such as the Jahangir Mahal. After Jhujhar Singh's rebellion the Mughals captured Orchha in 1635, and in 1783 the capital moved to Tikamgarh. Today its palaces, temples and chhatris are the finest examples of Bundela architecture."
+description: "History of Orchha (1531-1783): founded by Rudra Pratap Singh, the Ram Raja tradition, Bir Singh Deo's Jahangir Mahal and the Bundela style of architecture."
+seoTitle: "Orchha History: Bir Singh Deo, Jahangir Mahal, Bundela Art"
 tags: ["orchha", "bundela", "bundelkhand", "architecture", "mughal", "madhya-pradesh"]
 series: { id: kshetriya-shaktiyan, order: 26 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Orchha_Fort_complex
   - title: "Vir Singh Deo — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vir_Singh_Deo
+  - title: "Ed Rothfarb, Orchha and Beyond: Design at the Court of Raja Bir Singh Dev Bundela (2012) — Internet Archive"
+    url: https://archive.org/details/orchhabeyonddesi0000roth
+  - title: "Thakur Lachhman Singh Gaur, Orchha ka Itihas (Hindi) — Internet Archive"
+    url: https://archive.org/details/plgd_orchha-ka-itihas-by-thakur-lachhman-singh-gaur-hindi-history-orchha-1982-th
 image:
   src: /images/lekh/orchha-bundela.webp
   alt: "Orchha's palace complex seen from the Chaturbhuj temple: the tall walls of the Raja Mahal in front and the domes and chhatris of the Jahangir Mahal behind, with trees and a rampart wall below"

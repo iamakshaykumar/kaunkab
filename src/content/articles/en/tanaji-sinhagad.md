@@ -4,9 +4,12 @@ seoTitle: "Tanaji Malusare and Sinhagad (1670)"
 era: madhyakaal
 kab: { start: 1670, month: 2, day: 4 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tanaji Malusare", "Chhatrapati Shivaji Maharaj", "Suryaji Malusare", "Shelar Mama", "Udaybhan Rathod", "Mirza Raja Jai Singh"]
 kahan: ["Sinhagad (Kondhana, Pune)", "Pune", "Purandar", "Sahyadri mountain range"]
 saar: "To recapture the Kondhana fort, handed over to the Mughals under the Treaty of Purandar (1665), Shivaji's subedar Tanaji Malusare attacked on the night of 4 February 1670 by climbing a sheer cliff. The fort was won, but Tanaji died a hero's death. According to tradition, Shivaji said, \"Gad aala, pan Sinh gela\" (the fort is won, but the lion is gone), and the fort came to be called Sinhagad."
+description: "Tanaji Malusare and the battle of Sinhagad (4 Feb 1670): Shivaji's commander recaptured Kondhana from the Mughals but died, and the fort became Sinhagad."
 tags: ["maratha", "shivaji", "mughal", "fort", "maharashtra", "battle"]
 series: { id: maratha-shakti, order: 10 }
 sources:
@@ -16,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Tanaji_Malusare
   - title: "Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sinhagad
+  - title: "Battle of Sinhagad 1670: How Tanaji Took It for Shivaji — Echoes of Battle"
+    url: https://echoesofbattle.com/blog/battle-of-sinhagad
+  - title: "Jadunath Sarkar, Shivaji and His Times"
+  - title: "Krishnaji Anant Sabhasad, Sabhasad Bakhar (c. 1697)"
 image:
   src: /images/lekh/tanaji-sinhagad.webp
   alt: "The memorial of Tanaji Malusare at Sinhagad fort — his black bust with a turban and thick moustache under a metal canopy, decorated with flower garlands; the stone wall of the fort behind"

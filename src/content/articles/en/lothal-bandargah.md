@@ -4,9 +4,12 @@ seoTitle: "Lothal: Harappan Port City"
 era: prachin
 kab: { start: -2400, end: -1900, circa: true, label: "c. 2400 – 1900 BCE (Harappan phase)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["S. R. Rao"]
 kahan: ["Lothal (near Sargwala village, Dholka taluka, Ahmedabad district, Gujarat)", "Sabarmati", "Bhogavo river", "Gulf of Khambhat"]
 saar: "Lothal, in Ahmedabad district of Gujarat, was a small but very busy city of the Harappan civilisation. At this site, discovered in 1954 under the leadership of S. R. Rao, a huge basin of baked bricks was found, which many archaeologists consider one of the oldest dockyards in the world. Evidence of a bead factory and of trade with the Persian Gulf was also found here."
+description: "Lothal in Gujarat was a small but busy Harappan town, found in 1954 by S. R. Rao. It has a large brick dock-like basin and a bead-making workshop."
 tags: ["indus-valley", "harappa", "gujarat", "trade", "archaeology", "port"]
 series: { id: sabhyata-ki-shuruaat, order: 18 }
 sources:

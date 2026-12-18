@@ -3,9 +3,13 @@ title: "Asiad 1982 and Colour Television — When Delhi Changed and TV Turned Co
 era: adhunik
 kab: { start: 1982, month: 11, day: 19 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Rajiv Gandhi", "Giani Zail Singh", "Jagmohan", "Charles Borromeo", "M. D. Valsamma", "P. T. Usha", "Ravi Shankar"]
 kahan: ["New Delhi", "Jawaharlal Nehru Stadium", "Indira Gandhi Indoor Stadium", "Asian Games Village", "Siri Fort"]
 saar: "From 19 November to 4 December 1982 the 9th Asian Games were held in New Delhi, in which about 3,400 athletes from 33 countries took part in 196 events across 21 sports. New stadiums, a Games village, flyovers and hotels were built for the Games, changing the face of Delhi. For this very occasion Doordarshan began colour broadcasting from 15 August 1982, and national broadcasting expanded with the help of the INSAT-1A satellite. India finished fifth with 57 medals, including 13 golds."
+description: "The 9th Asian Games were held in New Delhi from 19 November to 4 December 1982. They changed the city's look and gave a big push to colour television in India."
+seoTitle: "Asiad 1982 and Colour TV: How Delhi Changed"
 tags: ["asiad", "sports", "doordarshan", "television", "delhi", "independent-india"]
 series: { id: badalta-bharat, order: 41 }
 sources:

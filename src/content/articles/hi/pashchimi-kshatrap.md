@@ -3,9 +3,13 @@ title: उज्जैन के पश्चिमी क्षत्रप —
 era: prachin
 kab: { start: 35, end: 415, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [भूमक, नहपान, उषवदात, चष्टन, जयदामन, रुद्रदामन प्रथम, रुद्रसिंह तृतीय, गौतमीपुत्र शातकर्णि, चंद्रगुप्त द्वितीय]
 kahan: [उज्जैन, भरुच (भृगुकच्छ), नासिक, कार्ले, सौराष्ट्र, कच्छ, मालवा]
 saar: पश्चिमी क्षत्रप मध्य एशिया से आए शक मूल के शासक थे, जिन्होंने लगभग पहली से पाँचवीं शताब्दी ईस्वी की शुरुआत तक गुजरात, मालवा, राजस्थान और महाराष्ट्र के कुछ हिस्सों पर राज किया। पहले क्षहरात वंश के नहपान ने भरुच के समुद्री व्यापार पर नियंत्रण रखा और सातवाहन राजा गौतमीपुत्र शातकर्णि से हारा; फिर चष्टन के कार्दमक वंश ने उज्जैन को राजधानी बनाकर लगभग तीन सौ साल शासन किया। उनके चाँदी के सिक्कों पर राजा का नाम, पिता का नाम और शक संवत में ढलाई का वर्ष लिखा होता था, जिससे यह प्राचीन भारत के सबसे अच्छी तरह तिथिबद्ध राजवंशों में से एक है। लगभग 400 ईस्वी के आसपास गुप्त सम्राट चंद्रगुप्त द्वितीय ने उनका शासन समाप्त किया।
+description: "उज्जैन के पश्चिमी क्षत्रप (लगभग 35–415 ई.): नहपान, चष्टन और रुद्रदामन, भरुच के व्यापार, चाँदी के सिक्कों और जूनागढ़ अभिलेख का इतिहास।"
+seoTitle: "उज्जैन के पश्चिमी क्षत्रप: नहपान, चष्टन, रुद्रदामन"
 tags: [pashchimi-kshatrap, shak, ujjain, sikke, gujarat, malwa]
 series: { id: maurya-se-gupta, order: 11 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Chastana
   - title: "Rudradaman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rudradaman_I
+  - title: "E. J. Rapson, Catalogue of the Coins of the Andhra Dynasty, the Western Ksatrapas, the Traikutaka Dynasty and the Bodhi Dynasty (1908) — Internet Archive"
+    url: https://archive.org/details/catalogueofcoins00brit
+  - title: "V. V. Mirashi, The History and Inscriptions of the Satavahanas and the Western Kshatrapas (1981) — Internet Archive"
+    url: https://archive.org/details/the-history-and-inscriptions-of-the-satavahanas-and-the-western-kshatrapas
 image:
   src: /images/lekh/pashchimi-kshatrap.webp
   alt: "नहपान का चाँदी का द्रम्म, दोनों ओर: एक ओर राजा का सिर और चारों ओर यूनानी अक्षर, दूसरी ओर बाण और वज्र के चिह्न तथा किनारे पर ब्राह्मी-खरोष्ठी लेख"

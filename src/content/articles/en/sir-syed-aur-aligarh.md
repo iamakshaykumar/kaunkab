@@ -3,9 +3,12 @@ title: Sir Syed Ahmad Khan and the Aligarh Movement
 era: adhunik
 kab: { start: 1875, end: 1920, month: 5, day: 24 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sir Syed Ahmad Khan", "Lord Lytton", "Altaf Hussain Hali", "Mohsin-ul-Mulk"]
 kahan: ["Delhi", "Bijnor", "Ghazipur", "Aligarh"]
 saar: "To spread modern education among Indian Muslims after 1857, Sir Syed Ahmad Khan founded the Scientific Society (1864) and on 24 May 1875 started the Muhammadan Anglo-Oriental School at Aligarh, which became a college in 1877 and Aligarh Muslim University in 1920. His educational reforms were praised, while his views on the Congress and politics are still debated today."
+description: "After 1857 Sir Syed Ahmad Khan founded the Scientific Society (1864) and the Aligarh school on 24 May 1875, later a college (1877) and a university (1920)."
 tags: ["education", "social-reform", "renaissance", "uttar-pradesh", "british-rule"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 13 }
 sources:

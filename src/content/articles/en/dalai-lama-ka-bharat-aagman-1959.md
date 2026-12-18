@@ -4,6 +4,8 @@ seoTitle: "Dalai Lama's Arrival in India (1959)"
 era: adhunik
 kab: { start: 1959, end: 1960, month: 3, day: 31, label: "31 March 1959 (Dharamshala: 1960)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["14th Dalai Lama Tenzin Gyatso", "Jawaharlal Nehru", "Tsering Dolma", "Assam Rifles"]
 kahan: ["Lhasa", "Norbulingka", "Khenzimane", "Tawang", "Tezpur", "Mussoorie", "Dharamshala", "McLeod Ganj"]
 saar: "In March 1959, amid an uprising against Chinese rule in Lhasa, the 14th Dalai Lama quietly left the Norbulingka palace on the night of 17 March, crossed the Himalaya and reached India at Khenzimane, in today's Arunachal Pradesh, on 31 March. The Nehru government gave him asylum. In April 1959 a Tibetan government in exile was set up in Mussoorie, and it moved to Dharamshala in 1960. Since then McLeod Ganj in Himachal Pradesh has been the centre of the exiled Tibetan community."

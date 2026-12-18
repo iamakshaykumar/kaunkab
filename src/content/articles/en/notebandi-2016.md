@@ -3,6 +3,8 @@ title: "Demonetisation (2016)"
 era: adhunik
 kab: { start: 2016, end: 2016, month: 11, day: 8, label: "8 November 2016" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Urjit Patel", "Arun Jaitley", "Manmohan Singh", "Justice B. V. Nagarathna", "Justice B. R. Gavai"]
 kahan: ["India", "New Delhi", "Reserve Bank of India (Mumbai)"]
 saar: "On the night of 8 November 2016 Prime Minister Narendra Modi announced that from midnight the old 500 and 1000 rupee notes would no longer be legal tender. The government said its aim was to strike at black money, counterfeit notes and terror financing. With about 86 per cent of the currency in circulation suddenly withdrawn, long queues formed outside banks and ATMs for weeks. According to the Reserve Bank, about 99.3 per cent of the demonetised notes came back to the banks; in 2023 the Supreme Court upheld the decision by a 4:1 majority."

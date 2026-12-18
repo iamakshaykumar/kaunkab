@@ -3,9 +3,12 @@ title: "Matangini Hazra — The 'Gandhi Buri' of Tamluk"
 era: adhunik
 kab: { start: 1870, end: 1942 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Matangini Hazra", "Trilochan Hazra", "Mahatma Gandhi"]
 kahan: ["Hogla", "Alinan", "Tamluk", "Medinipur, Bengal", "Baharampur", "Kolkata"]
 saar: "Matangini Hazra was a poor, unlettered widow of Medinipur district who joined the freedom movement under the influence of Gandhi's ideas, and people came to call her lovingly 'Gandhi Buri'. She went to jail during the Salt Satyagraha and the movement against the chowkidari tax. On 29 September 1942, during the Quit India Movement, while leading a procession to take over the Tamluk police station and court, she was killed by police bullets at the age of about 72, holding the tricolour. Her martyrdom gave fresh inspiration to Tamluk's parallel 'Tamralipta Jatiya Sarkar'."
+description: "Matangini Hazra, the 'Gandhi Buri' of Midnapore, was shot by police on 29 September 1942, aged about 72, while leading a Quit India march at Tamluk."
 tags: ["freedom-struggle", "quit-india", "bengal", "medinipur", "tamluk", "women", "martyr"]
 series: { id: aazadi-ke-nayak, order: 6 }
 sources:

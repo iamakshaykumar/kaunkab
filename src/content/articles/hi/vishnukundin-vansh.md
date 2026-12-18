@@ -1,11 +1,15 @@
 ---
 title: विष्णुकुंडिन वंश — कृष्णा-गोदावरी के बीच का भूला-बिसरा राजवंश
+seoTitle: "विष्णुकुंडिन वंश: राजा, राजधानी, माधववर्मन, उंडवल्ली"
 era: prachin
 kab: { start: 420, end: 624, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [माधववर्मन प्रथम, माधववर्मन द्वितीय, विक्रमेंद्रवर्मन प्रथम, इंद्रभट्टारकवर्मन, विक्रमेंद्रवर्मन द्वितीय, जनाश्रय माधववर्मन चतुर्थ, पुलकेशिन द्वितीय, कुब्ज विष्णुवर्धन]
 kahan: [इंद्रपालनगर, "अमरपुर (धरणीकोटा)", देंडुलूरु, वेंगी, उंडवल्ली, भैरवकोना, विजयवाड़ा]
 saar: विष्णुकुंडिन वंश ने लगभग 420 से 624 ई. तक आज के आंध्र प्रदेश और तेलंगाना के बड़े हिस्से पर राज किया। इसके सबसे शक्तिशाली राजा माधववर्मन द्वितीय ने वेंगी के शालंकायनों को हटाकर तटीय आंध्र जीता, वाकाटकों से वैवाहिक संबंध जोड़ा और अश्वमेध जैसे वैदिक यज्ञ किए। उंडवल्ली और भैरवकोना की गुफाएँ इसी वंश से जोड़ी जाती हैं। सातवीं सदी की शुरुआत में बादामी के चालुक्य पुलकेशिन द्वितीय ने वेंगी जीत ली और यहीं से पूर्वी चालुक्य वंश का आरंभ हुआ।
+description: "विष्णुकुंडिन वंश (लगभग 420-624 ई.): आंध्र-तेलंगाना के राजा, राजधानियाँ, माधववर्मन द्वितीय की विजयें, उंडवल्ली गुफाएँ और बादामी के चालुक्यों से पतन।"
 tags: [vishnukundin, andhra, telangana, vengi, undavalli, gufa-mandir, prachin-dakshin]
 series: { id: prachin-dakshin-bharat, order: 18 }
 sources:
@@ -15,6 +19,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Madhava_Varma_II
   - title: "Undavalli Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Undavalli_Caves
+  - title: "Viṣṇukuṇḍin dynasty — The Indosphere"
+    url: https://theindosphere.com/vishnukundina-dynasty/
+  - title: "Undavalli caves beckon tourists — The Hans India (16 June 2018)"
+    url: https://www.thehansindia.com/posts/index/sunday-hans/2018-06-16/undavalli-caves-beckon-tourists/389769
+  - title: "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)"
 image:
   src: /images/lekh/vishnukundin-vansh.webp
   alt: "विजयवाड़ा के पास उंडवल्ली की बहु-मंज़िला गुफा का अग्रभाग: चट्टान में कटे खंभों वाले मंडप, ऊपरी तल पर बैठी मूर्तियाँ और सामने हरी घास"

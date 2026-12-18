@@ -3,9 +3,13 @@ title: "The Martand Sun Temple — Lalitaditya's Grand Ruin on a Kashmir Plateau
 era: madhyakaal
 kab: { start: 725, end: 760, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lalitaditya Muktapida", "Kalhana", "Jonaraja", "Sikandar Shah Miri", "Suhabhatta"]
 kahan: ["Mattan", "Anantnag, Jammu and Kashmir", "Kashmir Valley", "Parihaspur"]
 saar: "The Martand Sun Temple is a temple of the sun god on a high plateau near Mattan in Kashmir's Anantnag district, built in the 8th century, according to Kalhana's Rajatarangini, by the Karkota king Lalitaditya Muktapida. Its vast colonnaded courtyard, tall central shrine and style showing Gandharan and Gupta influence make it the best-known example of Kashmiri architecture. The 15th-century historian Jonaraja blames Sultan Sikandar Shah Miri for its destruction, while earthquakes also damaged it; modern historians debate the context of these accounts. Today it is a site of national importance protected by the Archaeological Survey of India."
+description: "The Martand Sun Temple at Matan, Anantnag, was built by Lalitaditya in the 8th century per the Rajatarangini. Causes of its ruin are debated; ASI now protects it."
+seoTitle: "Martand Sun Temple, Kashmir: Lalitaditya, History, Ruin"
 tags: ["kashmir", "sun-temple", "karkota", "lalitaditya", "anantnag", "architecture", "asi"]
 series: { id: mandir-sthapatya, order: 3 }
 sources:

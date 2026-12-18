@@ -3,9 +3,12 @@ title: "Rakhigarhi — The Largest Harappan Site in India"
 era: prachin
 kab: { start: -3500, end: -1900, circa: true, label: "c. 3500 – 1900 BCE (from the Pre-Harappan to the Mature Harappan phase)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amarendra Nath", "Vasant Shinde", "Vagheesh Narasimhan", "David Reich", "Niraj Rai"]
 kahan: ["Rakhigarhi (Hisar region, Haryana)", "Ghaggar plain"]
 saar: "The village of Rakhigarhi in Haryana is counted among the largest known sites of the Harappan civilisation. A settlement from the Pre-Harappan to the Mature Harappan period, planned streets, drains and a large cemetery have been found here. In 2019 the ancient DNA of a Harappan individual was read for the first time from a skeleton found here."
+description: "Rakhigarhi in Haryana is among the largest known Harappan sites, with planned streets. In 2019 a skeleton here gave the first Harappan ancient DNA."
 tags: ["indus-valley", "harappa", "haryana", "archaeology", "dna", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 10 }
 sources:

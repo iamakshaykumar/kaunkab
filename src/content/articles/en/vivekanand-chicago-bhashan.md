@@ -3,9 +3,12 @@ title: "Swami Vivekananda's Chicago Speech (1893)"
 era: adhunik
 kab: { start: 1893, month: 9, day: 11 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Swami Vivekananda", "Ramakrishna Paramahamsa", "John Henry Wright", "Raja Ajit Singh (Khetri)"]
 kahan: ["Chicago (USA)", "Art Institute of Chicago", "Calcutta"]
 saar: "At the opening session of the World's Parliament of Religions held in Chicago on 11 September 1893, Swami Vivekananda began his speech with \"Sisters and Brothers of America\". His message of tolerance and acceptance of all religions created a new image of India and Vedanta in the West."
+description: "On 11 September 1893 at the World's Parliament of Religions in Chicago, Swami Vivekananda began 'Sisters and brothers of America'. His message was tolerance."
 tags: ["religion", "renaissance", "vivekananda", "abroad"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 21 }
 sources:

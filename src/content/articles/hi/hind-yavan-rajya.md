@@ -1,11 +1,15 @@
 ---
 title: हिंद-यवन राज्य — दिमित्रियस, सिक्के और यूनानी-भारतीय संस्कृति का मेल
+seoTitle: "हिंद-यवन (इंडो-ग्रीक) राज्य: दिमित्रियस, सिक्के, इतिहास"
 era: prachin
 kab: { start: -190, end: 10, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [दिमित्रियस प्रथम, अगाथोक्लीज़, यूक्रेटाइडीज़ प्रथम, मिनांडर प्रथम, एंटियाल्किडस, हर्मियस, स्ट्रैटो द्वितीय, पतंजलि, जेम्स प्रिंसेप]
 kahan: [बैक्ट्रिया, आई-ख़ानुम, तक्षशिला, साकल (सियालकोट), पुष्कलावती, गांधार, पंजाब, साकेत]
 saar: लगभग 190–180 ईसा पूर्व में बैक्ट्रिया (आज का उत्तरी अफ़ग़ानिस्तान) के यूनानी राजा दिमित्रियस प्रथम ने हिंदूकुश पार करके भारत के उत्तर-पश्चिम पर आक्रमण किया, और इसके साथ लगभग दो सौ वर्षों तक चलने वाले हिंद-यवन (इंडो-ग्रीक) राज्यों का युग शुरू हुआ। तीस से अधिक यूनानी राजाओं के बारे में हमें ज़्यादातर उनके सिक्कों से ही पता है, जिन पर एक ओर यूनानी और दूसरी ओर खरोष्ठी या ब्राह्मी लिपि में लेख होते थे। इन सिक्कों पर बलराम, कृष्ण और लक्ष्मी जैसे भारतीय देवताओं के भी कुछ सबसे पुराने चित्र मिलते हैं। लगभग 10 ईस्वी तक शकों के हाथों यह राजनीतिक युग समाप्त हो गया, पर यूनानी-भारतीय मेल की छाप कला, सिक्कों और ज्योतिष पर बनी रही।
+description: "हिंद-यवन (इंडो-ग्रीक) राज्य, लगभग 190 ई.पू. से 10 ई.: दिमित्रियस का आक्रमण, द्विभाषी सिक्के, मेनान्डर और यूनानी-भारतीय संस्कृति का मेल।"
 tags: [hind-yavan, indo-greek, sikke, bactria, gandhar, taxila]
 series: { id: maurya-se-gupta, order: 1 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Agathocles_of_Bactria
   - title: "Eucratides I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Eucratides_I
+  - title: "Demetrius — Encyclopaedia Iranica"
+    url: https://www.iranicaonline.org/articles/demetrius/
+  - title: "Vincent A. Smith, The Oxford History of India, Book II, Chapter 3 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/2/3*.html
 image:
   src: /images/lekh/hind-yavan-rajya.webp
   alt: "दिमित्रियस प्रथम का चाँदी का सिक्का, दोनों ओर: एक ओर हाथी की खोपड़ी जैसा मुकुट पहने राजा का सिर, दूसरी ओर सिर पर मुकुट रखते खड़े हेराक्लीज़ और यूनानी अक्षरों में राजा का नाम"

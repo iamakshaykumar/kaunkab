@@ -3,9 +3,12 @@ title: The Chand Dynasty of Kumaon — From Champawat to Almora
 era: madhyakaal
 kab: { start: 1019, end: 1790, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Som Chand", "Kalyan Chand", "Rudra Chand", "Lakshmi Chand", "Baz Bahadur Chand", "Ali Muhammad Khan", "Mahendra Chand"]
 kahan: ["Champawat", "Almora", "Kumaon", "Baijnath (Kartikeyapura)", "Terai", "Taklakot (Tibet)"]
 saar: "After the Katyuri dynasty weakened, the Chand dynasty rose in Kumaon, with its first capital at Champawat. There is deep disagreement about when it began: tradition takes it back to the seventh century, while many historians place it in the eleventh century or even later. In the 1560s King Kalyan Chand settled a new capital at Almora, and under Rudra Chand and Baz Bahadur Chand the kingdom reached its peak. In 1790 the Gorkhas of Nepal conquered Almora and Chand rule came to an end."
+description: "The Chand dynasty rose in Kumaon after the Katyuris, first ruling from Champawat. Its start date is disputed; Kalyan Chand founded Almora in the 1560s."
 tags: ["kumaon", "uttarakhand", "almora", "champawat", "chand-dynasty", "himalaya"]
 series: { id: kshetriya-shaktiyan, order: 1 }
 sources:

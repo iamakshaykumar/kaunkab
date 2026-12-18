@@ -3,9 +3,12 @@ title: Simhavishnu — The King Who Began the Imperial Pallavas
 era: prachin
 kab: { start: 555, end: 590, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Simhavishnu", "Simhavarman III", "Mahendravarman I", "Narasimhavarman I", "Bharavi", "Dandin"]
 kahan: ["Kanchipuram", "Kaveri river", "Chola country", "Mamallapuram (Mahabalipuram)", "Adivaraha Mandapa"]
 saar: "Simhavishnu (Avanisimha) was a Pallava king of Kanchi in the second half of the sixth century, with whom historians begin the tradition of the 'imperial' or later Pallavas. According to later Pallava copper plates, he defeated the Kalabhras and took the Chola country watered by the Kaveri, extending the Pallava kingdom southwards. He was a Vaishnava, and according to tradition the Sanskrit poet Bharavi was connected with his court. In the Adivaraha Mandapa at Mamallapuram there is a rare stone portrait of him with two queens."
+description: "Simhavishnu, Pallava king of Kanchi in the late sixth century, began the later Pallava line; copper plates say he beat the Kalabhras and took the Chola land."
 tags: ["pallava", "simhavishnu", "kanchipuram", "kalabhra", "chola", "mamallapuram", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 19 }
 sources:

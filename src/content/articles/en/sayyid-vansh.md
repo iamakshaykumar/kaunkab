@@ -4,9 +4,12 @@ seoTitle: "Sayyid Dynasty (1414–1451): Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1414, end: 1451, month: 5, day: 28 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khizr Khan", "Mubarak Shah", "Muhammad Shah", "Alam Shah", "Bahlul Lodi", "Yahya bin Ahmad Sirhindi", "Shah Rukh"]
 kahan: ["Delhi", "Multan", "Badaun", "Sirhind"]
 saar: "On 28 May 1414 Khizr Khan, governor of Multan, took over the Delhi Sultanate, shattered by Timur's invasion, and founded the Sayyid dynasty. This dynasty of four rulers lasted until 1451 but remained confined to a small area around Delhi. In the end Alam Shah handed the throne to Bahlul Lodi."
+description: "On 28 May 1414 Khizr Khan of Multan took Delhi and founded the Sayyid dynasty, whose four rulers lasted until 1451, when Alam Shah yielded to Bahlul Lodi."
 tags: ["delhi-sultanate", "sayyid-dynasty", "sultan", "north-india"]
 series: { id: dilli-saltanat-ki-kahani, order: 25 }
 sources:

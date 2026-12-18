@@ -3,9 +3,13 @@ title: "Nagabhata I and II — The Gurjara-Pratiharas Who Stood against the Arab
 era: madhyakaal
 kab: { start: 730, end: 833, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nagabhata I", "Vatsaraja", "Nagabhata II", "Junayd", "Dantidurga", "Govinda III", "Dharmapala", "Chakrayudha", "Mihira Bhoja"]
 kahan: ["Ujjain (Avanti)", "Sindh", "Bharuch", "Kannauj", "Munger", "Gwalior"]
 saar: "In the eighth century, after taking Sindh, Arab armies pushed eastward; Nagabhata I of Ujjain (c. 730–760) played a key part in stopping them and laid the foundation of the Gurjara-Pratihara dynasty. His descendant Nagabhata II (c. 795–833) conquered Kannauj, made it his capital and defeated the Pala king Dharmapala. Our main information about both comes from Mihira Bhoja's Gwalior inscription, every claim of which has to be checked against the accounts of Arab historians."
+description: "Nagabhata I (c. 730–760) helped stop the Arab advance and founded the Gurjara-Pratiharas. Nagabhata II (c. 795–833) made Kannauj his capital and beat Dharmapala."
+seoTitle: "Nagabhata I and II: Gurjara-Pratiharas vs the Arabs"
 tags: ["pratihara-dynasty", "nagabhata", "arab-invasions", "kannauj", "ujjain", "tripartite-struggle"]
 series: { id: harsh-se-tarain, order: 9 }
 sources:

@@ -3,9 +3,13 @@ title: The Venkateswara Temple of Tirumala — The Temple of Seven Hills and Its
 era: madhyakaal
 kab: { start: 966, end: 1933 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Venkateswara", "Queen Samavai", "Ramanujacharya", "Krishnadevaraya", "Annamacharya", "Mahants of the Hathiramji Math"]
 kahan: ["Tirumala", "Tirupati", "Seshachalam Hills", "Andhra Pradesh", "Srirangam"]
 saar: "The Venkateswara temple on the Tirumala hills of Andhra Pradesh is among the most visited pilgrimage sites in the world. Mentions of the 'Venkatam' hill in Tamil literature are very old, and the temple's first recorded gift was made in 966 CE by the Pallava queen Samavai. The Vijayanagara king Krishnadevaraya had the vimana above the sanctum (Ananda Nilayam) covered in gold. Under British rule, after the mahants, the Tirumala Tirupati Devasthanams (TTD) was created by a 1933 law."
+seoTitle: "Tirupati Venkateswara Temple (Tirumala): History"
+description: "The Venkateswara temple on the Tirumala hills is among the most visited shrines in the world. Its first recorded gift came from Pallava queen Samavai in 966 CE."
 tags: ["temple", "tirumala", "vijayanagara", "pallava", "vaishnava", "andhra-pradesh"]
 series: { id: mandir-sthapatya, order: 11 }
 sources:

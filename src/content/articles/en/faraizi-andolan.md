@@ -4,10 +4,12 @@ seoTitle: "Faraizi Movement (1818–1862) in East Bengal"
 era: adhunik
 kab: { start: 1818, end: 1862, label: "1818–1862 (era of Shariatullah and Dudu Miyan)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Haji Shariatullah", "Dudu Miyan (Muhsinuddin Ahmad)", "Naya Miyan", "Karamat Ali Jaunpuri"]
 kahan: ["Faridpur", "Madaripur", "Bahadurpur", "Dhaka", "Barisal", "Comilla", "East Bengal (present-day Bangladesh)"]
 saar: "The Faraizi movement was started in 1818 by Haji Shariatullah in the Faridpur region of East Bengal. At first it was a reform movement urging Muslims to observe their obligatory religious duties (faraiz), but under his son Dudu Miyan it became an organised peasant movement against zamindars and indigo planters."
-description: "The Faraizi movement, begun by Haji Shariatullah in 1818, which Dudu Miyan turned into an anti-zamindar organisation of East Bengal's peasants."
+description: "Haji Shariatullah began the Faraizi movement in East Bengal in 1818; his son Dudu Miyan turned it into an anti-zamindar organisation of peasants."
 tags: ["faraizi-movement", "peasant-movement", "bengal", "religious-reform", "british-rule", "zamindari"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 10 }
 sources:

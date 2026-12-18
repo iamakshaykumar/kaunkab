@@ -4,9 +4,12 @@ seoTitle: "Kamarupa Kingdom: Bhaskaravarman of Assam"
 era: prachin
 kab: { start: 350, end: 1140, circa: true, label: "c. 350 – 1140 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pushyavarman", "Bhaskaravarman", "Harshavardhana", "Shashanka", "Xuanzang", "Salastambha", "Brahmapala", "Ratnapala"]
 kahan: ["Pragjyotishpura (Guwahati, Assam)", "Haruppeshvara (near Tezpur)", "Durjaya (near Guwahati)", "Nidhanpur (Sylhet, Bangladesh)"]
 saar: "Kamarupa was an ancient kingdom of Assam, ruled from about 350 to 1140 CE by the Varman, Mlechchha (Salastambha) and Pala dynasties. Its most famous king, Bhaskaravarman (c. 600–650 CE), was a friend of Harshavardhana and invited the Chinese traveller Xuanzang to his court."
+description: "Kamarupa, ancient Assam, was ruled c. 350-1140 CE by the Varman, Mlechchha and Pala dynasties. Bhaskaravarman befriended Harsha and hosted Xuanzang."
 tags: ["assam", "north-east-india", "dynasty", "harshavardhana", "traveller", "ancient-india"]
 series: { id: harsh-se-tarain, order: 3 }
 sources:

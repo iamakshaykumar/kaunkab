@@ -4,9 +4,12 @@ seoTitle: "Razia Sultan (r. 1236–1240): Ruler of Delhi"
 era: madhyakaal
 kab: { start: 1236, end: 1240 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Razia Sultan", "Iltutmish", "Rukn-ud-din Firuz", "Shah Turkan", "Jamal-ud-din Yaqut", "Ikhtiyar-ud-din Altunia", "Muiz-ud-din Bahram", "Minhaj-us-Siraj"]
 kahan: ["Delhi", "Badaun", "Tabarhinda (Bathinda)", "Kaithal"]
 saar: "Razia Sultan, who ruled the Delhi Sultanate from 1236 to 1240, was the first and only woman to sit on this throne. Although capable, she faced opposition from the Turkish nobles, who removed her from power in less than four years."
+description: "Razia Sultan ruled the Delhi Sultanate from 1236 to 1240, its first and only woman ruler. Turkish nobles removed her in under four years."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "woman"]
 series: { id: dilli-saltanat-ki-kahani, order: 11 }
 sources:

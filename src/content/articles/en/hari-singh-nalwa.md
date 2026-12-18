@@ -3,9 +3,13 @@ title: "Hari Singh Nalwa — Ranjit Singh's General, Jamrud and Peshawar"
 era: adhunik
 kab: { start: 1791, end: 1837 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hari Singh Nalwa", "Maharaja Ranjit Singh", "Diwan Mohkam Chand", "Dost Mohammad Khan", "Wazir Akbar Khan", "Mahan Singh"]
 kahan: ["Gujranwala", "Kashmir", "Haripur (Hazara)", "Peshawar", "Jamrud", "Khyber Pass"]
 saar: "Hari Singh Nalwa (1791–1837) was among the most famous generals of Maharaja Ranjit Singh. He took part in the campaigns of Kasur, Attock, Multan and Kashmir, served as governor of Kashmir and Hazara, and founded the town of Haripur. In 1834 he annexed Peshawar to the Sikh kingdom and built the fort of Jamrud at the mouth of the Khyber Pass. On 30 April 1837, fighting the Afghans at the Battle of Jamrud, he was wounded and died."
+description: "Hari Singh Nalwa (1791–1837), Ranjit Singh's famed general, took Peshawar in 1834, built Jamrud fort and died fighting the Afghans at Jamrud on 30 April 1837."
+seoTitle: "Hari Singh Nalwa: Ranjit Singh's General, Jamrud"
 tags: ["sikh", "sikh-empire", "ranjit-singh", "peshawar", "jamrud", "khyber", "general"]
 series: { id: sikh-itihas, order: 20 }
 sources:

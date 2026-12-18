@@ -4,9 +4,12 @@ seoTitle: "Vakataka Dynasty (c. 250–500 CE)"
 era: prachin
 kab: { start: 250, end: 500, circa: true, label: "c. 250–500 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vindhyashakti", "Pravarasena I", "Rudrasena II", "Prabhavatigupta", "Pravarasena II", "Harishena", "Varahadeva"]
 kahan: ["Vidarbha (Maharashtra)", "Nandivardhana (Nagardhan, near Nagpur)", "Pravarapura", "Vatsagulma (Washim)", "Ajanta"]
 saar: "The Vakataka dynasty ruled a large part of the Deccan from the 3rd to the 5th century and was a contemporary and relative of the Guptas. Prabhavatigupta, daughter of Chandragupta II, ruled here as regent, and many of the famous Ajanta caves were made in the reign of King Harishena."
+description: "The Vakataka dynasty ruled much of the Deccan from the 3rd to 5th century and was kin to the Guptas. Prabhavatigupta was regent; Ajanta rose under Harishena."
 tags: ["vakataka", "deccan", "maharashtra", "gupta-age", "ajanta", "architecture"]
 series: { id: maurya-se-gupta, order: 18 }
 sources:

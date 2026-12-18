@@ -3,9 +3,12 @@ title: "Purandaradasa — Father of Carnatic Music"
 era: madhyakaal
 kab: { start: 1484, end: 1564, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Purandaradasa (Srinivasa Nayaka)", "Vyasatirtha (Vyasaraya)", "Kanakadasa", "Sripadaraya", "Saraswati Bai"]
 kahan: ["Arag (Thirthahalli, Shivamogga)", "Hampi", "Vijayanagara", "Tungabhadra River"]
 saar: "Purandaradasa (c. 1484–1564) was a Kannada devotional poet and musician of the Vijayanagara period. The wealthy merchant Srinivasa Nayaka gave up his riches, took initiation from Vyasatirtha and became a Haridasa. He created a graded method of teaching Carnatic music — the Mayamalavagowla raga, sarali-janti varisai, alankaras and pillari geethe — which is still the first lesson of every student today. For this he is called the 'Father of Carnatic music'."
+description: "Purandaradasa (c. 1484-1564), Kannada devotional poet of Vijayanagara times, devised the graded method of teaching Carnatic music and is called its 'Father'."
 tags: ["music", "bhakti", "karnataka", "vijayanagara", "haridasa"]
 series: { id: bhakti-aur-sufi, order: 36 }
 sources:

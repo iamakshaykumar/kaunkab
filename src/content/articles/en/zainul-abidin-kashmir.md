@@ -3,9 +3,12 @@ title: "Sultan Zain-ul-Abidin — The 'Budshah' of Kashmir"
 era: madhyakaal
 kab: { start: 1420, end: 1470, label: "1418/1420–1470 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Zain-ul-Abidin (Budshah)", "Sultan Sikandar", "Ali Shah", "Jasrat Khokhar", "Jonaraja", "Shrivara", "Haidar Shah"]
 kahan: ["Srinagar", "Naushahr", "Wular Lake", "Samarkand", "Kashmir"]
 saar: "Sultan Zain-ul-Abidin of the Shah Mir dynasty ruled Kashmir for about fifty years (1420–1470). He abolished the jizya, encouraged Hindus who had left to return, had Sanskrit texts translated into Persian, and promoted crafts such as paper, carpets and papier-mache. Kashmiris still call him 'Budshah', the great king."
+description: "Sultan Zain-ul-Abidin of the Shah Mir dynasty ruled Kashmir for about fifty years (1420-1470), abolished jizya and had Sanskrit works translated into Persian."
 tags: ["kashmir", "shah-mir-dynasty", "sultanate", "religious-tolerance", "crafts", "zain-ul-abidin"]
 series: { id: kshetriya-shaktiyan, order: 9 }
 sources:

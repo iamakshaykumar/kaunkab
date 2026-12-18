@@ -3,9 +3,13 @@ title: "The Ranganathaswamy Temple of Srirangam — A City of Seven Enclosures a
 era: madhyakaal
 kab: { start: 1311, end: 1371 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ramanujacharya", "Pillai Lokacharya", "Vedanta Desika", "Kumara Kampana", "Gopanna", "Malik Kafur", "The 44th Jeeyar of the Ahobila Mutt"]
 kahan: ["Srirangam", "Tiruchirappalli, Tamil Nadu", "Kaveri River", "Kollidam River", "Tirupati", "Gingee"]
 saar: "The Ranganathaswamy temple stands on Srirangam, an island between the Kaveri and Kollidam rivers near Tiruchirappalli in Tamil Nadu, and is regarded as the foremost of Vishnu's 108 Divya Desams. Spread over about 155 acres, the temple has seven prakarams (enclosure walls) and 21 gopurams, including the Rajagopuram, about 73 metres high, completed in 1987. During the invasions by Delhi Sultanate armies in the early 14th century, devotees wandered for decades carrying the festival image, which was reinstalled in 1371 in the Vijayanagara period. The Cholas, Pandyas, Hoysalas, Vijayanagara and the Nayakas all gave the temple its present form."
+description: "The Ranganathaswamy temple on Srirangam island near Tiruchirappalli is the foremost of Vishnu's 108 Divya Desams, with seven enclosures and 21 gopurams."
+seoTitle: "Srirangam Ranganathaswamy Temple: Seven Enclosures"
 tags: ["srirangam", "vaishnava", "divya-desam", "gopuram", "tamilnadu", "vijayanagara", "ramanuja", "temple"]
 series: { id: mandir-sthapatya, order: 25 }
 sources:

@@ -1,11 +1,15 @@
 ---
 title: "Tarabai Shinde — 'Stri Purush Tulana' (1882) and a Woman's Voice of Revolt"
+seoTitle: "Tarabai Shinde and Stri Purush Tulana (1882)"
 era: adhunik
 kab: { start: 1850, end: 1910, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tarabai Shinde", "Bapuji Hari Shinde", "Jyotirao Phule", "Savitribai Phule", "Vijayalakshmi"]
 kahan: ["Buldhana", "Berar", "Pune", "Surat"]
 saar: "Born in Buldhana in Berar, Tarabai Shinde (c. 1850–1910) wrote a pamphlet in Marathi in 1882 called 'Stri Purush Tulana', often described as the first feminist text of modern India. It was written in response to the sentence passed on Vijayalakshmi, a young widow of Surat, and a newspaper article about her. In it Tarabai raised sharp questions about patriarchy, caste, the scriptures and men's double standards. Society opposed it, Jyotirao Phule praised it, and almost a hundred years later, in 1975, it was republished."
+description: "Tarabai Shinde's 'Stri Purush Tulana' (1882): a Marathi pamphlet that challenged patriarchy and men's double standards; Jyotirao Phule defended it in 1885."
 tags: ["tarabai-shinde", "stri-purush-tulana", "feminism", "women", "satyashodhak-samaj", "marathi-literature", "reform"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Stri_Purush_Tulana
   - title: "Satyashodhak Samaj — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyashodhak_Samaj
+  - title: "Tarabai Shinde: The life of a pioneer in feminism — Google Arts & Culture (Zubaan)"
+    url: https://artsandculture.google.com/story/tarabai-shinde-zubaan/VwWxmlfRaYmiLw?hl=en
+  - title: "Rosalind O'Hanlon, A Comparison between Women and Men: Tarabai Shinde and the Critique of Gender Relations in Colonial India (Oxford University Press, 1994)"
 image:
   src: /images/lekh/tarabai-shinde.webp
   alt: "An old black-and-white photograph of Jyotirao Phule seated on a chair, wearing a large turban with a scarf over his shoulder; papers and books lie on a table beside him"

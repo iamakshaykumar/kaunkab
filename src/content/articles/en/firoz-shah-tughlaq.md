@@ -4,9 +4,12 @@ seoTitle: "Firoz Shah Tughlaq (r. 1351–1388)"
 era: madhyakaal
 kab: { start: 1351, end: 1388 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Firoz Shah Tughlaq", "Muhammad bin Tughluq", "Ghiyasuddin Tughlaq", "Shams-i-Siraj Afif", "Ziauddin Barani"]
 kahan: ["Delhi (Firozabad / Firoz Shah Kotla)", "Hisar", "Fatehabad", "Jaunpur", "Topra", "Meerut", "Hauz Khas", "Thatta"]
 saar: "Firoz Shah Tughlaq ruled the Delhi Sultanate from 1351 to 1388. He had canals dug, founded cities such as Firozabad and Hisar, and brought two pillars of Ashoka from Topra and Meerut and had them erected in Delhi. His welfare works are praised, but his religious intolerance and his policy of making posts hereditary are also criticised."
+description: "Firoz Shah Tughlaq ruled the Delhi Sultanate in 1351-1388, dug canals, founded Firozabad and Hisar, and moved Ashoka pillars to Delhi. Praise and criticism."
 tags: ["delhi-sultanate", "tughlaq-dynasty", "sultan", "administration", "canal"]
 series: { id: dilli-saltanat-ki-kahani, order: 23 }
 sources:

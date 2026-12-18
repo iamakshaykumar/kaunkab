@@ -1,12 +1,14 @@
 ---
 title: "The Morley-Minto Reforms (1909) and Separate Electorates"
-seoTitle: "Morley-Minto Reforms (1909)"
 era: adhunik
 kab: { start: 1909, month: 5, day: 25 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["John Morley", "Lord Minto", "Satyendra Prasanna Sinha", "Gopal Krishna Gokhale", "Aga Khan III", "Herbert Risley"]
 kahan: ["London", "Shimla", "Calcutta"]
 saar: The Indian Councils Act of 1909, called the Morley-Minto Reforms after Secretary of State for India John Morley and Viceroy Lord Minto, enlarged the central and provincial legislative councils and added some elected members to them. But the same Act provided for separate electorates for Muslims, which was later regarded as a step that encouraged communal politics.
+description: "The Indian Councils Act 1909 (Morley-Minto Reforms) enlarged the legislative councils and added elected members. It also introduced separate electorates for Muslims."
 tags: ["freedom-struggle", "british-rule", "constitution", "separate-electorates", "muslim-league", "congress", "moderates"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 53 }
 sources:

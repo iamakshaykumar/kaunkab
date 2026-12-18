@@ -3,10 +3,13 @@ title: The Right to Education Act (2009) — A Promise of School for Every Child
 era: adhunik
 kab: { start: 2009, end: 2010, month: 8, day: 26, label: "26 August 2009 (in force: 1 April 2010)" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gopal Krishna Gokhale", "Kapil Sibal", "Manmohan Singh", "Anil Sadgopal"]
 kahan: ["India", "New Delhi"]
 saar: "The Right of Children to Free and Compulsory Education Act, 2009 gave every child aged 6 to 14 the legal right to free elementary education in a nearby school. It was the law that implemented Article 21A, linked to the 86th Constitutional Amendment of 2002, and it came into force on 1 April 2010. Its main provisions were 25% of seats in private schools for children from weaker sections, minimum standards for schools, and a pupil-teacher ratio. Enrolment became almost universal, but the debate over the quality of learning continues today."
-description: "Free and compulsory education for every child aged 6 to 14 — the history, provisions, court rulings and impact of the RTE Act 2009."
+seoTitle: "Right to Education Act 2009: Provisions and Impact"
+description: "The Right to Education Act 2009 gave every child aged 6 to 14 a legal right to free elementary schooling nearby, giving effect to Article 21A."
 tags: ["rte", "education", "fundamental-rights", "constitution", "children", "law", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 16 }
 sources:

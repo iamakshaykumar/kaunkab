@@ -1,11 +1,15 @@
 ---
 title: इंफाल और कोहिमा की लड़ाइयाँ (1944) — पूर्वोत्तर में द्वितीय विश्व युद्ध का निर्णायक मोड़
+seoTitle: "इंफाल और कोहिमा की लड़ाई (1944): कारण, घटनाएँ, परिणाम"
 era: adhunik
 kab: { start: 1944, end: 1944, month: 3, label: "मार्च – जुलाई 1944" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रेन्या मुतागुची, कोतोकू सातो, विलियम स्लिम, सुभाष चंद्र बोस, शाहनवाज़ ख़ान, शौकत मलिक, चार्ल्स पॉसी]
 kahan: ["इंफाल, मणिपुर", "कोहिमा, नागालैंड", मोइरांग, पालेल, दीमापुर, चिंदविन नदी]
 saar: मार्च से जुलाई 1944 के बीच जापान की 15वीं सेना ने 'ऑपरेशन यू-गो' के तहत बर्मा से भारत पर हमला किया और मणिपुर के इंफाल को घेर लिया तथा नागा पहाड़ियों में कोहिमा पर धावा बोला। आज़ाद हिंद फ़ौज की टुकड़ियाँ भी इस अभियान में शामिल थीं और 14 अप्रैल 1944 को मोइरांग में तिरंगा फहराया गया। कोहिमा की रक्षा और हवाई रसद के सहारे ब्रिटिश और भारतीय सैनिकों ने हमला विफल कर दिया; 22 जून को घेरा टूटा और 3 जुलाई को जापानियों ने अभियान रोक दिया। यह जापानी सेना की तब तक की सबसे बड़ी हार थी, और इसे बर्मा अभियान का निर्णायक मोड़ माना जाता है।
+description: "मार्च–जुलाई 1944 में जापान के ऑपरेशन U-Go के दौरान इंफाल और कोहिमा की लड़ाइयाँ: घेराबंदी, हवाई रसद, 22 जून को घेरा टूटना और बर्मा अभियान का मोड़।"
 tags: [imphal, kohima, world-war-ii, ina, manipur, nagaland, northeast-india]
 series: { id: azadi-ki-raah, order: 49 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Kohima_War_Cemetery
   - title: "Moirang — Wikipedia"
     url: https://en.wikipedia.org/wiki/Moirang
+  - title: "Battles of Imphal and Kohima — National Army Museum"
+    url: https://www.nam.ac.uk/explore/battle-imphal
+  - title: "Photos of the Battles of Imphal and Kohima — Imperial War Museums"
+    url: https://www.iwm.org.uk/history/second-world-war/war-against-japan/photos-of-the-battles-of-imphal-and-kohima
 image:
   src: /images/lekh/kohima-imphal-1944.webp
   alt: "कोहिमा युद्ध समाधि-स्थल में दूसरी ब्रिटिश डिवीज़न का पत्थर का स्मारक: ऊपर नीली पट्टिका पर अंग्रेज़ी में 'For your tomorrow we gave our today' लिखा है, नीचे काँसे की पट्टिका पर कोहिमा की लड़ाई में मारे गए सैनिकों की स्मृति का लेख, चारों ओर पत्थर की दीवारें और हरियाली"

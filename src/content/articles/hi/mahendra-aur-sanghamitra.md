@@ -1,13 +1,17 @@
 ---
 title: महेंद्र और संघमित्रा — अशोक के बेटे-बेटी, जो बौद्ध धर्म को श्रीलंका ले गए
+seoTitle: "महेंद्र और संघमित्रा: अशोक की संतान, लंका में बौद्ध धर्म"
 era: prachin
 kab: { start: -250, end: -203, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महेंद्र (महिंद), संघमित्रा, अशोक, देवानंपिय तिस्स, मोग्गलिपुत्त तिस्स, रानी अनुला, सुमन]
 kahan: [उज्जैन, विदिशा, पाटलिपुत्र, बोधगया, ताम्रलिप्ति, मिहिंतले, अनुराधापुर]
 saar: श्रीलंका की परंपरा के अनुसार सम्राट अशोक के पुत्र महेंद्र (पाली में महिंद) लगभग तीसरी शताब्दी ईसा पूर्व के मध्य में बौद्ध धर्म का संदेश लेकर श्रीलंका पहुँचे और राजा देवानंपिय तिस्स को बौद्ध बनाया। उनकी बहन संघमित्रा बोधगया के बोधिवृक्ष की एक शाखा लेकर गईं, जो आज अनुराधापुर में 'जय श्री महाबोधि' के रूप में पूजी जाती है, और उन्होंने वहाँ भिक्षुणी संघ की स्थापना की। यह कहानी मुख्यतः श्रीलंका के इतिहास-ग्रंथों दीपवंस और महावंस से मिलती है। दोनों भाई-बहन आज भी श्रीलंका में पोसोन और उंदुवप पूर्णिमा के उत्सवों में याद किए जाते हैं।
+description: "अशोक के पुत्र महेंद्र और पुत्री संघमित्रा: तीसरी सदी ई.पू. में श्रीलंका में बौद्ध धर्म, बोधिवृक्ष की शाखा, भिक्षुणी संघ और परंपरा बनाम इतिहास।"
 tags: [maurya, ashok, bauddh-dharm, srilanka, mahavamsa, bhikkhuni]
-series: { id: maurya-samrajya-ki-kahani, order: 19 }
+series: { id: maurya-samrajya-ki-kahani, order: 21 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi
   - title: "Major Rock Edicts of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Major_Rock_Edicts
+  - title: "Wilhelm Geiger (tr.), The Mahavamsa, or the Great Chronicle of Ceylon (Internet Archive)"
+    url: https://archive.org/details/mahavamsagreatch00geigrich
+  - title: "Walpola Rahula, History of Buddhism in Ceylon (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.57491
+  - title: "Sacred City of Anuradhapura — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/200
 image:
   src: /images/lekh/mahendra-aur-sanghamitra.webp
   alt: "श्रीलंका के मिहिंतले में घने हरे पेड़ों के बीच उठी एक विशाल ग्रेनाइट चट्टान, जिसकी चोटी तक रेलिंग वाली सीढ़ियाँ जाती हैं; पीछे जलाशय और दूर तक फैला मैदान"

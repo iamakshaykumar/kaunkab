@@ -3,6 +3,8 @@ title: "The Indian Ocean Tsunami (2004) and India"
 era: adhunik
 kab: { start: 2004, end: 2004, month: 12, day: 26, label: "26 December 2004" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indian Navy", "Indian Air Force", "Coast Guard", "Indian National Centre for Ocean Information Services (INCOIS)", "Dr. Manmohan Singh"]
 kahan: ["Nagapattinam", "Cuddalore", "Chennai", "Kanyakumari", "Puducherry", "Andaman and Nicobar Islands", "Car Nicobar", "Kerala"]
 saar: "On the morning of 26 December 2004 an undersea earthquake of magnitude about 9.1 to 9.3 struck near the island of Sumatra in Indonesia, and the huge tsunami waves it raised killed about 2.3 lakh people in 14 countries around the Indian Ocean. In India, according to official figures, about 10,700 people died and about 5,600 went missing; Nagapattinam district in Tamil Nadu and the Andaman and Nicobar Islands were the worst affected. After this tragedy India launched its own tsunami warning centre in Hyderabad in 2007."

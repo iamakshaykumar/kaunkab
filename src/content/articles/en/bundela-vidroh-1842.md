@@ -3,9 +3,13 @@ title: "The Bundela Rising of 1842 — Revolt in the Saugor and Nerbudda Territo
 era: adhunik
 kab: { start: 1842, end: 1843 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madhukar Shah Bundela", "Ganeshju Bundela", "Jawahar Singh Bundela", "Hirde Shah", "Delan Shah", "Raja Parichhat", "Captain Wakeman", "William Sleeman", "Lord Ellenborough"]
 kahan: ["Sagar", "Narhat (Sagar)", "Chandrapur (Sagar)", "Hirapur", "Narsinghpur", "Damoh", "Jabalpur", "Khurai", "Bundelkhand"]
 saar: "In 1842 Bundela thakurs, Lodhi and Gond chiefs rose against Company rule in the British 'Saugor and Nerbudda Territories'. Heavy revenue demands, confiscation of land and decrees of the Sagar civil court were the immediate causes. Led by men such as Madhukar Shah, Jawahar Singh and Hirde Shah, the rebels attacked police posts and towns and harried the British for about a year. The rising was suppressed by April 1843, but its memory lived on until 1857."
+description: "In 1842 Bundela thakurs, Lodhis and Gond chiefs rose against Company rule in Saugor and Nerbudda. Causes, leaders like Madhukar Shah, and the suppression."
+seoTitle: "Bundela Rising of 1842: Saugor and Nerbudda Revolt"
 tags: ["bundela", "revolt", "sagar", "bundelkhand", "madhya-pradesh", "company", "lodhi", "gond"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 24 }
 sources:

@@ -3,9 +3,13 @@ title: "Sikandar Lodi and the Founding of Agra — A New Capital on the Yamuna (
 era: madhyakaal
 kab: { start: 1489, end: 1517 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sikandar Lodi", "Bahlul Lodi", "Barbak Shah", "Husain Shah Sharqi", "Raja Man Singh Tomar", "Ibrahim Lodi"]
 kahan: ["Agra", "Delhi", "Bayana", "Jaunpur", "Gwalior", "Sikandra", "Lodi Garden, Delhi"]
 saar: "Sikandar Lodi (reigned 1489–1517) was the most successful Sultan of the Lodi dynasty, who strengthened the Sultanate again as far as Jaunpur and Bihar. To control the areas of Gwalior, Dholpur and Bayana he refounded Agra on the Yamuna around 1504 and gradually made it his capital. Despite a terrible earthquake in 1505 the city kept growing and later became the capital of the Mughal Empire. Sikandar was a patron of learning and poetry, but his religious policy is regarded as harsh."
+description: "Sikandar Lodi (r. 1489-1517) refounded Agra on the Yamuna around 1504 and made it his capital; it survived the 1505 earthquake and later became Mughal capital."
+seoTitle: "Sikandar Lodi and the Founding of Agra (1504)"
 tags: ["delhi-sultanate", "lodi", "agra", "sikandar-lodi", "uttar-pradesh", "city-history"]
 series: { id: dilli-saltanat-ki-kahani, order: 28 }
 sources:

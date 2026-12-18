@@ -3,9 +3,12 @@ title: Pandita Ramabai and the Sharada Sadan
 era: adhunik
 kab: { start: 1858, end: 1922, label: "1858–1922" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pandita Ramabai", "Ananta Shastri Dongre", "Bipin Behari Medhvi", "Manorama Bai", "Bal Gangadhar Tilak"]
 kahan: ["Mangalore", "Calcutta", "Pune", "Bombay", "Kedgaon (Pune district)"]
 saar: "Pandita Ramabai, a scholar of Sanskrit, opened the Sharada Sadan for child widows in 1889 and later set up the Mukti Mission at Kedgaon. This pioneering voice for women's education and widows' rights also became the centre of a sharp controversy in her own time because of her conversion."
+description: "The Sanskrit scholar Pandita Ramabai opened the Sharada Sadan for child widows in 1889 and later the Mukti Mission at Kedgaon. Her conversion stirred controversy."
 tags: ["social-reform", "womens-education", "widows", "ramabai", "maharashtra"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 20 }
 sources:

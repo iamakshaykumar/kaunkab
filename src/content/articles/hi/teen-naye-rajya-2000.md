@@ -3,10 +3,12 @@ title: तीन नए राज्य — छत्तीसगढ़, उत�
 era: adhunik
 kab: { start: 2000, end: 2000, month: 11, label: "1, 9 और 15 नवंबर 2000" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अटल बिहारी वाजपेयी, अजीत जोगी, नित्यानंद स्वामी, बाबूलाल मरांडी, जयपाल सिंह मुंडा, शिबू सोरेन, खूबचंद बघेल]
 kahan: [छत्तीसगढ़, उत्तराखंड, झारखंड, रायपुर, देहरादून, रांची, खटीमा, मसूरी, "रामपुर तिराहा (मुज़फ़्फ़रनगर)"]
 saar: नवंबर 2000 के पंद्रह दिनों में भारत के नक्शे पर तीन नए राज्य जुड़े — 1 नवंबर को मध्य प्रदेश से छत्तीसगढ़, 9 नवंबर को उत्तर प्रदेश से उत्तरांचल (आज का उत्तराखंड) और 15 नवंबर को बिहार से झारखंड। तीनों के पीछे दशकों पुराने आंदोलन थे, जो पहचान, पिछड़ेपन और दूर बैठी राजधानियों की उपेक्षा के सवाल उठाते थे। भाषाई आधार पर बने पुराने राज्यों से अलग, ये राज्य मुख्य रूप से क्षेत्रीय, भौगोलिक और जनजातीय पहचान के आधार पर बने।
-description: नवंबर 2000 में बने छत्तीसगढ़, उत्तराखंड और झारखंड — इनके पीछे के आंदोलन, संसद के तीन क़ानून और 25 साल बाद की तस्वीर।
+description: "नवंबर 2000 में बने तीन नए राज्य: छत्तीसगढ़ (1 नवंबर), उत्तरांचल/उत्तराखंड (9 नवंबर) और झारखंड (15 नवंबर) कैसे और क्यों बने, और क्या बदला।"
 tags: [chhattisgarh, uttarakhand, jharkhand, rajya-gathan, sangh-vyavastha, swatantra-bharat]
 series: { id: ikkisvi-sadi-ka-bharat, order: 1 }
 sources:
@@ -16,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Jharkhand_movement
   - title: "Chhattisgarh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chhattisgarh
+  - title: "State Formation in the Hindi Heartland: The Birth of Jharkhand, Chhattisgarh, and Uttarakhand — PolSci Institute"
+    url: https://polsci.institute/state-politics-india/state-formation-hindi-heartland-jharkhand-chhattisgarh-uttarakhand/
+  - title: "Parliament of India: Madhya Pradesh Reorganisation Act, 2000; Uttar Pradesh Reorganisation Act, 2000; Bihar Reorganisation Act, 2000"
 image:
   src: /images/lekh/teen-naye-rajya-2000.webp
   alt: "नवा रायपुर (अटल नगर) में छत्तीसगढ़ विधानसभा का नया भवन: नीले आसमान और बादलों के नीचे गुंबदों वाली क्रीम रंग की लंबी इमारत, सामने गोल लॉन और हरे पेड़"

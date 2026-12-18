@@ -3,9 +3,13 @@ title: "Morarji Desai — Discipline, Simplicity and the First Non-Congress Prim
 era: adhunik
 kab: { start: 1896, end: 1995 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Morarji Desai", "Mahatma Gandhi", "Jawaharlal Nehru", "Lal Bahadur Shastri", "Indira Gandhi", "K. Kamaraj", "Charan Singh", "Jayaprakash Narayan"]
 kahan: ["Bhadeli (Valsad), Gujarat", "Godhra", "Bombay", "Ahmedabad", "New Delhi"]
 saar: "Born on 29 February 1896 in the village of Bhadeli in Gujarat, Morarji Desai served twelve years as a deputy collector before leaving the job in 1930 to follow Gandhi's movement. He was Chief Minister of Bombay State, Commerce and Finance Minister at the Centre, and Deputy Prime Minister. After the 1969 Congress split he went into opposition, was jailed during the Emergency, and on 24 March 1977, at the age of 81, became India's first non-Congress Prime Minister. He received both the Bharat Ratna and Pakistan's Nishan-e-Pakistan; he died on 10 April 1995 at the age of 99."
+description: "Born on 29 February 1896, Morarji Desai quit his deputy collector's job in 1930. After jail in the Emergency he became the first non-Congress PM on 24 March 1977."
+seoTitle: "Morarji Desai: First Non-Congress PM of India (1977)"
 tags: ["prime-minister", "morarji-desai", "janata-party", "congress", "gujarat", "independent-india"]
 series: { id: badalta-bharat, order: 1 }
 sources:

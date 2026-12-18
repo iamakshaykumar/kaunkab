@@ -3,9 +3,13 @@ title: "The Hindu–German Conspiracy — An International Plan for Freedom in t
 era: adhunik
 kab: { start: 1914, end: 1917 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Har Dayal", "Rash Behari Bose", "Bagha Jatin", "Virendranath Chattopadhyaya", "Chempakaraman Pillai", "Raja Mahendra Pratap", "Franz von Papen", "Ram Chandra Bharadwaj", "M. N. Roy"]
 kahan: ["Berlin", "San Francisco", "Lahore", "Singapore", "Kabul", "Batavia", "Balasore"]
 saar: "During the First World War, Indian revolutionaries planned an armed uprising across India against the British Raj with Germany's help, known as the 'Hindu–German Conspiracy'. It involved the Ghadar Party in America, the Indian Independence Committee in Berlin, Bengal's Jugantar group and the German Foreign Office. The military mutiny of February 1915, the arms-laden ships and the Kabul mission all failed because of the British intelligence network. Major trials followed in Lahore and San Francisco, and fear of this conspiracy prepared the ground for repressive laws such as the Rowlatt Act."
+description: "In the First World War, Indian revolutionaries of the Ghadar Party, the Berlin Committee and Jugantar planned an armed revolt with German help; the plan failed."
+seoTitle: "Hindu–German Conspiracy (1914–17): Plan and Outcome"
 tags: ["revolutionary", "ghadar", "first-world-war", "germany", "berlin-committee", "lahore-conspiracy"]
 series: { id: krantikari-andolan, order: 28 }
 sources:

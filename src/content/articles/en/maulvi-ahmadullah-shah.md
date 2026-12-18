@@ -4,6 +4,8 @@ seoTitle: "Maulvi Ahmadullah Shah of Faizabad (1857)"
 era: adhunik
 kab: { start: 1857, end: 1858, label: "1857–1858 (died: 5 June 1858)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maulvi Ahmadullah Shah", "Barkat Ahmad", "Begum Hazrat Mahal", "Nana Saheb", "Khan Bahadur Khan", "Raja Jagannath Singh (Powayan)", "Sir Colin Campbell"]
 kahan: ["Faizabad", "Lucknow", "Chinhat", "Shahjahanpur", "Mohammadi", "Powayan", "Awadh"]
 saar: "Maulvi Ahmadullah Shah was among the most determined leaders of Awadh in the struggle of 1857. Known as the 'Maulvi of Faizabad' and 'Danka Shah', this religious leader prepared the people for revolt, took part in the battles of Chinhat and Lucknow, and kept fighting in Shahjahanpur and Rohilkhand even after Lucknow fell. On 5 June 1858 he was shot dead at the gate of the Raja of Powayan's palace."

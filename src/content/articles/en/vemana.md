@@ -3,9 +3,12 @@ title: Vemana — The Telugu Poet Who Held Up a Mirror to Society
 era: madhyakaal
 kab: { start: 1652, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vemana", "Charles Philip Brown (C.P. Brown)", "Chittor V. Nagaiah", "K.V. Reddy"]
 kahan: ["Kadapa", "Gandikota", "Katarupalli (near Kadiri)", "Machilipatnam", "Andhra Pradesh"]
 saar: "Vemana is among the most popular Telugu poets, and his short verses are still spoken like proverbs in Andhra and Telangana. Very little is known for certain about his life; his time is variously placed between the fifteenth and seventeenth centuries. In simple language and the ataveladi metre he struck sharply at caste discrimination, hypocrisy, greed and showy religiosity. In 1829 the British official C.P. Brown gave him new recognition by publishing a collection and English translation of his verses."
+description: "Vemana is a beloved Telugu poet whose short verses are still quoted as proverbs. Firm facts are few; his date is placed between the 15th and 17th centuries."
 tags: ["vemana", "telugu", "poetry", "bhakti", "andhra", "social-reform"]
 series: { id: bhakti-aur-sufi, order: 46 }
 sources:

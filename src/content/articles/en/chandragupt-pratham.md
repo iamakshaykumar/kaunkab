@@ -3,9 +3,13 @@ title: "Chandragupta I — The Licchavi Marriage and the Beginning of the Gupta 
 era: prachin
 kab: { start: 319, end: 335, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta I", "Kumaradevi", "Ghatotkacha", "Gupta (Shri Gupta)", "Samudragupta", "Al-Biruni", "J. F. Fleet"]
 kahan: ["Magadha", "Pataliputra", "Vaishali", "Prayaga", "Saketa (Ayodhya)"]
 saar: "Chandragupta I was the first ruler of the Gupta dynasty to assume the grand title of 'Maharajadhiraja'. His marriage to the Licchavi princess Kumaradevi raised the power and prestige of the Guptas, and his son Samudragupta proudly called himself 'Licchavi-dauhitra'. Most historians link the Gupta era, whose first year falls in 319–320 CE, to his accession. Information about his time is very limited, so scholars differ on the extent of his kingdom and the length of his reign."
+description: "Chandragupta I took the title Maharajadhiraja and married the Licchavi princess Kumaradevi. The Gupta era (319-320 CE) is usually linked to his reign."
+seoTitle: "Chandragupta I: Licchavi Marriage and the Gupta Era"
 tags: ["gupta", "era", "licchavi", "coins", "magadha", "ancient-india"]
 series: { id: maurya-se-gupta, order: 19 }
 sources:

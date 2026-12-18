@@ -1,11 +1,15 @@
 ---
 title: विभाजन के शरणार्थी — शिविरों से नई बस्तियों तक (1947–1950 का दशक)
+seoTitle: "विभाजन के शरणार्थी और पुनर्वास (1947-50 का दशक)"
 era: adhunik
 kab: { start: 1947, end: 1958 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जवाहरलाल नेहरू, क्षितीश चंद्र नियोगी, कमलादेवी चट्टोपाध्याय, एस. के. डे, सी. राजगोपालाचारी, बिधान चंद्र राय]
 kahan: [दिल्ली, कुरुक्षेत्र, फ़रीदाबाद, नीलोखेड़ी, उल्हासनगर, कोलकाता, दंडकारण्य]
 saar: 1947 के विभाजन के बाद लगभग 1.45 करोड़ लोग सीमा पार गए और 1951 की जनगणना ने भारत में लगभग 73 लाख विस्थापितों को गिना। नई सरकार ने राहत और पुनर्वास मंत्रालय बनाकर कुरुक्षेत्र और दिल्ली के किंग्सवे कैंप जैसे विशाल शिविर चलाए, फिर फ़रीदाबाद, नीलोखेड़ी, उल्हासनगर और दिल्ली की लाजपत नगर जैसी नई बस्तियाँ बसाईं। पश्चिम पाकिस्तान से आए पंजाबी और सिंधी शरणार्थियों तथा पूर्वी बंगाल से आए बंगाली शरणार्थियों के अनुभव काफ़ी अलग रहे। यह काम 1950 के दशक तक, और पूर्वी सीमा पर उसके बाद भी, चलता रहा।
+description: "विभाजन के शरणार्थी (1947-50 का दशक): कुरुक्षेत्र जैसे शिविर, पुनर्वास मंत्रालय, फ़रीदाबाद-लाजपत नगर जैसी बस्तियाँ और अलग-अलग शरणार्थी अनुभव।"
 tags: [vibhajan, sharanarthi, punarvas, delhi, punjab, bengal, "1947"]
 series: { id: naye-bharat-ka-nirman, order: 7 }
 sources:
@@ -19,6 +23,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Dandakaranya_Project
   - title: "Faridabad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Faridabad
+  - title: "Partition of 1947 and the transformation of the Haryana region — Haryana.com"
+    url: https://www.haryana.com/history/partition-1947-transforms-haryana
+  - title: "Deborah Sutton, 'Masjids, monuments and refugees in the Partition city of Delhi, 1947-1959', Urban History 50(3), 2023"
+    url: https://www.cambridge.org/core/journals/urban-history/article/masjids-monuments-and-refugees-in-the-partition-city-of-delhi-19471959/72CF91AB4678C508FE897F92284442B2
+  - title: "Vazira Fazila-Yacoobali Zamindar, The Long Partition and the Making of Modern South Asia (Columbia University Press, 2007)"
 image:
   src: /images/lekh/vibhajan-sharanarthi-punarvas.webp
   alt: "1947 की श्वेत-श्याम तस्वीर: दिल्ली के कोटला शरणार्थी शिविर में फूस की छत वाले छप्पर के सामने सफ़ेद दुपट्टा ओढ़े कई महिलाएँ खड़ी हैं और आगे ज़मीन पर बैठे-खड़े बच्चे मुस्कुरा रहे हैं"

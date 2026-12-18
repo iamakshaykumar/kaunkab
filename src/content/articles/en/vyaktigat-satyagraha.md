@@ -3,9 +3,12 @@ title: "The Individual Satyagraha (1940–41)"
 era: adhunik
 kab: { start: 1940, end: 1941, month: 10, day: 17 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Vinoba Bhave", "Jawaharlal Nehru", "Brahmadatt", "Lord Linlithgow"]
 kahan: ["Paunar (Wardha, Maharashtra)", "Wardha", "Shimla", "Gorakhpur"]
 saar: "Dissatisfied that India had been dragged into the Second World War without being asked, and with the 'August Offer' (8 August 1940), the Congress under Gandhi chose, instead of a mass movement, an anti-war satyagraha by selected individuals. On 17 October 1940 Vinoba Bhave became the first satyagrahi, and about 20–25 thousand people went to jail."
+description: "Unhappy with the August Offer (8 August 1940), Congress under Gandhi chose a war-resisting satyagraha by selected individuals, which began in October 1940."
 tags: ["satyagraha", "gandhi", "vinoba-bhave", "second-world-war", "congress", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 40 }
 sources:

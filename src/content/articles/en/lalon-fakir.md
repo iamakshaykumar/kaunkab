@@ -3,9 +3,12 @@ title: "Lalon Fakir — The Baul Saint-Poet of Bengal"
 era: adhunik
 kab: { start: 1774, end: 1890, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lalon Shah (Lalon Fakir)", "Siraj Sain", "Malam Shah", "Jyotirindranath Tagore", "Rabindranath Tagore"]
 kahan: ["Cheuriya, Kushtia", "Harishpur, Jhenaidah", "Kaliganga River", "Bengal", "Bangladesh"]
 saar: "Lalon Fakir (c. 1774–1890) was Bengal's most famous Baul saint-poet, who rejected distinctions of caste and religion and sang of the search for the 'moner manush' — the person who dwells within the heart. There is still disagreement about his birth and his religion of origin, and Lalon himself refused to answer that question. His akhra (hermitage) and shrine are at Cheuriya near Kushtia. Hundreds of his songs survived through oral tradition and influenced all of Bengal, including Rabindranath Tagore."
+description: "Lalon Fakir (c. 1774-1890) was Bengal's best-known Baul saint-poet. Rejecting caste and religious divides, he sang of the search for the Moner Manush within."
 tags: ["baul", "bhakti", "sufi", "bengal", "bangladesh", "folk-music", "poetry"]
 series: { id: bhakti-aur-sufi, order: 48 }
 sources:

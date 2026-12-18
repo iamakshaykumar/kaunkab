@@ -1,14 +1,17 @@
 ---
 title: Nizam-ul-Mulk Asaf Jah I — Foundation of the Hyderabad State (1724)
-seoTitle: "Nizam-ul-Mulk Asaf Jah I: Hyderabad State (1724)"
 era: madhyakaal
 kab: { start: 1724, end: 1748, month: 10, day: 11 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nizam-ul-Mulk Asaf Jah I", "Mubariz Khan", "Muhammad Shah", "Farrukhsiyar", "Sayyid Brothers", "Baji Rao I", "Nadir Shah", "Nasir Jung"]
 kahan: ["Deccan", "Shakar Kheda (Berar)", "Aurangabad", "Palkhed", "Bhopal", "Burhanpur", "Khuldabad"]
 saar: The Mughal noble Mir Qamar-ud-din Khan, who had received the title Nizam-ul-Mulk, secured his hold over the Deccan on 11 October 1724 by defeating the emperor-backed governor Mubariz Khan in the Battle of Shakar Kheda. Though formally accepting Mughal suzerainty, the autonomous Asaf Jahi state whose foundation he laid later became the Hyderabad state and lasted until 1948.
+description: "Nizam-ul-Mulk defeated Mubariz Khan at Shakarkheda on 11 October 1724 and secured the Deccan. His Asaf Jahi state became Hyderabad, which lasted until 1948."
+seoTitle: "Nizam-ul-Mulk Asaf Jah I: Founding of Hyderabad, 1724"
 tags: ["hyderabad", "deccan", "nizam", "mughal-decline", "maratha", "war"]
-series: { id: mughal-shikhar-aur-patan, order: 25 }
+series: { id: mughal-shikhar-aur-patan, order: 26 }
 sources:
   - title: "Asaf Jah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Asaf_Jah_I

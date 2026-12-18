@@ -3,9 +3,13 @@ title: चौंसठ योगिनी मंदिर — हीरापु
 era: madhyakaal
 kab: { start: 864, end: 1075, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रानी हीरादेवी, युवराज द्वितीय (कलचुरि), देवपाल (कच्छपघात), विद्या देहेजिया]
 kahan: ["हीरापुर, ओडिशा", "भेड़ाघाट, जबलपुर", "मितावली, मुरैना", रानीपुर-झरियाल, खजुराहो, नर्मदा नदी]
 saar: चौंसठ योगिनी मंदिर ऐसे अनोखे मंदिर हैं जो प्रायः गोल होते हैं, जिनकी छत नहीं होती और जिनकी भीतरी दीवार में बने कक्षों में योगिनियों — तंत्र परंपरा की देवियों — की मूर्तियाँ स्थापित होती थीं। ओडिशा का हीरापुर मंदिर (लगभग 9वीं सदी) सबसे छोटा और सबसे अच्छी तरह संरक्षित है, जबलपुर के पास भेड़ाघाट का मंदिर (11वीं सदी की शुरुआत) सबसे बड़ा है और मुरैना ज़िले का मितावली मंदिर (11वीं सदी) एक पहाड़ी पर बना है। ये मंदिर 9वीं से 12वीं सदी के बीच फले-फूले योगिनी पंथ और कौल तांत्रिक साधना से जुड़े माने जाते हैं।
+seoTitle: "चौंसठ योगिनी मंदिर: हीरापुर, भेड़ाघाट, मितावली का इतिहास"
+description: "चौंसठ योगिनी मंदिर: हीरापुर (9वीं सदी), भेड़ाघाट और मितावली के गोल, खुले आकाश वाले तांत्रिक मंदिर, योगिनी पंथ, कौल साधना और स्थापत्य की विशेषताएँ।"
 tags: [yogini, tantra, temple, odisha, madhyapradesh, kalachuri, architecture]
 series: { id: mandir-sthapatya, order: 8 }
 sources:
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Jabalpur
   - title: "Chausath Yogini Temple, Mitaoli — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Mitaoli
+  - title: "Hirapur: The Secret Cult of Yoginis — Live History India"
+    url: https://www.livehistoryindia.com/story/monuments/hirapur-the-secret-cult-of-yoginis
+  - title: "Chausathi Yogini Temple, Hirapur — Odisha Tourism"
+    url: https://odishatourism.gov.in/en/places/chausathi-yogini-temple-hirapur
+  - title: "Mitaoli's Yogini Temple: From obscurity to global fame — MP Tourism"
+    url: https://www.mptourism.com/mitaolis-yogini-temple-from-obscurity-to-global-fame.html
 image:
   src: /images/lekh/chausath-yogini-mandir.webp
   alt: "मितावली का चौंसठ योगिनी मंदिर: पहाड़ी की चट्टानी समतल चोटी पर बना पत्थर का गोल मंदिर, जिसके प्रवेश तक सीढ़ियाँ जाती हैं और पीछे दूर तक फैले खेत"

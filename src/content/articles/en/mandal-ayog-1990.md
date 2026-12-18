@@ -3,6 +3,8 @@ title: "The Mandal Commission and OBC Reservation (1990)"
 era: adhunik
 kab: { start: 1990, end: 1992, month: 8, day: 7, label: "7 August 1990 – 16 November 1992" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["B. P. Mandal", "Morarji Desai", "V. P. Singh", "P. V. Narasimha Rao", "Rajiv Goswami", "Indra Sawhney"]
 kahan: ["New Delhi", "Parliament House", "Supreme Court"]
 saar: "The Second Backward Classes Commission, set up in 1979 and popularly called the 'Mandal Commission' after its chairman B. P. Mandal, recommended in its December 1980 report 27 per cent reservation in central government jobs for the Other Backward Classes (OBCs). On 7 August 1990 Prime Minister V. P. Singh announced that it would be implemented, setting off fierce protests and strong support across the country. On 16 November 1992, in the Indra Sawhney case, the Supreme Court upheld the 27 per cent reservation, but excluded the 'creamy layer' and fixed a 50 per cent ceiling on total reservation."
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indra_Sawhney_%26_Others_v._Union_of_India
   - title: "Other Backward Class — Wikipedia"
     url: https://en.wikipedia.org/wiki/Other_Backward_Class
+  - title: "Indra Sawhney v. Union of India (16 November 1992), Supreme Court judgment — Indian Kanoon"
+    url: https://indiankanoon.org/doc/1363234/
+  - title: "Mandal, the Face Behind the Six Letters That Changed India in 1990 — The Wire"
+    url: https://m.thewire.in/article/caste/mandal-the-face-behind-the-six-letters-that-changed-india-in-1990
 image:
   src: /images/lekh/mandal-ayog-1990.webp
   alt: "Prime Minister V. P. Singh delivering the Independence Day speech from the ramparts of the Red Fort on 15 August 1990: in a white achkan behind a glass lectern with microphones, red sandstone wall behind (frame from a Doordarshan video)"

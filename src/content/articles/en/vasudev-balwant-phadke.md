@@ -4,9 +4,12 @@ seoTitle: "Vasudev Balwant Phadke's Rebellion (1879)"
 era: adhunik
 kab: { start: 1879, end: 1883 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vasudev Balwant Phadke", "Lahuji Vastad Salve", "Daulatrao Naik", "Major Henry Daniell"]
 kahan: ["Shirdhon (Raigad)", "Pune", "Devar Navadgi (Gulbarga district)", "Aden"]
 saar: "In 1879 Vasudev Balwant Phadke, a government clerk of Pune, took young men of the Ramoshi and other communities with him and began an armed rebellion against British rule. After he was captured he was sentenced to transportation for life, and he died in Aden jail on 17 February 1883."
+description: "Vasudev Balwant Phadke, a Pune clerk, led an armed revolt against the British in 1879 with Ramoshi and other youths. He died in Aden jail on 17 February 1883."
 tags: ["revolution", "maharashtra", "british-rule", "armed-rebellion", "famine", "pune"]
 series: { id: krantikari-andolan, order: 1 }
 sources:

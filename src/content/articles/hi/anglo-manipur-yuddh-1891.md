@@ -3,9 +3,13 @@ title: आंग्ल-मणिपुर युद्ध (1891) — टिक�
 era: adhunik
 kab: { start: 1890, end: 1891 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [टिकेंद्रजीत सिंह, कुलचंद्र सिंह, सुरचंद्र सिंह, थांगल जनरल, पाओना ब्रजबासी, जेम्स क्विंटन, फ़्रैंक ग्रिमवुड, एथेल ग्रिमवुड, चूड़ाचाँद सिंह]
 kahan: [मणिपुर, इंफाल, कंगला, खोंगजोम, कोहिमा, सिलचर, तामू]
 saar: 1890 में मणिपुर राजपरिवार में सत्ता-संघर्ष के बाद सेनापति टिकेंद्रजीत की भूमिका से राजा सुरचंद्र सिंह गद्दी छोड़कर चले गए और कुलचंद्र सिंह राजा बने। मार्च 1891 में असम के चीफ़ कमिश्नर क्विंटन टिकेंद्रजीत को गिरफ़्तार करने इंफाल आए, पर संघर्ष में क्विंटन, ग्रिमवुड और कई अंग्रेज़ अफ़सर मारे गए। इसके बाद तीन ओर से आई अंग्रेज़ी सेना ने खोंगजोम की लड़ाई के बाद 27 अप्रैल 1891 को इंफाल पर क़ब्ज़ा कर लिया। 13 अगस्त 1891 को टिकेंद्रजीत और थांगल जनरल को सार्वजनिक फाँसी दी गई और मणिपुर एक रियासत के रूप में ब्रिटिश अधीनता में आ गया।
+seoTitle: "आंग्ल-मणिपुर युद्ध 1891: कारण, खोंगजोम, टिकेंद्रजीत"
+description: "आंग्ल-मणिपुर युद्ध (1891): क्विंटन की मृत्यु, खोंगजोम की लड़ाई, 27 अप्रैल को इंफाल पर क़ब्ज़ा और 13 अगस्त 1891 को टिकेंद्रजीत की फाँसी।"
 tags: [manipur, northeast, angrezi-raj, khongjom, imphal, yuddh]
 series: { id: angrezon-ke-viruddh-vidroh, order: 39 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Paona_Brajabasi
   - title: "Ethel Grimwood — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ethel_Grimwood
+  - title: "Patriots' Day: Remembering the Fallen Heroes of Anglo-Manipuri War — MyGov"
+    url: https://blog.mygov.in/patriots-day-remembering-the-fallen-heroes-of-anglo-manipuri-war/
+  - title: "Revisiting the 1891 Anglo-Manipur — Imphal Times"
+    url: https://www.imphaltimes.com/guest-column/revisiting-the-1891-anglo-manipur/
 image:
   src: /images/lekh/anglo-manipur-yuddh-1891.webp
   alt: "इंफाल के बीर टिकेंद्रजीत पार्क में सफ़ेद शहीद मीनार, जिसके आगे फव्वारा चल रहा है और दोनों ओर ताड़ के पेड़ हैं"

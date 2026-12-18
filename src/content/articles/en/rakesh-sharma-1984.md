@@ -3,6 +3,8 @@ title: "Rakesh Sharma: The First Indian in Space (1984)"
 era: adhunik
 kab: { start: 1984, month: 4, day: 3, label: "3 – 11 April 1984" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rakesh Sharma", "Ravish Malhotra", "Yury Malyshev", "Gennady Strekalov", "Indira Gandhi"]
 kahan: ["Patiala", "Baikonur (Kazakhstan, then the Soviet Union)", "Salyut 7 space station", "Star City (near Moscow)"]
 saar: "On 3 April 1984, Squadron Leader Rakesh Sharma of the Indian Air Force became the first Indian to go into space, aboard the Soviet spacecraft Soyuz T-11. He spent about 7 days and 21 hours on the Salyut 7 space station and carried out remote-sensing and medical experiments related to India. His answer to Prime Minister Indira Gandhi's question about how India looked from space, 'Saare Jahan Se Achha', is still remembered today."

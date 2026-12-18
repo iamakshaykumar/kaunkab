@@ -4,9 +4,12 @@ seoTitle: "Chandela Dynasty: Builders of Khajuraho"
 era: madhyakaal
 kab: { start: 831, end: 1315, circa: true, label: "c. 831–1315 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nannuka", "Yashovarman", "Dhanga", "Vidyadhara", "Kirtivarman", "Madanavarman", "Paramardideva", "Alha-Udal"]
 kahan: ["Bundelkhand", "Khajuraho", "Kalinjar", "Mahoba"]
 saar: "The Chandela dynasty ruled the Bundelkhand region (Jejakabhukti) from the ninth to the fourteenth century. Starting as feudatories of the Pratiharas, the Chandelas became independent and powerful under Yashovarman and Dhanga, Vidyadhara faced Mahmud of Ghazni, and the temples of Khajuraho and the fort of Kalinjar became their greatest marks."
+description: "The Chandelas ruled Bundelkhand (Jejakabhukti) from the 9th to 14th century. Read about Yashovarman, Dhanga, Vidyadhara, Khajuraho and Kalinjar."
 tags: ["dynasty", "rajput", "chandela-dynasty", "bundelkhand", "madhya-pradesh", "kalinjar"]
 series: { id: harsh-se-tarain, order: 17 }
 sources:

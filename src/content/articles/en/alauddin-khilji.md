@@ -4,9 +4,12 @@ seoTitle: "Alauddin Khilji (r. 1296–1316): Market Reforms"
 era: madhyakaal
 kab: { start: 1296, end: 1316 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alauddin Khilji", "Jalaluddin Khilji", "Malik Kafur", "Zafar Khan", "Ziauddin Barani"]
 kahan: ["Delhi", "Siri", "Devagiri", "Ranthambore", "Chittor", "Warangal"]
 saar: "Alauddin Khilji, who ruled the Delhi Sultanate from 1296 to 1316, checked repeated Mongol invasions, created a unique market system that fixed the prices of grain and other goods, and sent military campaigns as far as the Deccan. His rule was harsh, but it gave the Sultanate for the first time the form of a large empire."
+description: "Alauddin Khilji ruled Delhi from 1296 to 1316, repelled the Mongols, fixed prices through market reforms and sent armies into the Deccan. Read his reforms."
 tags: ["delhi-sultanate", "khilji-dynasty", "economy", "mongol", "sultan"]
 series: { id: dilli-saltanat-ki-kahani, order: 17 }
 sources:

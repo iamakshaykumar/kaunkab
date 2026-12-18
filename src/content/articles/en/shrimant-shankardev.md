@@ -3,9 +3,12 @@ title: "Srimanta Sankardev — The Great Man of Assam"
 era: madhyakaal
 kab: { start: 1449, end: 1568, circa: true, label: "c. 1449–1568" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Srimanta Sankardev", "Madhavdev", "Mahendra Kandali", "Naranarayan (Koch king)", "Chilarai"]
 kahan: ["Bordowa (Nagaon, Assam)", "Majuli", "Koch kingdom", "Bhelamdonga (Cooch Behar)"]
 saar: "Srimanta Sankardev, a saint, poet, dramatist and musician of the 15th–16th centuries, preached the 'Ek Sarana Nama Dharma' in Assam, which placed at its centre surrender to one God, Krishna, and the chanting of his name. The namghars, sattras, Ankiya Nat, borgeets and Sattriya dance he established are still the backbone of Assamese society and culture."
+description: "Srimanta Sankardev, a 15th-16th century saint and dramatist, preached the Ek Sarana Nama Dharma and gave Assam namghars, sattras, Ankiya Nat and Sattriya dance."
 tags: ["bhakti", "vaishnava", "assam", "north-east-india", "saint-poet", "drama"]
 series: { id: bhakti-aur-sufi, order: 31 }
 sources:

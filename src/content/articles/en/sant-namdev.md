@@ -4,9 +4,12 @@ seoTitle: "Sant Namdev: Pandharpur to Punjab"
 era: madhyakaal
 kab: { start: 1270, end: 1350, circa: true, label: "1270–1350 CE according to tradition" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Namdev", "Sant Dnyaneshwar", "Janabai", "Visoba Khechar", "Rajai"]
 kahan: ["Narsi Bamani (Hingoli, Maharashtra)", "Pandharpur", "Ghuman (Gurdaspur, Punjab)"]
 saar: "The Marathi saint Namdev, who lived from 1270 to 1350 according to tradition, was a devotee of Vitthal of Pandharpur and a major pillar of the Warkari tradition. Along with Marathi abhangs he also composed verses in Hindi, and 61 of his hymns are included in the Sikh scripture, the Guru Granth Sahib."
+description: "Sant Namdev (1270-1350 by tradition), a Vitthal devotee and Warkari pillar, wrote in Marathi and Hindi; 61 of his hymns are in the Guru Granth Sahib."
 tags: ["bhakti", "sant-poet", "varkari", "marathi-literature", "maharashtra", "guru-granth-sahib"]
 series: { id: bhakti-aur-sufi, order: 18 }
 sources:

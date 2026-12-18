@@ -3,9 +3,12 @@ title: "The Vellore Mutiny (1806)"
 era: adhunik
 kab: { start: 1806, month: 7, day: 10 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sir John Craddock", "Lord William Bentinck", "Robert Rollo Gillespie", "Colonel St John Fancourt", "Fateh Hyder"]
 kahan: ["Vellore Fort (Tamil Nadu)", "Arcot", "Madras Presidency"]
 saar: "After midnight on 10 July 1806, Indian soldiers of the Madras Army at Vellore Fort rose in revolt against new dress regulations. The mutiny was crushed within a single day, but it is regarded as the first major mutiny of Indian soldiers, half a century before 1857."
+description: "On 10 July 1806 sepoys of the Madras Army rose at Vellore Fort against new uniform rules. Crushed in a day, it was the first big sepoy revolt, before 1857."
 tags: ["sepoy-mutiny", "tamil-nadu", "british-rule", "east-india-company", "tipu-sultan"]
 series: { id: company-raj, order: 28 }
 sources:

@@ -3,6 +3,8 @@ title: "India in the Second World War (1939–1945)"
 era: adhunik
 kab: { start: 1939, end: 1945, month: 9, day: 3, label: "1939–1945" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Linlithgow", "Lord Wavell", "William Slim", "Renya Mutaguchi", "Kotoku Sato", "Subhas Chandra Bose", "Winston Churchill"]
 kahan: ["North Africa", "East Africa", "Italy", "Malaya and Singapore", "Burma", "Imphal (Manipur)", "Kohima (Nagaland)", "Andaman and Nicobar", "Bengal"]
 saar: "On 3 September 1939 Viceroy Linlithgow declared India a party to the Second World War without consulting Indian leaders. The Indian Army of about two lakh men grew to more than 2.5 million and fought in Africa, Italy and Burma; in 1944 the Japanese offensive was stopped at Imphal and Kohima. The war profoundly changed India's economy, its politics and the future of British rule."

@@ -3,9 +3,12 @@ title: वेंगी के चालुक्य — आंध्र का �
 era: prachin
 kab: { start: 624, end: 1070, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [कुब्ज विष्णुवर्धन, पुलकेशिन द्वितीय, गुणग विजयादित्य तृतीय, चालुक्य भीम प्रथम, विमलादित्य, राजराज नरेंद्र, नन्नय, कुलोत्तुंग प्रथम]
 kahan: [वेंगी, "पिष्टपुर (पिठापुरम)", "राजमहेंद्रवरम (राजमुंदरी)", द्राक्षाराम, गोदावरी-कृष्णा डेल्टा]
 saar: पूर्वी चालुक्य या वेंगी के चालुक्य वंश की शुरुआत 624 ई. के आसपास हुई, जब बादामी के पुलकेशिन द्वितीय ने अपने भाई कुब्ज विष्णुवर्धन को आंध्र के तटीय क्षेत्र का शासक बनाया। लगभग साढ़े चार सौ वर्षों तक यह वंश गोदावरी-कृष्णा डेल्टा पर राज करता रहा और राष्ट्रकूटों तथा चोलों के बीच संतुलन साधता रहा। राजराज नरेंद्र के समय कवि नन्नय ने महाभारत का तेलुगु रूपांतरण शुरू किया, जिसे तेलुगु साहित्य की पहली बड़ी कृति माना जाता है। 1070 में इस वंश के राजकुमार कुलोत्तुंग प्रथम चोल सिंहासन पर बैठे और वेंगी चोल साम्राज्य का हिस्सा बन गया।
+description: "वेंगी के चालुक्य (लगभग 624 ई. से): कुब्ज विष्णुवर्धन से शुरू हुआ आंध्र का राजवंश, नन्नय का तेलुगु महाभारत और 1070 में चोलों में विलय।"
 tags: [eastern-chalukya, vengi, andhra-pradesh, telugu, nannaya, mahabharata, rajaraja-narendra, chola]
 series: { id: dakshin-ke-rajvansh, order: 1 }
 sources:
@@ -17,6 +20,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Rajaraja_Narendra
   - title: "Draksharamam — Wikipedia"
     url: https://en.wikipedia.org/wiki/Draksharamam
+  - title: "Eastern Chalukyas of Vengi — Telangana360"
+    url: https://www.telangana360.com/2023/12/eastern-chalukyas-of-vengi.html
+  - title: "Eastern Chalukyas — Ratnakar Sadasyula (Substack)"
+    url: https://sadashree.substack.com/p/eastern-chalukyas
+  - title: "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)"
 image:
   src: /images/lekh/vengi-ke-chalukya.webp
   alt: "द्राक्षाराम के भीमेश्वर मंदिर की उत्तरी दीवार: बड़े-बड़े भूरे पत्थरों की चिनाई, छत के कोने पर बैठे नंदी की सफ़ेद मूर्ति और पीछे दिखता मंदिर का शिखर"

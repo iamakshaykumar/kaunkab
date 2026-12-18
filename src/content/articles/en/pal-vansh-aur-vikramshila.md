@@ -3,9 +3,12 @@ title: The Pala Dynasty and the Vikramashila Mahavihara
 era: madhyakaal
 kab: { start: 750, end: 1161, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gopala", "Dharmapala", "Devapala", "Atisha Dipankara"]
 kahan: ["Bengal", "Bihar", "Vikramashila (Bhagalpur)", "Nalanda", "Somapura (Paharpur, Bangladesh)"]
 saar: "The Pala dynasty began in the middle of the eighth century with the rise of Gopala amid the chaos in Bengal. Rulers such as Dharmapala established centres of learning like the Vikramashila Mahavihara, whose influence reached as far as Tibet."
+description: "The Pala dynasty began with Gopala's rise amid mid-eighth-century Bengal's chaos. Rulers like Dharmapala founded Vikramashila, influential as far as Tibet."
 tags: ["pala-dynasty", "buddhism", "education", "bihar", "bengal", "empire"]
 series: { id: harsh-se-tarain, order: 11 }
 sources:

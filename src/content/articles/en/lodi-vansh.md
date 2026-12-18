@@ -4,9 +4,12 @@ seoTitle: "Lodi Dynasty (1451–1526): Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1451, end: 1526 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bahlul Lodi", "Sikandar Lodi", "Ibrahim Lodi", "Daulat Khan Lodi", "Babur"]
 kahan: ["Delhi", "Sirhind", "Jaunpur", "Agra", "Bihar", "Panipat"]
 saar: "The Lodi dynasty, which ruled Delhi from 1451 to 1526, was the fifth and last dynasty of the Delhi Sultanate. Bahlul Lodi laid its foundation, Sikandar Lodi founded Agra in 1504 and made it the capital, and the Sultanate ended with Ibrahim Lodi's defeat at Panipat in 1526."
+description: "The Lodi dynasty ruled Delhi from 1451 to 1526, the Sultanate's last dynasty. Bahlul founded it, Sikandar built Agra, and Babur beat Ibrahim at Panipat in 1526."
 tags: ["delhi-sultanate", "lodi-dynasty", "afghan", "sultan", "agra"]
 series: { id: dilli-saltanat-ki-kahani, order: 26 }
 sources:

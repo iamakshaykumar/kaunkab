@@ -3,9 +3,13 @@ title: Kumarajiva — Son of an Indian Father and a Kuchean Mother, Who Put Budd
 era: prachin
 kab: { start: 344, end: 413, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kumarajiva", "Kumarayana", "Jiva", "Lü Guang", "Yao Xing", "Sengzhao", "Daosheng"]
 kahan: ["Kucha (Xinjiang)", "Kashmir", "Kashgar", "Liangzhou (Wuwei)", "Chang'an (Xi'an)", "Kizil Caves"]
 saar: "Kumarajiva (about 344–413) was born in Kucha, a Silk Road city, to an Indian father and a Kuchean princess mother. Studying in Kashmir and Kashgar he became a great scholar; then a Chinese general took him captive and held him for about seventeen years. Reaching Chang'an in 401, he led a large state-supported translation team that gave the Lotus Sutra, the Diamond Sutra and the Vimalakirti Sutra to Chinese. His translations are still the most widely read in East Asia."
+description: "Kumarajiva (c. 344-413) was born at Kucha to an Indian father and a Kuchean princess. In China he translated major Buddhist texts into Chinese."
+seoTitle: "Kumarajiva (344-413): Translator of Buddhist Texts"
 tags: ["buddhism", "translation", "silk-road", "china", "kashmir", "central-asia"]
 series: { id: prachin-gyan-aur-kala, order: 22 }
 sources:

@@ -1,12 +1,15 @@
 ---
 title: Iltutmish — The Real Founder of the Delhi Sultanate
-seoTitle: "Iltutmish: Real Founder of the Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1211, end: 1236 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shamsuddin Iltutmish", "Qutb-ud-din Aibak", "Aram Shah", "Taj-ud-din Yildiz", "Nasir-ud-din Qabacha", "Jalal-ud-din Mangburni", "Razia Sultan", "Minhaj-us-Siraj"]
 kahan: ["Delhi", "Badaun", "Tarain", "Uch and Multan", "Lakhnauti (Bengal)", "Ranthambore", "Gwalior"]
 saar: "Iltutmish ruled Delhi from 1211 to 1236. This Turk, who had been sold as a slave, defeated his rivals and made Delhi the permanent capital of the Sultanate, saved the state from the Mongol crisis, organised the iqta system, and introduced the silver tanka and the copper jital. He chose his daughter Razia as his successor."
+description: "Iltutmish (r. 1211–36), a slave turned sultan, made Delhi the permanent capital, saved the Sultanate from the Mongols, organised the iqta and issued the tanka."
+seoTitle: "Iltutmish: Real Founder of the Delhi Sultanate"
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "administration", "coins"]
 series: { id: dilli-saltanat-ki-kahani, order: 9 }
 sources:

@@ -3,9 +3,13 @@ title: "The Rohillas of Rohilkhand — From Ali Muhammad Khan to Hafiz Rahmat Kh
 era: madhyakaal
 kab: { start: 1721, end: 1774 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ali Muhammad Khan", "Hafiz Rahmat Khan", "Daud Khan", "Najib-ud-Daula", "Shuja-ud-Daula", "Faizullah Khan", "Warren Hastings"]
 kahan: ["Rohilkhand", "Bareilly", "Aonla", "Pilibhit", "Miranpur Katra", "Rampur", "Lal Dang"]
 saar: "As Mughal power weakened in the eighteenth century, Rohillas of Afghan origin built their own state in the Katehr region east of the Ganga, which came to be called Rohilkhand. Ali Muhammad Khan laid its foundation and received the title of Nawab in 1737; after his death in 1748, Hafiz Rahmat Khan was the kingdom's guardian-ruler for about twenty-five years. On 23 April 1774, Hafiz Rahmat Khan was killed at Miranpur Katra fighting the combined army of Awadh and the East India Company, and Rohilkhand was annexed to Awadh, while Rampur survived as a small princely state."
+description: "The Rohillas of Rohilkhand (1721-1774): from Ali Muhammad Khan to Hafiz Rahmat Khan, and the end of the state at Miranpur Katra on 23 April 1774."
+seoTitle: "Rohillas of Rohilkhand (1721-74): Rulers and Fall"
 tags: ["rohilla", "rohilkhand", "bareilly", "rampur", "awadh", "warren-hastings"]
 series: { id: kshetriya-shaktiyan, order: 43 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Hafiz_Rahmat_Khan
   - title: "First Rohilla War — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Rohilla_War
+  - title: "Charles Hamilton, An Historical Relation of the Origin, Progress and Final Dissolution of the Government of the Rohilla Afghans (1788) — Internet Archive"
+    url: https://archive.org/details/historicalrelati00hamiiala
+  - title: "Sir John Strachey, Hastings and the Rohilla War (1892) — Internet Archive"
+    url: https://archive.org/details/hastingsrohillaw00strauoft
 image:
   src: /images/lekh/ruhelkhand-rohilla.webp
   alt: "A watercolour of 1814–15: the carved arched entrance of Hafiz Rahmat Khan's white mausoleum in Bareilly, with the grave inside covered in a green cloth under a green canopy and a hanging lamp; in front are two elderly men in white and a man in a pink robe, with a tree on the right"

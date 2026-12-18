@@ -3,9 +3,13 @@ title: "The Virupaksha Temple of Hampi — The Living Temple of a Ruined Capital
 era: madhyakaal
 kab: { start: 1424, end: 1510, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Virupaksha (Shiva)", "Pampa (Parvati)", "Lakkana Dandesha", "Deva Raya II", "Krishnadevaraya", "Vidyaranya"]
 kahan: ["Hampi", "Tungabhadra River", "Hemakuta Hill", "Vijayanagara, Karnataka"]
 saar: "Set on the bank of the Tungabhadra river, the Virupaksha temple is the oldest temple at Hampi and the one still in worship today. Shiva has been worshipped here since the seventh century, but the temple's present vast complex was built mainly in the Vijayanagara period — Lakkana Dandesha, a chief under Deva Raya II, gave it its large form, and Krishnadevaraya built the main hall and eastern gopuram in 1510. After the battle of Talikota in 1565 the city of Vijayanagara was ruined, but worship continued in this temple. Its nine-storeyed gopuram, about 50 metres tall, is today the symbol of Hampi."
+description: "Hampi's Virupaksha Temple on the Tungabhadra has seen worship since the 7th century. Krishnadevaraya added the mandapa in 1510; worship went on after 1565."
+seoTitle: "Virupaksha Temple, Hampi: History and Gopuram"
 tags: ["hampi", "vijayanagara", "virupaksha", "temple-architecture", "karnataka", "unesco"]
 series: { id: mandir-sthapatya, order: 26 }
 sources:

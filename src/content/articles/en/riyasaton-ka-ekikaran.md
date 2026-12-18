@@ -1,14 +1,16 @@
 ---
 title: "The Integration of the Princely States and Sardar Patel (1947–1949)"
-seoTitle: "Who Integrated India's Princely States? Patel and V. P. Menon"
+seoTitle: "Integration of Princely States: Patel and V. P. Menon"
 era: adhunik
 kab: { start: 1947, end: 1949, month: 7, day: 5 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Sardar Vallabhbhai Patel", "V. P. Menon", "Lord Mountbatten"]
 kahan: ["New Delhi", "Junagadh", "Hyderabad", "Bhopal", "Kashmir", "Travancore"]
 saar: "The main role in integrating the princely states was played by Home Minister Sardar Vallabhbhai Patel and V. P. Menon, secretary of the Ministry of States. At independence there were roughly 562/565 princely states ruled by Indian princes, and almost all of those within India's borders joined India in 1947–49 through the Instrument of Accession and negotiation. Junagadh, Hyderabad (Operation Polo, 1948) and Kashmir were the hardest cases."
-description: "Sardar Patel and V. P. Menon led the integration of about 562/565 princely states in 1947–49: the Instrument of Accession, Junagadh, Hyderabad and Kashmir."
+description: "Sardar Patel and V. P. Menon led the integration of about 562/565 princely states in 1947-49: the Instrument of Accession, Junagadh, Hyderabad and Kashmir."
 wikidata: Q3519674
 tags: ["independence", "sardar-patel", "integration", "modern-india"]
 series: { id: naye-bharat-ka-nirman, order: 6 }

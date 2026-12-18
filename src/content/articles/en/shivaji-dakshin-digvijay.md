@@ -3,9 +3,13 @@ title: "Shivaji's Southern Campaign — Golconda, Jinji and Vellore (1676–78)"
 era: madhyakaal
 kab: { start: 1676, end: 1678 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhatrapati Shivaji", "Abul Hasan Qutb Shah", "Madanna", "Akkanna", "Venkoji (Ekoji) Bhosale", "Dipabai", "Hambirrao Mohite", "Raghunathpant Hanmante", "Sher Khan"]
 kahan: ["Raigad", "Hyderabad (Bhaganagar)", "Srisailam", "Jinji", "Vellore", "Thanjavur", "Karnataka"]
 saar: "Two years after his coronation, in October 1676, Shivaji set out with a large army on a long campaign to the south. By making a treaty with the Qutb Shah of Golconda he obtained money and artillery, and in 1677 he won strong forts such as Jinji and, after a long siege, Vellore. There was a quarrel with his half-brother Venkoji, but later a settlement was reached. The campaign gave the Marathas a base in the far south, which proved very useful later, in the form of Jinji, in the struggle against Aurangzeb."
+description: "In October 1676, two years after his coronation, Shivaji marched south; allied with Golconda, he won Jinji and Vellore in 1677, later useful against Aurangzeb."
+seoTitle: "Shivaji's Southern Campaign (1676-78): Jinji and Vellore"
 tags: [maratha, shivaji, golconda, gingee, vellore, tamilnadu, karnataka]
 series: { id: maratha-shakti, order: 14 }
 sources:

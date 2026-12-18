@@ -4,9 +4,12 @@ seoTitle: "Homi Bhabha and India's Atomic Energy Programme"
 era: adhunik
 kab: { start: 1945, end: 1966, month: 6, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Homi Jehangir Bhabha", "Jawaharlal Nehru", "J. R. D. Tata", "C. V. Raman", "Lal Bahadur Shastri"]
 kahan: ["Mumbai (Bombay)", "Indian Institute of Science, Bengaluru", "TIFR, Colaba", "Trombay", "Geneva", "Mont Blanc (Alps)"]
 saar: The physicist Homi Jehangir Bhabha (1909–1966) founded the Tata Institute of Fundamental Research (TIFR) on 1 June 1945, chaired the Atomic Energy Commission from 1948, and in 1954 started the Atomic Energy Establishment at Trombay (today's BARC). He outlined a three-stage nuclear programme based on thorium. He died in an air crash on 24 January 1966.
+description: "Homi Jehangir Bhabha (1909-1966): founding TIFR in 1945, the Atomic Energy Commission, the Trombay centre and the thorium-based three-stage nuclear programme."
 tags: ["science", "atomic-energy", "physics", "independent-india", "mumbai"]
 series: { id: vigyan-kala-aur-khel, order: 24 }
 sources:
@@ -16,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Tata_Institute_of_Fundamental_Research
   - title: "Bhabha Atomic Research Centre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhabha_Atomic_Research_Centre
+  - title: "India's Three-Stage Nuclear Power Programme — PIB factsheet"
+    url: https://www.pib.gov.in/FactsheetDetails.aspx?Id=150617&lang=1&reg=3
 image:
   src: /images/lekh/homi-bhabha-aur-parmanu-urja.webp
   alt: "An old photograph of the naming ceremony of TIFRAC, India's first digital computer, at TIFR — Homi Bhabha stands on the left in a white suit, while Jawaharlal Nehru, wearing a cap, looks at the machine"

@@ -4,9 +4,12 @@ seoTitle: "Lalitaditya Muktapida (r. 724–760): Kashmir"
 era: madhyakaal
 kab: { start: 724, end: 760, circa: true, label: "Reign: c. 724–760 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lalitaditya Muktapida", "Yashovarman (Kannauj)", "Mitrasharman", "Chankuna", "Kalhana"]
 kahan: ["Kashmir", "Parihasapura", "Martand (Mattan, Anantnag)", "Kannauj"]
 saar: "Lalitaditya Muktapida of the Karkota dynasty made Kashmir a major power of northern India in the eighth century. He defeated Yashovarman of Kannauj, kept relations with the Tang court of China and built the famous Sun Temple of Martand. Many of his tales of conquest come from Kalhana's Rajatarangini, in which history and legend are mixed."
+description: "Lalitaditya Muktapida of the Karkotas (r. 724-760) made Kashmir a major power and defeated Yashovarman of Kanauj; Martand Temple is traditionally his."
 tags: ["kashmir", "karkota-dynasty", "temple", "sun-worship", "rajatarangini"]
 series: { id: harsh-se-tarain, order: 8 }
 sources:

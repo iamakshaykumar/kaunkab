@@ -4,9 +4,12 @@ seoTitle: "Madan Lal Dhingra and Curzon Wyllie (1909)"
 era: adhunik
 kab: { start: 1909, month: 7, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madan Lal Dhingra", "William Curzon Wyllie", "Cawas Lalcaca", "Vinayak Damodar Savarkar", "Shyamji Krishna Varma"]
 kahan: ["Amritsar (Punjab)", "India House (London)", "Imperial Institute (South Kensington, London)", "Old Bailey", "Pentonville Prison"]
 saar: "On 1 July 1909, at the Imperial Institute in London, Madan Lal Dhingra, a young student from Punjab, shot Sir William Curzon Wyllie, the political aide to the Secretary of State for India. He refused to recognise the court's authority and was hanged at Pentonville Prison on 17 August 1909."
+description: "On 1 July 1909 Dhingra shot Sir William Curzon Wyllie at the Imperial Institute, London. He denied the court's authority and was hanged on 17 August 1909."
 tags: ["freedom-struggle", "revolution", "india-house", "revolution-abroad", "punjab", "madan-lal-dhingra"]
 series: { id: krantikari-andolan, order: 8 }
 sources:

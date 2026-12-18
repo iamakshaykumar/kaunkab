@@ -3,8 +3,11 @@ import { articleUrl, getArticles, getSeriesArticles, getSeriesList } from '../li
 import { ERAS, eraRangeLabel, eraTitle } from '../lib/eras';
 import { t } from '../i18n/hi';
 
-/** /llms.txt — a plain Markdown map of the site for AI agents (llmstxt.org format). */
-export async function GET(context: APIContext) {
+/**
+ * /llms.txt — a short Markdown map of the site for AI agents (llmstxt.org format): eras, series and key
+ * pages. /llms-full.txt (built by `llmsText(context, true)`) adds every article in both languages.
+ */
+export async function llmsText(context: APIContext, full: boolean): Promise<string> {
   const site = context.site!.href.replace(/\/$/, '');
   const articles = await getArticles();
   const series = await getSeriesList();
@@ -55,6 +58,17 @@ export async function GET(context: APIContext) {
     const n = (await getSeriesArticles(id, 'en')).length;
     lines.push(`- [${s.data.title}](${site}/en/series/${id}/): ${s.data.description} (${n} parts)`);
   }
+  if (!full) {
+    lines.push(
+      '',
+      '## Optional',
+      '',
+      `- [सभी लेखों की सूची / every article, both languages](${site}/llms-full.txt): ${articles.length} Hindi and ${articlesEn.length} English articles, one line each`,
+      `- [Sitemap](${site}/sitemap-index.xml)`,
+      '',
+    );
+    return lines.join('\n');
+  }
   lines.push(
     '',
     '## Optional',
@@ -66,5 +80,9 @@ export async function GET(context: APIContext) {
     ...articlesEn.map((a) => `- [${a.data.title}](${site}${articleUrl(a)}): ${a.data.description ?? a.data.saar.split(/(?<=[।.])\s/)[0]}`),
     '',
   );
-  return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  return lines.join('\n');
+}
+
+export async function GET(context: APIContext) {
+  return new Response(await llmsText(context, false), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

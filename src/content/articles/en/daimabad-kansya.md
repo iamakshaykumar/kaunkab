@@ -3,9 +3,12 @@ title: Daimabad — The Bronze Chariot Found on the Pravara
 era: prachin
 kab: { start: -2300, end: -1000, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhabu Laxman Bhil", "B. P. Bopardikar", "M. N. Deshpande", "S. R. Rao", "S. A. Sali", "M. K. Dhavalikar"]
 kahan: ["Daimabad", "Pravara river", "Ahmednagar (Ahilyanagar)", "Maharashtra", "National Museum, New Delhi"]
 saar: "Daimabad, on the Pravara river in Maharashtra, is an important Chalcolithic site where traces of the late phase of the Harappan Civilisation are found farthest to the south. In 1974 a local farmer found four heavy bronze figures here — a chariot drawn by two bulls with a man riding it, an elephant, a rhinoceros and a buffalo. They are often assigned to the late Harappan period, but on the basis of metal analysis some scholars place them much later. The debate still continues."
+description: "Daimabad on the Pravara is a Chalcolithic site with the southernmost late Harappan traces. In 1974 four heavy bronze figures, including a chariot, were found."
 tags: ["harappa", "chalcolithic", "maharashtra", "bronze", "daimabad", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 19 }
 sources:

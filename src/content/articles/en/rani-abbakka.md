@@ -3,9 +3,12 @@ title: "Rani Abbakka — The Fearless Queen of Ullal"
 era: madhyakaal
 kab: { start: 1555, end: 1570, circa: true, label: "Mid-16th century (conflict with the Portuguese)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Abbakka Chowta", "Tirumala Raya", "Lakshmappa Arasa", "Zamorin of Calicut", "Pietro Della Valle"]
 kahan: ["Ullal", "Mangalore", "Tulunadu (coastal Karnataka)"]
 saar: "In the sixteenth century, Rani Abbakka Chowta of the port of Ullal in coastal Karnataka refused to pay tribute to the Portuguese and faced their attacks several times. Folk tradition calls her 'Abhaya Rani' (the fearless queen), although the stories of more than one queen named 'Abbakka' have blended together in history."
+description: "In the 16th century Rani Abbakka Chowta of Ullal refused tribute to the Portuguese and resisted their attacks. Folk tradition calls her 'Abhaya Rani'."
 tags: ["heroine", "portuguese", "karnataka", "tulunadu", "women-history", "navy"]
 series: { id: kshetriya-shaktiyan, order: 28 }
 sources:

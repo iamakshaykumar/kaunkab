@@ -3,9 +3,12 @@ title: "Qutb Minar and the Quwwat-ul-Islam Complex"
 era: madhyakaal
 kab: { start: 1199, end: 1220, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Qutb-ud-din Aibak", "Iltutmish", "Firuz Shah Tughluq", "Alauddin Khilji"]
 kahan: ["Mehrauli (Delhi)"]
 saar: "Around 1199 Qutb-ud-din Aibak had the first storey of the Qutb Minar built at Mehrauli in Delhi, and his successor Iltutmish added three more storeys by about 1220. The 72.5-metre-high minar, the nearby Quwwat-ul-Islam Mosque and the Gupta-era iron pillar are today a UNESCO World Heritage Site."
+description: "The Qutb Minar at Mehrauli was begun by Aibak about 1199 and completed by Iltutmish by about 1220. The 72.5-metre tower is a UNESCO World Heritage Site."
 tags: ["delhi-sultanate", "architecture", "slave-dynasty", "world-heritage", "delhi"]
 series: { id: dilli-saltanat-ki-kahani, order: 6 }
 sources:

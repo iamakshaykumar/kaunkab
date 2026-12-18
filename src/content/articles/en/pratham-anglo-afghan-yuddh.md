@@ -3,9 +3,13 @@ title: "The First Anglo-Afghan War — The Occupation of Kabul and the Disastrou
 era: adhunik
 kab: { start: 1838, end: 1842 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Auckland", "Dost Mohammad Khan", "Shah Shuja", "Wazir Akbar Khan", "William Macnaghten", "Alexander Burnes", "William Elphinstone", "William Brydon", "George Pollock"]
 kahan: ["Kabul", "Kandahar", "Ghazni", "Jalalabad", "Gandamak", "Bolan Pass", "Khyber Pass"]
 saar: "Fearing Russia's growing influence, the East India Company invaded Afghanistan in 1838 to remove Amir Dost Mohammad Khan and place its own ally Shah Shuja on the throne. Kabul was occupied in 1839, but in 1841 an Afghan uprising broke out. In January 1842 the British-Indian army retreating from Kabul was almost entirely destroyed on the way. After a punitive campaign the British withdrew and Dost Mohammad became Amir again, so the war proved a costly failure for the Company."
+description: "The First Anglo-Afghan War (1838-42): the occupation of Kabul, the 1841 uprising and the January 1842 retreat that nearly wiped out the British-Indian army."
+seoTitle: "First Anglo-Afghan War (1838-42): Causes, Kabul Retreat"
 tags: ["company-raj", "afghanistan", "great-game", "kabul", "east-india-company", "war"]
 series: { id: company-raj, order: 38 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/1842_retreat_from_Kabul
   - title: "Dost Mohammad Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dost_Mohammad_Khan
+  - title: "Anglo-Afghan Wars — Encyclopaedia Iranica"
+    url: https://www.iranicaonline.org/articles/anglo-afghan-wars
+  - title: "J. W. Kaye, History of the War in Afghanistan, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/historyofwarinaf01kayeuoft
 image:
   src: /images/lekh/pratham-anglo-afghan-yuddh.webp
   alt: "Elizabeth Butler's 1879 oil painting: in a bleak, stony valley a weary, slumped rider on an exhausted horse approaches Jalalabad; it depicts Dr William Brydon"

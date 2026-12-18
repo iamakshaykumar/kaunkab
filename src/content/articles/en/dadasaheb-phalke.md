@@ -4,10 +4,12 @@ seoTitle: "Dadasaheb Phalke and Raja Harishchandra (1913)"
 era: adhunik
 kab: { start: 1913, month: 4, day: 21, label: "21 April 1913 (premiere); life 1870–1944" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dadasaheb Phalke", "Dattatraya Dabke", "Anna Salunke", "Bhalchandra Phalke", "Durgabai Kamat", "Kamlabai Gokhale"]
 kahan: ["Trimbak (Nashik)", "Bombay", "Baroda", "London", "Dadar (Bombay)", "Olympia Theatre (Bombay)", "Coronation Cinema (Girgaon)", "Nashik"]
 saar: "Dhundiraj Govind Phalke — Dadasaheb Phalke — born on 30 April 1870 at Trimbak near Nashik, dreamed of bringing Indian stories to the screen after watching the film 'The Life of Christ'. Bringing a camera and equipment from London, he made 'Raja Harishchandra', which premiered at Bombay's Olympia Theatre on 21 April 1913 and was shown to the general public from 3 May 1913. The Government of India regards it as the first Indian feature film, and Phalke is called the 'Father of Indian Cinema'."
-description: "Dadasaheb Phalke laid the foundation of the Indian feature film with 'Raja Harishchandra' in 1913 — the full story."
+description: "Dadasaheb Phalke made 'Raja Harishchandra' in 1913, India's first feature film: the premiere, his struggle to make it and the lifetime award named after him."
 tags: ["indian-cinema", "dadasaheb-phalke", "raja-harishchandra", "silent-film", "1913", "bombay", "art-and-culture"]
 series: { id: vigyan-kala-aur-khel, order: 12 }
 sources:
@@ -17,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Raja_Harishchandra
   - title: "Dadasaheb Phalke Award — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award
+  - title: "Behind the scenes of 'Raja Harishchandra', the first Indian feature film — Scroll.in"
+    url: https://scroll.in/reel/836441/here-is-what-went-into-the-making-of-the-first-indian-feature-film
 image:
   src: /images/lekh/dadasaheb-phalke.webp
   alt: "A black-and-white still from the 1913 silent film 'Raja Harishchandra': near a tree and a thatched hut, a long-haired, bearded figure in white robes pulls along the performer playing Taramati"

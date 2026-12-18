@@ -3,11 +3,15 @@ title: "The Fall of the Maurya Empire — Ashoka's Successors, Brihadratha and t
 era: prachin
 kab: { start: -232, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Kunala", "Dasharatha Maurya", "Samprati", "Shalishuka", "Brihadratha", "Pushyamitra Shunga", "Subhagasena", "Demetrius I"]
 kahan: ["Pataliputra", "Ujjain", "Kashmir", "Gandhara", "Kalinga", "Bactria"]
 saar: "After Ashoka's death in about 232 BCE, the vast Maurya empire fell apart within about fifty years. The Puranas and the Buddhist and Jain texts disagree about the names and order of his successors, but it is clear that the distant provinces broke away one after another and that Greek invasions began in the north-west. In about 185 BCE the general Pushyamitra Shunga killed the last Mauryan emperor, Brihadratha, during a review of the army. Historians have offered many theories about the causes of the decline — weak successors, an over-centralised administration, economic strain, Ashoka's policies — and no single cause is universally accepted."
+description: "Why the Maurya Empire fell (c. 232-185 BCE): Ashoka's weak successors, Greek invasions and Pushyamitra Shunga's murder of King Brihadratha in 185 BCE."
+seoTitle: "Fall of the Maurya Empire: Causes, Successors, Brihadratha"
 tags: ["maurya", "decline", "brihadratha", "pushyamitra", "shunga", "pataliputra"]
-series: { id: maurya-samrajya-ki-kahani, order: 21 }
+series: { id: maurya-samrajya-ki-kahani, order: 23 }
 sources:
   - title: "Brihadratha Maurya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brihadratha_Maurya
@@ -17,6 +21,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Pushyamitra_Shunga
   - title: "Samprati — Wikipedia"
     url: https://en.wikipedia.org/wiki/Samprati
+  - title: "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (1913) — Internet Archive"
+    url: https://archive.org/details/pts_puranatextofdyna_3720-1089
+  - title: "Romila Thapar, Asoka and the Decline of the Mauryas (Oxford University Press)"
 image:
   src: /images/lekh/maurya-samrajya-ka-patan.webp
   alt: "A huge round sandstone pillar from the Mauryan assembly hall of ancient Pataliputra, laid on brick supports inside an iron railing at Kumhrar, Patna"

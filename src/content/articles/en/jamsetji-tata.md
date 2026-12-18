@@ -4,6 +4,8 @@ seoTitle: "Jamsetji Tata and Tata Steel (1907)"
 era: adhunik
 kab: { start: 1839, end: 1904, month: 3, day: 3, label: "3 March 1839 – 19 May 1904" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jamsetji Nusserwanji Tata", "Sir Dorabji Tata", "Sir Ratanji Tata", "Charles Page Perin", "Swami Vivekananda"]
 kahan: ["Navsari (Gujarat)", "Bombay", "Nagpur", "Sakchi (Jamshedpur)", "Bengaluru"]
 saar: "Born into a Parsi family of Navsari, Jamsetji Tata (1839–1904) began with a trading company in 1868 and made his name in the textile industry by opening the Empress Mills at Nagpur in 1877. He dreamed four big dreams for India — a steel plant, a world-class institute of science, a grand hotel and a hydroelectric project. Only the Taj Mahal Hotel (1903) was completed in his lifetime, but his sons realised his dreams by creating the Tata Iron and Steel Company in 1907, the Indian Institute of Science in 1909 and a hydroelectric company in 1910."

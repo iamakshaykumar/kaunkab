@@ -4,9 +4,12 @@ seoTitle: "Jyotirao Phule: Gulamgiri, Satyashodhak Samaj"
 era: adhunik
 kab: { start: 1827, end: 1890, month: 4, day: 11, label: "1827–1890" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jyotirao Phule", "Savitribai Phule", "Fatima Sheikh", "Vitthalrao Vandekar"]
 kahan: ["Pune", "Satara (Maharashtra)"]
 saar: "Jyotirao Phule (1827–1890) was a leading social reformer of nineteenth-century Maharashtra who directly challenged the caste system and Brahmin priestly domination. In 1873 he wrote the book 'Gulamgiri' and founded the Satyashodhak Samaj. The education and rights of Shudras, Ati-Shudras, peasants and women were at the centre of his thinking."
+description: "Jyotirao Phule (1827-1890), Maharashtra reformer, founded the Satyashodhak Samaj in 1873, wrote Gulamgiri, and worked for lower-caste and women's education."
 tags: ["social-reform", "phule", "satyashodhak-samaj", "anti-caste", "education", "maharashtra", "renaissance"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 8 }
 sources:

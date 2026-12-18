@@ -3,9 +3,13 @@ title: "Ashvaghosha — The Great Poet of the Buddhacharita and Saundarananda"
 era: prachin
 kab: { start: 80, end: 150, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashvaghosha", "Gautama Buddha", "Nanda", "Sundari", "Kanishka", "Parshva", "Dharmakshema", "Yijing"]
 kahan: ["Saketa (Ayodhya)", "Purushapura (Peshawar)", "Kapilavastu", "Nepal", "Turfan"]
 saar: "Ashvaghosha was a Buddhist monk, philosopher and great Sanskrit poet of the first-second century CE, whom tradition links with the Kushan emperor Kanishka. His epic 'Buddhacharita' tells the life of the Buddha, and his 'Saundarananda' tells the story of the renunciation of Nanda, the Buddha's half-brother. He cast Buddhist teaching in the language of classical Sanskrit poetry and is counted among the greatest Sanskrit poets before Kalidasa. Fragments of the 'Shariputraprakarana' also establish him as the oldest known Sanskrit dramatist."
+description: "Ashvaghosha, a Buddhist monk and Sanskrit poet of the 1st to 2nd century CE, wrote the Buddhacharita on the Buddha's life and the Saundarananda."
+seoTitle: "Ashvaghosha: Poet of the Buddhacharita"
 tags: ["buddhism", "literature", "sanskrit", "kushan", "kanishka", "kavya"]
 series: { id: maurya-se-gupta, order: 13 }
 sources:

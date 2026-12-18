@@ -1,12 +1,15 @@
 ---
 title: Gondophares — The Indo-Parthian King, the Takht-i-Bahi Inscription and the Tradition of St Thomas
-seoTitle: "Gondophares: Indo-Parthian King"
 era: prachin
 kab: { start: 19, end: 46, circa: true, label: "c. 19 – 46 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gondophares (Gudavhara)", "Abdagases", "St Thomas (tradition)"]
 kahan: ["Taxila (Pakistan)", "Gandhara", "Arachosia (Kandahar region)", "Sistan (Drangiana)", "Takht-i-Bahi (Mardan, Pakistan)"]
 saar: "Gondophares I was the most famous king of the Indo-Parthian kingdom, who in the first century CE ruled from Sistan to Gandhara and Punjab and made Taxila his capital. His name appears on coins and in a Kharoshthi inscription from Takht-i-Bahi. The Christian text 'Acts of Thomas' describes St Thomas as arriving at the court of an Indian king 'Gudnaphar' — but this is tradition, for which no independent proof is found."
+description: "Gondophares was a first-century CE Indo-Parthian king ruling from Taxila. He appears on coins and the Takht-i-Bahi inscription; the St Thomas link is tradition."
+seoTitle: "Gondophares: Indo-Parthian King"
 tags: ["indo-parthian", "gandhara", "taxila", "coins", "inscription", "foreign-rulers", "ancient-india"]
 series: { id: maurya-se-gupta, order: 10 }
 sources:

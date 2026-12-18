@@ -4,9 +4,12 @@ seoTitle: "Krishnadevaraya (r. 1509–1529): Vijayanagara"
 era: madhyakaal
 kab: { start: 1509, end: 1529 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Krishnadevaraya", "Tuluva Narasa Nayaka", "Timmarusu", "Prataparudra Gajapati", "Ismail Adil Shah", "Allasani Peddana", "Domingo Paes", "Achyuta Deva Raya"]
 kahan: ["Hampi (Vijayanagara)", "Udayagiri", "Kondavidu", "Raichur", "Tirumala", "Srikakulam (Andhra Pradesh)"]
 saar: "Krishnadevaraya of the Tuluva dynasty ruled Vijayanagara from 1509 to 1529. He led successful campaigns against the Gajapatis of Odisha and the Deccan sultans, won Raichur in 1520 and wrote the Telugu poem 'Amuktamalyada'. Because of the 'Ashtadiggajas', the eight great poets of his court, his age is called the golden age of Telugu literature."
+description: "Krishnadevaraya ruled Vijayanagara from 1509 to 1529. He won Raichur in 1520, defeated the Gajapatis of Odisha and wrote the Telugu poem Amuktamalyada."
 tags: ["vijayanagara-empire", "south-india", "emperor", "telugu-literature", "hampi"]
 series: { id: dakshin-ke-rajvansh, order: 29 }
 sources:

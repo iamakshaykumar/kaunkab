@@ -1,12 +1,15 @@
 ---
 title: Gandhi in South Africa — Where Satyagraha Was Born
-seoTitle: "Gandhi in South Africa (1893–1914)"
 era: adhunik
 kab: { start: 1893, end: 1914, label: "1893–1914" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mohandas Karamchand Gandhi", "Kasturba Gandhi", "Dada Abdulla", "Hermann Kallenbach", "Henry Polak", "Sonja Schlesin", "Jan Smuts", "Gopal Krishna Gokhale"]
 kahan: ["Durban", "Pietermaritzburg", "Johannesburg", "Phoenix (Natal)", "Tolstoy Farm", "Newcastle"]
 saar: "In 1893 the young barrister Mohandas Gandhi came to South Africa for a court case and stayed for 21 years. His journey began with the humiliation at Pietermaritzburg station and went on through the Natal Indian Congress, Indian Opinion, Phoenix and Tolstoy Farm to the first satyagraha of 1906. In 1914 he returned to India after winning some relief for Indians."
+description: "Gandhi spent 21 years in South Africa (1893–1914), from the Pietermaritzburg humiliation to the first satyagraha of 1906, Phoenix Settlement and Tolstoy Farm."
+seoTitle: "Gandhi in South Africa (1893–1914)"
 tags: ["mahatma-gandhi", "south-africa", "satyagraha", "ahimsa", "indian-diaspora", "biography"]
 series: { id: aazadi-ke-nayak, order: 2 }
 sources:

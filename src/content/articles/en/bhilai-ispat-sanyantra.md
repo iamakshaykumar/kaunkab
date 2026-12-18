@@ -3,9 +3,13 @@ title: "Bhilai, Rourkela and Durgapur — The Public-Sector Steel Plants"
 era: adhunik
 kab: { start: 1954, end: 1962, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Rajendra Prasad", "P. C. Mahalanobis"]
 kahan: ["Bhilai (Chhattisgarh)", "Rourkela (Odisha)", "Durgapur (West Bengal)", "Soviet Union", "West Germany", "Britain"]
 saar: "Emphasising heavy industry in the Second Five-Year Plan, the Government of India set up three large steel plants in the public sector — Bhilai with Soviet help, Rourkela with West German help and Durgapur with British help. Each had an initial capacity of about one million tonnes a year, and the first blast furnaces at Bhilai and Rourkela started in 1959. Along with steel, these plants also created new industrial towns, although the displacement of the Adivasi families who gave up their land is also part of their history."
+seoTitle: "Bhilai, Rourkela, Durgapur Steel Plants: History (1950s)"
+description: "Bhilai (USSR), Rourkela (Germany) and Durgapur (UK): India's public-sector steel plants of the Second Plan, their capacity, new towns and displacement."
 tags: ["steel", "bhilai", "rourkela", "durgapur", "public-sector", "five-year-plan", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 22 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Durgapur_Steel_Plant
   - title: "Temples of modern India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Temples_of_modern_India
+  - title: "Second Five Year Plan (Planning Commission, 1956) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.124782
 image:
   src: /images/lekh/bhilai-ispat-sanyantra.webp
   alt: "A panoramic view of the Durgapur Steel Plant: blast furnaces, tall chimneys, a cooling tower and thick pipelines stretching into the distance amid greenery"

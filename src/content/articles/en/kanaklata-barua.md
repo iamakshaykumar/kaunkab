@@ -3,9 +3,12 @@ title: "Kanaklata Barua — The Seventeen-Year-Old Martyr of Gohpur"
 era: adhunik
 kab: { start: 1924, end: 1942 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kanaklata Barua", "Mukunda Kakati", "Jyoti Prasad Agarwala", "Rebati Mahan Som"]
 kahan: ["Barangabari", "Gohpur", "Darrang, Assam", "Tezpur"]
 saar: "Kanaklata Barua was a teenager from Barangabari village in Assam's Darrang district who took part in the Quit India Movement as a member of a youth squad called the 'Mrityu Bahini'. On 20 September 1942, while leading a procession of unarmed villagers to hoist the tricolour at the Gohpur police station, she was killed by a police bullet. Mukunda Kakati, who picked up her fallen flag, was also killed. In Assam she is remembered as 'Birbala' and 'Shaheed'."
+description: "Kanaklata Barua, a teenager from Assam, joined the Mrityu Bahini in Quit India. On 20 September 1942 she was shot dead leading a flag march to Gohpur."
 tags: ["freedom-struggle", "quit-india", "assam", "gohpur", "women", "martyr", "northeast"]
 series: { id: aazadi-ke-nayak, order: 28 }
 sources:

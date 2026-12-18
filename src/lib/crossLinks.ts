@@ -25,6 +25,14 @@ const GROUPS: [string, string[]][] = [
   ['mahad-satyagraha-ambedkar', ['poona-pact', 'samvidhan-nirman']],
   ['bhakti-andolan', ['guru-nanak-dev', 'sant-kabir']],
   ['colachal-ka-yuddh', ['vasco-da-gama-ka-aagman']],
+  // bridge the two Mughal series and their pillar page
+  ['mughal-samrajya', ['aurangzeb-ka-shasan', 'jahangir', 'shahjahan', 'bahadur-shah-zafar']],
+  ['1857-ka-sangram', ['victoria-ghoshna-1858', 'bahadur-shah-zafar']],
+  ['akbar-aur-sulh-e-kul', ['haldighati-ka-yuddh', 'abul-fazl', 'ibadat-khana-din-e-ilahi', 'jesuit-mission-akbar']],
+  ['panipat-ki-pehli-ladai', ['hemu-aur-panipat-doosri-ladai']],
+  ['maurya-samrajya', ['sanchi-stup', 'kautilya-arthashastra']],
+  ['sindhu-ghati-sabhyata', ['sindhu-sabhyata-ka-patan']],
+  ['ashok-aur-kalinga-yuddh', ['ashok-ka-dhamma']],
 ];
 
 const MAP = new Map<string, Set<string>>();

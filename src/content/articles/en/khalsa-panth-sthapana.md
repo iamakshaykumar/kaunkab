@@ -4,9 +4,12 @@ seoTitle: "Founding of the Khalsa (1699)"
 era: madhyakaal
 kab: { start: 1699, month: 4, day: 13 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Gobind Singh", "Bhai Daya Singh", "Bhai Dharam Singh", "Bhai Himmat Singh", "Bhai Mohkam Singh", "Bhai Sahib Singh"]
 kahan: ["Anandpur Sahib", "Chamkaur", "Nanded"]
 saar: "On 13 April 1699, on the day of Baisakhi at Anandpur Sahib, Guru Gobind Singh, the tenth Guru of the Sikhs, founded the Khalsa Panth. This revolutionary event, in which caste distinctions were erased and the 'Panj Pyare' were given amrit and he himself took amrit from them, laid the foundation of a fearless 'saint-soldier' community."
+description: "On 13 April 1699, Baisakhi, at Anandpur Sahib, Guru Gobind Singh founded the Khalsa by initiating the Panj Pyare with amrit and then receiving it from them."
 tags: ["sikh-history", "khalsa", "baisakhi", "religious-movement"]
 series: { id: sikh-itihas, order: 10 }
 sources:

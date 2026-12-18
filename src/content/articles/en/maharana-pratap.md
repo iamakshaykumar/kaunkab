@@ -1,12 +1,14 @@
 ---
 title: "Maharana Pratap — The Proud Ruler of Mewar (1572–1597)"
-seoTitle: "Maharana Pratap (r. 1572–1597): Ruler of Mewar"
 era: madhyakaal
 kab: { start: 1572, end: 1597 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharana Pratap", "Udai Singh II", "Jaiwanta Bai", "Jagmal", "Akbar", "Bhamashah", "Amar Singh I"]
 kahan: ["Kumbhalgarh", "Gogunda", "Haldighati", "Chavand", "Mewar (Rajasthan)"]
 saar: "Maharana Pratap, who ascended the throne of Mewar at Gogunda in 1572, refused to accept Akbar's overlordship. Even after Haldighati he kept up the struggle from the Aravalli hills, won back a large part of Mewar, and died at Chavand in 1597."
+description: "Pratap took the Mewar throne at Gogunda in 1572 and refused to submit to Akbar. He fought on from the Aravallis after Haldighati and died at Chavand in 1597."
 tags: ["mewar", "rajput", "rajasthan", "maharana-pratap", "mughal-empire", "akbar"]
 series: { id: kshetriya-shaktiyan, order: 30 }
 sources:

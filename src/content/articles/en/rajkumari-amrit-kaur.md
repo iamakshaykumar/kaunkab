@@ -3,9 +3,13 @@ title: "Rajkumari Amrit Kaur — From Gandhi's Secretary to India's First Health
 era: adhunik
 kab: { start: 1887, end: 1964 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajkumari Amrit Kaur", "Raja Harnam Singh", "Mahatma Gandhi", "Jawaharlal Nehru"]
 kahan: ["Lucknow", "Kapurthala", "Shimla", "Bannu", "New Delhi", "Geneva"]
 saar: "Rajkumari Amrit Kaur, of the Kapurthala royal family, studied in England and then gave up princely comforts to follow Gandhi into the freedom movement, serving as his secretary for about 16 years. She was one of the founders of the All India Women's Conference and fought against purdah, child marriage and the devadasi system. From 1947 to 1957 she was India's first Health Minister and the first woman to hold Cabinet rank. She played a central role in founding the All India Institute of Medical Sciences (AIIMS)."
+description: "Rajkumari Amrit Kaur was Gandhi's secretary for about 16 years and India's first Health Minister, 1947-57. She played a central role in founding AIIMS."
+seoTitle: "Rajkumari Amrit Kaur: India's First Health Minister"
 tags: ["freedom-struggle", "women", "health", "aiims", "gandhi", "constituent-assembly"]
 series: { id: aazadi-ke-nayak, order: 17 }
 sources:

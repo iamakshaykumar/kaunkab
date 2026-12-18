@@ -1,11 +1,15 @@
 ---
 title: "The Founding of the East India Company — From London Merchants to an Empire"
+seoTitle: "East India Company Founded 1600: Charter, Voyages, Rise"
 era: madhyakaal
 kab: { start: 1600, month: 12, day: 31 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Queen Elizabeth I", "Sir Thomas Smythe", "James Lancaster", "William Hawkins", "Sir Thomas Roe", "Jahangir"]
 kahan: ["London", "Bantam (Java)", "Aceh (Sumatra)", "Surat", "Agra"]
 saar: "On 31 December 1600 Queen Elizabeth I of England granted a company of London merchants a royal charter to trade with the eastern lands; it later became known as the East India Company. The charter gave the company a 15-year monopoly of English trade east of the Cape of Good Hope. The company's first voyages went to Indonesia for spices, but India's textile trade soon became its focus. Beginning as a trading body, within about two and a half centuries the company became the ruler of a large part of India, and it was dissolved in 1874."
+description: "The East India Company, founded by Elizabeth I's charter of 31 December 1600: its first voyages, its rise from trader to ruler of India and its end in 1874."
 tags: ["east-india-company", "british", "trade", "company-raj", "london", "charter"]
 series: { id: company-raj, order: 2 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/James_Lancaster
   - title: "Thomas Smythe — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thomas_Smythe
+  - title: "Charter granted to the East India Company, December 31, 1600 — HISTORY"
+    url: https://www.history.com/this-day-in-history/charter-granted-to-the-east-india-company
+  - title: "English East India Company (EIC) — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/english-east-india-company-eic
 image:
   src: /images/lekh/east-india-company-sthapana.webp
   alt: "A woodcut: a three-masted wooden ship with full sails and flags bearing crosses — James Lancaster's 'Red Dragon'"

@@ -3,11 +3,15 @@ title: "Bahadur Shah I — The Mughal Empire after Aurangzeb (1707–1712)"
 era: madhyakaal
 kab: { start: 1707, end: 1712 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bahadur Shah I", "Aurangzeb", "Azam Shah", "Kam Bakhsh", "Guru Gobind Singh", "Banda Singh Bahadur", "Shahu", "Ajit Singh", "Jahandar Shah"]
 kahan: ["Burhanpur", "Kabul", "Jajau", "Hyderabad", "Lohgarh", "Lahore", "Mehrauli"]
 saar: "Aurangzeb's second son Muhammad Mu'azzam (Shah Alam) defeated his brother Azam Shah at the Battle of Jajau near Agra after their father's death in 1707, and at about 64 became emperor under the name Bahadur Shah I. He followed a policy of settlement with the Rajputs and Marathas, defeated his brother Kam Bakhsh and faced the rise of Banda Singh Bahadur in the Punjab. His death at Lahore in 1712 began the era of succession quarrels that weakened the empire."
+description: "After Aurangzeb's death in 1707, Muazzam won the Battle of Jajau and became Bahadur Shah I. Read about his reign to 1712 and the Mughal Empire's early crisis."
+seoTitle: "Bahadur Shah I (1707–1712): Mughals after Aurangzeb"
 tags: ["mughal", "bahadur-shah-i", "aurangzeb", "later-mughals", "jajau", "rajput", "sikh", "maratha"]
-series: { id: mughal-shikhar-aur-patan, order: 23 }
+series: { id: mughal-shikhar-aur-patan, order: 24 }
 sources:
   - title: "Bahadur Shah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bahadur_Shah_I

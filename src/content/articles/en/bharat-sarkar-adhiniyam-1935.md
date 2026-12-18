@@ -4,9 +4,12 @@ seoTitle: "Government of India Act 1935"
 era: adhunik
 kab: { start: 1935, month: 8, day: 2 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Samuel Hoare", "Lord Linlithgow", "Ramsay MacDonald", "Jawaharlal Nehru", "Muhammad Ali Jinnah", "Sir Maurice Gwyer"]
 kahan: ["London", "Delhi", "Provinces of British India", "Princely states", "Burma", "Sind", "Orissa"]
 saar: The Government of India Act 1935, which received royal assent on 2 August 1935, was a very extensive law made by the British Parliament for India. It ended dyarchy in the provinces and gave provincial autonomy, created the Federal Court and widened the franchise, but the proposed All-India Federation never came into force. It had a deep influence on the Constitution of independent India.
+description: "The Government of India Act 1935 (assent 2 August 1935) gave provinces autonomy and set up the Federal Court, but its All-India Federation never began."
 tags: ["british-rule", "constitution", "administration", "law", "freedom-struggle", "congress", "muslim-league"]
 series: { id: azadi-ki-raah, order: 21 }
 sources:

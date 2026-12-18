@@ -3,9 +3,12 @@ title: सूरत पर शिवाजी के छापे — 1664 औ�
 era: madhyakaal
 kab: { start: 1664, end: 1670, month: 1 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [शिवाजी, इनायत ख़ान, वीरजी वोरा, जॉर्ज ऑक्सेंडेन, शाइस्ता ख़ान, दाऊद ख़ान, औरंगज़ेब]
 kahan: [सूरत, गुजरात, "वणी-दिंडोरी (नासिक)", राजगढ़, पुणे]
 saar: सूरत सत्रहवीं सदी में मुग़ल साम्राज्य का सबसे समृद्ध बंदरगाह था, जहाँ से हज यात्री भी जाते थे और यूरोपीय कंपनियों की कोठियाँ भी थीं। जनवरी 1664 में शिवाजी ने अचानक सूरत पर धावा बोलकर कई दिन तक शहर से धन वसूला, जबकि मुग़ल सूबेदार इनायत ख़ान किले में छिपा रहा। अक्टूबर 1670 में उन्होंने दूसरी बार सूरत पर छापा मारा और लौटते समय वणी-दिंडोरी में मुग़ल सेना को हराया। इतिहासकार इन छापों को मुग़लों के विरुद्ध आर्थिक युद्ध मानते हैं, पर साथ ही यह भी दर्ज करते हैं कि इनसे सूरत के आम निवासियों और व्यापारियों को भारी नुकसान हुआ।
+description: "शिवाजी के सूरत पर छापे: जनवरी 1664 में मुग़लों के सबसे अमीर बंदरगाह की लूट और अक्तूबर 1670 का दूसरा हमला, कारण, घटनाएँ और उनके परिणाम।"
 tags: [maratha, shivaji, surat, mughal, aurangzeb, gujarat, vyapar]
 series: { id: maratha-shakti, order: 7 }
 sources:
@@ -15,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Shivaji
   - title: "History of Surat — Wikipedia"
     url: https://en.wikipedia.org/wiki/History_of_Surat
+  - title: "James Grant Duff, History of the Mahrattas, vol. 1, ch. 6 (1662-1667) — ibiblio"
+    url: https://www.ibiblio.org/britishraj/Duff1/chapter06.html
+  - title: "Jadunath Sarkar, Shivaji and His Times"
 image:
   src: /images/lekh/surat-par-hamla-1664.webp
   alt: "लगभग 1670 का डच तैलचित्र: सूरत के बंदरगाह का दृश्य, पानी में लड़ते अंग्रेज़ और डच जहाज़, दूर दीवारों से घिरा शहर और आगे स्थानीय लोग व मवेशी"

@@ -3,10 +3,13 @@ title: "P. T. Usha — The 'Payyoli Express' and the Story of a Hundredth of a S
 era: adhunik
 kab: { start: 1964, month: 6, day: 27, label: "Born 27 June 1964" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["P. T. Usha", "O. M. Nambiar", "Nawal El Moutawakel", "Cristieana Cojocaru", "Tintu Luka"]
 kahan: ["Koothali", "Payyoli", "Kannur", "Los Angeles", "Jakarta", "Seoul", "Kinalur"]
 saar: "Pilavullakandi Thekkeparambil Usha of Kozhikode district in Kerala is the best-known name in Indian athletics. In the final of the 400-metre hurdles at the 1984 Los Angeles Olympics she missed the bronze medal by a hundredth of a second, yet that race is counted among the most memorable events in Indian sporting history. By winning five golds at the 1985 Jakarta Asian Championships and four golds at the 1986 Seoul Asian Games she ranked among Asia's finest runners. After retiring in 2000 she founded the Usha School of Athletics, and in 2022 she became a member of the Rajya Sabha and the first woman president of the Indian Olympic Association."
-description: "The story of P. T. Usha: from Payyoli to Los Angeles 1984, the medal missed by 0.01 seconds, Asian Games golds and the presidency of the Indian Olympic Association."
+seoTitle: "P. T. Usha: Payyoli Express and the 1984 Olympic Near-Miss"
+description: "P. T. Usha: from Payyoli to Los Angeles 1984, the medal missed by 0.01 seconds, Asian Games golds and the Indian Olympic Association presidency."
 tags: ["pt-usha", "athletics", "olympics", "asian-games", "kerala", "women", "sport", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 44 }
 sources:
@@ -16,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Athletics_at_the_1984_Summer_Olympics_%E2%80%93_Women%27s_400_metres_hurdles
   - title: "Usha School of Athletics — Wikipedia"
     url: https://en.wikipedia.org/wiki/Usha_School_of_Athletics
+  - title: "P. T. Usha — Olympedia"
+    url: https://www.olympedia.org/athletes/71368
+  - title: "400 metres Hurdles, Women, Los Angeles 1984 — Olympedia"
+    url: https://www.olympedia.org/results/63108
 image:
   src: /images/lekh/pt-usha.webp
   alt: "On the stage of the 2020 BBC Indian Sportswoman of the Year ceremony, a smiling P. T. Usha in a white-and-gold kurti receives a framed Lifetime Achievement certificate from two guests; behind them a colourful screen shows the name of the event"

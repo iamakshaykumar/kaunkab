@@ -4,9 +4,12 @@ seoTitle: "Banabhatta: Author of the Harshacharita"
 era: prachin
 kab: { start: 606, end: 647, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Banabhatta", "Harshavardhana", "Bhushanabhatta", "Prabhakaravardhana", "Rajyavardhana", "Rajyashri", "Shashanka"]
 kahan: ["Pritikuta (on the bank of the Son river)", "Kanyakubja (Kannauj)", "Thanesar", "Manitara", "Vindhya forest"]
 saar: "Banabhatta is regarded as the greatest writer of Sanskrit prose of the 7th century. As court poet of Emperor Harshavardhana he wrote the 'Harshacharita', considered the first historical biography in Sanskrit, and the novel 'Kadambari', which his son Bhushanabhatta completed."
+description: "Banabhatta, great 7th-century Sanskrit prose writer and court poet of Harshavardhana, wrote the Harshacharita, an early historical biography, and Kadambari."
 tags: ["sanskrit-literature", "harshavardhana", "prose-poetry", "vardhana-dynasty", "kannauj"]
 series: { id: harsh-se-tarain, order: 2 }
 sources:

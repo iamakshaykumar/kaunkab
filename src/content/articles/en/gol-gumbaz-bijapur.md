@@ -1,12 +1,15 @@
 ---
 title: Gol Gumbaz — The Wonder Dome of the Adil Shahis of Bijapur
-seoTitle: "Gol Gumbaz, Bijapur: Adil Shahi Dome"
 era: madhyakaal
 kab: { start: 1627, end: 1656, label: "c. 1627–1656 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yusuf Adil Khan", "Ibrahim Adil Shah II", "Muhammad Adil Shah", "Malik Yaqub", "Taj Sultana"]
 kahan: ["Bijapur (Vijayapura, Karnataka)", "Naurasapur"]
 saar: "The Gol Gumbaz of Bijapur is the tomb of the Adil Shahi sultan Muhammad Adil Shah (reigned 1627–1656). Its dome, with an outer diameter of about 44 metres, was among the largest of its time, and in its 'whispering gallery' even a soft sound carries far."
+description: "Bijapur's Gol Gumbaz is the tomb of Muhammad Adil Shah (r. 1627–56). Its dome, about 44 m wide, was among the largest then, with a famed whispering gallery."
+seoTitle: "Gol Gumbaz, Bijapur: Adil Shahi Dome"
 tags: ["adil-shahi", "deccan-sultanate", "bijapur", "karnataka", "architecture", "tomb"]
 series: { id: dakshin-ke-rajvansh, order: 33 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Kharavela and the Hathigumpha Inscription"
 era: prachin
 kab: { start: -50, circa: true, label: "c. 1st century BCE (scholars differ on the date)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kharavela", "Satakarni"]
 kahan: ["Udayagiri hill (Bhubaneswar, Odisha)", "Kalinga", "Magadha"]
 saar: "The seventeen-line Prakrit inscription engraved on the Hathigumpha cave on Udayagiri hill near Bhubaneswar in Odisha gives a year-by-year account of the rule of Kharavela, king of Kalinga. It is the main source of information about Kharavela and is counted among the most important inscriptions of ancient India."
+description: "The seventeen-line Prakrit Hathigumpha inscription at Udayagiri, Bhubaneswar, records Kalinga king Kharavela's reign year by year and is the main source on him."
 tags: ["odisha", "inscription", "jainism", "ancient-india", "cave"]
 series: { id: maurya-se-gupta, order: 8 }
 sources:

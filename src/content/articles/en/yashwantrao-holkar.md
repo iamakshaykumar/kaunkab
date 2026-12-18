@@ -1,11 +1,15 @@
 ---
 title: "Yashwantrao Holkar — The Maratha Chief Who Took On the British Alone"
+seoTitle: "Yashwantrao Holkar (1776-1811): Hadapsar, War with British"
 era: adhunik
 kab: { start: 1802, end: 1805 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yashwantrao Holkar", "Peshwa Bajirao II", "Daulatrao Shinde", "General Gerard Lake", "Colonel William Monson", "Raja Ranjit Singh of Bharatpur", "Maharaja Ranjit Singh (Lahore)"]
 kahan: ["Indore", "Pune", "Hadapsar", "Mukundra Pass, Kota", "Delhi", "Deeg", "Bharatpur", "Rajghat (Beas river)", "Bhanpura"]
 saar: "Yashwantrao Holkar (1776–1811) of the Holkar house of Indore defeated the combined army of the Peshwa and Shinde at the battle of Hadapsar in 1802, after which the fleeing Peshwa concluded the Treaty of Vasai with the British. In 1804–05 Yashwantrao fought the East India Company almost single-handed — he forced Monson's army into retreat and four British assaults failed at Bharatpur, although he was defeated at Deeg and Farrukhabad. In the Treaty of Rajghat of December 1805 he got back most of his territories."
+description: "Yashwantrao Holkar (1776-1811): beat the Peshwa and Shinde at Hadapsar in 1802, fought the Company in 1804-05 and regained most lands by the Rajghat treaty."
 tags: ["maratha", "holkar", "indore", "british", "anglo-maratha-war", "bharatpur", "madhya-pradesh"]
 series: { id: maratha-shakti, order: 36 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Bharatpur_(1805)
   - title: "Battle of Deeg — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Deeg
+  - title: "James Grant Duff, A History of the Mahrattas, vol. 3 (1826), chapters XIII-XIV — ibiblio"
+    url: https://www.ibiblio.org/britishraj/Duff3/index.html
 image:
   src: /images/lekh/yashwantrao-holkar.webp
   alt: "The chhatri of Yashwantrao Holkar at Bhanpura (Mandsaur district): a white-and-yellow building with a dome and finials under a blue sky, arched verandas and vermilion-coloured figures in niches in the walls"

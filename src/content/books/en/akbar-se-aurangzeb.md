@@ -4,6 +4,7 @@ originalTitle: "From Akbar to Aurangzeb: A Study in Indian Economic History"
 author: "W. H. Moreland"
 authorEn: "W. H. Moreland"
 year: 1923
+published: 2026-12-01
 order: 3
 note: "Kaun Kab has written a plain-language explanation of every chapter. Below each explanation is the full text of Moreland's original book (Macmillan, London, 1923), which is now in the public domain; the appendices and index are left out. Pictures are from Wikimedia Commons under free licences, or are the maps of the original book."
 textNote: "Below is the full original text of W. H. Moreland's 'From Akbar to Aurangzeb' (Macmillan, London, 1923), with his notes on authorities and his footnotes at the end of each chapter. The book is in the public domain. Moreland's spellings (Mogul, Shahjahan and so on) are kept as he wrote them; the original page numbers and the appendices (including the key to the abbreviated titles used in the notes on authorities) are not reproduced here."

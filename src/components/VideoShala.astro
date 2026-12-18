@@ -1,4 +1,5 @@
 ---
+import { clip } from '../lib/text';
 /**
  * Video hall: the channel's videos in three reels (ancient, medieval, modern) as a timeline index + a framed stage.
  * Nothing from YouTube loads until the visitor presses play; the poster is the article's image.
@@ -39,7 +40,7 @@ const reels = REELS.map((id) => {
 const payload = Object.fromEntries(
   reels.map((r) => [
     r.id,
-    r.videos.map((v) => ({ id: v.id, t: v.title, s: v.saar, d: v.sec, y: v.yearLabel, h: v.href ?? '', p: v.img ?? '' })),
+    r.videos.map((v) => ({ id: v.id, t: v.title, s: clip(v.saar, 220), d: v.sec, y: v.yearLabel, h: v.href ?? '', p: v.img ?? '' })),
   ]),
 ) as Record<Reel, unknown[]>;
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');

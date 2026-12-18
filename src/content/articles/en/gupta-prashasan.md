@@ -3,9 +3,13 @@ title: Gupta Administration — Bhukti, Vishaya, Land Grants and Guilds
 era: prachin
 kab: { start: 320, end: 550, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta I", "Samudragupta", "Chandragupta II", "Kumaragupta I", "Skandagupta", "Harishena", "Faxian"]
 kahan: ["Pataliputra", "Vaishali (Basarh)", "Kotivarsha (Damodarpur)", "Indrapura (Indor Khera, Bulandshahr)", "Mandasor"]
 saar: "The administration of the Gupta empire (c. 320–550 CE) was divided into several levels from the king down to the village — the province was called a bhukti, the district a vishaya and a smaller unit a vithi. The governor of a bhukti was the uparika and the district officer the vishayapati, and at district level representatives of the town's merchants and artisans also sat on the council. Land grants and sales recorded on copper plates, together with clay seals, are the biggest evidence for this system. Guilds of merchants and artisans held money on deposit like banks and made their own rules."
+description: "In the Gupta empire (c. 320–550 CE) provinces were bhuktis and districts vishayas. Learn about the uparika, vishayapati, copper-plate land grants and guilds."
+seoTitle: "Gupta Administration: Bhukti, Vishaya, Land Grants"
 tags: ["gupta", "prashasan", "administration", "copperplate", "guild", "landgrant"]
 series: { id: maurya-se-gupta, order: 22 }
 sources:

@@ -3,9 +3,12 @@ title: Vinoba Bhave — The Walking Saint of Bhoodan
 era: adhunik
 kab: { start: 1895, end: 1982, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vinoba Bhave", "Mahatma Gandhi", "Vedire Ramachandra Reddy", "Jawaharlal Nehru", "Jayaprakash Narayan"]
 kahan: ["Gagode", "Paunar (Wardha)", "Pochampally (Telangana)", "Chambal valley", "Sabarmati"]
 saar: "Vinayak Narahar Bhave, born in 1895 at Gagode in Maharashtra, met Gandhi in 1916 and came to be counted among his closest companions. In 1940 Gandhi chose him as the first satyagrahi of the Individual Satyagraha. After independence, on 18 April 1951, he began the Bhoodan movement from the village of Pochampally in Telangana, walking from place to place and asking landowners to donate lakhs of acres of land for the landless. In 1958 he received the first Ramon Magsaysay Award, and in 1983 the Bharat Ratna posthumously."
+description: "Vinoba Bhave, born in 1895, was Gandhi's choice as the first individual satyagrahi in 1940 and began the Bhoodan movement in Telangana on 18 April 1951."
 tags: ["bhoodan", "gandhi", "sarvodaya", "satyagraha", "maharashtra", "saint"]
 series: { id: aazadi-ke-nayak, order: 20 }
 sources:

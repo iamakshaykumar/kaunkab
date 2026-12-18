@@ -3,9 +3,13 @@ title: Sunil Gavaskar — The 'Little Master' Who Stood Firm Against Fast Bowler
 era: adhunik
 kab: { start: 1949, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sunil Gavaskar", "Kapil Dev", "Don Bradman", "Allan Border", "Sachin Tendulkar"]
 kahan: ["Mumbai (Bombay)", "Port of Spain (Trinidad)", "Chennai (Madras)", "Ahmedabad", "Bengaluru", "Lord's"]
 saar: "Born in Bombay in 1949, Sunil Gavaskar astonished everyone by scoring 774 runs in his very first series, in the West Indies in 1971. He became the first batsman in the world to reach 10,000 Test runs and, breaking Don Bradman's record of 29 centuries, made 34 Test hundreds. He was part of the Indian team that won the 1983 World Cup, and in 1985 India won the 'World Championship of Cricket' under his captaincy. Today the trophy for India–Australia Test series is named after him and Allan Border."
+description: "Sunil Gavaskar (born 1949) scored 774 runs in his first series, in the West Indies in 1971, was first to 10,000 Test runs and made 34 Test hundreds."
+seoTitle: "Sunil Gavaskar: 774 Runs, 10,000 Test Runs, 34 Hundreds"
 tags: ["cricket", "sport", "mumbai", "test", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 43 }
 sources:

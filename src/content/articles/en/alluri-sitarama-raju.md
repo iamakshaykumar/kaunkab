@@ -3,9 +3,12 @@ title: "Alluri Sitarama Raju and the Rampa Rebellion"
 era: adhunik
 kab: { start: 1922, end: 1924, month: 8, day: 22, label: "1922–1924" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alluri Sitarama Raju", "Gam Gantam Dora", "Gam Mallu Dora", "T. G. Rutherford"]
 kahan: ["Rampa", "Chintapalli", "Krishnadevipeta", "Rajavommangi", "Koyyuru", "Hills of Godavari and Visakhapatnam (Andhra Pradesh)"]
 saar: "In August 1922 the young sannyasi Alluri Sitarama Raju launched an armed revolt against British rule together with tribal people in the Eastern Ghat hills of Andhra. This guerrilla fight of hill people angered by forest laws and forced labour lasted nearly two years and ended on 7 May 1924 with Raju's capture and death."
+description: "In August 1922 Alluri Sitarama Raju led tribal people of Andhra's Eastern Ghats in the Rampa Rebellion against British rule. He was shot in May 1924."
 tags: ["alluri-sitarama-raju", "rampa-rebellion", "tribal-movement", "freedom-struggle", "andhra-pradesh", "forest-law"]
 series: { id: krantikari-andolan, order: 11 }
 sources:

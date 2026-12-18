@@ -3,9 +3,13 @@ title: Dignaga and Dharmakirti — Buddhist Logic and the Theory of Knowledge
 era: prachin
 kab: { start: 480, end: 660, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dignaga", "Dharmakirti", "Vasubandhu", "Ishvarasena", "Kumarila Bhatta", "Devendrabuddhi", "Dharmottara"]
 kahan: ["Kanchipuram", "Andhra region", "Nalanda", "South India", "Tibet"]
 saar: "Dignaga (about 480–540) and Dharmakirti (about the 7th century; some scholars place him earlier) were the two greatest teachers of the Indian Buddhist 'pramana' tradition. They asked how we know that a piece of knowledge is correct, and answered that there are only two true means of knowledge: perception and inference. Dignaga's Pramanasamuccaya and Dharmakirti's Pramanavarttika became the centre of great debates in Indian philosophy. In Tibet Dharmakirti is still the basis of monastic education."
+description: "Dignaga (c. 480-540) and Dharmakirti were the great teachers of Buddhist pramana. They held that knowledge has two valid means, perception and inference."
+seoTitle: "Dignaga and Dharmakirti: Buddhist Logic and Pramana"
 tags: ["buddhism", "philosophy", "logic", "pramana", "nalanda", "tibet"]
 series: { id: prachin-gyan-aur-kala, order: 24 }
 sources:

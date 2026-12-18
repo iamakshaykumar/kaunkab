@@ -1,11 +1,15 @@
 ---
 title: विजयनगर के विदेशी यात्री — निकोलो दे कोंती, अब्दुर रज़्ज़ाक़, पाइश और नूनिज़
+seoTitle: "विजयनगर के विदेशी यात्री: कोंती, रज़्ज़ाक़, पाइश, नूनिज़"
 era: madhyakaal
 kab: { start: 1420, end: 1537, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [निकोलो दे कोंती, अब्दुर रज़्ज़ाक़ समरक़ंदी, डोमिंगो पाइश, फ़र्नाओ नूनिज़, देवराय द्वितीय, कृष्णदेवराय, अच्युतदेवराय, रॉबर्ट सीवेल]
 kahan: ["विजयनगर (हम्पी)", "कालीकट (कोझिकोड)", गोवा, हेरात, वेनिस]
 saar: पंद्रहवीं और सोलहवीं सदी में इटली, फ़ारस और पुर्तगाल से आए कई यात्री विजयनगर की राजधानी पहुँचे और उसके विशाल आकार, किलेबंदी, बाज़ारों और उत्सवों का वर्णन किया। निकोलो दे कोंती (लगभग 1420), अब्दुर रज़्ज़ाक़ (1443), डोमिंगो पाइश (लगभग 1520) और फ़र्नाओ नूनिज़ (1535–37) के वृत्तांत आज हम्पी के खंडहरों को समझने के सबसे महत्वपूर्ण स्रोतों में हैं। इतिहासकार इन्हें मूल्यवान मानते हैं, पर उनकी अतिशयोक्तियों और सीमाओं को भी ध्यान में रखते हैं।
+description: "विजयनगर के विदेशी यात्री: निकोलो दे कोंती (लगभग 1420), अब्दुर रज़्ज़ाक़ (1443), पाइश (लगभग 1520) और नूनिज़ (1535-37) के वृत्तांत और उनकी सीमाएँ।"
 tags: [vijayanagara, hampi, travellers, abdur-razzaq, domingo-paes, nuniz, niccolo-de-conti, krishnadevaraya, karnataka]
 series: { id: dakshin-ke-rajvansh, order: 24 }
 sources:
@@ -19,6 +23,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Fern%C3%A3o_Nunes
   - title: "Medieval City of Vijayanagara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Medieval_City_of_Vijayanagara
+  - title: "Foreign Travellers to the Vijayanagara Empire — Substack (Deepak)"
+    url: https://indeepak.substack.com/p/foreign-travellers-to-the-vijayanagara
+  - title: "Robert Sewell, A Forgotten Empire (Vijayanagar): A Contribution to the History of India (1900)"
 image:
   src: /images/lekh/videshi-yatri-vijaynagar.webp
   alt: "हम्पी में मातंग पहाड़ी से सूर्यास्त के समय का दृश्य: बड़े-बड़े ग्रेनाइट के गोल पत्थरों से घिरी घाटी में पत्थर के खंभों वाली दुकानों की लंबी कतारों से बनी सीधी बाज़ार-गली, और दाईं ओर चट्टान पर फ़ोटोग्राफ़र की लंबी परछाईं"

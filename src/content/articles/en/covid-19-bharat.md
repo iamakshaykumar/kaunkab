@@ -3,6 +3,8 @@ title: "The COVID-19 Pandemic and India (2020–2022)"
 era: adhunik
 kab: { start: 2020, end: 2022, month: 1, day: 30, label: "30 January 2020 – 2022" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Indian Council of Medical Research", "Serum Institute of India", "Bharat Biotech", "Migrant workers", "Health workers"]
 kahan: ["Thrissur", "Kerala", "New Delhi", "Mumbai", "Maharashtra", "Pune", "Hyderabad", "India"]
 saar: "India's first case of COVID-19 was found in Kerala on 30 January 2020. A nationwide lockdown was imposed in March 2020, which slowed the spread of infection but hit migrant workers and the economy hard. In the second wave of April–May 2021 more than four lakh cases a day were recorded and hospitals faced a severe shortage of oxygen. In the vaccination drive that began on 16 January 2021, more than 200 crore doses had been given by July 2022."

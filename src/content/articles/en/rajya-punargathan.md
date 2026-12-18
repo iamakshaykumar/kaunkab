@@ -4,9 +4,12 @@ seoTitle: "Linguistic Reorganisation of States (1952–56)"
 era: adhunik
 kab: { start: 1952, end: 1956, label: "1952–1956" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Potti Sreeramulu", "Jawaharlal Nehru", "Fazl Ali", "Hridayanath Kunzru", "K. M. Panikkar", "T. Prakasam"]
 kahan: ["Madras", "Kurnool", "Andhra State", "Hyderabad", "Kerala", "Mysore", "Bombay"]
 saar: "After Potti Sreeramulu's 58-day fast for a Telugu-speaking state and his death in December 1952, Andhra State was formed in 1953. Then, on the recommendations of the States Reorganisation Commission, the map of India was redrawn on the basis of language from 1 November 1956."
+description: "After Potti Sreeramulu's fast and death in 1952, Andhra State was formed in 1953. From 1 November 1956 states were redrawn by language on the SRC's advice."
 tags: ["independent-india", "states-reorganisation", "language", "andhra-pradesh", "sreeramulu"]
 series: { id: naye-bharat-ka-nirman, order: 19 }
 sources:

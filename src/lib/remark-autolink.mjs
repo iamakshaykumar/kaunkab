@@ -10,7 +10,10 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { basename } from 'node:path';
 
 const DIR = './src/content/articles/hi';
-const MAX_LINKS = 8;
+/** Link budget: 8 per article, plus one per 150 words beyond 1,200 (long pillar pages link more of their topic), at most 20. */
+const BASE_LINKS = 8;
+const MAX_CAP = 20;
+export const maxLinksFor = (words) => Math.min(MAX_CAP, BASE_LINKS + Math.max(0, Math.floor((words - 1200) / 150)));
 const MIN_LEN = 3;
 /** Terms too generic (or too ambiguous) to link to a single article. */
 const STOP = new Set([
@@ -31,7 +34,7 @@ const STOP = new Set([
  */
 const NEXT_BLOCK = new Set([
   'लोदी', 'शाह', 'सूरी', 'हयात', 'मीरी', 'द्वितीय', 'तृतीय', 'चतुर्थ', 'राय', 'ओंबले', 'सागर', 'कॉलेज', 'विश्वविद्यालय',
-  'अभिलेख', 'नगर', 'मार्ग', 'स्टेशन', 'हवाई',
+  'अभिलेख', 'नगर', 'मार्ग', 'स्टेशन', 'हवाई', 'मेहता', 'कुमार',
 ]);
 /** Bare years ("1857", "1991") are dates in a sentence, not references to one article. */
 const BARE_NUMBER = /^[\d०-९]+$/;
@@ -44,6 +47,23 @@ const ALIASES = {
   'बक्सर के युद्ध': 'buxar-ki-ladai',
   'बक्सर का युद्ध': 'buxar-ki-ladai',
   'सिराजुद्दौला': 'plassey-ki-ladai',
+  // "हड़प्पा सभ्यता" is the civilisation itself, not its decline (which also has it in its title)
+  'हड़प्पा सभ्यता': 'sindhu-ghati-sabhyata',
+  'हड़प्पा संस्कृति': 'sindhu-ghati-sabhyata',
+  'सिंधु सभ्यता': 'sindhu-ghati-sabhyata',
+  '1857 का विद्रोह': '1857-ka-sangram',
+  '1857 के विद्रोह': '1857-ka-sangram',
+  '1857 की क्रांति': '1857-ka-sangram',
+  'प्रथम स्वतंत्रता संग्राम': '1857-ka-sangram',
+  // people with several articles: the name goes to their biography page
+  'अकबर': 'akbar',
+  'सम्राट अकबर': 'akbar',
+  'अशोक': 'samrat-ashok',
+  'सम्राट अशोक': 'samrat-ashok',
+  'चंद्रगुप्त मौर्य': 'chandragupt-maurya',
+  'मुग़ल साम्राज्य': 'mughal-samrajya',
+  'मुगल साम्राज्य': 'mughal-samrajya',
+  'मौर्य साम्राज्य': 'maurya-samrajya',
 };
 /** Honorifics stripped to give a bare-name alias ("संत कबीर" -> "कबीर"). */
 const HONORIFIC = /^(डॉ\.|लॉर्ड|महात्मा|सम्राट|महाराजा|महारानी|पेशवा|संत|स्वामी|छत्रपति|सुल्तान|रानी|राजा|बाबू|सवाई|श्रीमंत|पंडिता|ख़्वाजा|सर|गुरु)\s+/;
@@ -139,9 +159,12 @@ function getIndex() {
   return (cache = { map, re });
 }
 
-export function linkTree(tree, selfSlug, index = getIndex()) {
+const textOf = (node) => (node.type === 'text' ? node.value : (node.children ?? []).map(textOf).join(' '));
+
+export function linkTree(tree, selfSlug, index = getIndex(), maxLinks) {
   const { map, re } = index;
   if (!re) return;
+  const MAX_LINKS = maxLinks ?? maxLinksFor(textOf(tree).split(/\s+/).filter(Boolean).length);
   const used = new Set([selfSlug]);
   let count = 0;
 

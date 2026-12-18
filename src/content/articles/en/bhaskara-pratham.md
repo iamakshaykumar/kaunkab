@@ -3,9 +3,13 @@ title: Bhaskara I — Aryabhata's Commentator and a Remarkable Sine Formula
 era: prachin
 kab: { start: 600, end: 680, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhaskara I", "Aryabhata", "Brahmagupta", "Bhaskara II"]
 kahan: ["Saurashtra", "Valabhi (Maitraka capital)", "Ashmaka", "Gujarat"]
 saar: "Bhaskara I was a seventh-century mathematician and astronomer who carried the tradition of Aryabhata forward. His 'Aryabhatiyabhashya', written in 629 CE, is the oldest surviving commentary on the Aryabhatiya. In the 'Mahabhaskariya' he gave a fractional formula for the sine (jya) that yields very accurate values without any table. He is also counted among the earliest known writers to record numbers in the decimal place-value system with a circle for zero."
+description: "Bhaskara I (7th century) wrote the oldest surviving commentary on the Aryabhatiya in 629 CE, and a sine formula that works without tables."
+seoTitle: "Bhaskara I: Aryabhatiya Commentary and the Sine Formula"
 tags: ["mathematics", "astronomy", "science", "aryabhata", "gujarat", "ancient"]
 series: { id: prachin-gyan-aur-kala, order: 30 }
 sources:

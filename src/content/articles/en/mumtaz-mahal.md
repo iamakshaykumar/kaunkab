@@ -3,9 +3,12 @@ title: Mumtaz Mahal — The Empress Behind the Taj Mahal
 era: madhyakaal
 kab: { start: 1593, end: 1631 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mumtaz Mahal (Arjumand Banu Begum)", "Shah Jahan (Prince Khurram)", "Asaf Khan", "Nur Jahan", "Jahanara", "Dara Shikoh", "Aurangzeb"]
 kahan: ["Agra", "Burhanpur", "Zainabad garden (Burhanpur)", "Taj Mahal", "Deccan"]
 saar: "Mumtaz Mahal's real name was Arjumand Banu Begum; she was born in Agra in 1593 and was the niece of Nur Jahan. In 1612 she married Prince Khurram, who later became the emperor Shah Jahan. She accompanied her husband on almost every campaign and died in Burhanpur in 1631 while giving birth to her fourteenth child. In her memory Shah Jahan built the Taj Mahal in Agra."
+description: "Mumtaz Mahal, born Arjumand Banu Begum in Agra in 1593, married Prince Khurram in 1612. She died at Burhanpur in 1631; Shah Jahan built the Taj Mahal for her."
 tags: ["mughal", "shahjahan", "taj-mahal", "agra", "burhanpur", "women"]
 series: { id: mughal-shikhar-aur-patan, order: 7 }
 sources:

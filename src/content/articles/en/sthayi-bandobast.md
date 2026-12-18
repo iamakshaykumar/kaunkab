@@ -3,9 +3,12 @@ title: The Permanent Settlement (1793)
 era: adhunik
 kab: { start: 1793, month: 3, day: 22 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Cornwallis", "John Shore", "Thomas Munro", "Holt Mackenzie"]
 kahan: ["Bengal", "Bihar", "Orissa", "Banaras"]
 saar: "In 1793 the Governor-General Lord Cornwallis introduced the Permanent Settlement in Bengal, Bihar and Orissa, under which the land revenue collected from zamindars was fixed forever. It gave birth to the zamindari system, whose effect on rural Indian society lasted for more than a hundred and fifty years."
+description: "In 1793 Cornwallis introduced the Permanent Settlement in Bengal, Bihar and Orissa, fixing zamindars' land revenue forever and creating the zamindari system."
 tags: ["british-rule", "land-revenue", "zamindari", "east-india-company", "peasants"]
 series: { id: company-raj, order: 19 }
 sources:

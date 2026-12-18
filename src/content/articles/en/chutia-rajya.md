@@ -3,9 +3,13 @@ title: "The Chutia Kingdom of Sadiya — A Forgotten Power on the North Bank of 
 era: madhyakaal
 kab: { start: 1350, end: 1524, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satyanarayana", "Dharmanarayana", "Dhirnarayan", "Suhungmung", "Deori priests", "Sadiyakhowa Gohain"]
 kahan: ["Sadiya", "Tinsukia, Assam", "Lakhimpur", "Dhemaji", "Arunachal Pradesh", "Tamreswari temple"]
 saar: "Centred on Sadiya at the eastern edge of Assam, the Chutia kingdom was a major power on the north bank of the Brahmaputra in the fourteenth and fifteenth centuries. Its kings' copper plates and coins, and the 1442 inscription of the Tamreswari temple, are the firmest evidence for this kingdom. After a long struggle with the Ahom kingdom, King Suhungmung annexed it to his kingdom in 1523–24. Through Chutia artisans, gunmakers and Deori priests, its legacy merged into Ahom Assam."
+seoTitle: "Chutia Kingdom of Sadiya: History and Ahom Conquest"
+description: "The Chutia kingdom of Sadiya (c. 1350-1524): the Tamreswari temple, copper-plate grants, the struggle with the Ahoms and annexation by Suhungmung in 1523-24."
 tags: ["chutia", "sadiya", "assam", "ahom", "northeast", "dynasty"]
 series: { id: kshetriya-shaktiyan, order: 13 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Tamreswari_Temple
   - title: "Sadiya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sadiya
+  - title: "Remains at Bhismaknagar — ASI Guwahati Circle"
+    url: https://www.asiguwahaticircle.gov.in/bhismaknagar.html
+  - title: "Ruins of Copper Temple (Tamreswari) — ASI Guwahati Circle"
+    url: https://www.asiguwahaticircle.gov.in/coppertemple.html
 image:
   src: /images/lekh/chutia-rajya.webp
   alt: "The 1442 CE stone inscription from the Tamreswari temple, of the time of the Chutia king Dharmanarayana: letters appearing white, carved in five lines on dark stone"

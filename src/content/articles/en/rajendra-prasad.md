@@ -3,9 +3,12 @@ title: "Dr. Rajendra Prasad — India's First President"
 era: adhunik
 kab: { start: 1884, end: 1963, month: 12, day: 3, label: "1884–1963" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Rajendra Prasad", "Mahatma Gandhi", "Anugrah Narayan Sinha", "Jawaharlal Nehru", "Rajvanshi Devi", "Sarvepalli Radhakrishnan"]
 kahan: ["Ziradei (Siwan)", "Chhapra", "Calcutta", "Patna", "Champaran", "Sadaqat Ashram", "Bankipore Jail", "Rashtrapati Bhavan"]
 saar: "Born on 3 December 1884 at Ziradei in Bihar, Rajendra Prasad was a brilliant student and a successful lawyer who joined Gandhiji's Champaran Satyagraha and devoted his life to the freedom movement. He was three times Congress president, president of the Constituent Assembly, and India's first President from 26 January 1950 to 13 May 1962. He received the Bharat Ratna in 1962 and died at Patna on 28 February 1963."
+description: "Rajendra Prasad (1884-1963) chaired the Constituent Assembly and was India's first President (1950-62). He received the Bharat Ratna in 1962."
 tags: ["rajendra-prasad", "president", "constituent-assembly", "freedom-struggle", "congress", "bihar", "biography"]
 series: { id: aazadi-ke-nayak, order: 11 }
 sources:

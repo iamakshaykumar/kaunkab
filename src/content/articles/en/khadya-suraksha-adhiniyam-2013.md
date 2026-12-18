@@ -3,10 +3,13 @@ title: The National Food Security Act (2013) — Food as a Legal Right
 era: adhunik
 kab: { start: 2013, end: 2013, month: 9, label: "September 2013" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Manmohan Singh", "K. V. Thomas", "Sonia Gandhi", "Jean Drèze", "Surjit Bhalla", "Ram Vilas Paswan"]
 kahan: ["India", "New Delhi", "Chhattisgarh", "Rajasthan"]
 saar: "The National Food Security Act, passed in September 2013, gave about two-thirds of the country's population — up to 75% of people in villages and 50% in towns — the legal right to receive cheap grain. Every eligible person became entitled to 5 kg of grain a month (rice at 3 rupees, wheat at 2 rupees and coarse grains at 1 rupee a kilo), and the poorest Antyodaya households to 35 kg. Provisions for the nutrition of pregnant women, breastfeeding mothers and children were also included. Since January 2023 this grain has been made completely free."
-description: "A legal right to cheap (and now free) grain for about 80 crore people — the history, provisions, debates and impact of the National Food Security Act 2013."
+seoTitle: "National Food Security Act 2013: Provisions and Impact"
+description: "The National Food Security Act of September 2013 gave about two-thirds of the population a legal right to 5 kg of subsidised grain per person each month."
 tags: ["nfsa", "food-security", "ration", "pds", "poverty", "law", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 23 }
 sources:

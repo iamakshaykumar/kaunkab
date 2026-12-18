@@ -4,9 +4,12 @@ seoTitle: "Qutb-ud-din Aibak: First Sultan of Delhi"
 era: madhyakaal
 kab: { start: 1206, end: 1210, label: "1206 – 1210 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Qutb-ud-din Aibak", "Muhammad of Ghor", "Taj al-Din Yildiz", "Nasir-ud-din Qabacha", "Iltutmish", "Aram Shah", "Minhaj-i-Siraj", "Hasan Nizami"]
 kahan: ["Lahore", "Delhi", "Ajmer", "Nishapur", "Ghazni", "Kalinjar"]
 saar: "Qutb-ud-din Aibak was sold as a slave in childhood, became a trusted commander of Muhammad of Ghor, and after 1192 managed the Ghurid territories in India. After Muhammad's assassination in 1206 he took power at Lahore and is regarded as the first Sultan of Delhi. In November 1210 he died at Lahore after falling from his horse while playing chaugan."
+description: "Qutb-ud-din Aibak, slave turned Ghurid commander, took power at Lahore in 1206 and is regarded as Delhi's first Sultan. He died in 1210."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "ghurid", "architecture", "punjab"]
 series: { id: dilli-saltanat-ki-kahani, order: 3 }
 sources:

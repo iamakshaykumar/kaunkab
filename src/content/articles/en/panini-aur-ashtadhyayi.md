@@ -1,12 +1,15 @@
 ---
 title: Panini and the Ashtadhyayi — The Great Treatise of Sanskrit Grammar
-seoTitle: "Panini's Ashtadhyayi: Sanskrit Grammar"
 era: prachin
 kab: { start: -400, circa: true, label: "About the 5th-4th century BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Panini", "Katyayana", "Patanjali", "Dakshi"]
 kahan: ["Shalatura (Gandhara)", "Taxila"]
 saar: "Panini of the village of Shalatura in Gandhara, in about the 5th-4th century BCE, bound the rules of the Sanskrit language into nearly four thousand short sutras. His 'Ashtadhyayi' is still the foundation of Sanskrit grammar, and scholars of modern linguistics are also amazed by its precision."
+description: "Panini of Gandhara (c. 5th–4th century BCE) compressed Sanskrit's rules into about four thousand sutras. His Ashtadhyayi is the foundation of Sanskrit grammar."
+seoTitle: "Panini and the Ashtadhyayi: Sanskrit Grammar"
 tags: ["literature", "sanskrit", "grammar", "gandhara", "science"]
 series: { id: vaidik-se-magadh, order: 27 }
 sources:

@@ -3,11 +3,15 @@ title: "The Jesuit Mission at Akbar's Court — A Dialogue of Faiths at Fatehpur
 era: madhyakaal
 kab: { start: 1580, end: 1583 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Rodolfo Acquaviva", "Antoni de Montserrat", "Francisco Henriques", "Prince Murad", "Jerome Xavier", "Abu'l-Fazl"]
 kahan: ["Fatehpur Sikri", "Goa", "Lahore", "Cuncolim"]
 saar: "In 1579 Akbar asked the Portuguese at Goa to send priests learned in Christianity, and early in 1580 the first mission of three Jesuits reached Fatehpur Sikri. They took part in the religious debates of the Ibadat Khana, presented the emperor with a Bible and taught Prince Murad. Akbar honoured them but did not adopt Christianity, and in 1583 the mission returned. Through later missions the Jesuits remained at the Mughal court into Jahangir's reign."
+description: "In 1580 three Jesuit priests reached Fatehpur Sikri at Akbar's invitation. He honoured them but did not convert, and the first mission left in 1583."
+seoTitle: "Akbar and the Jesuit Mission (1580): Fatehpur Sikri"
 tags: ["mughal", "akbar", "jesuit", "christianity", "ibadat-khana", "fatehpur-sikri", "goa", "portuguese"]
-series: { id: mughal-samrajya-ka-uday, order: 26 }
+series: { id: mughal-samrajya-ka-uday, order: 27 }
 sources:
   - title: "Rodolfo Acquaviva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rodolfo_Acquaviva

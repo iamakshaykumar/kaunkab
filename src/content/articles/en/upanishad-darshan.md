@@ -3,9 +3,12 @@ title: The Upanishads — The Search for Brahman and Atman
 era: prachin
 kab: { start: -800, end: -300, circa: true, label: "c. 800 – 300 BCE (early Upanishads; exact dates are disputed)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yajnavalkya", "Gargi Vachaknavi", "Maitreyi", "King Janaka", "Uddalaka Aruni", "Shvetaketu"]
 kahan: ["Videha (Mithila)", "Kuru-Panchala", "Gangetic plain"]
 saar: "The Upanishads are the last part of Vedic literature, in which, moving away from sacrificial ritual, we find deep reflection on life, the self and the ultimate truth of the universe. In early Upanishads such as the Brihadaranyaka and Chandogya, the dialogues of Yajnavalkya, Gargi and Uddalaka became the foundation of Indian philosophy."
+description: "The Upanishads, the last part of Vedic literature, reflect on atman and Brahman. The Brihadaranyaka and Chandogya hold dialogues of Yajnavalkya and Gargi."
 tags: ["philosophy", "vedic-period", "sanskrit", "religion", "literature", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 3 }
 sources:

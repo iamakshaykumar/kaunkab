@@ -3,9 +3,13 @@ title: The 1974 Railway Strike — When the Trains Stopped at George Fernandes's
 era: adhunik
 kab: { start: 1974, end: 1974 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["George Fernandes", "Indira Gandhi", "All India Railwaymen's Federation", "National Coordination Committee for Railwaymen's Struggle"]
 kahan: ["Bombay (Mumbai)", "Lucknow (Charbagh station)", "Delhi", "Gaya"]
 saar: "On 8 May 1974 about 1.7 million employees of Indian Railways went on strike, which is counted among the largest industrial strikes in the world. Led by George Fernandes, president of the All India Railwaymen's Federation, the workers demanded an eight-hour working day, better pay and a bonus. Indira Gandhi's government declared the strike illegal and jailed thousands of workers, and on 27 May the strike was withdrawn without its demands being met. Many historians see it as a prelude to the Emergency of 1975."
+description: "About 1.7 million railway workers struck on 8 May 1974 under George Fernandes. The government crushed it as illegal; it ended on 27 May with demands unmet."
+seoTitle: "1974 Railway Strike: George Fernandes, Causes, Outcome"
 tags: ["railways", "strike", "labour", "trade-union", "emergency", "politics"]
 series: { id: badalta-bharat, order: 40 }
 sources:

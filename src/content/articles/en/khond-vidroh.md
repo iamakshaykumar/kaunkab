@@ -3,9 +3,13 @@ title: "The Khond (Kandha) Uprising — Chakra Bisoi and the Struggle of the Odi
 era: adhunik
 kab: { start: 1837, end: 1856, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chakra Bisoi", "Dora Bisoi", "Nabaghan Kanhar", "Radhakrishna Dandasena", "Samuel Macpherson", "John Campbell"]
 kahan: ["Ghumsar", "Ganjam", "Kandhamal", "Boudh", "Kalahandi", "Angul"]
 saar: "From the 1830s to the 1850s the Khond (Kandha) community living in the hills of Odisha put up armed opposition to the growing interference of the East India Company. After Dora Bisoi's rising in Ghumsar and his capture in 1837, his nephew Chakra Bisoi took command of the struggle and waged guerrilla war from about 1846 to 1856. A major cause of this conflict was the British suppression by force of the human-sacrifice practice called 'Meriah', together with the intrusion into Khond society and land that came with it. Chakra Bisoi was never captured, and after about 1856 he disappears from the records."
+description: "The Khond (Kandha) people of Odisha resisted Company interference from the 1830s to the 1850s. Chakra Bisoi led after 1837, and the revolt was finally put down."
+seoTitle: "Khond Uprising: Chakra Bisoi and the Odisha Hills"
 tags: ["khond", "kandha", "odisha", "adivasi", "revolt", "company-raj", "meriah"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 23 }
 sources:

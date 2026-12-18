@@ -1,12 +1,14 @@
 ---
 title: "Mihira Bhoja — The Peak of the Gurjara-Pratihara Empire"
-seoTitle: "Mihira Bhoja (r. 836–885): Gurjara-Pratihara"
 era: madhyakaal
 kab: { start: 836, end: 885, circa: true, label: "Reign: about 836-885 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mihira Bhoja", "Ramabhadra", "Mahendrapala I", "Sulaiman", "Krishna II"]
 kahan: ["Kannauj", "Gwalior", "Rajasthan", "Malwa"]
 saar: "The Gurjara-Pratihara king Mihira Bhoja ruled from Kannauj from about 836 to 885 CE. He turned a weak inheritance into one of the largest empires of northern India. His coins bearing the title 'Adivaraha' circulated far and wide, and the Arab merchant Sulaiman mentioned his powerful cavalry."
+description: "Mihira Bhoja ruled from Kannauj c. 836–885 CE, making the Gurjara-Pratihara state a major north Indian empire. His 'Adivaraha' coins show its reach."
 tags: ["pratihara", "kannauj", "rashtrakuta", "pala-dynasty", "war", "empire"]
 series: { id: harsh-se-tarain, order: 16 }
 sources:

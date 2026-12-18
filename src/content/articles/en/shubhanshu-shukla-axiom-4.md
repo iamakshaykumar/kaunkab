@@ -3,6 +3,8 @@ title: "Shubhanshu Shukla and the Axiom-4 Mission (2025)"
 era: adhunik
 kab: { start: 2025, end: 2025, month: 6, day: 25, label: "25 June – 15 July 2025" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shubhanshu Shukla", "Peggy Whitson", "Sławosz Uznański-Wiśniewski", "Tibor Kapu", "Rakesh Sharma", "Prasanth Balakrishnan Nair", "Narendra Modi"]
 kahan: ["International Space Station", "Kennedy Space Center (Florida)", "Pacific Ocean near San Diego", "Lucknow", "Bengaluru"]
 saar: "On 25 June 2025, Indian Air Force Group Captain Shubhanshu Shukla went into space as the pilot of the 'Axiom-4' mission of the American private company Axiom Space, and the next day became the first Indian to reach the International Space Station. He is the second Indian to go into space, after Rakesh Sharma in 1984. After staying about 18 days on the station and carrying out ISRO experiments, he returned to Earth on 15 July 2025."

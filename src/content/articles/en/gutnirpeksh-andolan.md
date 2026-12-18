@@ -1,12 +1,15 @@
 ---
 title: The Non-Aligned Movement — From Bandung to Belgrade
-seoTitle: "Non-Aligned Movement: Bandung to Belgrade"
 era: adhunik
 kab: { start: 1961, month: 9, day: 1, label: "1–6 September 1961 (Belgrade Summit)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Gamal Abdel Nasser", "Josip Broz Tito", "Sukarno", "Kwame Nkrumah", "V. K. Krishna Menon", "Zhou Enlai"]
 kahan: ["Bandung, Indonesia", "Brioni Island, Yugoslavia", "Belgrade, Yugoslavia", "New Delhi"]
 saar: "In the Cold War, when the world was dividing into the blocs of the United States and the Soviet Union, newly independent Asian and African countries adopted a policy of not joining any military bloc. Through the Bandung Conference of 1955 and the Brioni meeting of 1956, this idea became formalised as the Non-Aligned Movement at the Belgrade Summit of 1–6 September 1961, whose chief pioneers were Nehru, Nasser and Tito."
+description: "The Non-Aligned Movement grew from Bandung (1955) and became formal at the Belgrade summit of 1–6 September 1961, led by Nehru, Nasser and Tito."
+seoTitle: "Non-Aligned Movement: Bandung to Belgrade"
 tags: ["non-aligned-movement", "nehru", "foreign-policy", "cold-war", "bandung", "panchsheel", "independent-india"]
 series: { id: badalta-bharat, order: 2 }
 sources:

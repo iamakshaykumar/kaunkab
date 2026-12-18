@@ -4,11 +4,14 @@ seoTitle: "Chandragupta Maurya and Seleucus (305–303 BCE)"
 era: prachin
 kab: { start: -305, end: -303, circa: true, label: "c. 305 – 303 BCE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta Maurya", "Seleucus I Nicator", "Megasthenes"]
 kahan: ["Indus river region", "Gandhara", "Arachosia (Kandahar region)", "Gedrosia (Makran)", "Pataliputra"]
 saar: Seleucus I, who set out to take control of Alexander's eastern empire after Alexander's death, met Chandragupta Maurya in about 305 BCE. The conflict ended in a treaty in which Seleucus gave some territories west of the Indus to the Mauryas and in return received 500 war elephants. After this, envoys began to travel between the two kingdoms.
+description: "Around 305 BCE Seleucus I faced Chandragupta Maurya. By their treaty Seleucus gave lands west of the Indus and received 500 war elephants in return."
 tags: ["maurya", "chandragupta-maurya", "greek", "diplomacy", "empire"]
-series: { id: maurya-samrajya-ki-kahani, order: 4 }
+series: { id: maurya-samrajya-ki-kahani, order: 5 }
 sources:
   - title: "Seleucid–Mauryan war — Wikipedia"
     url: https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war

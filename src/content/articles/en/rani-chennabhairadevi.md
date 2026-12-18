@@ -4,6 +4,8 @@ seoTitle: "Rani Chennabhairadevi: Pepper Queen (1552–1606)"
 era: madhyakaal
 kab: { start: 1552, end: 1606, label: "1552–1606 CE (reign)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Chennabhairadevi", "Chennadevi", "Immadi Devaraya", "Bhattakalanka", "The Portuguese", "Keladi Nayakas"]
 kahan: ["Gerusoppa (Nagire)", "Bhatkal", "Honnavar", "Mirjan Fort", "Sharavathi river", "Aghanashini river", "Uttara Kannada (Karnataka)"]
 saar: "Rani Chennabhairadevi ruled the coastal kingdom of Nagire (Gerusoppa) in Karnataka from 1552 to 1606, for about 54 years. This Jain queen of the Saluva dynasty was a 'Mahamandaleshwari' of the Vijayanagara Empire. Because of the huge export of pepper through the ports of Bhatkal and Honnavar, the Portuguese called her 'Raina da Pimenta', the 'Pepper Queen'. She faced the Portuguese in 1559 and 1570, but was finally defeated by the combined armies of Keladi and Bilgi and taken prisoner."

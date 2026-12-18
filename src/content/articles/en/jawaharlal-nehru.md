@@ -1,12 +1,15 @@
 ---
 title: Jawaharlal Nehru — From Freedom Fighter to First Prime Minister
-seoTitle: "Jawaharlal Nehru (1889–1964): First Indian PM"
 era: adhunik
 kab: { start: 1889, end: 1964, month: 11, day: 14, label: "1889–1964" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Motilal Nehru", "Kamala Nehru", "Indira Gandhi", "Mahatma Gandhi", "Vallabhbhai Patel", "Maulana Abul Kalam Azad"]
 kahan: ["Allahabad", "Harrow", "Cambridge", "Lahore", "Ahmednagar Fort", "New Delhi"]
 saar: "Born in Allahabad on 14 November 1889, Jawaharlal Nehru was among Gandhiji's closest associates and moved the resolution for 'Purna Swaraj' at the 1929 Lahore session. He spent more than nine years in jail during the movement and wrote books such as 'The Discovery of India'. As India's first Prime Minister from 1947 to 1964 he laid the foundations of democracy, planning, scientific institutions and non-alignment."
+description: "Jawaharlal Nehru (1889–1964) moved the 'Purna Swaraj' resolution in 1929, spent over nine years in jail and was India's first Prime Minister from 1947 to 1964."
+seoTitle: "Jawaharlal Nehru: Life, Freedom Struggle, First PM"
 tags: ["jawaharlal-nehru", "freedom-struggle", "congress", "prime-minister", "independent-india", "biography"]
 series: { id: aazadi-ke-nayak, order: 12 }
 sources:

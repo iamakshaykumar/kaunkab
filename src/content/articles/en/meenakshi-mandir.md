@@ -1,12 +1,15 @@
 ---
 title: "Meenakshi Temple of Madurai — An Ancient Pilgrimage Site, the Glory of the Nayak Era"
-seoTitle: "Meenakshi Temple, Madurai"
 era: madhyakaal
 kab: { start: 1529, end: 1655, circa: true, label: "Ancient pilgrimage site; the present complex is mainly of the 16th-17th century (Nayak period)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Meenakshi (Parvati) and Sundareshwarar (Shiva)", "Viswanatha Nayak", "Ariyanatha Mudaliar", "Tirumala Nayak", "Malik Kafur"]
 kahan: ["Madurai (Tamil Nadu)", "Vaigai River"]
 saar: "The Meenakshi-Sundareshwarar Temple of Madurai is dedicated to the goddess Meenakshi and Sundareshwarar, a form of Shiva. Its glory is sung in the Tamil devotional poetry Tevaram, but today's vast complex — 14 colourful gopurams, a hall of a thousand pillars and the Golden Lotus Tank — was built mainly in the 16th-17th century under the Nayak rulers of Madurai."
+description: "Madurai's Meenakshi-Sundareshwarar temple is an ancient shrine praised in the Tevaram. Its 14 gopurams and thousand-pillar hall are Nayak work (16th–17th c.)."
+seoTitle: "Meenakshi Temple, Madurai: History, Gopurams, Nayak Era"
 tags: ["temple", "architecture", "tamilnadu", "nayak-dynasty", "gopuram", "dravidian-style"]
 series: { id: mandir-sthapatya, order: 28 }
 sources:

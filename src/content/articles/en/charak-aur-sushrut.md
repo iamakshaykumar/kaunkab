@@ -4,9 +4,12 @@ seoTitle: "Charaka and Sushruta: Ancient Indian Medicine"
 era: prachin
 kab: { start: -200, end: 500, circa: true, label: "c. last centuries BCE to the 5th-6th century CE (period of the texts' development)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Charaka", "Agnivesha", "Atreya Punarvasu", "Dridhabala", "Sushruta", "Divodasa Dhanvantari"]
 kahan: ["Varanasi (Kashi)", "Taxila", "Kashmir"]
 saar: The Charaka Samhita and the Sushruta Samhita are the two most famous ancient texts of Ayurveda. The Charaka Samhita focuses mainly on the diagnosis of diseases, diet and treatment, while the Sushruta Samhita is known for its detailed description of surgery, its instruments and training. Both texts developed over several centuries before reaching their present form.
+description: "The Charaka and Sushruta Samhitas are Ayurveda's two great ancient texts: Charaka on diagnosis and treatment, Sushruta on surgery, instruments and training."
 tags: ["science", "ayurveda", "sanskrit", "ancient-india", "education"]
 series: { id: prachin-gyan-aur-kala, order: 6 }
 sources:

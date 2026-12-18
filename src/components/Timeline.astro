@@ -9,6 +9,7 @@ import { articleUrl, slugOf, type Article } from '../lib/content';
 import { formatKab, formatYear } from '../lib/dates';
 import { findImage } from '../lib/images';
 import { findVideo } from '../lib/videos';
+import { clip } from '../lib/text';
 import Ornament from './Ornament.astro';
 
 interface Props {
@@ -18,10 +19,8 @@ const { articles } = Astro.props;
 const groups = ERAS.map((e) => ({ era: e, items: articles.filter((a) => a.data.era === e.id) })).filter(
   (g) => g.items.length > 0,
 );
-const haystack = (a: Article) =>
-  [a.data.title, a.data.saar, ...(a.data.kaun ?? []), ...(a.data.kahan ?? []), formatYear(a.data.kab.start, lang)]
-    .join(' ')
-    .toLowerCase();
+// search text that is not already visible on the card (title, date and summary are read from the card itself)
+const haystack = (a: Article) => [...(a.data.kaun ?? []), ...(a.data.kahan ?? []), formatYear(a.data.kab.start, lang)].join(' ').toLowerCase();
 ---
 <div class="tl-wrap" data-timeline>
   <div class="filters">
@@ -78,9 +77,9 @@ const haystack = (a: Article) =>
                 <a href={articleUrl(a)} class="ev-card">
                   {img ? <img src={img} alt="" width="640" height="360" loading="lazy" decoding="async" /> : <span class="noimg" aria-hidden="true"></span>}
                   <span class="ev-body">
-                    <span class="when clamp-1" title={formatKab(a.data.kab, lang)}>{formatKab(a.data.kab, lang)}</span>
+                    <span class="when clamp-1">{formatKab(a.data.kab, lang)}</span>
                     <strong>{a.data.title}</strong>
-                    <span class="saar">{a.data.saar}</span>
+                    <span class="saar">{clip(a.data.saar, 150)}</span>
                     <span class="read">{s("पढ़ा हुआ", "Read")}</span>
                   </span>
                 </a>
@@ -154,7 +153,7 @@ const haystack = (a: Article) =>
         // without a search, show only the first few events of each era until the reader asks for more
         const cap = q || expanded.has(band.dataset.era!) ? Infinity : LIMIT;
         band.querySelectorAll<HTMLElement>('.event').forEach((ev) => {
-          const match = eraOk && (!q || ev.dataset.text!.includes(q));
+          const match = eraOk && (!q || `${ev.dataset.text} ${(ev.dataset.hay ??= (ev.textContent ?? '').toLowerCase())}`.includes(q));
           if (match) matches++;
           ev.toggleAttribute('data-nomatch', !match);
           const ok = match && matches <= cap;

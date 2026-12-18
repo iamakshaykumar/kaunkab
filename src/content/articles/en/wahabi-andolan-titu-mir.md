@@ -4,6 +4,8 @@ seoTitle: "Wahabi Movement and Titu Mir's Fort (1831)"
 era: adhunik
 kab: { start: 1818, end: 1831, label: "c. 1818–1831 (bamboo fort fell: 19 November 1831)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Syed Ahmad Barelvi", "Shah Ismail Dehlvi", "Titu Mir (Syed Mir Nisar Ali)", "Ghulam Masum", "Krishnadeb Rai", "Wilayat Ali", "Inayat Ali"]
 kahan: ["Rae Bareli", "Patna", "Peshawar Valley", "Balakot", "Narkelberia", "Barasat", "24 Parganas (Bengal)"]
 saar: "In the early nineteenth century Syed Ahmad Barelvi led a religious reform movement called the 'Tariqa-i-Muhammadiya', which the British called the 'Wahabi movement'. Inspired by him, Titu Mir of Bengal organised peasants against zamindars and indigo planters and built a bamboo fort at Narkelberia, which British troops destroyed with cannon on 19 November 1831."

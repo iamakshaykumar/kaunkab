@@ -4,9 +4,12 @@ seoTitle: "Sardar Patel (1875–1950): Iron Man of India"
 era: adhunik
 kab: { start: 1875, end: 1950, month: 10, day: 31, label: "1875–1950" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vallabhbhai Patel", "Vithalbhai Patel", "Mahatma Gandhi", "Jawaharlal Nehru", "V. P. Menon", "Maniben Patel"]
 kahan: ["Nadiad", "Karamsad", "London", "Kheda", "Bardoli", "Ahmedabad", "New Delhi", "Bombay"]
 saar: "Born at Nadiad on 31 October 1875, Vallabhbhai Patel earned the title 'Sardar' through the peasant satyagrahas of Kheda and Bardoli. As independent India's first Deputy Prime Minister and Home Minister, he worked to merge more than 560 princely states into India and laid the foundation of the all-India services. He died in Bombay on 15 December 1950."
+description: "Vallabhbhai Patel (1875-1950) won the title 'Sardar' in the Kheda and Bardoli satyagrahas and, as first Home Minister, helped merge over 560 princely states."
 tags: ["sardar-patel", "freedom-struggle", "congress", "peasant-movement", "princely-states-integration", "biography"]
 series: { id: aazadi-ke-nayak, order: 9 }
 sources:

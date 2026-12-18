@@ -3,9 +3,12 @@ title: Gomdhar Konwar — Assam's First Revolt Against the British
 era: adhunik
 kab: { start: 1807, end: 1849, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gomdhar Konwar", "Phena Konwar", "Dhananjay Borgohain", "Jairam Kharghoria Phukan", "Lieutenant Rutherford", "Purandar Singha", "Piyali Phukan", "Jiuram Dulia Barua"]
 kahan: ["Assam", "Jorhat", "Toratoli", "Rangpur", "Naga Hills", "Lakwa", "Sivasagar"]
 saar: "After the Treaty of Yandabo in 1826, Assam passed into British hands and the Ahom monarchy lost its power. In 1828 discontented Ahom nobles proclaimed Gomdhar Konwar, a young descendant of the Ahom dynasty, king near Jorhat and took up arms to drive the British out. Lieutenant Rutherford's force crushed the revolt within a short time; Gomdhar was sentenced to death, a sentence later reduced to seven years of exile. In Assam it is regarded as the first organised revolt against British rule."
+description: "In 1828 Ahom nobles proclaimed Gomdhar Konwar king against the British. Rutherford crushed the revolt, called Assam's first organised rising against them."
 tags: ["assam", "ahom", "jorhat", "vidroh", "angrez", "northeast"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 8 }
 sources:

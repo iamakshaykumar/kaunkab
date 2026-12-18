@@ -3,9 +3,12 @@ title: "Mastani — History and Legend"
 era: madhyakaal
 kab: { start: 1699, end: 1740, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mastani", "Peshwa Bajirao I", "Maharaja Chhatrasal", "Ruhani Bai", "Kashibai", "Chimaji Appa", "Balaji Bajirao (Nanasaheb)", "Shamsher Bahadur"]
 kahan: ["Bundelkhand", "Dhubela (Chhatarpur)", "Pune", "Shaniwar Wada", "Kothrud", "Pabal", "Raverkhedi", "Banda"]
 saar: "Mastani is regarded as the daughter of Maharaja Chhatrasal of Bundelkhand, and married Peshwa Bajirao I around 1729. The orthodox society of Pune and the Peshwa family never fully accepted the relationship. Shortly after Bajirao's death in 1740 Mastani too died, and her samadhi is at Pabal near Pune. Many details of her life — her birth, religion and cause of death — are still disputed, and novels and films have turned her story into legend."
+description: "Mastani is believed to be Chhatrasal's daughter, married to Peshwa Baji Rao I around 1729. She died in 1740; details of her birth, faith and death are disputed."
 tags: [maratha, peshwa, bajirao, bundelkhand, pune, mahila]
 series: { id: maratha-shakti, order: 22 }
 sources:

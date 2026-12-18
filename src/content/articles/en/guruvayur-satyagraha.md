@@ -1,11 +1,15 @@
 ---
 title: "The Guruvayur Satyagraha (1931–32) — Opening the Temple Doors to All"
+seoTitle: "Guruvayur Satyagraha 1931-32: Temple Entry, Kelappan"
 era: adhunik
 kab: { start: 1931, end: 1932, month: 11, day: 1 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["K. Kelappan", "A. K. Gopalan", "P. Krishna Pillai", "Mannathu Padmanabhan", "Mahatma Gandhi", "The Zamorin (Samoothiri)"]
 kahan: ["Guruvayur", "Ponnani taluk, Malabar", "Kozhikode", "Travancore"]
 saar: "In 1931–32 a satyagraha was held at the Guruvayur Sri Krishna temple in Malabar for the entry of so-called 'avarna' and Dalit Hindus, led by K. Kelappan, the 'Kerala Gandhi'. In September 1932 Kelappan began a fast unto death, which ended on 2 October 1932 at Gandhi's request. A referendum then held in Ponnani taluk showed a majority in favour of temple entry for all castes. The temple doors finally opened to all in 1947, after a temple entry law was passed in Madras Province."
+description: "The Guruvayur Satyagraha (1931-32): K. Kelappan's fight for temple entry for Dalit Hindus, his fast, the Ponnani referendum and the 1947 opening of the temple."
 tags: ["guruvayur", "temple-entry", "kelappan", "satyagraha", "kerala", "malabar", "social-reform"]
 series: { id: azadi-ki-raah, order: 34 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Temple_Entry_Proclamation
   - title: "A. K. Gopalan — Wikipedia"
     url: https://en.wikipedia.org/wiki/A._K._Gopalan
+  - title: "Mahatma Gandhi and the Guruvayur struggle — Onmanorama"
+    url: https://www.onmanorama.com/news/keralaspora/2026/05/17/guruvayur-temple-dalit-entry-mahatma-gandhi.html
 image:
   src: /images/lekh/guruvayur-satyagraha.webp
   alt: "Exterior view of the Guruvayur Sri Krishna temple: sloping red-tiled roofs topped with golden finials behind an orange-red boundary wall, a blue sky above and a man walking on the road in front"

@@ -3,9 +3,13 @@ title: The Bombay Mill Strike of 1928 — The Girni Kamgar Union and the Lal Bav
 era: adhunik
 kab: { start: 1928, end: 1929, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shripad Amrit Dange", "S. S. Mirajkar", "K. N. Joglekar", "R. S. Nimbkar", "Benjamin Francis Bradley", "N. M. Joshi", "Charles Fawcett"]
 kahan: ["Bombay", "Girangaon", "Parel", "Lalbaug", "Meerut"]
 saar: "In April 1928 the owners of Bombay's textile mills brought in a scheme, in the name of 'rationalisation', to increase workloads and cut wages; in protest about 150,000 workers stayed on strike for nearly six months. In the middle of this strike communist leaders formed the Girni Kamgar Union, which became famous as the 'Lal Bavta' (Red Flag) and within a few months had tens of thousands of members. The strike ended with the appointment of the Fawcett Committee. A second strike in 1929 and the arrests of the Meerut Conspiracy Case weakened this upsurge."
+description: "In 1928 about 150,000 Bombay mill workers struck for six months against rationalisation. The Girni Kamgar Union (Lal Bavta) rose; the Fawcett inquiry ended it."
+seoTitle: "Bombay Mill Strike 1928: Girni Kamgar Union, Lal Bavta"
 tags: ["labour", "strike", "bombay", "textile-mills", "girni-kamgar", "communist"]
 series: { id: azadi-ki-raah, order: 29 }
 sources:

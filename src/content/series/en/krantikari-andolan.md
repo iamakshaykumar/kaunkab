@@ -4,7 +4,7 @@ description: "From Vasudev Balwant Phadke to the Chapekar brothers, the Ghadar P
 order: 20
 ---
 
-Armed revolutionary opposition to British rule, from Vasudev Balwant Phadke's rising in Maharashtra in 1879 to Udham Singh's shooting at Caxton Hall in London in 1940, is the thread running through this series. Its eighteen parts follow people who rejected petitions and mass protest in favour of secret societies, bombs and, in some cases, armed uprisings.
+Armed revolutionary opposition to British rule, from Vasudev Balwant Phadke's rising in Maharashtra in 1879 to Udham Singh's shooting at Caxton Hall in London in 1940, is the thread running through this series. Its parts follow people who rejected petitions and mass protest in favour of secret societies, bombs and, in some cases, armed uprisings.
 
 The early chapters are set in Maharashtra and Bengal. After Phadke come the [Chapekar brothers](/en/lekh/chapekar-bandhu/), who killed the plague official W. C. Rand in Pune in 1897, and the Anushilan Samiti and Jugantar groups behind the Alipore bomb case. [Khudiram Bose](/en/lekh/khudiram-bose/) was hanged in 1908 after the Muzaffarpur bombing.
 

@@ -3,9 +3,12 @@ title: मार्तंड वर्मा — छोटे वेनाड �
 era: madhyakaal
 kab: { start: 1729, end: 1758 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मार्तंड वर्मा, रामय्यन दलवा, एट्टुवीट्टिल पिल्लमार, यूस्टेकियस डी लैनॉय, राम वर्मा (धर्मराजा), पद्मनाभ स्वामी]
 kahan: [वेनाड, तिरुवनंतपुरम, पद्मनाभपुरम, कोलाचल, कोल्लम, कायमकुलम, अंबलप्पुझा]
 saar: 1729 में गद्दी पर बैठे मार्तंड वर्मा ने दक्षिण केरल के छोटे-से वेनाड राज्य को शक्तिशाली त्रावणकोर में बदल दिया। उन्होंने पहले भीतर के विद्रोही सामंतों और दावेदारों की शक्ति तोड़ी, फिर आसपास की कई रियासतें जीतीं और 1741 में कोलाचल में डचों को हराया। 1750 में उन्होंने अपना राज्य कुलदेवता श्री पद्मनाभ को समर्पित कर दिया और 'पद्मनाभदास' के रूप में शासन किया। 1758 में उनकी मृत्यु तक त्रावणकोर कन्याकुमारी से कोच्चि की सीमा तक फैल चुका था।
+description: "मार्तंड वर्मा (1729–1758) ने छोटे वेनाड को त्रावणकोर बनाया: विद्रोही सामंतों का दमन, 1741 में कोलाचल में डचों की हार और 1750 में राज्य पद्मनाभ को समर्पित करना।"
 tags: [travancore, kerala, marthanda-varma, venad, padmanabhaswamy, dutch]
 series: { id: kshetriya-shaktiyan, order: 44 }
 sources:
@@ -15,6 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Travancore
   - title: "Ettuveetil Pillamar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ettuveetil_Pillamar
+  - title: "Marthanda Varma and the Battle of Colachel — Live History India"
+    url: https://www.livehistoryindia.com/story/people/marthanda-varma-and-the-battle-of-colachel
+  - title: "P. Shungoonny Menon, A History of Travancore from the Earliest Times (1878) — Internet Archive"
+    url: https://archive.org/details/historyoftravanc0000shun
+  - title: "V. Nagam Aiya, The Travancore State Manual (1906) — Internet Archive"
+    url: https://archive.org/details/travancorestate00aiyagoog
 image:
   src: /images/lekh/marthanda-varma-travancore.webp
   alt: "उन्नीसवीं सदी का श्वेत-श्याम रेखाचित्र: नक्काशीदार चौकी पर गद्दे के सहारे बैठे महाराजा मार्तंड वर्मा, सिर पर रत्नजड़ित ऊँची टोपी, गले में मोतियों की माला, कंधों पर बूटेदार शॉल और दाहिने हाथ में ज़मीन पर टिकी तलवार"

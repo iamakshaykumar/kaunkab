@@ -3,9 +3,12 @@ title: U Tirot Sing and the Anglo-Khasi War (1829–1833)
 era: adhunik
 kab: { start: 1829, end: 1833 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["U Tirot Sing", "David Scott", "Lieutenant Bedingfield", "Lieutenant Burlton", "Balram Singh (Raja of Rani)"]
 kahan: ["Nongkhlaw (West Khasi Hills, Meghalaya)", "Khasi Hills", "Guwahati", "Sylhet", "Sohra (Cherrapunji)", "Dhaka"]
 saar: "U Tirot Sing, the ruler (syiem) of Nongkhlaw in the Khasi Hills, had allowed the British to build a road through his territory, but angered by broken promises and growing British interference, he attacked the British post at Nongkhlaw on 4 April 1829. For about four years after that, Khasi warriors fought a guerrilla war. In January 1833 Tirot Sing was captured and sent to Dhaka, where he died on 17 July 1835."
+description: "U Tirot Sing, syiem of Nongkhlaw, attacked the British post there on 4 April 1829, starting the Anglo-Khasi War (1829-1833). Read the causes and the outcome."
 tags: ["meghalaya", "north-east", "british-rule", "east-india-company", "revolt", "freedom-struggle", "tribal"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 14 }
 sources:

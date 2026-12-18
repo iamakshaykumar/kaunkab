@@ -4,9 +4,12 @@ seoTitle: "Yashovarman of Kannauj (r. c. 725–752 CE)"
 era: madhyakaal
 kab: { start: 725, end: 752, circa: true, label: "reign c. 725–752 CE (disputed)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yashovarman", "Vakpatiraja", "Bhavabhuti", "Lalitaditya Muktapida", "Kalhana", "Ama"]
 kahan: ["Kannauj", "Magadha and Gauda (Bengal)", "Kashmir"]
 saar: "After the death of Harshavardhana, no major power arose at Kannauj for several decades. In the first half of the 8th century Yashovarman again brought Kannauj to the centre of North Indian politics. His conquests are described in Vakpati's Prakrit poem 'Gaudavaho', but after his defeat by Lalitaditya of Kashmir his power collapsed."
+description: "After Harsha, Yashovarman restored Kannauj to the centre of north Indian politics in the early 8th century. Vakpati's poem Gaudavaho celebrates his conquests."
 tags: ["kannauj", "dynasty", "prakrit-literature", "kashmir", "north-india"]
 series: { id: harsh-se-tarain, order: 7 }
 sources:

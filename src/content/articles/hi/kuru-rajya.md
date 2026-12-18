@@ -3,9 +3,12 @@ title: कुरु राज्य — परीक्षित, जनमे�
 era: prachin
 kab: { start: -1200, end: -500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [परीक्षित, जनमेजय, इंद्रोत दैवाप शौनक, तुर कावषेय, माइकल विट्ज़ेल, बी. बी. लाल]
 kahan: [कुरुक्षेत्र, "आसंदीवत (असंध, हरियाणा)", हस्तिनापुर, इंद्रप्रस्थ, कौशांबी]
 saar: भरत और पुरु जनों के मेल से बना कुरु राज्य उत्तर भारत में पहला ऐसा राजनीतिक ढाँचा माना जाता है जिसे विद्वान 'राज्य' कहते हैं। कुरुक्षेत्र इसका केंद्र था और वैदिक ग्रंथों में राजा परीक्षित और उनके पुत्र जनमेजय इसके सबसे प्रसिद्ध शासक हैं। इसी दौर में वैदिक मंत्रों का संकलन और श्रौत यज्ञों की व्यवस्था हुई, जिसने आगे की भारतीय धार्मिक परंपरा को आकार दिया। बाद में कुरुओं की परंपराएँ महाभारत की कथा का आधार बनीं।
+description: "कुरु राज्य: भरत और पुरु जनों के मेल से बना पहला वैदिक राज्य; परीक्षित और जनमेजय, वैदिक संहिताओं का संकलन, श्रौत यज्ञ और हस्तिनापुर की खुदाई।"
 tags: [kuru, vaidik-kaal, rajya, haryana, mahabharat]
 series: { id: vaidik-se-magadh, order: 7 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Parikshit
   - title: "Janamejaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Janamejaya
+  - title: "Haryana: Ancient and Medieval — chapters on the Kurus and Hastinapura excavations (Internet Archive)"
+    url: https://archive.org/stream/in.ernet.dli.2015.532762/2015.532762.haryana-ancient_djvu.txt
 image:
   src: /images/lekh/kuru-rajya.webp
   alt: "ब्रिटिश संग्रहालय में प्रदर्शित चित्रित धूसर मृद्भांड के आठ टुकड़े — हल्के स्लेटी बर्तनों पर काले रंग की धारियाँ, बिंदु और ज्यामितीय आकृतियाँ; ये हस्तिनापुर, राधाकुंड, पानीपत और तिलपत से मिले थे"

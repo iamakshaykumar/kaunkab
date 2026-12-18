@@ -1,9 +1,11 @@
 ---
 title: "Treaty of Purandar (1665) — Shivaji and Mirza Raja Jai Singh"
-seoTitle: "Treaty of Purandar (1665): Shivaji, Jai Singh and the 23 Forts"
+seoTitle: "Treaty of Purandar (1665): Shivaji, Jai Singh, 23 Forts"
 era: madhyakaal
 kab: { start: 1665, month: 6, day: 11 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Chhatrapati Shivaji Maharaj", "Mirza Raja Jai Singh I", "Dilir Khan", "Aurangzeb", "Murarbaji Deshpande", "Sambhaji"]
 kahan: ["Purandar Fort (Pune district)", "Vajragad", "Kondhana", "Konkan", "Bijapur", "Agra"]
@@ -19,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Purandar_Fort
   - title: "Battle of Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Sinhagad
+  - title: "Jadunath Sarkar, Shivaji and His Times — Internet Archive"
+    url: https://archive.org/details/shivajihistimes00sarkrich
+  - title: "James Grant Duff, A History of the Mahrattas, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/historyofmahratt01duff
 image:
   src: /images/lekh/purandar-ki-sandhi.webp
   alt: "The green hill of Purandar under a blue sky, with a band of steep cliffs at the top on which Purandar Fort stands"

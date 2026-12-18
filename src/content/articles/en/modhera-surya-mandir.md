@@ -3,9 +3,12 @@ title: "The Sun Temple of Modhera — A Gem of Solanki Art"
 era: madhyakaal
 kab: { start: 1026, end: 1027, circa: true, label: "About 1026-27 CE (Vikram Samvat 1083)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhima I", "Chaulukya (Solanki) dynasty", "Karna I", "Queen Udayamati"]
 kahan: ["Modhera (Mehsana district, Gujarat)", "Pushpavati River", "Patan"]
 saar: "The Sun Temple on the bank of the Pushpavati River at Modhera in Gujarat dates from the time of the Chaulukya (Solanki) king Bhima I. An inscription of Vikram Samvat 1083 (1026-27 CE) is on the wall of the sanctum. The temple, the assembly hall and the stepped Surya Kund together make it a wonderful example of the Maru-Gurjara style."
+description: "Gujarat's Modhera Sun Temple dates to Chaulukya king Bhima I; the sanctum bears a Vikram Samvat 1083 (1026–27 CE) inscription. It shows Maru-Gurjara style."
 tags: ["temple", "architecture", "gujarat", "solanki-dynasty", "sun-worship"]
 series: { id: mandir-sthapatya, order: 13 }
 sources:

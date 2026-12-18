@@ -4,6 +4,8 @@ seoTitle: "असहयोग आंदोलन कब हुआ? (Asahyog Ando
 era: adhunik
 kab: { start: 1920, end: 1922, month: 8, day: 1 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [महात्मा गांधी, मौलाना मोहम्मद अली, मौलाना शौकत अली, चित्तरंजन दास, मोतीलाल नेहरू, लाला लाजपत राय]
 kahan: [कलकत्ता, नागपुर, चौरी-चौरा (गोरखपुर), बारदोली]

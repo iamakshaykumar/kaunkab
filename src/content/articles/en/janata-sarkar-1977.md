@@ -3,6 +3,8 @@ title: "The 1977 Election and the Janata Party Government"
 era: adhunik
 kab: { start: 1977, end: 1979, month: 3, day: 24, label: "24 March 1977 – July 1979" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Morarji Desai", "Jayaprakash Narayan", "Indira Gandhi", "Charan Singh", "Jagjivan Ram", "Atal Bihari Vajpayee", "Lal Krishna Advani", "George Fernandes", "Raj Narain"]
 kahan: ["New Delhi", "Rae Bareli", "Amethi", "Uttar Pradesh", "Bihar"]
 saar: "In the middle of the Emergency, elections were announced in January 1977 and the opposition parties came together to form the Janata Party. In the Lok Sabha election of 16–20 March 1977 the Congress lost at the Centre for the first time; Indira Gandhi herself lost from Rae Bareli. On 24 March 1977 the 81-year-old Morarji Desai became independent India's first non-Congress Prime Minister. The government curbed emergency powers through the 44th Constitutional Amendment, but because of internal strife Desai had to resign in July 1979, and the Congress returned to power in 1980."

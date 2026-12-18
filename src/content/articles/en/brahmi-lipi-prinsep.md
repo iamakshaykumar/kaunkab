@@ -3,11 +3,15 @@ title: "James Prinsep and the Riddle of the Brahmi Script — The Breakthrough o
 era: adhunik
 kab: { start: 1834, end: 1838 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["James Prinsep", "Christian Lassen", "Charles Wilkins", "George Turnour", "Edward Smith", "Brian Hodgson", "H. H. Wilson", "Ashoka"]
 kahan: ["Kolkata", "Varanasi", "Sanchi", "Allahabad (Prayagraj)", "Delhi", "Sri Lanka"]
 saar: "Brahmi is the oldest readable script of India, in which Ashoka's inscriptions were written, but until the early nineteenth century no one could read it. James Prinsep, an officer of the Calcutta Mint and secretary of the Asiatic Society, deciphered it between 1834 and 1838 with the help of a statistical study of the letters, bilingual coins and the donation inscriptions of Sanchi. In 1837 the identification of the word 'danam' became the decisive link. After this 'Devanampiya Piyadasi' was identified as the emperor Ashoka, and a great door to India's ancient history opened."
+description: "Between 1834 and 1838, James Prinsep used letter statistics and bilingual coins to decipher Brahmi, so Ashoka's inscriptions could be read from 1837."
+seoTitle: "James Prinsep and the Decipherment of Brahmi (1837)"
 tags: ["brahmi", "script", "prinsep", "ashoka", "inscriptions", "asiatic-society", "archaeology"]
-series: { id: maurya-samrajya-ki-kahani, order: 22 }
+series: { id: maurya-samrajya-ki-kahani, order: 24 }
 sources:
   - title: "James Prinsep — Wikipedia"
     url: https://en.wikipedia.org/wiki/James_Prinsep

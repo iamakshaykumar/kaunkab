@@ -1,7 +1,8 @@
 // Checks English article/series translations against the Hindi originals.
 // Usage: node scripts/check-en.mjs [slug ...]   (no args = every file in src/content/articles/en)
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import yaml from 'js-yaml';
+import YAML from 'yaml';
+const yaml = { load: (s) => YAML.parse(s) };
 
 const HI = 'src/content/articles/hi';
 const EN = 'src/content/articles/en';
@@ -32,8 +33,11 @@ for (const slug of slugs) {
     for (const k of ['start', 'end', 'month', 'day', 'circa']) if ((h.kab?.[k] ?? null) !== (f.kab?.[k] ?? null)) errs.push(`kab.${k} must be identical`);
     if (h.kab?.label && !f.kab?.label) errs.push('kab.label missing (translate it)');
     for (const k of ['published', 'updated']) if (String(h[k] ?? '') !== String(f[k] ?? '')) errs.push(`${k} must be identical`);
-    for (const k of Object.keys(h)) if (!(k in f)) errs.push(`missing key: ${k}`);
-    for (const k of Object.keys(f)) if (!(k in h)) errs.push(`extra key not in Hindi: ${k}`);
+    // seoTitle is per language: it is only needed where that language's title is too long for search results
+    const PER_LANG = new Set(['seoTitle']);
+    for (const k of Object.keys(h)) if (!(k in f) && !PER_LANG.has(k)) errs.push(`missing key: ${k}`);
+    for (const k of Object.keys(f)) if (!(k in h) && !PER_LANG.has(k)) errs.push(`extra key not in Hindi: ${k}`);
+    if (f.seoTitle && String(f.seoTitle).length > 60) errs.push(`seoTitle is ${String(f.seoTitle).length} chars, max 60`);
     if (!f.title || !f.saar || String(f.saar).length < 10) errs.push('title/saar missing or too short');
     if (f.description && String(f.description).length > 170) errs.push(`description is ${String(f.description).length} chars, max 170`);
     if ((h.sources?.length ?? 0) !== (f.sources?.length ?? 0)) errs.push('sources count differs');

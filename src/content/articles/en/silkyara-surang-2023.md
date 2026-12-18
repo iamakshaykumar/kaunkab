@@ -3,9 +3,13 @@ title: "The Silkyara Tunnel Rescue, 2023 — 17 Days, 41 Workers and a Nation's 
 era: adhunik
 kab: { start: 2023, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["The 41 trapped workers", "Rat-hole miners", "Arnold Dix", "Pushkar Singh Dhami", "Nitin Gadkari", "NDRF and SDRF", "Border Roads Organisation"]
 kahan: ["Silkyara (Uttarkashi district)", "Uttarakhand", "Barkot", "Yamunotri road (NH 134)"]
 saar: "On the morning of 12 November 2023 part of the Silkyara-Barkot tunnel under construction in Uttarkashi district, Uttarakhand, caved in and 41 workers were trapped inside. Air, food and medicine were sent to them through pipes pushed into the debris, but the heavy drilling machine kept getting stuck and finally broke down. In the end rat-hole miners dug a way through by hand, and on 28 November, after 17 days, all 41 workers were brought out safely. Investigations pointed to shortcomings in the planning and safety of the tunnel."
+description: "On 12 November 2023 the Silkyara tunnel in Uttarkashi collapsed, trapping 41 workers; rat-hole miners helped bring all out safely on 28 November, after 17 days."
+seoTitle: "Silkyara Tunnel Rescue 2023: 17 Days, 41 Workers"
 tags: ["disaster", "rescue", "uttarakhand", "tunnel", "himalaya", "2023"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 53 }
 sources:

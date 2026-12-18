@@ -3,9 +3,13 @@ title: The Meerut Conspiracy Case — When a Courtroom Became a Platform for Ide
 era: adhunik
 kab: { start: 1929, end: 1933, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muzaffar Ahmad", "Shripad Amrit Dange", "Shaukat Usmani", "Philip Spratt", "Benjamin Francis Bradley", "Lester Hutchinson", "R. L. Yorke", "Sir Shah Muhammad Sulaiman"]
 kahan: ["Meerut", "Bombay", "Calcutta", "Allahabad", "Manchester"]
 saar: "On 20 March 1929 the British government arrested communist and labour leaders from across the country and tried them at Meerut for conspiring to deprive the British King-Emperor of his sovereignty. Three Englishmen were also among the accused in this trial, which lasted about four years. In January 1933, 27 people received harsh sentences, which the Allahabad High Court reduced considerably in August 1933. The government wanted to crush the communist movement, but the accused turned the court into a platform for spreading their ideas."
+description: "On 20 March 1929 the British arrested communist and labour leaders and tried them at Meerut. Twenty-seven were sentenced in 1933; the High Court cut the terms."
+seoTitle: "Meerut Conspiracy Case (1929–33): Trial and Verdict"
 tags: ["communist", "labour", "trial", "meerut", "british-raj", "trade-union"]
 series: { id: azadi-ki-raah, order: 30 }
 sources:

@@ -3,9 +3,13 @@ title: "Parshvanatha — The Twenty-Third Tirthankara and the Chaturyama Dharma"
 era: prachin
 kab: { start: -877, end: -777, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Parshvanatha", "Ashvasena", "Vama Devi", "Kamatha", "Dharanendra", "Padmavati", "Keshi", "Gautama (Indrabhuti)", "Mahavira"]
 kahan: ["Varanasi", "Ahichchhatra", "Sammed Shikhar (Parasnath Hill)", "Shravasti"]
 saar: "Parshvanatha is the twenty-third of the twenty-four Tirthankaras of Jainism, and scholars regard him as the earliest Tirthankara who was probably a historical person. According to Jain tradition he was born in Varanasi to King Ashvasena and Queen Vama, and attained nirvana on Sammed Shikhar at the age of 100; historians place him in about the 8th–7th century BCE. His 'Chaturyama Dharma' — non-violence, truth, non-stealing and non-possession — was the basis of the Jain tradition before Mahavira. His images are instantly recognised by the serpent hood spread above his head."
+description: "Parshvanatha, the 23rd Jain Tirthankara: his life story, the fourfold Chaturyama dharma, nirvana at Sammed Shikhar and what scholars say about his historicity."
+seoTitle: "Parshvanatha: 23rd Tirthankara and the Chaturyama Dharma"
 tags: ["jainism", "tirthankara", "parshvanatha", "varanasi", "jharkhand", "shramana"]
 series: { id: vaidik-se-magadh, order: 10 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Shikharji
   - title: "Ahichchhatra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahichchhatra
+  - title: "Hermann Jacobi (trans.), Jaina Sutras, Part I (Sacred Books of the East, vol. 22) — Internet Archive/Sacred Texts"
+    url: https://www.sacred-texts.com/jai/sbe22/index.htm
 image:
   src: /images/lekh/parshvanath.webp
   alt: "A small bronze image of Parshvanatha seated cross-legged in meditation, with a many-hooded serpent canopy spread above his head, attendants standing on either side of the seat and an inscription on the base"

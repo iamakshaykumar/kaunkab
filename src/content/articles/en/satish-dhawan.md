@@ -3,9 +3,12 @@ title: Satish Dhawan — From Air Currents to Flights into Space
 era: adhunik
 kab: { start: 1920, end: 2002, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satish Dhawan", "Hans Liepmann", "Vikram Sarabhai", "M. G. K. Menon", "A. P. J. Abdul Kalam"]
 kahan: ["Srinagar", "Lahore", "Pasadena (California)", "Bengaluru", "Sriharikota (Andhra Pradesh)"]
 saar: "Born in Srinagar in 1920, Satish Dhawan earned a PhD from Caltech in the USA, returned to India and built the country's first supersonic wind tunnel at the Indian Institute of Science (IISc) in Bengaluru, serving as its director for nearly two decades. From 1972 to 1984 he was chairman of ISRO, when India used its own rocket, the SLV-3, to put its first satellite into orbit. His example of taking responsibility for the 1979 failure himself and giving the credit for the 1980 success to his team is regarded as a model of leadership. After his death in 2002 the launch centre at Sriharikota was named after him."
+description: "Satish Dhawan (born 1920) built India's first supersonic wind tunnel at IISc and chaired ISRO from 1972 to 1984, when SLV-3 launched India's first satellite."
 tags: ["science", "isro", "space", "iisc", "bengaluru", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 33 }
 sources:

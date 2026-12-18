@@ -3,9 +3,12 @@ title: The Partition of India (1947)
 era: adhunik
 kab: { start: 1947, month: 6, day: 3, end: 1948 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Mountbatten", "Cyril Radcliffe", "Jawaharlal Nehru", "Muhammad Ali Jinnah", "Sardar Vallabhbhai Patel", "Mahatma Gandhi", "Vinoba Bhave"]
 kahan: ["Punjab", "Bengal", "Delhi", "Lahore", "Amritsar", "Calcutta", "Kurukshetra"]
 saar: On 3 June 1947, the Mountbatten Plan decided that British India would be divided into two countries — India and Pakistan. On both sides of the Radcliffe Line, drawn through Punjab and Bengal, millions of people were forced to leave their homes and hundreds of thousands lost their lives in terrible violence. It was one of the largest and most painful displacements in modern history.
+description: "The 1947 Partition of India followed the Mountbatten Plan of 3 June. Read about the Radcliffe Line, the displacement of millions, the violence and the causes."
 tags: ["partition-of-india", "independence-1947", "refugees", "punjab", "bengal", "radcliffe-line"]
 series: { id: azadi-ki-raah, order: 58 }
 sources:

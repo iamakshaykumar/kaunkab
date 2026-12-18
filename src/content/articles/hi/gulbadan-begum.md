@@ -3,11 +3,14 @@ title: गुलबदन बेगम — हुमायूँनामा ल
 era: madhyakaal
 kab: { start: 1523, end: 1603, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गुलबदन बेगम, बाबर, हुमायूँ, अकबर, माहम बेगम, हमीदा बानो बेगम, सलीमा सुल्तान बेगम]
 kahan: [काबुल, आगरा, फ़तेहपुर सीकरी, मक्का, अदन]
 saar: बाबर की बेटी गुलबदन बेगम का जन्म लगभग 1523 में काबुल में हुआ और उन्होंने मुग़ल साम्राज्य के पहले तीन बादशाहों — बाबर, हुमायूँ और अकबर — का दौर अपनी आँखों से देखा। अकबर के कहने पर उन्होंने फ़ारसी में 'अहवाल-ए-हुमायूँ बादशाह', यानी हुमायूँनामा, लिखा, जो सोलहवीं सदी की किसी मुग़ल शाही महिला का एकमात्र बचा हुआ लेखन माना जाता है। 1576 से 1582 के बीच उन्होंने शाही महिलाओं के एक दल के साथ हज यात्रा भी की। 1603 में आगरा में उनका निधन हुआ।
+description: "बाबर की बेटी गुलबदन बेगम (लगभग 1523–1603) ने अकबर के कहने पर हुमायूँनामा लिखा, जो सोलहवीं सदी की किसी मुग़ल शाही महिला का एकमात्र बचा लेखन माना जाता है।"
 tags: [mughal, gulbadan-begum, humayun, babur, women, persian-literature]
-series: { id: mughal-samrajya-ka-uday, order: 13 }
+series: { id: mughal-samrajya-ka-uday, order: 14 }
 sources:
   - title: "Gulbadan Begum — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gulbadan_Begum

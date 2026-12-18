@@ -3,9 +3,13 @@ title: "The Kaivarta Revolt — The Rise of Divya in Varendra and the Challenge 
 era: madhyakaal
 kab: { start: 1075, end: 1082, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Divya (Divvoka)", "Rudoka", "Bhima", "Mahipala II", "Ramapala", "Sandhyakar Nandi"]
 kahan: ["Varendra (North Bengal)", "Naogaon, Bangladesh", "Dibar Dighi", "Gauda", "Somapura Mahavihara"]
 saar: "In the later eleventh century, during the reign of the Pala king Mahipala II, a major revolt broke out in the Varendra region of north Bengal, led by the Kaivarta chief Divya. Mahipala II was killed in battle, and Varendra remained independent for about a generation under Divya, his brother Rudoka and his nephew Bhima. Ramapala, with the help of feudal chiefs, defeated Bhima and took Varendra back. The main source for these events is Sandhyakar Nandi's 'Ramacharita', and historians still debate whether it was a revolt of feudal lords or of peasants."
+description: "In the late eleventh century the Kaivarta chief Divya defeated the Pala king Mahipala II and held Varendra, until Rampala defeated Bhima and regained it."
+seoTitle: "Kaivarta Revolt: Divya, Varendra and Pala Rule"
 tags: ["pala-dynasty", "bengal", "varendra", "kaivarta", "revolt", "ramacharita"]
 series: { id: harsh-se-tarain, order: 29 }
 sources:

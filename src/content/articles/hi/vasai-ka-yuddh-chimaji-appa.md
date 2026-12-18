@@ -1,11 +1,15 @@
 ---
 title: चिमाजी अप्पा और वसई की घेराबंदी — पुर्तगालियों से उत्तरी कोंकण की मुक्ति
+seoTitle: "वसई का युद्ध 1739: चिमाजी अप्पा और पुर्तगालियों की हार"
 era: madhyakaal
 kab: { start: 1739, month: 5, day: 16 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चिमाजी अप्पा, पेशवा बाजीराव प्रथम, मल्हारराव होलकर, राणोजी शिंदे, शंकरबुवा शिंदे, मानाजी आंग्रे, कैतानो दि सूज़ा परेरा]
 kahan: [वसई (बसीन), ठाणे, साष्टी, अर्नाळा, माहिम, वज्रेश्वरी, गोवा]
 saar: सोलहवीं सदी से वसई (बसीन) उत्तरी कोंकण में पुर्तगाली सत्ता का सबसे बड़ा केंद्र था। 1737 से पेशवा बाजीराव के छोटे भाई चिमाजी अप्पा ने ठाणे, साष्टी, अर्नाळा और माहिम जैसे ठिकाने जीतकर वसई को अलग-थलग कर दिया। फरवरी 1739 से चली कठिन घेराबंदी में मराठों ने बारूदी सुरंगों से दीवारें तोड़ीं और 16 मई 1739 को पुर्तगाली सेना ने सम्मानजनक शर्तों पर आत्मसमर्पण किया। इस जीत से उत्तरी कोंकण का तट मराठों के अधिकार में आ गया।
+description: "वसई की घेराबंदी (फ़रवरी-मई 1739): चिमाजी अप्पा ने सुरंगों से पुर्तगाली क़िला जीता, 16 मई 1739 को आत्मसमर्पण हुआ और उत्तरी कोंकण मराठों के हाथ आया।"
 tags: [maratha, chimaji-appa, vasai, portuguese, konkan, maharashtra, yuddh]
 series: { id: maratha-shakti, order: 28 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Chimaji_Appa
   - title: "Vasai Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vasai_Fort
+  - title: "Battle of Vasai — History Under Your Feet"
+    url: https://historyunderyourfeet.wordpress.com/2020/02/14/battle-of-vasai/
+  - title: "James Grant Duff, A History of the Mahrattas, vol. 1 (1826)"
 image:
   src: /images/lekh/vasai-ka-yuddh-chimaji-appa.webp
   alt: "वसई क़िले का प्रवेश-द्वार: काले पत्थर की ऊँची घुमावदार दीवारें और गोल बुर्ज, बीच में मेहराबदार दरवाज़ा, सामने पत्तीरहित पेड़ की शाखाएँ और दीवार के पास एक छोटा रंगीन देवस्थान"

@@ -1,12 +1,15 @@
 ---
 title: "The Mongol Invasions and the Defence of the Delhi Sultanate (1221–1306)"
-seoTitle: "Mongol Invasions of India (1221–1306)"
 era: madhyakaal
 kab: { start: 1221, end: 1306 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Genghis Khan", "Jalaluddin Mangburni", "Iltutmish", "Balban", "Prince Muhammad", "Jalaluddin Khalji", "Alauddin Khalji", "Zafar Khan", "Malik Kafur"]
 kahan: ["Indus River", "Lahore", "Multan", "Delhi", "Siri", "Amroha", "Ravi River"]
 saar: "In 1221 Genghis Khan's army reached the Indus, and for the next roughly 85 years the Mongols remained the biggest external threat to north-western India. Lahore was plundered in 1241, and in 1299 and 1303 the Mongols reached Delhi. Iltutmish's careful diplomacy, Balban's frontier defence and Alauddin Khalji's huge standing army finally stopped this threat by 1306."
+description: "Genghis Khan's army reached the Indus in 1221, and for some 85 years the Mongols threatened India. Lahore fell in 1241; Delhi's sultans held them off by 1306."
+seoTitle: "Mongol Invasions of India (1221–1306) and Delhi Sultanate"
 tags: ["mongol", "delhi-sultanate", "war", "border-defence", "khalji-dynasty"]
 series: { id: dilli-saltanat-ki-kahani, order: 13 }
 sources:

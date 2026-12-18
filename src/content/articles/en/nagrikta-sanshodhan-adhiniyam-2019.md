@@ -3,6 +3,8 @@ title: "Citizenship (Amendment) Act (CAA) 2019"
 era: adhunik
 kab: { start: 2019, end: 2024, month: 12, day: 11, label: "December 2019 – March 2024" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amit Shah", "Ram Nath Kovind", "Narendra Modi", "Parliament of India", "Supreme Court of India", "Ministry of Home Affairs"]
 kahan: ["New Delhi", "Assam", "Shaheen Bagh", "Jamia Millia Islamia", "Kerala", "West Bengal", "Uttar Pradesh", "Northeast India"]
 saar: "The Citizenship (Amendment) Act 2019 changed the Citizenship Act of 1955 to ease the path to citizenship for Hindu, Sikh, Buddhist, Jain, Parsi and Christian migrants who came to India from Afghanistan, Bangladesh and Pakistan by 31 December 2014. The government called it a humanitarian step for persecuted minorities in neighbouring countries, while critics objected to discrimination on the basis of religion and to its link with the National Register of Citizens. Protests were held across the country against the law; its rules were notified on 11 March 2024."

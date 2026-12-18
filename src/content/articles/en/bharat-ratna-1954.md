@@ -3,9 +3,13 @@ title: The Bharat Ratna and the Padma Awards (1954) — Honours of the Republic
 era: adhunik
 kab: { start: 1954 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Rajendra Prasad", "C. Rajagopalachari", "Sarvepalli Radhakrishnan", "C. V. Raman", "Lal Bahadur Shastri", "Morarji Desai"]
 kahan: ["New Delhi", "Rashtrapati Bhavan"]
 saar: "On 2 January 1954, through a press communique from the President's secretariat, two civilian honours of the country began — the Bharat Ratna and the three-class Padma Vibhushan. The first Bharat Ratna went to C. Rajagopalachari, Sarvepalli Radhakrishnan and C. V. Raman, and in 1955 the Padma Vibhushan was split into three separate awards — the Padma Vibhushan, Padma Bhushan and Padma Shri. These honours were suspended twice, and in 1995 the Supreme Court held that they are not \"titles\" under Article 18 of the Constitution. Today the Padma awards are announced every year on Republic Day."
+description: "The Bharat Ratna and Padma awards began on 2 January 1954. Who got the first Bharat Ratna, how the Padma awards split in 1955, and the 1995 ruling."
+seoTitle: "Bharat Ratna and Padma Awards: Origins in 1954"
 tags: ["awards", "honours", "republic", "constitution", "new-india", "modern"]
 series: { id: naye-bharat-ka-nirman, order: 24 }
 sources:

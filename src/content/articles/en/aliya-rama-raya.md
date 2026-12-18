@@ -3,9 +3,13 @@ title: Aliya Rama Raya — Vijayanagara's Powerful Regent Before Talikota
 era: madhyakaal
 kab: { start: 1484, end: 1565, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aliya Rama Raya", "Krishnadevaraya", "Sadasiva Raya", "Tirumala Deva Raya", "Hussain Nizam Shah I", "Ali Adil Shah I"]
 kahan: ["Vijayanagara (Hampi)", "Talikota", "Rakkasagi-Tangadagi", "Krishna River", "Penukonda"]
 saar: "Aliya Rama Raya was the son-in-law of the Vijayanagara emperor Krishnadevaraya ('aliya' itself means son-in-law). After 1542 he became regent of the young emperor Sadasiva Raya and for about 23 years was the real ruler of the empire. By setting the Deccan sultanates against each other he kept Vijayanagara strong, but angered by this very policy the sultanates united. In the battle of Talikota on 23 January 1565 he was captured and killed, after which the city of Vijayanagara was plundered."
+description: "Aliya Rama Raya, Krishnadevaraya's son-in-law, ruled Vijayanagara in all but name for about 23 years after 1542. His defeat at Talikota in 1565 doomed it."
+seoTitle: "Aliya Rama Raya: Vijayanagara before Talikota"
 tags: ["vijayanagara", "talikota", "south-india", "deccan", "aravidu", "hampi"]
 series: { id: dakshin-ke-rajvansh, order: 26 }
 sources:

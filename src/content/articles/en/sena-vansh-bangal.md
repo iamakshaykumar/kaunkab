@@ -4,9 +4,12 @@ seoTitle: "Sena Dynasty of Bengal"
 era: madhyakaal
 kab: { start: 1096, end: 1230, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Samantasena", "Hemantasena", "Vijayasena", "Ballalasena", "Lakshmanasena", "Jayadeva", "Umapatidhara", "Halayudha", "Bakhtiyar Khalji"]
 kahan: ["Radha (West Bengal)", "Gauda", "Nabadwip (Nadia)", "Vikrampur", "Lakhnauti", "Deopara (Rajshahi)", "Mithila"]
 saar: "The Sena dynasty, which came from Karnataka, replaced the Pala dynasty in the 11th–12th centuries and for the first time brought almost all of Bengal under one rule. Vijayasena laid the foundation of the kingdom, Ballalasena strengthened it, and poets such as Jayadeva graced the court of Lakshmanasena. After Bakhtiyar Khalji's attack on Nadia around 1204, Sena power shrank to East Bengal."
+description: "The Karnataka-born Senas replaced the Palas in the 11th-12th centuries and united most of Bengal; after Bakhtiyar Khalji's raid (c. 1204) they held East Bengal."
 tags: ["sena-dynasty", "bengal", "dynasty", "medieval-india", "sanskrit-literature"]
 series: { id: harsh-se-tarain, order: 33 }
 sources:

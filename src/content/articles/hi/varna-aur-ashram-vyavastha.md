@@ -1,11 +1,15 @@
 ---
 title: वर्ण और आश्रम व्यवस्था — ग्रंथ क्या कहते हैं और समय के साथ क्या बदला
+seoTitle: "वर्ण और आश्रम व्यवस्था: ग्रंथों में क्या है, क्या बदला"
 era: prachin
 kab: { start: -1000, end: 300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सत्यकाम जाबाल, गौतम बुद्ध, मनु, पैट्रिक ओलिवेल, ज्योतिबा फुले, भीमराव आंबेडकर]
 kahan: [सप्त-सिंधु, गंगा घाटी, मगध, कोसल]
 saar: वर्ण व्यवस्था समाज को ब्राह्मण, क्षत्रिय, वैश्य और शूद्र — चार वर्गों में बाँटने का एक सैद्धांतिक ढाँचा था, जबकि आश्रम व्यवस्था मनुष्य के जीवन को ब्रह्मचर्य, गृहस्थ, वानप्रस्थ और संन्यास में बाँटती थी। ऋग्वेद में चार वर्णों का उल्लेख केवल पुरुष सूक्त में मिलता है, जिसे कई विद्वान बाद की रचना मानते हैं; धर्मसूत्रों और मनुस्मृति तक आते-आते नियम कठोर हुए। बौद्ध-जैन ग्रंथों, उपनिषदों की कुछ कथाओं और भक्ति संतों ने जन्म-आधारित ऊँच-नीच पर सवाल भी उठाए। वर्ण एक ग्रंथीय आदर्श था, जबकि ज़मीन पर हज़ारों जातियाँ थीं — इतिहासकार इन दोनों का अंतर समझने पर ज़ोर देते हैं।
+description: "वर्ण और आश्रम व्यवस्था: ऋग्वेद के पुरुषसूक्त से धर्मसूत्रों और मनुस्मृति तक ग्रंथ क्या कहते हैं, और समय के साथ तथा व्यवहार में क्या बदला।"
 tags: [varna, ashram, samaj, vaidik-kaal, dharmashastra]
 series: { id: vaidik-se-magadh, order: 8 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Ashrama_(stage)
   - title: "Purusha Sukta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Purusha_Sukta
+  - title: "Patrick Olivelle (trans.), Manu's Code of Law: A Critical Edition and Translation of the Manava-Dharmasastra (Oxford University Press, 2005)"
+  - title: "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin, 2002)"
 image:
   src: /images/lekh/varna-aur-ashram-vyavastha.webp
   alt: "मैक्स मूलर के मुद्रित ऋग्वेद संस्करण का एक पृष्ठ — दसवें मंडल का पुरुष सूक्त (10.90), पहली दो ऋचाएँ और सायण का संस्कृत भाष्य, देवनागरी में"

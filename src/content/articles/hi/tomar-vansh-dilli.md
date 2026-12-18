@@ -3,9 +3,12 @@ title: तोमर और दिल्ली — अनंगपाल, ला�
 era: madhyakaal
 kab: { start: 736, end: 1152, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अनंगपाल प्रथम, अनंगपाल द्वितीय, विग्रहराज चतुर्थ (बीसलदेव), विबुध श्रीधर, पृथ्वीराज चौहान, अलेक्ज़ेंडर कनिंघम]
 kahan: [ढिल्लिका (दिल्ली), लालकोट, महरौली, "अनंगपुर (फ़रीदाबाद, हरियाणा)", सूरजकुंड, हरियाणा]
 saar: "तोमर वंश ने लगभग आठवीं से बारहवीं सदी तक आज के दिल्ली और हरियाणा के क्षेत्र पर शासन किया, पहले प्रतिहारों के सामंत के रूप में और बाद में स्वतंत्र रूप से। परंपरा के अनुसार अनंगपाल तोमर ने ढिल्लिका (दिल्ली) बसाई और ग्यारहवीं सदी के मध्य में लालकोट नाम का क़िला बनवाया, जिसे दिल्ली का पहला ज्ञात क़िलाबंद नगर माना जाता है। बारहवीं सदी के मध्य में शाकंभरी के चाहमान (चौहान) राजा विग्रहराज चतुर्थ ने दिल्ली पर अधिकार कर लिया। तोमरों के इतिहास का बड़ा हिस्सा भाट-परंपरा और कुछ गिने-चुने अभिलेखों पर टिका है, इसलिए कई बातें आज भी विवादित हैं।"
+description: "तोमर वंश और दिल्ली: अनंगपाल, ढिल्लिका की स्थापना, लालकोट (11वीं सदी) और चाहमानों के हाथों पतन; कितना इतिहास है और कितनी चारण-परंपरा।"
 tags: [tomar-vansh, dilli, anangpal, lalkot, mehrauli, haryana]
 series: { id: harsh-se-tarain, order: 10 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Qila_Rai_Pithora
   - title: "Iron pillar of Delhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi
+  - title: "Anangpal II and the building of Lal Kot — Haryana.com"
+    url: https://www.haryana.com/history/anangpal-ii-lal-kot
+  - title: "Tomar dynasty founded: Dhillika and the Hariyana country — Haryana.com"
+    url: https://www.haryana.com/history/tomar-dynasty-founding-dhillika
 image:
   src: /images/lekh/tomar-vansh-dilli.webp
   alt: "महरौली में लालकोट की पत्थर की प्राचीर के अवशेष, घनी हरियाली के पार दूर क़ुतुब मीनार दिखाई दे रही है"

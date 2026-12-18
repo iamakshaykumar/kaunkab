@@ -4,9 +4,12 @@ seoTitle: "Gargi, Maitreyi: Women Scholars of Vedic Age"
 era: prachin
 kab: { start: -1500, end: -500, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gargi Vachaknavi", "Maitreyi", "Lopamudra", "Ghosha", "Yajnavalkya", "Agastya", "King Janaka", "Kakshivan"]
 kahan: ["Videha (Mithila)", "Sapta Sindhu (Punjab region)", "Vidarbha (in the Mahabharata story)"]
 saar: "Vedic texts contain the names of some women who were regarded as seers of mantras (rishikas) or as 'brahmavadinis' who discussed the knowledge of Brahman. The Rigveda has hymns in the names of Lopamudra and Ghosha, while in the Brihadaranyaka Upanishad Gargi asks Yajnavalkya profound questions and Maitreyi asks for the knowledge of immortality instead of wealth. These examples are exceptional, and historians debate the condition of ordinary women at that time."
+description: "Women scholars of the Vedic age: who Gargi, Maitreyi, Lopamudra and Ghosha were, where the texts mention them, and what historians say about them."
 tags: ["vedic-period", "upanishad", "rigveda", "women", "philosophy"]
 series: { id: vaidik-se-magadh, order: 4 }
 sources:
@@ -18,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Lopamudra
   - title: "Ghosha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ghosha
+  - title: "Patrick Olivelle (trans.), The Early Upanisads: Annotated Text and Translation (Oxford University Press, 1998)"
+  - title: "Stephanie W. Jamison and Joel P. Brereton (trans.), The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)"
 image:
   src: /images/lekh/vaidik-naariyan-gargi-maitreyi.webp
   alt: "A coloured modern relief figure of Gargi on a round blue plaque in the Uchchaith Bhagwati temple complex — a woman in a green-and-red sari with one finger raised in a questioning pose, with 'Gargi' written below in Devanagari script; trees and parked motorcycles behind"

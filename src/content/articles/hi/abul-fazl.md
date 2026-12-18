@@ -3,11 +3,14 @@ title: अबुल फ़ज़ल — अकबरनामा और आई�
 era: madhyakaal
 kab: { start: 1551, end: 1602 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अबुल फ़ज़ल, शेख़ मुबारक, फ़ैज़ी, अकबर, शहज़ादा सलीम (जहाँगीर), वीरसिंह देव बुंदेला, अब्दुल क़ादिर बदायूँनी]
 kahan: [आगरा, फ़तेहपुर सीकरी, दक्कन, नरवर, आंतरी (मध्य प्रदेश)]
 saar: अकबर के दरबारी इतिहासकार और सलाहकार अबुल फ़ज़ल ने 'अकबरनामा' और उसका तीसरा खंड 'आईन-ए-अकबरी' लिखा, जो मुग़ल शासन-व्यवस्था का सबसे विस्तृत समकालीन विवरण है। 1602 में दक्कन से लौटते समय शहज़ादे सलीम की प्रेरणा पर उनकी हत्या कर दी गई।
+description: "अबुल फ़ज़ल अकबर के दरबारी इतिहासकार थे, जिन्होंने अकबरनामा और आईन-ए-अकबरी लिखी। 1602 में दक्कन से लौटते समय शहज़ादे सलीम के इशारे पर उनकी हत्या हुई।"
 tags: [mughal-samrajya, akbar, itihas-lekhan, farsi-sahitya, navratna, abul-fazl]
-series: { id: mughal-samrajya-ka-uday, order: 22 }
+series: { id: mughal-samrajya-ka-uday, order: 23 }
 sources:
   - title: "Abu'l-Fazl ibn Mubarak — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abu%27l-Fazl_ibn_Mubarak

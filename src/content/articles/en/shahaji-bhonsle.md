@@ -4,9 +4,12 @@ seoTitle: "Shahaji Bhonsle: Father of Shivaji"
 era: madhyakaal
 kab: { start: 1594, end: 1664, month: 3, day: 15 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shahaji Bhonsle", "Maloji Bhonsle", "Jijabai", "Malik Ambar", "Shivaji", "Sambhaji (Shahaji's eldest son)", "Venkoji (Ekoji)"]
 kahan: ["Ahmednagar", "Pune", "Shivneri", "Mahuli", "Bijapur", "Bengaluru", "Hodigere"]
 saar: "Shahaji Bhonsle (1594–1664) was among the most influential Maratha commanders of the 17th-century Deccan. He served Ahmednagar, the Mughals and Bijapur, made a last attempt to save the Nizam Shahi, and from the jagir of Bengaluru established almost independent power in Karnataka. It was in his Pune jagir that his son Shivaji laid the foundation of swarajya."
+description: "Shahaji Bhonsle (1594-1664), a powerful Maratha commander, served Ahmednagar, the Mughals and Bijapur; his son Shivaji began swarajya in the Pune jagir."
 tags: ["maratha", "deccan", "ahmednagar", "bijapur", "adilshahi", "shivaji"]
 series: { id: maratha-shakti, order: 1 }
 sources:

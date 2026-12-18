@@ -4,7 +4,7 @@ description: "From the rock paintings of Bhimbetka to the farming of Mehrgarh an
 order: 1
 ---
 
-This series traces the human story in the subcontinent from the rock shelters of Bhimbetka, whose oldest paintings are dated to about 10,000 BCE, to the megalithic graves of South India, a tradition that lasted into the early centuries CE. Its twelve parts follow the move from foraging to farming, then to cities, and then to regional village cultures.
+This series traces the human story in the subcontinent from the rock shelters of Bhimbetka, whose oldest paintings are dated to about 10,000 BCE, to the megalithic graves of South India, a tradition that lasted into the early centuries CE. Its parts follow the move from foraging to farming, then to cities, and then to regional village cultures.
 
 It opens at [Bhimbetka](/en/lekh/bhimbetka-shailchitra/) and moves to [Mehrgarh](/en/lekh/mehrgarh/), one of South Asia's oldest farming villages, whose traditional starting date of about 7000 BCE is still argued over. Neolithic sites from Burzahom in Kashmir to the ash mounds of the south show that farming took hold in different regions at different times.
 

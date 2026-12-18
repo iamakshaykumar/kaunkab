@@ -1,11 +1,15 @@
 ---
 title: "Rukhmabai's Case — Child Marriage, the Courts and the Age of Consent Act (1891)"
+seoTitle: "Rukhmabai Case (1884-91): Verdict and Age of Consent Act"
 era: adhunik
 kab: { start: 1884, end: 1891 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rukhmabai", "Dadaji Bhikaji", "Jayantibai", "Sakharam Arjun", "Behramji Malabari", "Phulmoni Dasi", "Andrew Scoble", "Bal Gangadhar Tilak"]
 kahan: ["Bombay", "Calcutta", "London", "Edinburgh", "Surat", "Rajkot"]
 saar: "Rukhmabai (1864–1955) was married at the age of 11, but when she grew up she refused to live with her husband. In 1884 her husband Dadaji Bhikaji sued for 'restitution of conjugal rights'; in 1887 the court ordered her to go to her husband or face six months in jail, but she said she would rather go to jail. This case, and the death in 1889 of ten-year-old Phulmoni Dasi, sparked a nationwide debate on child marriage, after which the Age of Consent Act of 1891 was passed. Rukhmabai went on to become a doctor and treated women for 35 years."
+description: "Rukhmabai's case (1884-1888): a child bride chose jail over returning to her husband. The row led to the Age of Consent Act 1891, and she later became a doctor."
 tags: ["rukhmabai", "age-of-consent-act", "child-marriage", "womens-rights", "law", "bombay", "reform"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 46 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Age_of_Consent_Act,_1891
   - title: "Behramji Malabari — Wikipedia"
     url: https://en.wikipedia.org/wiki/Behramji_Malabari
+  - title: "Dr Rukhmabai Raut: Life, Court Case and Legacy — Rukhmabai Initiatives"
+    url: https://rukhmabai.com/dr-rukhmabai-raut/
+  - title: "Sudhir Chandra, Enslaved Daughters: Colonialism, Law and Women's Rights (Oxford University Press, 1998)"
 image:
   src: /images/lekh/rukhmabai-mukadma.webp
   alt: "An oval black-and-white picture mounted on a blue card, showing Rukhmabai seated on a chair with the end of her sari over her shoulder; below, in English, is written 'Dr. Rukhma Bai 1864-1955, A pioneer medical woman of India'"

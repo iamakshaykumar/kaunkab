@@ -3,9 +3,13 @@ title: Operation Trident — The Indian Navy's Strike on Karachi (1971)
 era: adhunik
 kab: { start: 1971, end: 1971 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Commander Babru Bhan Yadav", "Admiral S. M. Nanda", "Captain G. M. Hiranandani", "Crews of INS Nirghat, Nipat and Veer"]
 kahan: ["Karachi", "Arabian Sea", "Okha", "Mumbai"]
 saar: "During the 1971 India-Pakistan war, on the night of 4-5 December, the Indian Navy's small missile boats — INS Nipat, Nirghat and Veer — attacked near Karachi harbour. The Pakistani destroyer PNS Khaibar, the minesweeper PNS Muhafiz and the ammunition-carrying ship MV Venus Challenger were sunk, and the oil storage at Keamari caught fire. India suffered no losses. Navy Day is celebrated every year on 4 December in its memory."
+description: "On the night of 4–5 December 1971 Indian Navy missile boats struck Karachi harbour. PNS Khaibar and two other ships sank, and India suffered no losses."
+seoTitle: "Operation Trident 1971: Indian Navy's Attack on Karachi"
 tags: ["navy", "war", "pakistan", "karachi", "bangladesh", "military"]
 series: { id: badalta-bharat, order: 38 }
 sources:

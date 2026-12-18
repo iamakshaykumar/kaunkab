@@ -3,9 +3,13 @@ title: रानी पद्मिनी और जायसी का 'पद�
 era: madhyakaal
 kab: { start: 1540, end: 1589, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मलिक मुहम्मद जायसी, रानी पद्मिनी, रतनसेन, अलाउद्दीन ख़िलजी, गोरा-बादल, हेमरतन, जेम्स टॉड, अमीर ख़ुसरो]
 kahan: [चित्तौड़गढ़, "जायस (अमेठी)", सिंहल द्वीप, दिल्ली, अराकान]
 saar: रानी पद्मिनी की प्रसिद्ध कथा सबसे पहले सूफ़ी कवि मलिक मुहम्मद जायसी के अवधी महाकाव्य 'पद्मावत' में मिलती है, जो लगभग 1540 में, यानी 1303 के चित्तौड़ घेरे के दो सौ से अधिक वर्ष बाद लिखा गया। अलाउद्दीन ख़िलजी और चित्तौड़ के राजा रत्नसिंह ऐतिहासिक व्यक्ति हैं, पर समकालीन लेखक पद्मिनी का उल्लेख नहीं करते, इसलिए अधिकांश इतिहासकार उन्हें साहित्यिक पात्र मानते हैं। जायसी के बाद यह कथा राजस्थानी, फ़ारसी, बांग्ला और अंग्रेज़ी रचनाओं में बार-बार नए रूप में लिखी गई और राजपूत शौर्य तथा राष्ट्रीय भावना का प्रतीक बन गई। यह लेख कविता, उसके बदलते रूपों और इतिहास से उसके संबंध को समझाता है।
+description: "रानी पद्मिनी की कथा जायसी के 'पद्मावत' (लगभग 1540) में मिलती है, 1303 के चित्तौड़ घेरे के दो सौ वर्ष बाद; जानिए इतिहास और किंवदंती का अंतर।"
+seoTitle: "रानी पद्मिनी और पद्मावत (1540): इतिहास या किंवदंती?"
 tags: [padmavat, jayasi, padmini, chittorgarh, awadhi, legend, sufi-literature]
 series: { id: kshetriya-shaktiyan, order: 27 }
 sources:
@@ -15,6 +19,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Rani_Padmini
   - title: "Malik Muhammad Jayasi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Malik_Muhammad_Jayasi
+  - title: "Tracing the Many Lives of Rani Padmavati through Oral Narratives — Confluence: Journal of Indian Dynamics and Cultural Studies (CJIDS)"
+    url: https://cjids.in/volume-iii-2019/tracing-the-many-lives-of-rani-padmavati-through-oral-narratives/tracing-the-many-lives-of-rani-padmavati-through-oral-narratives/
+  - title: "Hazariprasad Dwivedi, Jayasi and His Padmavat (1956) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.429816
+  - title: "Mahomed Kasim Ferishta, History of the Rise of the Mahomedan Power in India (trans. J. Briggs) — Internet Archive"
+    url: https://archive.org/details/history-of-the-rise-of-the-mahomedan-power-in-india-vol.-1
 image:
   src: /images/lekh/padmavat-aur-rani-padmini.webp
   alt: "लगभग 1765 का लघुचित्र 'राजकुमारी पद्मावती': पीली पोशाक और गहनों में सजी एक स्त्री खिड़की पर बैठी है, पीछे ताखों में बोतलें और फलों की थालियाँ, चारों ओर लाल फूलदार किनारा"

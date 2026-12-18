@@ -4,9 +4,12 @@ seoTitle: "Anglo-Sikh Wars (1845–1849)"
 era: adhunik
 kab: { start: 1845, end: 1849 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharaja Duleep Singh", "Maharani Jind Kaur", "Lal Singh", "Tej Singh", "Diwan Mulraj", "Sher Singh Attariwala", "Lord Hardinge", "Lord Dalhousie", "Hugh Gough"]
 kahan: ["Lahore", "Mudki", "Ferozeshah", "Sobraon", "Multan", "Chillianwala", "Gujrat (Punjab)"]
 saar: "Two wars were fought, in 1845–46 and 1848–49, between the Sikh kingdom, weakened after Maharaja Ranjit Singh's death, and the East India Company. After the second war, in 1849, Punjab was annexed to the Company's dominions and the child Maharaja Duleep Singh was removed from the throne."
+description: "After the Anglo-Sikh Wars of 1845 to 1846 and 1848 to 1849, the Company annexed Punjab in 1849 and the child Maharaja Duleep Singh was removed from the throne."
 tags: ["sikh-empire", "punjab", "british-rule", "east-india-company", "war", "ranjit-singh"]
 series: { id: sikh-itihas, order: 24 }
 sources:

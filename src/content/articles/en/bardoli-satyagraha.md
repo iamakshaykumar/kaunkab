@@ -3,9 +3,12 @@ title: "The Bardoli Satyagraha (1928)"
 era: adhunik
 kab: { start: 1928, month: 2, day: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vallabhbhai Patel", "Mahatma Gandhi", "Narhari Parikh", "Ravishankar Vyas", "Mohanlal Pandya", "Maniben Patel"]
 kahan: ["Bardoli taluka (Surat district, Gujarat)", "Bombay"]
 saar: "In 1928 the farmers of Bardoli taluka in Gujarat refused to pay the enhanced land revenue. This disciplined, non-violent struggle under Vallabhbhai Patel, which lasted about six months, forced the government to order an inquiry, and it was here that the women began to call Patel 'Sardar'."
+description: "In 1928 the farmers of Bardoli, Gujarat, refused enhanced land revenue. Under Vallabhbhai Patel, six months of non-violence forced an official inquiry."
 tags: ["satyagraha", "peasant-movement", "sardar-patel", "gujarat", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 13 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Chandragupta II Vikramaditya (c. 380–415 CE)"
 era: prachin
 kab: { start: 380, end: 415, circa: true, label: "c. 380–415 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta II", "Samudragupta", "Dattadevi", "Ramagupta", "Dhruvadevi", "Kuberanaga", "Prabhavatigupta", "Virasena", "Amrakardava", "Kumaragupta I"]
 kahan: ["Pataliputra", "Ujjain", "Udayagiri (Vidisha)", "Sanchi", "Malwa", "Gujarat", "Mehrauli (Delhi)"]
 saar: Chandragupta II, son of Samudragupta, ruled from about 380 to 415 CE. He defeated the Shaka satraps of western India and added Gujarat and Malwa to the Gupta empire, issued silver coins and took the title 'Vikramaditya'. The Udayagiri caves and the Iron Pillar of Delhi are famous marks of his time.
+description: "Chandragupta II (c. 380-415 CE) defeated the Shaka satraps, annexed Gujarat and Malwa, and took the title Vikramaditya. The Gupta empire at its peak."
 tags: ["gupta", "empire", "shaka", "inscription", "udayagiri", "iron-pillar"]
 series: { id: maurya-se-gupta, order: 25 }
 sources:

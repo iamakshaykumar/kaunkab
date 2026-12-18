@@ -3,9 +3,13 @@ title: Asanga and Vasubandhu — Two Brothers and the Yogachara Philosophy
 era: prachin
 kab: { start: 330, end: 480, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Asanga", "Vasubandhu", "Maitreya", "Paramartha", "Xuanzang", "Unkei"]
 kahan: ["Purushapura (Peshawar)", "Gandhara", "Kashmir", "Ayodhya", "Nalanda", "Kofuku-ji (Nara, Japan)"]
 saar: "Asanga and Vasubandhu were two half-brothers of the 4th–5th century whom tradition links to Purushapura (today's Peshawar) in Gandhara. Asanga gave systematic form to the 'Yogachara' branch of Mahayana Buddhism, and Vasubandhu, earlier the famous author of works such as the Abhidharmakosha, became a Yogacharin under his elder brother's influence. The central idea of Yogachara is that the world we experience appears only within consciousness. This philosophy travelled through Nalanda to China, Tibet and Japan."
+seoTitle: "Asanga and Vasubandhu: Yogachara Brothers"
+description: "Asanga and Vasubandhu were 4th-5th century half-brothers. Asanga systematised the Yogachara school; Vasubandhu first wrote works like the Abhidharmakosha."
 tags: ["buddhism", "philosophy", "yogachara", "gandhara", "gupta", "nalanda"]
 series: { id: prachin-gyan-aur-kala, order: 21 }
 sources:

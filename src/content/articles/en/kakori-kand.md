@@ -3,9 +3,12 @@ title: The Kakori Train Action (1925)
 era: adhunik
 kab: { start: 1925, end: 1927, month: 8, day: 9 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ram Prasad Bismil", "Ashfaqulla Khan", "Rajendra Lahiri", "Thakur Roshan Singh", "Chandrashekhar Azad", "Sachindranath Sanyal"]
 kahan: ["Kakori (Lucknow)", "Shahjahanpur", "Gorakhpur", "Faizabad", "Gonda", "Allahabad (Naini)"]
 saar: "On 9 August 1925 revolutionaries of the Hindustan Republican Association stopped a train at Kakori near Lucknow and seized the government treasury. After the trial, Bismil, Ashfaqulla, Lahiri and Roshan Singh were hanged in December 1927."
+description: "On 9 August 1925 revolutionaries held up a train at Kakori and seized government cash. Bismil, Ashfaqulla, Lahiri and Roshan Singh were hanged in 1927."
 tags: ["freedom-struggle", "revolution", "hra", "bismil"]
 series: { id: krantikari-andolan, order: 14 }
 sources:

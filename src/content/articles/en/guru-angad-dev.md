@@ -1,12 +1,15 @@
 ---
 title: Guru Angad Dev — Gurmukhi, Langar and Khadur Sahib
-seoTitle: "Guru Angad Dev: Gurmukhi, Langar, Khadur Sahib"
 era: madhyakaal
 kab: { start: 1539, end: 1552 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Angad Dev (Bhai Lehna)", "Guru Nanak Dev", "Mata Khivi", "Guru Amar Das", "Dasu", "Datu"]
 kahan: ["Matte di Sarai (Muktsar)", "Khadur Sahib", "Kartarpur", "Goindwal"]
 saar: "In 1539 Guru Nanak Dev chose his devoted disciple Bhai Lehna, rather than his own sons, as his successor, and he came to be called Guru Angad Dev. From Khadur Sahib he led the Sikh community until 1552 — he gave order to the Gurmukhi script, organised langar and preserved the hymns of Guru Nanak."
+description: "Chosen by Guru Nanak in 1539, Guru Angad Dev led the Sikhs from Khadur Sahib till 1552, standardising Gurmukhi, organising langar and preserving Nanak's hymns."
+seoTitle: "Guru Angad Dev: Gurmukhi, Langar, Khadur Sahib"
 tags: ["sikh-history", "sikh-gurus", "gurmukhi", "langar", "khadur-sahib", "guru-angad-dev"]
 series: { id: sikh-itihas, order: 2 }
 sources:

@@ -3,9 +3,13 @@ title: "Vande Bharat Express — From 'Train 18' to India's First Indigenous Sem
 era: adhunik
 kab: { start: 2019, month: 2, day: 15 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sudhanshu Mani", "Narendra Modi", "Piyush Goyal", "Integral Coach Factory"]
 kahan: ["Chennai", "New Delhi", "Varanasi", "Kota–Sawai Madhopur section", "Katra"]
 saar: "The Vande Bharat Express is the first semi-high-speed train made in India, built as 'Train 18' in about 18 months by the Integral Coach Factory in Chennai under its general manager Sudhanshu Mani. It has no separate locomotive; motors are fitted in coaches throughout the train. Prime Minister Narendra Modi flagged off the first Vande Bharat on the New Delhi–Varanasi route on 15 February 2019. Today more than eighty such trains run, although their average speed on old tracks and their fares remain subjects of debate."
+seoTitle: "Vande Bharat Express (2019): Train 18 Story"
+description: "Vande Bharat Express, India's first indigenous semi-high-speed train, was built as 'Train 18' by Chennai's ICF in about 18 months, with no separate engine."
 tags: ["railways", "vande-bharat", "make-in-india", "transport", "technology", "twenty-first-century"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 43 }
 sources:

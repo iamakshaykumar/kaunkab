@@ -3,9 +3,12 @@ title: अवध का विलय (1856) — वाजिद अली शा
 era: adhunik
 kab: { start: 1856, month: 2 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [वाजिद अली शाह, लॉर्ड डलहौज़ी, जेम्स आउट्रम, विलियम स्लीमन, बेगम हज़रत महल, बिरजिस क़द्र]
 kahan: [लखनऊ, अवध, कलकत्ता, मटियाबुर्ज]
 saar: फ़रवरी 1856 में गवर्नर-जनरल लॉर्ड डलहौज़ी ने 'कुशासन' का आरोप लगाकर अवध के नवाब वाजिद अली शाह को गद्दी से हटा दिया और अवध को ईस्ट इंडिया कंपनी के राज्य में मिला लिया। अवध पचास साल से कंपनी का सहयोगी था और उसकी सेना का ख़र्च उठाता रहा था, इसलिए इस विलय से दरबार, ज़मींदारों और अवध से आए सिपाहियों में गहरा रोष फैला। वाजिद अली शाह कलकत्ता के मटियाबुर्ज में बस गए और वहाँ लखनऊ की संस्कृति को फिर से बसाया। अगले ही साल 1857 में अवध विद्रोह का सबसे बड़ा केंद्र बना।
+description: "1856 में लॉर्ड डलहौज़ी ने अवध का विलय किया और नवाब वाजिद अली शाह को हटाया। कारण, मटियाबुर्ज का निर्वासन और 1857 के विद्रोह से संबंध।"
 tags: [company-raj, awadh, lucknow, wajid-ali-shah, dalhousie, "1857-pristhbhumi"]
 series: { id: company-raj, order: 46 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Oudh_State
   - title: "Begum Hazrat Mahal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal
+  - title: "Nawabi Legacy of Splendour and Culture — Sahapedia"
+    url: http://www.sahapedia.org/nawabi-legacy-splendour-and-culture
+  - title: "Begum Hazrat Mahal: A Revolutionary Queen — Live History India"
+    url: https://www.livehistoryindia.com/story/people/begum-hazrat-mahal-a-revolutionary-queen
 image:
   src: /images/lekh/awadh-vilay-1856.webp
   alt: "अवध के अंतिम नवाब वाजिद अली शाह का अंडाकार उत्कीर्ण चित्र: रत्न-जड़ित मुकुट, गले में मोतियों की कई लड़ियाँ और कढ़ाईदार अंगरखा पहने, एक हाथ गद्दी पर टिकाए बैठे"

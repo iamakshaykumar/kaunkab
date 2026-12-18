@@ -4,6 +4,8 @@ seoTitle: "Trinity of Carnatic Music"
 era: adhunik
 kab: { start: 1762, end: 1847, label: "1762 – 1847" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tyagaraja", "Muthuswami Dikshitar", "Syama Sastri", "Sonti Venkataramanayya", "Chidambaranatha Yogi", "Raja Serfoji II"]
 kahan: ["Tiruvarur", "Tiruvaiyaru", "Thanjavur (Tanjore)", "Ettayapuram", "Tiruttani", "Varanasi", "Kaveri river"]
 saar: "In the late eighteenth and early nineteenth centuries, three great musicians lived in the Thanjavur region of Tamil Nadu: Syama Sastri, Tyagaraja and Muthuswami Dikshitar. All three were born in Tiruvarur. Through thousands of compositions they gave Carnatic classical music the form that is still sung on stage today, which is why they are called the 'Trinity of Carnatic music'."
@@ -19,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Muthuswami_Dikshitar
   - title: "Syama Sastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syama_Sastri
+  - title: "Music: Karnatak — Encyclopedia.com"
+    url: https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/music-karnatak
+  - title: "Tanjavur and the Performing Arts: Interview with Rama Kausalya — Sahapedia"
+    url: https://www.sahapedia.org/tanjavur-and-the-performing-arts-interview-rama-kausalya
 image:
   src: /images/lekh/karnatak-sangeet-trimurti.webp
   alt: "Three Indian postage stamps: left, Syama Sastri holding a tanpura (1985); centre, Tyagaraja (1961); right, Muthuswami Dikshitar playing the veena (1976)"

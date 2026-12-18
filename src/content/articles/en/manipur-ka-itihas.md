@@ -3,9 +3,13 @@ title: "Manipur (Kangleipak) — The Cheitharol Kumbaba, Pamheiba and Bhagyachan
 era: madhyakaal
 kab: { start: 1467, end: 1798 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nongda Lairen Pakhangba", "Kiyamba", "Khagemba", "Pamheiba (Garib Niwaz)", "Shantidas Adhikari", "Bhagyachandra (Ching-Thang Khomba)", "Rajeswar Singha"]
 kahan: ["Manipur", "Kangla", "Imphal", "Ava (Burma)", "Assam", "Murshidabad"]
 saar: "The old name of the Manipur valley was Kangleipak, where the Meitei kings of the Ningthouja dynasty ruled from Kangla in Imphal. Their court chronicle, the 'Cheitharol Kumbaba', dates its beginning to 33 CE, but its regular records are considered reliable only from the late fifteenth century. In the eighteenth century King Pamheiba (Garib Niwaz) made Vaishnavism the state religion and fought wars with Burma. His grandson Bhagyachandra withstood a Burmese invasion, regained the kingdom and gave shape to the tradition of the Manipuri Ras Lila."
+description: "History of Manipur (Kangleipak): the Cheitharol Kumbaba chronicle, King Pamheiba's Vaishnava state religion and Burma wars, and Bhagyachandra's reign."
+seoTitle: "Manipur (Kangleipak) History: Cheitharol Kumbaba, Pamheiba"
 tags: ["manipur", "kangleipak", "meitei", "vaishnavism", "raslila", "northeast"]
 series: { id: kshetriya-shaktiyan, order: 20 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Pamheiba
   - title: "Bhagyachandra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhagyachandra
+  - title: "T. C. Hodson, The Meitheis (1908) — Internet Archive"
+    url: https://archive.org/details/TheMeitheis
 image:
   src: /images/lekh/manipur-ka-itihas.webp
   alt: "Remains of the old royal palace in the Kangla complex, Imphal: tall round brick pillars and, behind them, a red-brick building with a domed roof"

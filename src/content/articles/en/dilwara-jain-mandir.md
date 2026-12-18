@@ -4,9 +4,12 @@ seoTitle: "Dilwara Jain Temples, Mount Abu"
 era: madhyakaal
 kab: { start: 1031, end: 1230, label: "From 1031 CE (Vimala Vasahi) to 1230 CE (Luna Vasahi)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vimala Shah", "Bhima I", "Vastupala", "Tejapala", "Viradhavala Vaghela"]
 kahan: ["Dilwara (Mount Abu, Sirohi district, Rajasthan)", "Anahilavada Patan"]
 saar: "The five Shvetambara Jain temples of Dilwara at Mount Abu in Rajasthan are famous for their fine carving in white marble. The oldest of them, the Vimala Vasahi (c. 1031 CE), was built by Vimala Shah, minister of the Chaulukya king Bhima I, and the Luna Vasahi (1230 CE) by the minister brothers Vastupala and Tejapala of the Vaghela ruler."
+description: "The five Svetambara Jain temples of Dilwara at Mount Abu are famed for marble carving. Read the history of Vimala Vasahi (c. 1031 CE) and Luna Vasahi (1230 CE)."
 tags: ["temple", "architecture", "jainism", "rajasthan", "solanki-dynasty"]
 series: { id: mandir-sthapatya, order: 15 }
 sources:

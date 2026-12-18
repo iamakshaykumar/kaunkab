@@ -1,11 +1,15 @@
 ---
 title: महेंद्रवर्मन प्रथम — नाटककार पल्लव राजा और चट्टानों में बने मंदिर
+seoTitle: "महेंद्रवर्मन प्रथम: पल्लव राजा, मत्तविलास, शैलकृत मंदिर"
 era: prachin
 kab: { start: 590, end: 630, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महेंद्रवर्मन प्रथम, सिंहविष्णु, नरसिंहवर्मन प्रथम, पुलकेशिन द्वितीय, अप्पर (तिरुनावुक्करसर)]
 kahan: [काँचीपुरम, मंडगपट्टु, महेंद्रवाडी, मामंडूर, पल्लावरम, तिरुचिरापल्ली, पुल्ललूर]
 saar: पल्लव राजा महेंद्रवर्मन प्रथम (लगभग 590–630 ई.) ने काँची से राज करते हुए युद्ध के साथ-साथ कला और साहित्य में भी नाम कमाया। उन्होंने संस्कृत का हास्य नाटक 'मत्तविलास प्रहसन' लिखा और तमिल प्रदेश में चट्टानें काटकर मंदिर बनाने की परंपरा शुरू की, जिसका प्रमाण मंडगपट्टु का प्रसिद्ध अभिलेख है। बादामी के चालुक्य राजा पुलकेशिन द्वितीय से उनका संघर्ष हुआ। परंपरा के अनुसार वे शैव संत अप्पर के प्रभाव में जैन धर्म छोड़कर शैव बने।
+description: "पल्लव राजा महेंद्रवर्मन प्रथम (लगभग 590–630): नाटक 'मत्तविलास प्रहसन', चट्टान काटकर बने मंदिर, पुलकेशिन द्वितीय से संघर्ष और शैव धर्म की ओर झुकाव।"
 tags: [pallava, mahendravarman, kanchipuram, sanskrit-natak, gufa-mandir, tamilnadu]
 series: { id: prachin-dakshin-bharat, order: 22 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Mattavilasa_Prahasana
   - title: "Pulakeshin II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pulakeshin_II
+  - title: "G. Jouveau-Dubreuil, Pallava Antiquities (Internet Archive)"
+    url: https://archive.org/details/pallavaantiquiti00jouv
+  - title: "R. Gopalan, History of the Pallavas of Kanchi (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.530018
 image:
   src: /images/lekh/mahendravarman-pallava.webp
   alt: "मंडगपट्टु में विशाल ग्रेनाइट चट्टान में कटा पल्लव गुफा-मंदिर, जिसके अग्रभाग में चौकोर खंभे और दोनों ओर द्वारपालों की उभरी मूर्तियाँ हैं"

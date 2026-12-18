@@ -3,9 +3,13 @@ title: Bina Das — Shots at the Governor in the Convocation Hall (1932)
 era: adhunik
 kab: { start: 1911, end: 1986, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bina Das", "Beni Madhab Das", "Kalyani Das", "Stanley Jackson", "Hassan Suhrawardy", "Kamala Dasgupta", "Jatish Chandra Bhowmick"]
 kahan: ["Krishnanagar", "Calcutta", "University of Calcutta", "Midnapore Jail", "Rishikesh"]
 saar: "On 6 February 1932, at the convocation of the University of Calcutta, 21-year-old student Bina Das fired five shots at the Governor of Bengal, Stanley Jackson, but none of them hit him. In court she said she had no personal enmity against the Governor, but was opposing the system he represented. She was sentenced to nine years' rigorous imprisonment. After her release she was active in the Congress, was jailed again in the Quit India Movement and after independence became a member of the Bengal legislature."
+description: "On 6 February 1932, 21-year-old Bina Das fired five shots at the Governor of Bengal at Calcutta University's convocation. Read her trial and statement."
+seoTitle: "Bina Das: Shots at the Governor of Bengal (1932)"
 tags: ["revolutionary", "women", "bengal", "kolkata", "freedom-struggle"]
 series: { id: krantikari-andolan, order: 27 }
 sources:

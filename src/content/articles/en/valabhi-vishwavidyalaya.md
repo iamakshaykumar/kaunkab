@@ -4,9 +4,12 @@ seoTitle: "Valabhi: Maitraka Capital, Centre of Learning"
 era: prachin
 kab: { start: 475, end: 776, circa: true, label: "c. 475 – 776 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhattarka", "Dhruvasena I", "Dhruvasena II", "Gunamati", "Sthiramati", "Yijing", "Xuanzang", "Devardhigani Kshamashramana"]
 kahan: ["Valabhi (Vallabhipur, Bhavnagar district, Gujarat)", "Saurashtra", "Nalanda"]
 saar: "Around 475 CE, Bhattarka, a general of the Guptas, founded the Maitraka dynasty in Saurashtra, with Valabhi as its capital. During this kingdom, which lasted three centuries, Valabhi became a major port city and a famous centre of Buddhist learning, which the Chinese traveller Yijing compared to Nalanda."
+description: "About 475 CE Bhattarka founded the Maitraka dynasty in Saurashtra. Its capital Valabhi became a port and a Buddhist learning centre Yijing likened to Nalanda."
 tags: ["education", "buddhism", "gujarat", "jainism", "maitraka", "gupta"]
 series: { id: prachin-gyan-aur-kala, order: 15 }
 sources:

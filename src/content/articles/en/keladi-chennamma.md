@@ -3,9 +3,12 @@ title: "Keladi Chennamma — The Queen Who Sheltered Rajaram"
 era: madhyakaal
 kab: { start: 1672, end: 1696, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Keladi Chennamma", "Somashekara Nayaka", "Basavappa Nayaka", "Chhatrapati Rajaram", "Aurangzeb", "Chikka Devaraja Wodeyar"]
 kahan: ["Keladi", "Ikkeri", "Bidanur (Nagara)", "Sagara", "Jinji", "Kundapur"]
 saar: "Keladi Chennamma was the queen of the Keladi Nayaka kingdom of Karnataka, who took charge of the government after the death of her husband Somashekara Nayaka and ruled from about 1672 to 1696. In 1689, when Shivaji's younger son Rajaram was fleeing the Mughals towards Jinji, Chennamma gave him shelter and sent him on safely. Aurangzeb's army then marched on Keladi, but the queen's forces resisted stoutly and in the end the kingdom survived through a settlement."
+description: "Queen Chennamma ruled Keladi from about 1672 to 1696. In 1689 she sheltered Rajaram, Shivaji's son, fleeing the Mughals, and stood up to Aurangzeb's forces."
 tags: ["keladi", "karnataka", "chennamma", "rajaram", "aurangzeb", "women-rulers"]
 series: { id: kshetriya-shaktiyan, order: 40 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Hammir Dev and the Siege of Ranthambore (1301)"
 era: madhyakaal
 kab: { start: 1283, end: 1301, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hammir Dev Chauhan", "Jaitra Singh", "Alauddin Khalji", "Jalaluddin Khalji", "Ulugh Khan", "Nusrat Khan", "Muhammad Shah (Mongol)", "Ratipal", "Ranmal", "Rangdevi", "Amir Khusrau", "Nayachandra Suri"]
 kahan: ["Ranthambore (Sawai Madhopur, Rajasthan)", "Jhain", "Malwa", "Delhi", "Hindowat Valley"]
 saar: Hammir Dev, the Chauhan king of Ranthambore (c. 1283–1301), stood firm against the Khalji sultans of Delhi. Jalaluddin Khalji's attacks failed, but after Hammir gave shelter to rebel Mongol soldiers in 1299, Alauddin Khalji besieged Ranthambore. After months of siege, famine and the desertion of his own commanders, Hammir died in a last battle in July 1301 and the fort passed to the Sultanate.
+description: "Hammir Dev Chauhan and the siege of Ranthambore: shelter given to Mongol rebels, Alauddin Khalji's attack and the fall of the fort in July 1301."
 tags: ["hammir-dev", "ranthambore", "chauhan-dynasty", "alauddin-khilji", "delhi-sultanate", "rajasthan", "rajput"]
 series: { id: kshetriya-shaktiyan, order: 4 }
 sources:
@@ -16,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1301)
   - title: "Ranthambore Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ranthambore_Fort
+  - title: "Hill Forts of Rajasthan — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/247
+  - title: "K. S. Lal, History of the Khaljis, 1290-1320 (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.98691
 image:
   src: /images/lekh/hammir-dev-ranthambore.webp
   alt: "Ranthambore Fort seen from the forest of Ranthambore National Park: a long stone rampart and round bastions spread along the top of a high rocky hill, with dry bushes and green trees below"

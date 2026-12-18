@@ -4,6 +4,8 @@ seoTitle: "Mangalyaan (2013–14): India's Mars Mission"
 era: adhunik
 kab: { start: 2013, end: 2014, month: 11, day: 5, label: "5 November 2013 – 24 September 2014" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["K. Radhakrishnan", "Mylswamy Annadurai", "S. Arunan", "Ritu Karidhal", "Nandini Harinath", "Manmohan Singh", "Narendra Modi", "ISRO"]
 kahan: ["Sriharikota (Andhra Pradesh)", "Satish Dhawan Space Centre", "ISTRAC (Bengaluru)", "Indian Deep Space Network (Byalalu)", "Mars"]
 saar: "On 5 November 2013 ISRO launched the Mars Orbiter Mission (Mangalyaan) from Sriharikota on the PSLV-C25 rocket. After a journey of about 300 days it reached Mars orbit on 24 September 2014. With this India became the first country to reach Mars on its first attempt and the first Asian country to do so. Built at a low cost of about 450 crore rupees, the spacecraft was designed for six months but kept working for about eight years."

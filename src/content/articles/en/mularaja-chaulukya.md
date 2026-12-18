@@ -3,9 +3,13 @@ title: Mularaja — Founding the Chaulukya (Solanki) Kingdom at Anahilapataka
 era: madhyakaal
 kab: { start: 941, end: 996, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mularaja", "Samantasimha", "Raji and Liladevi", "Graharipu", "Lakha Phulani", "Vigraharaja II", "Barapa", "Chamundaraja", "Merutunga", "Hemachandra"]
 kahan: ["Anahilapataka (Patan)", "Siddhpur", "Saurashtra", "Kutch", "Lata", "Gujarat"]
 saar: "In about 941 CE Mularaja displaced Samantasimha, the last king of the Chavda dynasty, and founded the Chaulukya or Solanki dynasty at Anahilapataka (present-day Patan). By fighting the rulers of Saurashtra, Kutch and Lata he strengthened his rule in north Gujarat. He was a Shaiva but also a patron of Jain temples. The dynasty he founded went on ruling Gujarat for about three hundred years."
+description: "Around 941 CE Mularaja ousted the Chavda king Samantasimha and founded the Chaulukya (Solanki) dynasty at Anahilapataka (Patan), which ruled Gujarat for 300 years."
+seoTitle: "Mularaja: Founder of Chaulukya (Solanki) Dynasty"
 tags: ["solanki", "chaulukya", "gujarat", "patan", "dynasty", "medieval"]
 series: { id: harsh-se-tarain, order: 22 }
 sources:

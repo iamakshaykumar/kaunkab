@@ -1,12 +1,15 @@
 ---
 title: Nath Panth — Matsyendranath, Gorakhnath and the Tradition of Hatha Yoga
-seoTitle: "Nath Panth: Gorakhnath and Hatha Yoga"
 era: madhyakaal
 kab: { start: 1000, end: 1300, circa: true, label: "c. 11th–13th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Adinath (Shiva)", "Matsyendranath (Machhandarnath)", "Gorakhnath", "Kabir", "Namdev"]
 kahan: ["Gorakhpur (Uttar Pradesh)", "Maharashtra", "Nepal", "Punjab", "Rajasthan"]
 saar: The Nath Panth is an ancient tradition of Shaiva yogis, which regards Shiva as 'Adinath' and Matsyendranath and Gorakhnath as its early gurus. Organised between about the 11th and 13th centuries, this tradition left a deep mark on hatha yoga, the vernacular 'bani' and the saints of the Bhakti movement.
+description: "The Nath Panth is a Shaiva yogi tradition revering Matsyendranath and Gorakhnath. Organised c. 11th–13th centuries, it shaped hatha yoga and the bhakti saints."
+seoTitle: "Nath Panth: Matsyendranath, Gorakhnath, Hatha Yoga"
 tags: ["nath-panth", "gorakhnath", "hatha-yoga", "shaiva", "yoga", "bhakti-movement", "saint-tradition"]
 series: { id: bhakti-aur-sufi, order: 6 }
 sources:

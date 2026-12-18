@@ -3,9 +3,13 @@ title: "The Shulba Sutras — Baudhayana, Altar Geometry and the 'Pythagorean' R
 era: prachin
 kab: { start: -800, end: -300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Baudhayana", "Apastamba", "Katyayana", "Manava", "George Thibaut", "A. Seidenberg"]
 kahan: ["Kuru-Panchala region", "Kaushambi", "Panjal, Kerala"]
 saar: "The Shulba Sutras are texts that give the rules for building fire altars for Vedic sacrifices, and they contain India's oldest written geometry. The oldest of them is the Baudhayana Shulba Sutra, thought to date from about 800 to 500 BCE. It contains the rule for the diagonal of a rectangle that is today called the 'Pythagorean theorem', as well as a value of the square root of 2 correct to five decimal places. These texts state rules but give no proofs, and scholars disagree about their date and ultimate origin."
+description: "The Shulba Sutras give Vedic altar rules and India's oldest geometry; the Baudhayana text (c. 800-500 BCE) has the diagonal rule and the value of root 2."
+seoTitle: "Shulba Sutras: Baudhayana, Altar Geometry, Diagonal Rule"
 tags: ["mathematics", "geometry", "shulba-sutras", "baudhayana", "vedic-age", "history-of-science"]
 series: { id: vaidik-se-magadh, order: 11 }
 sources:

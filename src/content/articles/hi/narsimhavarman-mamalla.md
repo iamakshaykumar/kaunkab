@@ -3,9 +3,12 @@ title: नरसिंहवर्मन प्रथम 'मामल्ल' �
 era: prachin
 kab: { start: 630, end: 668, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [नरसिंहवर्मन प्रथम, महेंद्रवर्मन प्रथम, पुलकेशिन द्वितीय, परंजोति (सिरुत्तोंडर), मानवर्मा, ह्वेनसांग, विक्रमादित्य प्रथम]
 kahan: [काँचीपुरम, "वातापी (बादामी)", मणिमंगलम, मामल्लपुरम, श्रीलंका]
 saar: पल्लव राजा नरसिंहवर्मन प्रथम (लगभग 630–668 ई.) ने अपने पिता महेंद्रवर्मन की हार का बदला लेते हुए 642 ई. में चालुक्यों की राजधानी वातापी (बादामी) पर क़ब्ज़ा किया, जिसके बाद उन्हें 'वातापीकोंड' कहा गया। इस अभियान का नेतृत्व सेनापति परंजोति ने किया और इसी दौरान चालुक्य राजा पुलकेशिन द्वितीय की संभवतः मृत्यु हुई। बादामी की चट्टान पर आज भी उनका विजय-अभिलेख है। 'मामल्ल' (महान मल्ल) उपाधि से ही समुद्र-तट के नगर मामल्लपुरम का नाम पड़ा।
+description: "पल्लव राजा नरसिंहवर्मन प्रथम 'मामल्ल' (लगभग 630–668 ई.) ने 642 ई. में वातापी जीतकर पुलकेशिन द्वितीय से पिता की हार का बदला लिया और महाबलीपुरम का विकास कराया।"
 tags: [pallava, narasimhavarman, vatapi, badami, chalukya, kanchipuram, tamilnadu]
 series: { id: prachin-dakshin-bharat, order: 24 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Paranjothi
   - title: "Badami — Wikipedia"
     url: https://en.wikipedia.org/wiki/Badami
+  - title: "Group of Monuments at Mahabalipuram — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/249
+  - title: "A. H. Longhurst, Pallava Architecture: Intermediate or Mamalla Period — Internet Archive"
+    url: https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM9k0Iy.TVA_BOK_0009006
 image:
   src: /images/lekh/narsimhavarman-mamalla.webp
   alt: "बादामी में चट्टान पर खुदा नरसिंहवर्मन प्रथम का पल्लव अभिलेख, जिसकी घिसी हुई पंक्तियाँ नारंगी-भूरे बलुआ पत्थर पर दिखती हैं"

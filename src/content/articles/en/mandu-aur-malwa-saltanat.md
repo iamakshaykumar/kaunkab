@@ -1,12 +1,14 @@
 ---
 title: "Mandu and the Malwa Sultanate — The Story of 'Shadiabad'"
-seoTitle: "Mandu and the Malwa Sultanate (1401–1562)"
 era: madhyakaal
 kab: { start: 1401, end: 1562 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dilawar Khan Ghuri", "Hoshang Shah", "Mahmud Khalji", "Ghiyasuddin Khalji", "Mahmud Khalji II", "Baz Bahadur", "Rupmati", "Adham Khan"]
 kahan: ["Mandu (Dhar district)", "Dhar", "Sarangpur", "Ujjain", "Malwa, Madhya Pradesh"]
 saar: "In 1401 Dilawar Khan Ghuri made Malwa a sultanate independent of Delhi, and his son Hoshang Shah set up the capital at Mandu, on a plateau of the Vindhya mountains. The Ghuri and Khalji sultans built structures here such as the Jahaz Mahal, Hoshang Shah's tomb and the Jami Masjid. By 1562 Malwa had become fully part of the Mughal Empire."
+description: "Dilawar Khan Ghuri made Malwa independent in 1401 and Hoshang Shah made Mandu the capital. The Jahaz Mahal survives; Malwa joined the Mughals by 1562."
 tags: ["sultanate-period", "malwa", "mandu", "madhya-pradesh", "architecture", "regional-sultanate"]
 series: { id: kshetriya-shaktiyan, order: 8 }
 sources:

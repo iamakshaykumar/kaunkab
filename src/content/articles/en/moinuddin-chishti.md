@@ -1,12 +1,15 @@
 ---
 title: "Khwaja Moinuddin Chishti — Ajmer and the Chishti Order in India"
-seoTitle: "Khwaja Moinuddin Chishti of Ajmer"
 era: madhyakaal
 kab: { start: 1192, end: 1236, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khwaja Moinuddin Chishti", "Khwaja Usman Harooni", "Qutbuddin Bakhtiyar Kaki", "Baba Farid", "Akbar"]
 kahan: ["Ajmer (Rajasthan)", "Sistan", "Lahore", "Delhi"]
 saar: Khwaja Moinuddin Chishti, a Sufi saint who came and settled in Ajmer in the late 12th century, laid the firm foundation of the Chishti order in India. Because of his simplicity, service to the poor and doors open to all, he was called 'Gharib Nawaz', and since his death in 1236 the dargah at Ajmer has for centuries been a centre of faith for people of every religion.
+description: "Khwaja Moinuddin Chishti settled in Ajmer in the late 12th century and strengthened the Chishti order. He died in 1236; his dargah draws people of all faiths."
+seoTitle: "Khwaja Moinuddin Chishti: Ajmer Dargah, Chishti Order"
 tags: ["sufi", "chishti-order", "ajmer", "religion", "bhakti-sufi"]
 series: { id: bhakti-aur-sufi, order: 11 }
 sources:

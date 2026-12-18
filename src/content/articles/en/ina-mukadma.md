@@ -1,12 +1,15 @@
 ---
 title: The Red Fort Trials of the Indian National Army (1945–46)
-seoTitle: "INA Red Fort Trials (1945–46)"
 era: adhunik
 kab: { start: 1945, end: 1946, month: 11, day: 5 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Nawaz Khan", "Prem Kumar Sahgal", "Gurbaksh Singh Dhillon", "Bhulabhai Desai", "Jawaharlal Nehru", "Tej Bahadur Sapru", "Asaf Ali", "Kailash Nath Katju", "Claude Auchinleck", "Abdul Rashid"]
 kahan: ["Red Fort (Delhi)", "Calcutta"]
 saar: "After the Second World War the British held courts-martial in the Red Fort in Delhi against the officers of Subhas Chandra Bose's Indian National Army (INA). In the first trial, which began on 5 November 1945, Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon were charged with 'waging war against the King'. They were sentenced, but under heavy public pressure all three were released in January 1946."
+description: "At the Red Fort trials (from 5 November 1945) INA officers Shah Nawaz, Sahgal and Dhillon were court-martialled, but public pressure freed them in January 1946."
+seoTitle: "INA Red Fort Trials (1945–46)"
 tags: ["ina-trials", "azad-hind-fauj", "red-fort", "freedom-struggle", "subhas-chandra-bose"]
 series: { id: azadi-ki-raah, order: 51 }
 sources:

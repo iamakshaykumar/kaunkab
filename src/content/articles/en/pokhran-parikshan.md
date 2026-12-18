@@ -3,9 +3,12 @@ title: The Pokhran Nuclear Tests (1974 and 1998)
 era: adhunik
 kab: { start: 1974, end: 1998, month: 5, day: 18, label: "18 May 1974 and 11–13 May 1998" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Raja Ramanna", "Homi Sethna", "Atal Bihari Vajpayee", "A. P. J. Abdul Kalam", "R. Chidambaram"]
 kahan: ["Pokhran Test Range (Jaisalmer, Rajasthan)", "Trombay (Mumbai)"]
 saar: "On 18 May 1974 India carried out its first nuclear test at Pokhran in Rajasthan, code-named 'Smiling Buddha', which the government described as a 'peaceful nuclear explosion'. On 11 and 13 May 1998, by carrying out five more tests under 'Operation Shakti', India declared itself a nuclear-weapon state, drawing sharp reactions from around the world."
+description: "India held its first nuclear test, 'Smiling Buddha', at Pokhran on 18 May 1974, and declared itself a nuclear-weapon state after Operation Shakti in May 1998."
 tags: ["independent-india", "pokhran", "nuclear-test", "defence", "foreign-policy", "barc"]
 series: { id: badalta-bharat, order: 16 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Ahmad Shah Abdali's Invasions (1748–1767)"
 era: madhyakaal
 kab: { start: 1748, end: 1767 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ahmad Shah Abdali (Durrani)", "Nader Shah", "Alamgir II", "Najib ud-Daula", "Timur Shah", "Sadashivrao Bhau", "Jahan Khan", "Mu'in-ul-Mulk"]
 kahan: ["Kandahar", "Lahore", "Multan", "Delhi", "Mathura", "Vrindavan", "Panipat", "Kup (near Malerkotla, Punjab)", "Amritsar"]
 saar: "Ahmad Shah Abdali, who became leader of the Afghans after Nader Shah's assassination in 1747, invaded India repeatedly between 1748 and 1767. He annexed Punjab and Multan to his empire, plundered Delhi, Mathura and Vrindavan in 1757, defeated the Marathas in the Third Battle of Panipat in 1761 and carried out a massacre of the Sikhs in 1762. Even so, he could not found a lasting state in India."
+description: "Ahmad Shah Abdali raided India repeatedly between 1748 and 1767: the sack of Delhi, Panipat in 1761, the 1762 Sikh massacre, and why he built no empire here."
 tags: ["afghan", "mughal", "maratha", "sikh", "punjab", "delhi", "invasion"]
 series: { id: maratha-shakti, order: 29 }
 sources:
@@ -18,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Third_Battle_of_Panipat
   - title: "Vadda Ghallughara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vadda_Ghallughara
+  - title: "Third Battle of Panipat (1761) — Panipat district administration"
+    url: https://panipat.gov.in/third-battle/
+  - title: "Three Battles of Panipat that changed the course of Indian history — Scroll.in"
+    url: https://scroll.in/article/754691/pictures-three-battles-of-panipat-that-changed-the-course-of-indian-history
 image:
   src: /images/lekh/ahmadshah-abdali-ke-akraman.webp
   alt: "Miniature portrait of Ahmad Shah Abdali, c. 1757 — a black-bearded ruler facing right, in a striped jewelled turban, yellow robe and strings of pearls, against a green background with a floral border"

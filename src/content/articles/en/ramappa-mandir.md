@@ -4,9 +4,12 @@ seoTitle: "Ramappa Temple: Kakatiya Art (1213 CE)"
 era: madhyakaal
 kab: { start: 1213, label: "1213 CE (foundation inscription)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Recherla Rudra", "Kakatiya king Ganapatideva", "Sculptor Ramappa (according to tradition)"]
 kahan: ["Palampet (Mulugu district, Telangana)", "Ramappa Lake", "Warangal"]
 saar: "The Rudreshwara temple at Palampet village in Telangana, famous as the 'Ramappa Temple', was built in 1213 CE by Recherla Rudra, general of the Kakatiya king Ganapatideva. Famous for its fine sculpture, lightweight bricks that float on water and earthquake-resistant foundation, the temple became a UNESCO World Heritage Site on 25 July 2021."
+description: "The Ramappa temple at Palampet, Telangana, was built in 1213 CE by Recherla Rudra. Known for fine sculpture, it became a UNESCO World Heritage Site in 2021."
 tags: ["temple", "architecture", "kakatiya-dynasty", "telangana", "world-heritage"]
 series: { id: mandir-sthapatya, order: 22 }
 sources:

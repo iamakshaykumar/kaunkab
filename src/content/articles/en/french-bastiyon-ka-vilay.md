@@ -1,12 +1,15 @@
 ---
 title: "The Merger of the French Settlements with India — From Chandannagar to Puducherry"
-seoTitle: "Merger of French India with India (1954–1962)"
 era: adhunik
 kab: { start: 1954, end: 1962, month: 11, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Edouard Goubert", "Kewal Singh", "Stanislas Ostroróg"]
 kahan: ["Chandannagar", "Pondicherry", "Karaikal", "Mahe", "Yanam", "Kizhoor (Puducherry)"]
 saar: "After independence, five French settlements remained in India. After a referendum in 1949, Chandannagar became part of India de facto in 1950 and de jure in 1952. Pondicherry, Karaikal, Mahe and Yanam were handed over to India de facto on 1 November 1954 after the Kizhoor vote of 18 October 1954, while the legal transfer was completed on 16 August 1962."
+description: "Chandannagar joined India in 1950 (legally 1952); Pondicherry, Karaikal, Mahe and Yanam followed in 1954, with legal transfer completed on 16 August 1962."
+seoTitle: "Merger of French India with India (1954–1962)"
 tags: ["french-india", "puducherry", "chandannagar", "colonialism", "independent-india", "merger", "kizhoor"]
 series: { id: naye-bharat-ka-nirman, order: 21 }
 sources:

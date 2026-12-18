@@ -3,9 +3,13 @@ title: "INS Vikrant (2022) — India's First Home-Built Aircraft Carrier"
 era: adhunik
 kab: { start: 2009, end: 2022 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Rajnath Singh", "Admiral R. Hari Kumar", "Cochin Shipyard Limited", "Warship Design Bureau"]
 kahan: ["Kochi", "Kerala", "Arabian Sea"]
 saar: "INS Vikrant is the first aircraft carrier designed and built in India; it was built by Cochin Shipyard and commissioned into the Navy by Prime Minister Narendra Modi in Kochi on 2 September 2022. About 262 metres long with a displacement of around 43,000 tonnes, the ship is said to have about 76 per cent indigenous content. It was named after the first Vikrant of 1961, which played an important role in the 1971 war. A new naval ensign (Nishaan) was also unveiled at the same ceremony."
+description: "INS Vikrant, India's first home-built aircraft carrier, was built by Cochin Shipyard and commissioned on 2 September 2022. Read its specifications and history."
+seoTitle: "INS Vikrant (2022): India's First Indigenous Carrier"
 tags: ["nausena", "ins-vikrant", "aircraft-carrier", "kochi", "raksha", "ikkisvi-sadi"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 15 }
 sources:

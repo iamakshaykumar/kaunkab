@@ -3,9 +3,13 @@ title: "The Statue of Unity — Sardar Patel's Statue, the Tallest in the World 
 era: adhunik
 kab: { start: 2018, month: 10, day: 31 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sardar Vallabhbhai Patel", "Narendra Modi", "Ram V. Sutar", "Larsen & Toubro"]
 kahan: ["Sadhu Bet", "Narmada River", "Kevadia (Ekta Nagar), Narmada district", "Sardar Sarovar Dam", "Gujarat"]
 saar: "The Statue of Unity is a 182-metre statue of Sardar Vallabhbhai Patel standing on Sadhu Bet island in the Narmada River in Gujarat, facing the Sardar Sarovar Dam. Prime Minister Narendra Modi dedicated it to the nation on 31 October 2018, Patel's birth anniversary. Larsen & Toubro built it to a design by sculptor Ram V. Sutar. It is the tallest statue in the world and has become a major tourist centre, but its cost and the land of local Adivasis also sparked debate."
+description: "The Statue of Unity is a 182-metre statue of Sardar Patel on Sadhu Bet island in the Narmada, dedicated on 31 October 2018 and the tallest statue in the world."
+seoTitle: "Statue of Unity (2018): Sardar Patel's 182 m Statue"
 tags: ["sardar-patel", "gujarat", "narmada", "statue", "tourism", "twenty-first-century"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 39 }
 sources:

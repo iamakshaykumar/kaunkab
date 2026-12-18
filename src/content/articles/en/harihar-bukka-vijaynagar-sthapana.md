@@ -3,9 +3,12 @@ title: "Harihara and Bukka — The Founding of Vijayanagara (1336)"
 era: madhyakaal
 kab: { start: 1336, end: 1377 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Harihara I", "Bukka Raya I", "Sangama", "Vidyaranya", "Veera Ballala III", "Kumara Kampana", "Gangadevi", "Muhammad bin Tughluq"]
 kahan: ["Vijayanagara", "Anegondi", "Kampili", "Tungabhadra River", "Sringeri", "Madurai"]
 saar: "In 1336 the brothers Harihara and Bukka of the Sangama family laid the foundation of a new kingdom on the bank of the Tungabhadra river, which later became the Vijayanagara Empire. The old dynasties of the south had been broken by the invasions of the Delhi Sultanate, and this new power rose in that vacuum. Historians disagree about the brothers' origins and about the role of the sage Vidyaranya. By Bukka's time the kingdom had spread over the Hoysala territory, the Madurai Sultanate and the coastal regions."
+description: "Harihara and Bukka founded Vijayanagara on the Tungabhadra in 1336: the Sangama family, debates on their origin, Vidyaranya's role and the early expansion."
 tags: ["vijayanagara", "sangama", "harihara", "bukka", "hampi", "karnataka", "delhi-sultanate", "vidyaranya"]
 series: { id: dakshin-ke-rajvansh, order: 20 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bukka_Raya_I
   - title: "Vijayanagara Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vijayanagara_Empire
+  - title: "Robert Sewell, A Forgotten Empire (Vijayanagar) — Project Gutenberg"
+    url: https://www.gutenberg.org/ebooks/3310
+  - title: "Group of Monuments at Hampi — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/241
 image:
   src: /images/lekh/harihar-bukka-vijaynagar-sthapana.webp
   alt: "A small open four-pillared granite pavilion on Hemakuta hill at Hampi, through which can be seen in the distance the tall gopuram of the Virupaksha temple, the temple's red-and-white striped walls and rocky hills behind"

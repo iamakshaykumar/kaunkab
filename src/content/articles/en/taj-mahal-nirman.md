@@ -3,9 +3,12 @@ title: The Construction of the Taj Mahal
 era: madhyakaal
 kab: { start: 1632, end: 1653, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Jahan", "Mumtaz Mahal", "Ustad Ahmad Lahori"]
 kahan: ["Agra (bank of the Yamuna)", "Burhanpur", "Makrana"]
 saar: "The Mughal emperor Shah Jahan had the Taj Mahal built at Agra on the bank of the Yamuna in memory of his wife Mumtaz Mahal. In this construction, which began around 1632 and continued into the 1650s, thousands of craftsmen created the most famous building of Mughal architecture out of white marble, inlaid stones and beautiful calligraphy."
+description: "Shah Jahan built the Taj Mahal at Agra on the Yamuna for Mumtaz Mahal. Work ran from about 1632 into the 1650s, using white marble, inlay and calligraphy."
 tags: ["mughal-empire", "architecture", "agra", "world-heritage", "shah-jahan"]
 series: { id: mughal-shikhar-aur-patan, order: 10 }
 sources:

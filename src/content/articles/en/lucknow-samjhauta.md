@@ -3,9 +3,12 @@ title: "The Lucknow Pact (1916)"
 era: adhunik
 kab: { start: 1916, month: 12, day: 29 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bal Gangadhar Tilak", "Muhammad Ali Jinnah", "Ambica Charan Mazumdar", "Annie Besant"]
 kahan: ["Lucknow"]
 saar: "In December 1916 at Lucknow the Congress and the Muslim League put forward a joint demand for constitutional reforms, in which the Congress accepted separate electorates for Muslims. At the same session the moderates and extremists came together on one platform again after nine years."
+description: "In 1916 at Lucknow the Congress and Muslim League made a joint reform demand; Congress accepted separate electorates. Moderates and extremists reunited."
 tags: ["freedom-struggle", "congress", "muslim-league", "tilak", "jinnah", "hindu-muslim-unity"]
 series: { id: azadi-ki-raah, order: 1 }
 sources:

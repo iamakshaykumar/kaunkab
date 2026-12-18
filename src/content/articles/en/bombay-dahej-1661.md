@@ -3,9 +3,13 @@ title: "Bombay as Dowry — Catherine of Braganza and the English Gain a New Por
 era: madhyakaal
 kab: { start: 1661, end: 1668 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Catherine of Braganza", "Charles II", "Humphrey Cooke", "George Oxenden", "Gerald Aungier", "Siddi Yakut Khan"]
 kahan: ["Bombay (Mumbai)", "Portugal", "England", "Surat", "Bassein (Vasai)", "Tangier"]
 saar: "On 23 June 1661 the marriage treaty between King Charles II of England and the Portuguese princess Catherine of Braganza was signed, and as part of her dowry England received Tangier and the islands of Bombay. Because of the reluctance of Portuguese officials, the English could take possession of Bombay only in 1665. In 1668 Charles handed the island to the East India Company for a rent of just 10 pounds a year. Under governors such as Gerald Aungier this small island began to grow into a trading centre and eventually became today's metropolis of Mumbai."
+seoTitle: "How Bombay Became English: Dowry of 1661, Lease of 1668"
+description: "Bombay passed to England in 1661 as Catherine of Braganza's dowry, was occupied in 1665 and leased to the East India Company in 1668 for 10 pounds a year."
 tags: ["company-raj", "mumbai", "bombay", "east-india-company", "portugal", "maharashtra"]
 series: { id: company-raj, order: 6 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/History_of_Bombay_under_British_rule
   - title: "Catherine of Braganza — Wikipedia"
     url: https://en.wikipedia.org/wiki/Catherine_of_Braganza
+  - title: "Portugal gifted Bombay to Britain in 1661 — Scroll.in"
+    url: https://scroll.in/article/940976/portugal-gifted-bombay-to-britain-in-1661-so-why-did-a-portuguese-militia-stay-behind
+  - title: "History — Mumbai City district website"
+    url: https://mumbaicity.gov.in/en/history/
 image:
   src: /images/lekh/bombay-dahej-1661.webp
   alt: "Oil painting: Catherine of Braganza's departure from the harbour of Lisbon in 1662 — a domed palace and fort wall on the left, large sailing ships with flags flying and small boats on the water"

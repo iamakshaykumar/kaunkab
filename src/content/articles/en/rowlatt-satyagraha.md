@@ -3,9 +3,12 @@ title: "The Rowlatt Act and the Rowlatt Satyagraha (1919)"
 era: adhunik
 kab: { start: 1919, month: 4, day: 6 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Sidney Rowlatt", "Muhammad Ali Jinnah", "Madan Mohan Malaviya", "Mazharul Haque", "Swami Shraddhanand", "Saifuddin Kitchlew", "Dr. Satyapal"]
 kahan: ["Delhi", "Bombay", "Ahmedabad", "Amritsar", "Palwal (Punjab, now Haryana)"]
 saar: "In March 1919 the British government passed the Rowlatt Act, despite the opposition of Indian members, with provisions such as detention without trial. In protest Gandhi launched the first all-India satyagraha, and on 6 April 1919 there was a strike across the country. When violence broke out, Gandhi suspended the movement on 18 April."
+description: "The Rowlatt Act (March 1919) allowed detention without trial. Gandhi led the first all-India satyagraha, with a strike on 6 April, suspending it on 18 April."
 tags: ["rowlatt-act", "satyagraha", "gandhi", "hartal", "freedom-struggle", "british-rule"]
 series: { id: azadi-ki-raah, order: 5 }
 sources:

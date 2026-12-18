@@ -4,6 +4,8 @@ seoTitle: "Manmohan Singh: From Economist to PM"
 era: adhunik
 kab: { start: 1991, end: 2014, label: "1991 (Finance Minister) – 2014 (end of term as Prime Minister)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Manmohan Singh", "P. V. Narasimha Rao", "Sonia Gandhi", "Gursharan Kaur", "George W. Bush"]
 kahan: ["Gah (Punjab, now in Pakistan)", "Chandigarh", "Cambridge", "Oxford", "New Delhi"]
 saar: "Dr. Manmohan Singh (1932–2024) was a renowned economist who served as Governor of the Reserve Bank and Deputy Chairman of the Planning Commission. As Finance Minister in 1991 he launched economic liberalisation, and from 2004 to 2014 he was Prime Minister of India for ten years. His tenure saw major steps such as MGNREGA, the Right to Information, the Right to Education and the India–US nuclear deal. He died on 26 December 2024 at the age of 92."

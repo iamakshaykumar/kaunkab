@@ -1,11 +1,15 @@
 ---
 title: "The Founding of the IITs — From the Hijli Detention Camp to India's First Institute of Technology"
+seoTitle: "How IITs Began: IIT Kharagpur, Hijli Camp, 1951"
 era: adhunik
 kab: { start: 1951, end: 1961 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nalini Ranjan Sarkar", "Bidhan Chandra Roy", "Jawaharlal Nehru", "Maulana Abul Kalam Azad", "Jnan Chandra Ghosh"]
 kahan: ["Kharagpur", "Hijli", "Kolkata", "Bombay", "Madras", "Kanpur", "Delhi"]
 saar: "To train engineers for industry and science after independence, the Sarkar Committee of 1946 recommended higher technical institutions on the model of MIT. From this, the first Indian Institute of Technology (IIT) began at Kharagpur, in the building that had once been the British Hijli Detention Camp; Maulana Azad formally inaugurated it on 18 August 1951. A 1956 law made it an institution of national importance, and between 1958 and 1961 new IITs opened in Bombay, Madras, Kanpur and Delhi."
+description: "How the IITs began: the 1946 Sarkar Committee, the first IIT at Hijli, Kharagpur (1951), the 1956 Act and the later IITs at Bombay, Madras, Kanpur and Delhi."
 tags: ["iit", "education", "science", "kharagpur", "nehru", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 18 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Hijli_Detention_Camp
   - title: "Jnan Chandra Ghosh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Jnan_Chandra_Ghosh
+  - title: "About IIT Kharagpur (history) — IIT Kharagpur"
+    url: https://www.iitkgp.ac.in/about-iitkgp
 image:
   src: /images/lekh/iit-ki-sthapana.webp
   alt: "The Hijli Shaheed Bhavan of IIT Kharagpur: a long white two-storey building with arched verandas and a tall white tower bearing the letters 'IIT', behind tall palm trees and a green lawn"

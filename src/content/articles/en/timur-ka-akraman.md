@@ -3,9 +3,12 @@ title: Timur's Invasion — The Sack of Delhi in 1398
 era: madhyakaal
 kab: { start: 1398, month: 12, day: 17 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Timur", "Nasir-ud-din Mahmud Shah Tughlaq", "Mallu Iqbal", "Pir Muhammad", "Khizr Khan"]
 kahan: ["Delhi", "Multan", "Tulamba", "Bhatner", "Samarkand"]
 saar: "In December 1398, Timur, the conqueror of Central Asia, defeated the army of the weakened Tughlaq Sultanate near Delhi and plundered the city for several days. This invasion laid Delhi waste and hastened the disintegration of the Delhi Sultanate."
+description: "In December 1398 Timur beat the Tughlaq army near Delhi and plundered the city for days. The invasion laid Delhi waste and sped the Sultanate's decline."
 tags: ["delhi-sultanate", "tughlaq-dynasty", "invasion", "battle", "central-asia"]
 series: { id: dilli-saltanat-ki-kahani, order: 24 }
 sources:

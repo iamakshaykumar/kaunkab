@@ -3,9 +3,12 @@ title: Tipu Sultan and the Anglo-Mysore Wars
 era: adhunik
 kab: { start: 1782, end: 1799 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tipu Sultan", "Hyder Ali", "Lord Cornwallis", "Lord Wellesley"]
 kahan: ["Srirangapatna (Karnataka)", "Mysore", "Devanahalli", "Mangalore"]
 saar: "Tipu Sultan, son of Hyder Ali, became ruler of Mysore in 1782 and for about two decades was the firmest opponent of the East India Company. With his death on 4 May 1799 while defending Srirangapatna, the way was opened for the British in South India."
+description: "Tipu Sultan, son of Hyder Ali, ruled Mysore from 1782 and fought the East India Company for two decades. He died defending Srirangapatna on 4 May 1799."
 tags: ["battle", "british-rule", "mysore", "south-india"]
 series: { id: company-raj, order: 18 }
 sources:

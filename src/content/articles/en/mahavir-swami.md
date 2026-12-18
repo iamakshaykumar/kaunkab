@@ -1,12 +1,15 @@
 ---
 title: "Vardhamana Mahavira — The Twenty-Fourth Tirthankara of Jainism"
-seoTitle: "Mahavira: 24th Tirthankara of Jainism"
 era: prachin
 kab: { start: -599, end: -527, circa: true, label: "Traditional dates 599 – 527 BCE (many scholars place him about a century later)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vardhamana Mahavira", "Siddhartha", "Trishala", "Chetaka", "Indrabhuti Gautama", "Parshvanatha"]
 kahan: ["Kundagrama (near Vaishali, Bihar)", "Jrimbhikagrama", "Pavapuri (Bihar)"]
 saar: "Vardhamana Mahavira is the twenty-fourth and last Tirthankara of the Jain tradition. Born in a Kshatriya clan near Vaishali, Vardhamana left home at the age of thirty, attained Kevala Jnana after about twelve and a half years of severe austerity, and for about thirty years preached non-violence and non-possession. He attained nirvana at Pavapuri."
+description: "Vardhamana Mahavira is Jainism's 24th tirthankara. Born near Vaishali, he left home at thirty, gained kevala jnana after austerities and reached nirvana at Pavapuri."
+seoTitle: "Mahavira: Life, Teachings and the 24th Tirthankara"
 tags: ["jainism", "mahavira", "philosophy", "bihar", "religion", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 23 }
 sources:

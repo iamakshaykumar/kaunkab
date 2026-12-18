@@ -1,11 +1,15 @@
 ---
 title: "The Annexation of Sindh (1843) — The Battle of Miani and the End of the Talpur Amirs"
+seoTitle: "Annexation of Sindh 1843: Battle of Miani, Talpur Amirs"
 era: adhunik
 kab: { start: 1843, month: 2, day: 17 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Charles Napier", "Lord Ellenborough", "James Outram", "Mir Nasir Khan Talpur", "Mir Sher Muhammad Talpur", "Hosh Muhammad Sheedi"]
 kahan: ["Sindh", "Hyderabad (Sindh)", "Miani", "Dubba", "Karachi", "Khairpur"]
 saar: "From 1783 Sindh was ruled by the Talpur Amirs, of Baloch origin, with whom the East India Company had made treaties for trade and passage along the Indus. After the Afghan war Governor-General Ellenborough sent Charles Napier to Sindh, who imposed harsh new terms and defeated the Amirs' armies at Miani on 17 February 1843 and at Dubba (Hyderabad) on 24 March. Sindh was annexed to the Bombay Presidency. Even several British officials of the time called the annexation unjust."
+description: "Annexation of Sindh, 1843: Napier's wins at Miani (17 Feb) and Dubba (24 Mar) ended Talpur Amir rule, and Sindh was merged into the Bombay Presidency."
 tags: ["company-raj", "sindh", "talpur", "napier", "karachi", "east-india-company", "war"]
 series: { id: company-raj, order: 40 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Charles_James_Napier
   - title: "Talpur dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Talpur_dynasty
+  - title: "17 February in military history: Battle of Miani, 1843 — Echoes of Battle"
+    url: https://echoesofbattle.com/blog/on-this-day-february-17
+  - title: "William Napier, The Conquest of Scinde (1845)"
 image:
   src: /images/lekh/sindh-vilay-1843.webp
   alt: "A black-and-white picture of the Battle of Miani (17 February 1843): in the foreground Baloch warriors with shields and swords clash with Company soldiers carrying muskets, with horsemen on a mound behind; an English caption is printed below"

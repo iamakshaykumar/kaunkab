@@ -4,9 +4,12 @@ seoTitle: "Aryabhata and the Aryabhatiya (499 CE)"
 era: prachin
 kab: { start: 499, label: "Aryabhatiya composed, c. 499 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aryabhata", "Bhaskara I", "Brahmagupta"]
 kahan: ["Kusumapura (Pataliputra)"]
 saar: "The great fifth-century mathematician-astronomer Aryabhata wrote the 'Aryabhatiya' at just 23 years of age. It contains ideas such as place-value calculation, a nearly accurate value of pi, a table of sines, the rotation of the Earth on its axis, and the scientific causes of eclipses."
+description: "Aryabhata wrote the Aryabhatiya in 499 CE at the age of 23. It has place-value arithmetic, a near-accurate pi, a sine table and ideas on the Earth's rotation."
 tags: ["science", "mathematics", "astronomy", "gupta"]
 series: { id: prachin-gyan-aur-kala, order: 17 }
 sources:

@@ -3,9 +3,12 @@ title: Chandrashekhar Azad (1906–1931)
 era: adhunik
 kab: { start: 1906, end: 1931, label: "1906–1931" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandrashekhar Azad", "Ram Prasad Bismil", "Bhagat Singh", "Sukhdev", "Rajguru", "J. R. H. Nott-Bower"]
 kahan: ["Bhabra (Alirajpur, Madhya Pradesh)", "Banaras", "Kakori", "Lahore", "Allahabad (Alfred Park)"]
 saar: Chandrashekhar, who gave his name as 'Azad' in court in 1921, led the revolutionary movement of north India as commander of the HRA and then the HSRA. On 27 February 1931, when surrounded by police in Alfred Park, Allahabad, he kept his vow of never being captured alive.
+description: "Chandrashekhar Azad (1906-1931) led the HRA and HSRA. Surrounded in Alfred Park, Allahabad, on 27 February 1931, he kept his vow never to be taken alive."
 tags: ["freedom-struggle", "revolution", "hsra", "chandrashekhar-azad", "allahabad"]
 series: { id: krantikari-andolan, order: 17 }
 sources:

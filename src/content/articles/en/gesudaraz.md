@@ -3,9 +3,12 @@ title: Khwaja Bandanawaz Gesudaraz — The Chishti Saint of Gulbarga
 era: madhyakaal
 kab: { start: 1321, end: 1422, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khwaja Bandanawaz Gesudaraz", "Nasiruddin Chiragh Dehlavi", "Firuz Shah Bahmani", "Ahmad Shah Bahmani", "Timur"]
 kahan: ["Delhi", "Daulatabad", "Gulbarga (Kalaburagi)", "Gwalior", "Cambay (Khambhat)"]
 saar: "Born in Delhi in 1321, Sayyid Muhammad Husaini, known to the world as Khwaja Bandanawaz Gesudaraz, was the successor of the Delhi Chishti saint Nasiruddin Chiragh Dehlavi. Before Timur's attack in 1398 he left Delhi for the Deccan and settled in Gulbarga at the invitation of the Bahmani Sultan Firuz Shah. Besides Arabic and Persian he also wrote in Dakhni, which is counted among the early forms of Urdu. He died in 1422 at about a hundred years of age, and his dargah in Gulbarga still draws people of all faiths."
+description: "Khwaja Gesudaraz (1321–1422), a Delhi Chishti saint, moved to Gulbarga before Timur's attack and wrote in Dakhni. His dargah there draws people of all faiths."
 tags: ["sufi", "chishti", "bahmani", "gulbarga", "karnataka", "dakkhini"]
 series: { id: bhakti-aur-sufi, order: 22 }
 sources:

@@ -3,9 +3,13 @@ title: "Madan Mohan Malaviya and Banaras Hindu University — A University Built
 era: adhunik
 kab: { start: 1905, end: 1916 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madan Mohan Malaviya", "Annie Besant", "Maharaja Rameshwar Singh (Darbhanga)", "Prabhu Narayan Singh (Kashi Naresh)", "Lord Hardinge", "Mahatma Gandhi", "Sir Sunder Lal"]
 kahan: ["Varanasi", "Prayagraj", "Kamachha (Varanasi)", "Delhi"]
 saar: "Pandit Madan Mohan Malaviya, born in Prayagraj in 1861, made public his idea of a great Hindu university during the Benares session of the Congress in 1905. Joining hands with Annie Besant's Central Hindu College and raising donations from princes and ordinary people, the university was created under the Banaras Hindu University Act of 1915. On 4 February 1916, the day of Vasant Panchami, the Viceroy Lord Hardinge laid its foundation stone. Today BHU is counted among the largest residential universities in Asia."
+description: "Madan Mohan Malaviya proposed a Hindu university in 1905 and raised funds from the public; its foundation stone was laid on 4 February 1916 at Banaras."
+seoTitle: "Madan Mohan Malaviya and BHU's Founding (1916)"
 tags: ["malaviya", "bhu", "varanasi", "education", "national-movement", "university"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 48 }
 sources:

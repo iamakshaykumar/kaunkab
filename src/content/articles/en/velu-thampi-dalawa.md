@@ -3,9 +3,13 @@ title: "Velu Thampi Dalawa — The Dewan of Travancore and the Kundara Proclamat
 era: adhunik
 kab: { start: 1765, end: 1809 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Velu Thampi Dalawa", "Colonel Colin Macaulay", "Balarama Varma", "Paliath Achan", "Padmanabhan Thampi", "Colonel St. Leger"]
 kahan: ["Travancore", "Kundara", "Kollam (Quilon)", "Kochi", "Mannadi", "Thiruvananthapuram"]
 saar: "Velu Thampi was born in 1765 and became the Dalawa (prime minister) of Travancore around 1802, where he carried out strict administrative and revenue reforms. After the treaty of 1805 his conflict with the British Resident, Colonel Colin Macaulay, grew, and in December 1808 he took up arms against the British together with Paliath Achan, the Dewan of Cochin. In the Kundara Proclamation of 11 January 1809 he called on the people to rise against foreign interference. The revolt failed, and in 1809, surrounded in a temple at Mannadi, he took his own life."
+seoTitle: "Velu Thampi Dalawa and Kundara Proclamation (1809)"
+description: "Velu Thampi Dalawa of Travancore clashed with British Resident Macaulay after the 1805 treaty and revolted in 1808-09. Read of the 1809 Kundara Proclamation."
 tags: ["travancore", "kerala", "velu-thampi", "company-raj", "revolt", "kundara"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 2 }
 sources:

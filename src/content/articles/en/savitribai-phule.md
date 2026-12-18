@@ -3,9 +3,12 @@ title: "Savitribai Phule and Women's Education"
 era: adhunik
 kab: { start: 1848, end: 1897, label: "1848–1897" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Savitribai Phule", "Jyotirao Phule", "Fatima Sheikh", "Tatyasaheb Bhide", "Yashwant Phule"]
 kahan: ["Naigaon (Satara)", "Pune (Bhide Wada)", "Maharashtra"]
 saar: "In 1848, at Bhide Wada in Pune, Savitribai and Jyotirao Phule started a school for girls, counted among the first girls' schools run by Indians. Their struggle against caste and gender discrimination took the form of the Satyashodhak Samaj in 1873."
+description: "In 1848 Savitribai and Jyotirao Phule opened a girls' school at Bhide Wada, Pune; their fight against caste and gender bias led to the Satyashodhak Samaj."
 tags: ["social-reform", "women-education", "phule", "satyashodhak-samaj", "maharashtra"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 7 }
 sources:

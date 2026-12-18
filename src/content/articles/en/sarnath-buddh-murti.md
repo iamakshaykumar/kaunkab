@@ -3,9 +3,12 @@ title: The Seated Buddha of Sarnath — The Peak of Gupta Sculpture
 era: prachin
 kab: { start: 475, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gautama Buddha", "F. O. Oertel", "Kaundinya", "Assaji", "Bhaddiya", "Vappa", "Mahanama"]
 kahan: ["Sarnath (Varanasi)", "Dhamek Stupa", "Sarnath Museum", "Chunar", "Mathura"]
 saar: "This sandstone image of the Buddha seated in the dharmachakra-pravartana mudra, kept in the Sarnath Museum, belongs to the Gupta period of the fifth century CE. It shows the Buddha's first sermon, given to five companions in the Deer Park at Sarnath. F. O. Oertel found it south of the Dhamek Stupa in the 1904–05 excavation. Its almost transparent robe, calm face and decorated halo make it one of the most famous works of Gupta art."
+description: "The seated Buddha in the Sarnath Museum is a fifth-century Gupta sandstone image in the dharmachakra-pravartana mudra, among the most famous works of Gupta art."
 tags: ["sarnath", "buddha", "gupta", "sculpture", "buddhism", "varanasi"]
 series: { id: maurya-se-gupta, order: 33 }
 sources:

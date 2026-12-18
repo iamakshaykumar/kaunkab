@@ -4,9 +4,12 @@ seoTitle: "Kadamba Dynasty: Mayurasharma and Banavasi"
 era: prachin
 kab: { start: 345, end: 540, circa: true, label: "c. 345 – 540 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mayurasharma", "Kakusthavarman", "Shantivarman", "Kubja"]
 kahan: ["Banavasi (Uttara Kannada, Karnataka)", "Talagunda (Shivamogga, Karnataka)", "Halmidi (Hassan, Karnataka)", "Kanchipuram"]
 saar: "Around 345 CE the Brahmin Mayurasharma, humiliated by the Pallavas, took up arms and laid the foundation of the Kadamba kingdom at Banavasi. The Kadambas are regarded as the first local dynasty to adopt Kannada in governance; the Sanskrit pillar inscription of Talagunda and the Kannada inscription of Halmidi are the main sources of their history."
+description: "Mayurasharma founded the Kadamba dynasty at Banavasi around 345 CE. It is seen as the first to use Kannada in governance, known from Talagunda and Halmidi."
 tags: ["kadamba", "south-india", "karnataka", "kannada", "inscription", "dynasty", "ancient-india"]
 series: { id: prachin-dakshin-bharat, order: 15 }
 sources:

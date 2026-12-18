@@ -3,9 +3,13 @@ title: "The IC-814 Hijacking (December 1999) — Seven Days in Kandahar"
 era: adhunik
 kab: { start: 1999, month: 12, day: 24 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Captain Devi Sharan", "Rupin Katyal", "Jaswant Singh", "Atal Bihari Vajpayee", "Masood Azhar", "Ahmed Omar Saeed Sheikh", "Mushtaq Ahmed Zargar"]
 kahan: ["Kathmandu", "Amritsar", "Lahore", "Dubai", "Kandahar", "New Delhi"]
 saar: "On 24 December 1999, Indian Airlines flight IC-814 from Kathmandu to Delhi was hijacked by five masked hijackers linked to Harkat-ul-Mujahideen. The aircraft went via Amritsar, Lahore and Dubai to Kandahar in Taliban-ruled Afghanistan, where the passengers were held hostage for about a week. On 31 December the Government of India released three terrorists, Masood Azhar, Omar Saeed Sheikh and Mushtaq Zargar, in exchange for the passengers. The decision is still counted among the most difficult and debated episodes in India's security policy."
+description: "Indian Airlines flight IC-814 was hijacked on 24 December 1999 and flown to Kandahar. Passengers were freed on 31 December for three released militants."
+seoTitle: "IC-814 Hijacking 1999: Seven Days in Kandahar"
 tags: ["terrorism", "hijacking", "kandahar", "taliban", "vajpayee", "security"]
 series: { id: badalta-bharat, order: 51 }
 sources:

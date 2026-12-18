@@ -3,6 +3,8 @@ title: "Direct Action Day and the Calcutta Riots (1946)"
 era: adhunik
 kab: { start: 1946, end: 1946, month: 8, day: 16, label: "16 August 1946 (Noakhali: October–November 1946)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad Ali Jinnah", "Huseyn Shaheed Suhrawardy", "Sir Frederick Burrows", "Lord Wavell", "Jawaharlal Nehru", "Mahatma Gandhi"]
 kahan: ["Calcutta", "Ochterlony Monument (today Shaheed Minar)", "Noakhali", "Tippera (Tripura district, East Bengal)", "Bihar", "Garhmukteshwar"]
 saar: "After the clash over the Cabinet Mission Plan, the Muslim League called for 'Direct Action Day' to be observed on 16 August 1946. In the communal violence that began in Calcutta that day, more than 4,000 people were killed within three days and about one lakh were made homeless. Violence then spread to Noakhali, Bihar and Garhmukteshwar, which further hardened the road to Partition."

@@ -4,9 +4,12 @@ seoTitle: "Dadabhai Naoroji and the Drain of Wealth Theory"
 era: adhunik
 kab: { start: 1825, end: 1917, month: 9, day: 4, label: "1825–1917" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dadabhai Naoroji", "Lord Salisbury", "Gopal Krishna Gokhale", "Mahatma Gandhi"]
 kahan: ["Navsari (Gujarat)", "Bombay", "London", "Finsbury Central (London)", "Calcutta"]
 saar: "Dadabhai Naoroji, called the \"Grand Old Man of India\", showed with figures that British rule was continuously taking India's wealth to England. In 1892 he became the first Indian to reach the British Parliament (House of Commons), and in 1906, as Congress president, he declared swaraj to be the goal."
+description: "Dadabhai Naoroji used statistics to argue the drain of wealth theory, became the first Indian in the British House of Commons in 1892, and led Congress in 1906."
 tags: ["dadabhai-naoroji", "drain-of-wealth", "congress", "moderates", "economic-nationalism", "freedom-struggle"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 15 }
 sources:

@@ -3,9 +3,12 @@ title: Chanhu-daro — The Bead Factory Without a Citadel
 era: prachin
 kab: { start: -2500, end: -1700, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["N. G. Majumdar", "Ernest Mackay", "J. M. Casal", "Aurore Didier", "Craftspeople of the Harappan Civilisation"]
 kahan: ["Chanhu-daro", "Sindh (Pakistan)", "Mohenjo-daro", "Indus river", "Mesopotamia"]
 saar: "Chanhu-daro, about 130 kilometres south of Mohenjo-daro in Sindh, was a small but very busy craft centre of the Harappan Civilisation. A bead workshop with a furnace was found here, showing every stage from raw stone to finished bead, in carnelian and other stones. It is often described as a Harappan town without a separate raised citadel. Above the Harappan layers, traces of the later Jhukar and Jhangar cultures were also found."
+description: "Chanhu-daro, about 130 km south of Mohenjo-daro in Sindh, was a Harappan craft centre where a bead-making workshop with a furnace was found."
 tags: ["harappa", "indus-valley", "sindh", "beads", "craft", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 17 }
 sources:

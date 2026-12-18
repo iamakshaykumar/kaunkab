@@ -3,9 +3,12 @@ title: वैदिक युग की विदुषियाँ — गा�
 era: prachin
 kab: { start: -1500, end: -500, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गार्गी वाचक्नवी, मैत्रेयी, लोपामुद्रा, घोषा, याज्ञवल्क्य, अगस्त्य, राजा जनक, कक्षीवान]
 kahan: ["विदेह (मिथिला)", "सप्तसिंधु (पंजाब क्षेत्र)", "विदर्भ (महाभारत की कथा में)"]
 saar: वैदिक ग्रंथों में कुछ ऐसी स्त्रियों के नाम मिलते हैं जिन्हें मंत्रों की द्रष्टा (ऋषिका) या ब्रह्मज्ञान पर चर्चा करने वाली 'ब्रह्मवादिनी' माना गया। ऋग्वेद में लोपामुद्रा और घोषा के नाम से सूक्त हैं, जबकि बृहदारण्यक उपनिषद में गार्गी याज्ञवल्क्य से गूढ़ प्रश्न पूछती हैं और मैत्रेयी धन के बजाय अमरता का ज्ञान माँगती हैं। ये उदाहरण असाधारण हैं, और उस समय की आम स्त्रियों की स्थिति पर इतिहासकारों में बहस है।
+description: "वैदिक युग की विदुषियाँ: गार्गी, मैत्रेयी, लोपामुद्रा और घोषा कौन थीं, ग्रंथों में उनका उल्लेख कहाँ है और इतिहासकार क्या कहते हैं, जानिए।"
 tags: [vaidik-kaal, upanishad, rigved, mahilaen, darshan]
 series: { id: vaidik-se-magadh, order: 4 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Lopamudra
   - title: "Ghosha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ghosha
+  - title: "Patrick Olivelle (trans.), The Early Upanisads: Annotated Text and Translation (Oxford University Press, 1998)"
+  - title: "Stephanie W. Jamison and Joel P. Brereton (trans.), The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)"
 image:
   src: /images/lekh/vaidik-naariyan-gargi-maitreyi.webp
   alt: "उच्चैठ भगवती मंदिर परिसर में नीले गोल फलक पर बनी गार्गी की रंगीन आधुनिक उभरी आकृति — हरी-लाल साड़ी पहने स्त्री एक हाथ की उँगली उठाकर प्रश्न करती मुद्रा में, नीचे देवनागरी में 'गार्गी' लिखा है; पीछे पेड़ और खड़ी मोटरसाइकिलें"

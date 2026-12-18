@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Ornament from '../../components/Ornament.astro';
 import { render, getEntry, getCollection } from 'astro:content';
 import { bookSlug, bookUrl, chapterSlug, chapterUrl, wordCount, type Book, type Chapter } from '../../lib/books';
-import { abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
+import { LICENSE, abs, breadcrumb, isoDateTime, orgName, personNode, siteBase, websiteRef } from '../../lib/seo';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
 
 interface Props {
@@ -48,12 +48,28 @@ const jsonLd = {
       '@type': 'Article',
       '@id': `${url}#article`,
       url,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': url },
       headline: d.title,
       description: d.description ?? d.saar,
       inLanguage: lang,
-      isPartOf: websiteRef(site, lang),
+      ...(book.data.published ? { datePublished: isoDateTime(book.data.published), dateModified: isoDateTime(book.data.updated ?? book.data.published) } : {}),
+      author: personNode('Akshay Kumar', site),
+      publisher: {
+        '@type': 'Organization',
+        '@id': `${site}/#organization`,
+        name: orgName(lang),
+        url: `${site}/`,
+        logo: { '@type': 'ImageObject', url: `${site}/logo.png`, width: 512, height: 512 },
+      },
+      isPartOf: [websiteRef(site, lang), { '@id': `${site}${bookUrl(book)}#book` }],
+      position: d.order,
+      license: LICENSE,
       ...(img ? { image: abs(img, site) } : {}),
-      about: { '@type': 'Chapter', name: d.originalTitle, isPartOf: { '@type': 'Book', name: book.data.originalTitle, author: { '@type': book.data.authorType ?? 'Person', name: book.data.authorEn ?? book.data.author } } },
+      isBasedOn: {
+        '@type': 'Chapter',
+        name: d.originalTitle,
+        isPartOf: { '@id': `${site}/pustak/${bookSlug(book)}/#original`, '@type': 'Book', name: book.data.originalTitle, author: { '@type': book.data.authorType ?? 'Person', name: book.data.authorEn ?? book.data.author } },
+      },
     },
     breadcrumb([
       { name: t.siteName, url: `${site}${P}/` },

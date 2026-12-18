@@ -3,6 +3,8 @@ title: "The Pabna Peasant Uprising (1873–76)"
 era: adhunik
 kab: { start: 1873, end: 1876, label: "1873–1876" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ishan Chandra Roy (Ishan Raja)", "Shambhunath Pal", "Khudi Mollah", "Sir George Campbell", "Romesh Chunder Dutt", "Surendranath Banerjee", "Bankim Chandra Chattopadhyay"]
 kahan: ["Pabna", "Yusufshahi pargana", "Sirajganj", "East Bengal (present-day Bangladesh)"]
 saar: "In 1873 the peasants of Yusufshahi pargana (Sirajganj) in Pabna district of East Bengal formed an 'Agrarian League' against zamindars arbitrarily raising rents and collecting illegal levies. The movement relied mainly on legal battles, withholding rent and organised solidarity, and spread to neighbouring districts. Its pressure later prepared the ground for the Bengal Tenancy Act of 1885."

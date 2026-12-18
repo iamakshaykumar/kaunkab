@@ -4,9 +4,12 @@ seoTitle: "Yashodharman and the Defeat of Mihirakula"
 era: prachin
 kab: { start: 528, circa: true, label: "c. 528 CE (victory over Mihirakula)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yashodharman (Vishnuvardhana)", "Mihirakula", "Toramana", "Prakashadharma", "Narasimhagupta Baladitya", "Vasula"]
 kahan: ["Dashapura (Mandsaur, Madhya Pradesh)", "Sondhni (Mandsaur)", "Malwa"]
 saar: "In the 6th century, when the Huns were pressing on North India, Yashodharman of the Aulikara dynasty of Malwa defeated the Hun ruler Mihirakula around 528 CE. The victory pillars at Sondhni near Mandsaur and the Mandsaur inscription of 532 CE are the main sources of his story."
+description: "Yashodharman of the Aulikara line in Malwa defeated the Hun ruler Mihirakula around 528 CE; the Sondhni pillar and 532 CE Mandasor inscription are key sources."
 tags: ["huns", "malwa", "aulikara-dynasty", "inscriptions", "madhya-pradesh", "war", "ancient-india"]
 series: { id: maurya-se-gupta, order: 36 }
 sources:

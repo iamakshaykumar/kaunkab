@@ -3,9 +3,12 @@ title: The Martyrdom of Guru Tegh Bahadur (1675)
 era: madhyakaal
 kab: { start: 1675, month: 11, day: 11 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Tegh Bahadur", "Bhai Mati Das", "Bhai Sati Das", "Bhai Dayala", "Bhai Jaita", "Aurangzeb"]
 kahan: ["Amritsar", "Bakala", "Anandpur Sahib", "Chandni Chowk (Delhi)"]
 saar: "Guru Tegh Bahadur, the ninth Guru of the Sikhs, was put to death in Chandni Chowk in Delhi on 11 November 1675 on the order of the Mughal emperor Aurangzeb. Sikh tradition remembers him as 'Hind di Chadar' (the Shield of India), who gave his life for freedom of religion."
+description: "The ninth Sikh Guru, Tegh Bahadur, was executed at Chandni Chowk, Delhi, on 11 November 1675 on Aurangzeb's orders; he is called Hind di Chadar."
 tags: ["sikh-history", "sikh-gurus", "mughal-empire", "anandpur-sahib", "delhi"]
 series: { id: sikh-itihas, order: 9 }
 sources:

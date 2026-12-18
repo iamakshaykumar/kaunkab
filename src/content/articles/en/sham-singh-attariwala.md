@@ -3,9 +3,12 @@ title: "Sardar Sham Singh Attariwala — The Last Stand at Sobraon"
 era: adhunik
 kab: { start: 1846, month: 2, day: 10 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sham Singh Attariwala", "Maharaja Ranjit Singh", "Kanwar Nau Nihal Singh", "Nanaki Kaur", "Tej Singh", "Lal Singh", "Hugh Gough", "Henry Hardinge", "Gulab Singh"]
 kahan: ["Attari (Amritsar)", "Sobraon", "Sutlej River", "Lahore", "Multan", "Kashmir", "Peshawar"]
 saar: "Sardar Sham Singh of Attari village was a veteran general of Maharaja Ranjit Singh's army who took part in the Multan, Kashmir and Peshawar campaigns. In the decisive battle of the First Anglo-Sikh War, at Sobraon on 10 February 1846, he fought from the front despite his age and was killed there. After the battle the Lahore Darbar had to accept the Treaty of Lahore and the independence of the Sikh state was all but ended. In Punjab he is still remembered as a symbol of courage and self-respect."
+description: "Sardar Sham Singh Attariwala, a veteran general of Ranjit Singh's army, fought from the front and was killed at Sobraon on 10 February 1846."
 tags: [sikh, punjab, angrez, yuddh, sobraon, attari, khalsa]
 series: { id: sikh-itihas, order: 25 }
 sources:

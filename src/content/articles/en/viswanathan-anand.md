@@ -1,11 +1,14 @@
 ---
 title: "Viswanathan Anand — India's First Grandmaster and Five-Time World Chess Champion"
+seoTitle: "Viswanathan Anand: First Indian GM, 5x World Champion"
 era: adhunik
 kab: { start: 1969, month: 12, day: 11, label: "Born 11 December 1969" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Viswanathan Anand", "Sushila Viswanathan", "Aruna Anand", "Garry Kasparov", "Vladimir Kramnik", "Veselin Topalov", "Boris Gelfand", "Magnus Carlsen"]
 kahan: ["Mayiladuthurai", "Chennai", "Manila", "New Delhi", "Tehran", "Mexico City", "Bonn", "Sofia", "Moscow"]
-saar: "Born in Mayiladuthurai in Tamil Nadu and raised in Chennai, Viswanathan Anand learned chess from his mother at the age of six and in 1987 became World Junior Champion and India's first grandmaster. In 2000 he won the FIDE World Championship, and from 2007 to 2013 he was the undisputed world champion, defending his title during that time against Kramnik, Topalov and Gelfand. In 2013 in Chennai he lost to Magnus Carlsen. The first Khel Ratna awardee and the first sportsperson to receive the Padma Vibhushan, Anand is regarded as the father of the chess wave in India."
+saar: "Born in Mayiladuthurai in Tamil Nadu and raised in Chennai, Viswanathan Anand learned chess from his mother at the age of six and in 1987 became World Junior Champion and in 1988 India's first grandmaster. In 2000 he won the FIDE World Championship, and from 2007 to 2013 he was the undisputed world champion, defending his title during that time against Kramnik, Topalov and Gelfand. In 2013 in Chennai he lost to Magnus Carlsen. The first Khel Ratna awardee and the first sportsperson to receive the Padma Vibhushan, Anand is regarded as the father of the chess wave in India."
 description: "The story of Viswanathan Anand: from 'Lightning Kid' to India's first grandmaster, five world titles, the matches with Carlsen and India's chess revolution."
 tags: ["viswanathan-anand", "chess", "world-chess-championship", "grandmaster", "tamil-nadu", "sport", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 45 }
@@ -16,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_2000
   - title: "World Chess Championship 2013 — Wikipedia"
     url: https://en.wikipedia.org/wiki/World_Chess_Championship_2013
+  - title: "Viswanathan Anand — EBSCO Research Starters"
+    url: https://www.ebsco.com/research-starters/biography/viswanathan-anand/
+  - title: "Viswanathan Anand with Susan Ninan, Mind Master: Winning Lessons from a Champion's Life (Viking, 1998)"
 image:
   src: /images/lekh/viswanathan-anand.webp
   alt: "Viswanathan Anand during a chess tournament in 2016, wearing glasses and a dark checked jacket, sitting in concentration with the fingers of both hands interlaced under his chin; a board with wooden pieces in front of him and blurred spectators behind"
@@ -48,7 +54,7 @@ Anand's rise in Indian chess was very fast, and his speed of play even faster. B
 - **1983:** At 14 he won the National Sub-Junior Championship with 9 points out of 9.
 - **1985:** At 15 he became the youngest Indian to become an **International Master**; the next year he became national champion.
 - **1987:** He became the first Indian to win the **World Junior Chess Championship**.
-- **1987:** At 18 he became India's **first grandmaster**; at the same age he also received the Padma Shri.
+- **1988:** At 18 he became India's **first grandmaster**; at the same age he also received the Padma Shri.
 
 At that time India had no good trainers for chess, no computer databases and not enough money for foreign tournaments. That made Anand's success all the more extraordinary.
 

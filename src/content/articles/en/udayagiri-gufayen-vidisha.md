@@ -4,9 +4,12 @@ seoTitle: "Udayagiri Caves, Vidisha: Gupta Art"
 era: prachin
 kab: { start: 401, end: 425, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta II", "Virasena", "Kumaragupta I", "Alexander Cunningham"]
 kahan: ["Udayagiri (Vidisha, Madhya Pradesh)", "Vidisha", "Sanchi", "Betwa River", "Bes River"]
 saar: "About 20 caves cut into a sandstone hill near Vidisha in Madhya Pradesh are counted among the oldest dated Hindu cave temples of the Gupta period. Near Cave 6 is an inscription of Gupta year 82 (about 401 CE), and the huge Varaha image in Cave 5 is regarded as one of the finest works of Indian sculpture."
+description: "About 20 caves at Udayagiri near Vidisha are among the earliest dated Hindu cave temples of the Gupta age; the great Varaha relief in Cave 5 is the best known."
 tags: ["gupta-period", "cave-temple", "sculpture", "inscription", "madhya-pradesh"]
 series: { id: maurya-se-gupta, order: 26 }
 sources:

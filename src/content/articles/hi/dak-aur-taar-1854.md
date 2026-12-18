@@ -3,9 +3,13 @@ title: डाक और तार (1854) — आधे आने की चि�
 era: adhunik
 kab: { start: 1854, month: 10, day: 1 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लॉर्ड डलहौज़ी, विलियम ओ'शॉनेसी, बार्टल फ़्रेरे]
 kahan: [कलकत्ता, डायमंड हार्बर, आगरा, बंबई, मद्रास, कराची (सिंध)]
 saar: 1 अक्टूबर 1854 को भारत में डाक विभाग एक अखिल भारतीय विभाग के रूप में गठित हुआ, देश भर के लिए एक समान डाक-दर लागू हुई और पहले अखिल भारतीय डाक टिकट जारी हुए। उसी दौर में विलियम ओ'शॉनेसी के नेतृत्व में बिछाई गई टेलीग्राफ़ लाइनों ने कलकत्ता, आगरा, बंबई और मद्रास जैसे शहरों को जोड़ दिया और तार सेवा जनता के लिए खुली। गवर्नर-जनरल डलहौज़ी के इन सुधारों ने भारत में संचार का चेहरा बदल दिया, हालाँकि इनका मूल उद्देश्य कंपनी के प्रशासन, व्यापार और सेना को मज़बूत करना था।
+seoTitle: "भारत में डाक और तार 1854: डलहौज़ी के सुधार और टिकट"
+description: "1 अक्टूबर 1854 को भारत में डाक विभाग बना, एक समान डाक-दर और पहले अखिल भारतीय टिकट आए; डलहौज़ी के दौर में तार लाइनों ने बड़े शहर जोड़े।"
 tags: [company-raj, dak, telegraph, india-post, dalhousie, sanchar]
 series: { id: company-raj, order: 43 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/William_Brooke_O%27Shaughnessy
   - title: "Bharat Sanchar Nigam Limited — Wikipedia (टेलीग्राफ़ का इतिहास)"
     url: https://en.wikipedia.org/wiki/Bharat_Sanchar_Nigam_Limited
+  - title: "Jal Cooper, Stamps of India (1942) — Internet Archive"
+    url: https://archive.org/stream/in.ernet.dli.2015.124811/2015.124811.Stamp-Of-India_djvu.txt
+  - title: "Story of the Indian Telegraphs: A Century of Progress (Posts and Telegraphs Department) — Internet Archive"
+    url: https://archive.org/stream/in.ernet.dli.2015.242905/2015.242905.Story-Of_djvu.txt
 image:
   src: /images/lekh/dak-aur-taar-1854.webp
   alt: "1854 का नीले रंग का आधे आने का भारतीय डाक टिकट: बीच में महारानी विक्टोरिया का बाईं ओर मुख किया सिर, ऊपर 'INDIA' और नीचे 'HALF ANNA' लिखा है, ऊपर काली रद्द-मुहर के बिंदु दिखते हैं"

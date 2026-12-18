@@ -3,9 +3,13 @@ title: "The Parallel Governments of 1942 — Ballia, Tamluk and Satara"
 era: adhunik
 kab: { start: 1942, month: 8, end: 1946 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chittu Pandey", "Satish Chandra Samanta", "Matangini Hazra", "Ajoy Mukherjee", "Sushil Kumar Dhara", "Nana Patil", "G. D. Bapu Lad"]
 kahan: ["Ballia, Uttar Pradesh", "Tamluk, Midnapore", "Satara, Maharashtra", "Sangli, Maharashtra"]
 saar: "After the arrest of the Quit India leaders in August 1942, people in several areas removed the British administration and set up their own 'national governments'. In Ballia a government lasting a few days was formed under Chittu Pandey; in Tamluk in Midnapore the 'Tamralipta Jatiya Sarkar' ran from December 1942 to August 1944; and in Satara Nana Patil's 'Prati Sarkar' remained active until 1946. These governments ran their own courts, volunteer corps and relief arrangements. They show that the 1942 movement was not only a protest but also an experiment in self-rule."
+description: "After the August 1942 arrests, people formed parallel governments at Ballia, Tamluk and Satara; the Tamluk government ran from December 1942 to August 1944."
+seoTitle: "Parallel Governments of 1942: Ballia, Tamluk, Satara"
 tags: ["freedom-struggle", "quit-india", "1942", "ballia", "tamluk", "satara"]
 series: { id: azadi-ki-raah, order: 44 }
 sources:

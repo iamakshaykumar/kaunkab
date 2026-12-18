@@ -3,9 +3,12 @@ title: अलाई दरवाज़ा और हौज़ ख़ास — �
 era: madhyakaal
 kab: { start: 1295, end: 1354, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अलाउद्दीन ख़िलजी, बलबन, फ़िरोज़ शाह तुग़लक़, इल्तुतमिश, क़ुतुबुद्दीन ऐबक, तैमूर]
 kahan: ["क़ुतुब परिसर, महरौली", "हौज़ ख़ास, दिल्ली", सीरी, "महरौली पुरातत्व उद्यान"]
 saar: दिल्ली सल्तनत के साथ भारत में निर्माण की एक नई तकनीक आई — 'सच्चा मेहराब' और गुंबद, जो चूने के गारे और पच्चरनुमा पत्थरों के सहारे टिकते हैं। इसका पहला उदाहरण लगभग 1287 के बलबन के मक़बरे में मिलता है, और 1311 में अलाउद्दीन ख़िलजी के अलाई दरवाज़े में इसे पूर्ण और सुंदर रूप मिला। अलाउद्दीन ने सीरी नगर के लिए हौज़-ए-अलाई नाम का विशाल जलाशय बनवाया, जिसे बाद में फ़िरोज़ शाह तुग़लक़ ने साफ़ कराकर उसके किनारे मदरसा और अपना मक़बरा बनवाया। ये इमारतें भारतीय कारीगरी और पश्चिम एशियाई तकनीक के मेल की कहानी कहती हैं।
+description: "अलाई दरवाज़ा (1311) और हौज़ ख़ास: दिल्ली सल्तनत की 'सच्चा मेहराब' तकनीक, अलाउद्दीन ख़िलजी का जलाशय और फ़िरोज़ शाह तुग़लक़ का मदरसा-मक़बरा।"
 tags: [delhi-sultanate, architecture, alai-darwaza, hauz-khas, qutb-complex, delhi]
 series: { id: dilli-saltanat-ki-kahani, order: 16 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Hauz_Khas_Complex
   - title: "Tomb of Balban — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tomb_of_Balban
+  - title: "Qutb Minar and its Monuments (Alai Darwaza) — Archaeological Survey of India"
+    url: https://asi.nic.in/pages/WorldHeritageQutbMinar
+  - title: "The Qutb Complex and the Arcuate System of Construction in India — Sahapedia"
+    url: http://www.sahapedia.org/the-qutb-complex-and-the-arcuate-system-of-construction-india
 image:
   src: /images/lekh/alai-darwaza-hauz-khas.webp
   alt: "क़ुतुब परिसर का अलाई दरवाज़ा: लाल बलुआ पत्थर और सफ़ेद संगमरमर की पट्टियों से सजी वर्गाकार इमारत, ऊपर नीचा गुंबद, बीच में झालरदार घोड़े की नाल जैसा मेहराब और दोनों ओर जालीदार खिड़कियाँ; दाईं ओर इमाम ज़ामिन का सफ़ेद गुंबद वाला मक़बरा"

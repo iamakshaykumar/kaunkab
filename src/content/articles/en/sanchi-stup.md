@@ -4,9 +4,12 @@ seoTitle: "Great Stupa of Sanchi"
 era: prachin
 kab: { start: -250, end: -50, circa: true, label: "3rd century BCE (Ashoka) to about the 1st century BCE (gateways)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Satakarni", "Henry Taylor", "Alexander Cunningham", "John Marshall"]
 kahan: ["Sanchi (Raisen district, Madhya Pradesh)", "Vidisha"]
 saar: "The Great Stupa on the hill of Sanchi near Bhopal in Madhya Pradesh is among the oldest stone structures in India. Emperor Ashoka laid its foundation in the 3rd century BCE, it was enlarged in the Shunga period, and its four carved gateways were built in the Satavahana period. Today it is a UNESCO World Heritage Site."
+description: "The Great Stupa of Sanchi near Bhopal is among India's oldest stone structures. Ashoka founded it in the 3rd century BCE; it is a UNESCO World Heritage Site."
 tags: ["buddhism", "madhya-pradesh", "maurya", "architecture", "world-heritage"]
 series: { id: prachin-gyan-aur-kala, order: 3 }
 sources:

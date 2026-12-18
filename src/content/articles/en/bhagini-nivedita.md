@@ -3,9 +3,13 @@ title: "Sister Nivedita — Margaret Noble of Ireland, Who Gave Her All to India
 era: adhunik
 kab: { start: 1867, end: 1911 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sister Nivedita (Margaret Elizabeth Noble)", "Swami Vivekananda", "Sarada Devi", "Jagadish Chandra Bose", "Abanindranath Tagore", "Sri Aurobindo"]
 kahan: ["Dungannon (Ireland)", "London", "Calcutta", "Bagbazar", "Darjeeling"]
 saar: "Margaret Noble, a teacher born in Ireland in 1867, met Swami Vivekananda in London in 1895 and came to India in 1898, where she was given the name 'Nivedita'. In November 1898 she opened a school for girls in Bagbazar, Calcutta, and nursed the sick during the plague epidemic of 1899. After Vivekananda's death she was active in the national movement, Swadeshi, and in encouraging Indian art and science. She died in Darjeeling on 13 October 1911."
+description: "Margaret Noble, born in Ireland in 1867, came to India in 1898 and became Vivekananda's disciple Nivedita. In 1898 she opened a girls' school at Bagbazar."
+seoTitle: "Sister Nivedita (1867–1911): Margaret Noble in India"
 tags: ["nivedita", "vivekananda", "women-education", "bengal", "nationalism", "art"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 43 }
 sources:

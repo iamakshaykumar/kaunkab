@@ -3,9 +3,13 @@ title: "The Bombay Serial Blasts (12 March 1993) — An Afternoon That Shook the
 era: adhunik
 kab: { start: 1993, month: 3, day: 12 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dawood Ibrahim", "Tiger Memon", "Yakub Memon", "Judge P. D. Kode", "Sharad Pawar", "Abu Salem"]
 kahan: ["Mumbai", "Bombay Stock Exchange", "Zaveri Bazaar", "Air India Building", "Raigad"]
 saar: "On the afternoon of 12 March 1993, within about two hours, 12 bombs exploded in Bombay (today's Mumbai), killing 257 people and injuring about 1,400. The Bombay Stock Exchange, the Air India Building, markets, hotels and cinemas were targeted. Investigators named the gang of crime boss Dawood Ibrahim and Tiger Memon as the chief architects of the conspiracy. It became one of India's longest terrorism trials, in which 100 people were convicted in 2006–07, and Yakub Memon was hanged in 2015."
+description: "On 12 March 1993 twelve bombs hit Bombay within about two hours, killing 257 and injuring some 1,400. One hundred were convicted; Yakub Memon was hanged in 2015."
+seoTitle: "1993 Bombay Blasts (12 March): 257 Dead, Trial, Verdicts"
 tags: ["mumbai", "terrorism", "bomb-blasts", "tada", "justice", "maharashtra"]
 series: { id: badalta-bharat, order: 49 }
 sources:

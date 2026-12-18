@@ -1,12 +1,15 @@
 ---
 title: Indira Gandhi — India's First Woman Prime Minister
-seoTitle: "Indira Gandhi: India's First Woman PM"
 era: adhunik
 kab: { start: 1917, end: 1984, month: 11, day: 19, label: "1917–1984" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Jawaharlal Nehru", "Kamala Nehru", "Feroze Gandhi", "Rajiv Gandhi", "Sanjay Gandhi", "Morarji Desai", "Raj Narain", "Jayaprakash Narayan"]
 kahan: ["Allahabad (Prayagraj)", "Santiniketan", "Oxford", "New Delhi", "Rae Bareli", "Pokhran", "Amritsar", "Shakti Sthal"]
 saar: "Born in Allahabad on 19 November 1917, Indira Gandhi served as India's Prime Minister from 1966 to 1977 and from 1980 to 1984, and remains the only woman to hold that office. Bank nationalisation, 'Garibi Hatao', the victory in the 1971 war and the birth of Bangladesh, and the 1974 Pokhran test were major events of her tenure, while the Emergency of 1975–77 was the most controversial chapter of her rule. On 31 October 1984 she was assassinated by her bodyguards."
+description: "Indira Gandhi (1917–84) was India's first woman prime minister (1966–77, 1980–84). Bank nationalisation, the 1971 war and the Emergency marked her years."
+seoTitle: "Indira Gandhi: India's First Woman PM"
 tags: ["indira-gandhi", "prime-minister", "congress", "emergency", "bangladesh", "bank-nationalisation", "independent-india", "biography"]
 series: { id: badalta-bharat, order: 9 }
 sources:

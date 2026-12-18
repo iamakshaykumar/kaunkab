@@ -3,9 +3,12 @@ title: "Rudrama Devi and the Kakatiya Kingdom"
 era: madhyakaal
 kab: { start: 1262, end: 1289, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rudrama Devi", "Ganapatideva", "Prataparudra", "Ambadeva", "Marco Polo"]
 kahan: ["Warangal (Orugallu)", "Telangana", "Motupalli port", "Chandupatla"]
 saar: "Rudrama Devi, daughter of the Kakatiya king Ganapatideva, ruled from Warangal from about 1262 to 1289 CE in the thirteenth century. She was among the few women rulers of south India, and the Italian traveller Marco Polo also mentioned her kingdom."
+description: "Rudrama Devi ruled the Kakatiya kingdom from Warangal from about 1262 to 1289 CE, one of south India's few women rulers, mentioned by Marco Polo."
 tags: ["heroine", "kakatiya", "telangana", "south-india", "woman-ruler"]
 series: { id: dakshin-ke-rajvansh, order: 16 }
 sources:

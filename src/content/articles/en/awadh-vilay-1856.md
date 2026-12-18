@@ -3,9 +3,13 @@ title: "The Annexation of Awadh (1856) — Wajid Ali Shah and the End of a Court
 era: adhunik
 kab: { start: 1856, month: 2 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Wajid Ali Shah", "Lord Dalhousie", "James Outram", "William Sleeman", "Begum Hazrat Mahal", "Birjis Qadr"]
 kahan: ["Lucknow", "Awadh", "Calcutta", "Metiabruz"]
 saar: "In February 1856 Governor-General Lord Dalhousie deposed Nawab Wajid Ali Shah of Awadh on a charge of 'misgovernment' and annexed Awadh to the territory of the East India Company. Awadh had been the Company's ally for fifty years and had paid for its troops, so the annexation caused deep anger among the court, the landholders and the many sepoys who came from Awadh. Wajid Ali Shah settled at Metiabruz in Calcutta and recreated the culture of Lucknow there. The very next year, in 1857, Awadh became the biggest centre of the revolt."
+seoTitle: "Annexation of Awadh 1856: Wajid Ali Shah, Causes, Effects"
+description: "In February 1856 Dalhousie annexed Awadh and removed Nawab Wajid Ali Shah: the grounds given, his exile to Matiabruz and the link to the 1857 revolt."
 tags: ["company-raj", "awadh", "lucknow", "wajid-ali-shah", "dalhousie", "1857-background"]
 series: { id: company-raj, order: 46 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Oudh_State
   - title: "Begum Hazrat Mahal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal
+  - title: "Nawabi Legacy of Splendour and Culture — Sahapedia"
+    url: http://www.sahapedia.org/nawabi-legacy-splendour-and-culture
+  - title: "Begum Hazrat Mahal: A Revolutionary Queen — Live History India"
+    url: https://www.livehistoryindia.com/story/people/begum-hazrat-mahal-a-revolutionary-queen
 image:
   src: /images/lekh/awadh-vilay-1856.webp
   alt: "An oval engraved portrait of Wajid Ali Shah, the last Nawab of Awadh: seated, wearing a jewelled crown, several strings of pearls around his neck and an embroidered angarkha, one hand resting on a cushion"

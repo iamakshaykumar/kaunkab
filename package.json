@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "test": "vitest run",
     "check": "astro check",
-    "image": "node scripts/add-image.mjs"
+    "image": "node scripts/add-image.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
@@ -28,6 +29,7 @@
     "vitest": "^5.1.1"
   },
   "devDependencies": {
-    "sharp": "^0.35.6"
+    "sharp": "^0.35.6",
+    "yaml": "^2.9.1"
   }
 }

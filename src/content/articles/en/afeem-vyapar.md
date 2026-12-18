@@ -3,9 +3,12 @@ title: "The Colonial Opium Trade — Bihar, Malwa and China"
 era: adhunik
 kab: { start: 1773, end: 1913 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Warren Hastings", "East India Company", "Opium Agents", "Lin Zexu", "Scindia and Holkar", "Merchants of Bombay"]
 kahan: ["Patna", "Ghazipur", "Benares", "Calcutta", "Malwa", "Bombay", "Canton (China)"]
 saar: "In 1773 Warren Hastings established the East India Company's monopoly over the opium of Bengal and Bihar, and from 1797 production passed directly into the hands of government 'Opium Agencies'. Opium made in the factories of Patna and Ghazipur was auctioned in Calcutta and went to China, while Malwa opium was exported from Bombay on payment of a 'pass' duty. This trade led to the Opium Wars with China and became a major source of income for British India. After the 1907 agreement, exports to China were gradually reduced and came to an end within a few years."
+description: "In 1773 Warren Hastings set up the Company's opium monopoly. Bihar and Malwa opium was sold to China, bringing large revenue and an addiction crisis there."
 tags: ["opium", "company-raj", "bihar", "malwa", "china", "trade", "colonial-economy"]
 series: { id: company-raj, order: 15 }
 sources:

@@ -3,9 +3,13 @@ title: "Narasimhavarman I 'Mamalla' — The Conquest of Vatapi (642 CE)"
 era: prachin
 kab: { start: 630, end: 668, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narasimhavarman I", "Mahendravarman I", "Pulakeshin II", "Paranjothi (Siruthondar)", "Manavarman", "Xuanzang", "Vikramaditya I"]
 kahan: ["Kanchipuram", "Vatapi (Badami)", "Manimangalam", "Mamallapuram", "Sri Lanka"]
 saar: "The Pallava king Narasimhavarman I (about 630–668 CE), avenging the defeat of his father Mahendravarman, captured the Chalukya capital Vatapi (Badami) in 642 CE, after which he was called 'Vatapikonda'. The campaign was led by the general Paranjothi, and the Chalukya king Pulakeshin II probably died in its course. His victory inscription can still be seen on a rock at Badami. The seaside town of Mamallapuram takes its name from his title 'Mamalla' (great wrestler)."
+description: "Pallava king Narasimhavarman I 'Mamalla' (c. 630-668 CE) took Vatapi in 642 CE, avenging his father's defeat by Pulakeshin II, and developed Mamallapuram."
+seoTitle: "Narasimhavarman I Mamalla: Conquest of Vatapi, 642 CE"
 tags: ["pallava", "narasimhavarman", "vatapi", "badami", "chalukya", "kanchipuram", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 24 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Paranjothi
   - title: "Badami — Wikipedia"
     url: https://en.wikipedia.org/wiki/Badami
+  - title: "Group of Monuments at Mahabalipuram — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/249
+  - title: "A. H. Longhurst, Pallava Architecture: Intermediate or Mamalla Period — Internet Archive"
+    url: https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM9k0Iy.TVA_BOK_0009006
 image:
   src: /images/lekh/narsimhavarman-mamalla.webp
   alt: "The Pallava inscription of Narasimhavarman I carved on a rock at Badami, its worn lines visible on orange-brown sandstone"

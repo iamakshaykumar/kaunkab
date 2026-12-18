@@ -4,9 +4,12 @@ seoTitle: "Kuka (Namdhari) Movement and Malerkotla (1872)"
 era: adhunik
 kab: { start: 1872, month: 1, day: 17 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satguru Ram Singh", "Baba Balak Singh", "John Lamb Cowan", "T. D. Forsyth", "Hira Singh", "Lahna Singh", "Bishan Singh"]
 kahan: ["Sri Bhaini Sahib (Ludhiana)", "Malaudh", "Malerkotla", "Rangoon (Burma)"]
 saar: "Led by Satguru Ram Singh, the Namdhari or 'Kuka' movement of Punjab began as religious reform and grew to include a boycott of foreign goods, courts and schools. After the attack on Malerkotla in January 1872, 65–66 Kukas were blown from cannons without trial."
+description: "Under Satguru Ram Singh the Kuka (Namdhari) movement moved from reform to boycott. After the January 1872 Malerkotla attack, 65-66 Kukas were blown from guns."
 tags: ["kuka-movement", "namdhari", "punjab", "british-rule", "boycott", "swadeshi"]
 series: { id: sikh-itihas, order: 26 }
 sources:

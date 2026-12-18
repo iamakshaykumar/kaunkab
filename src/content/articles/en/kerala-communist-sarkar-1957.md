@@ -1,11 +1,15 @@
 ---
 title: "Kerala's First Communist Government — E. M. S. Namboodiripad's Experiment (1957–59)"
+seoTitle: "Kerala's First Communist Government 1957: EMS, Dismissal"
 era: adhunik
 kab: { start: 1957, end: 1959 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["E. M. S. Namboodiripad", "C. Achutha Menon", "K. R. Gouri", "Joseph Mundassery", "V. R. Krishna Iyer", "Mannathu Padmanabhan", "Jawaharlal Nehru", "Indira Gandhi"]
 kahan: ["Thiruvananthapuram", "Kerala", "Angamaly", "New Delhi"]
 saar: "In the first election of the newly formed state of Kerala in 1957, the Communist Party of India emerged as the largest party, and on 5 April 1957 E. M. S. Namboodiripad became Chief Minister. His government took major steps such as land reform and the Education Bill, against which the Church, the Nair Service Society, the Muslim League and the Congress launched the 'Vimochana Samaram' (Liberation Struggle). On 31 July 1959 the Centre dismissed this government under Article 356, a decision that is debated to this day."
+description: "E. M. S. Namboodiripad's first Communist government in Kerala (1957): land reform, the Education Bill, the Liberation Struggle and dismissal on 31 July 1959."
 tags: ["kerala", "communist", "ems-namboodiripad", "land-reform", "article-356", "vimochana-samaram", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 28 }
 sources:
@@ -15,6 +19,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Vimochana_Samaram
   - title: "E. M. S. Namboodiripad — Wikipedia"
     url: https://en.wikipedia.org/wiki/E._M._S._Namboodiripad
+  - title: "Government of Kerala, The First Ministry (commemorative site, firstministry.kerala.gov.in), including the pages 'Dismissal' and Prabhat Patnaik, 'The First Communist Ministry'"
 image:
   src: /images/lekh/kerala-communist-sarkar-1957.webp
   alt: "A black-and-white group photograph of April 1957: eleven members of Kerala's first council of ministers in white clothes, seated in a row on chairs in front of a building, including one woman (K. R. Gouri)"

@@ -4,7 +4,7 @@ description: "Life stories of the leading figures of the freedom struggle and of
 order: 22
 ---
 
-Eleven biographies make up this series, beginning with Gandhi's two decades in South Africa, from 1893 to 1914, where he first developed satyagraha. Where the "Road to Freedom" series follows events, this one follows people: what shaped them, what they did in the national movement, and, for most, the roles they took in independent India or Pakistan.
+This series of biographies begins with Gandhi's two decades in South Africa, from 1893 to 1914, where he first developed satyagraha. Where the "Road to Freedom" series follows events, this one follows people: what shaped them, what they did in the national movement, and, for most, the roles they took in independent India or Pakistan.
 
 The opening part, on [Gandhi in South Africa](/en/lekh/gandhi-dakshin-africa/), is followed by a full life of Mahatma Gandhi. Sarojini Naidu appears as poet, Congress president and, after 1947, governor of the United Provinces. [Sardar Patel](/en/lekh/sardar-patel/) moves from organising peasants at Kheda and Bardoli to integrating the princely states. Maulana Abul Kalam Azad and Dr. Rajendra Prasad became India's first education minister and first president, and [Jawaharlal Nehru](/en/lekh/jawaharlal-nehru/) its first prime minister.
 

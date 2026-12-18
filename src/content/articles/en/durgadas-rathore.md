@@ -4,9 +4,12 @@ seoTitle: "Durgadas Rathore and Marwar (1679–1707)"
 era: madhyakaal
 kab: { start: 1679, end: 1707 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Durgadas Rathore", "Maharaja Ajit Singh", "Maharaja Jaswant Singh", "Aurangzeb", "Prince Akbar", "Rana Raj Singh", "Chhatrapati Sambhaji"]
 kahan: ["Marwar", "Jodhpur", "Delhi", "Mewar", "Ujjain"]
 saar: "After the death of Maharaja Jaswant Singh of Marwar in 1678, Aurangzeb took Marwar under direct Mughal control. The commander Durgadas Rathore rescued the infant heir Ajit Singh from Delhi and carried on a guerrilla struggle for about three decades, after which Ajit Singh recovered Jodhpur in 1707."
+description: "After Jaswant Singh died in 1678, Aurangzeb took Marwar. Durgadas Rathore saved the infant Ajit Singh and fought three decades; Jodhpur was regained in 1707."
 tags: ["rajput", "rajasthan", "marwar", "mughal-empire", "aurangzeb", "war"]
 series: { id: kshetriya-shaktiyan, order: 41 }
 sources:

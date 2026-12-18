@@ -3,9 +3,12 @@ title: "Amber Fort — The Hilltop Capital of the Kachhwaha Rajputs"
 era: madhyakaal
 kab: { start: 1592, end: 1727 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dulha Rai", "Kakil Dev", "Raja Bharmal", "Raja Man Singh I", "Mirza Raja Jai Singh I", "Sawai Jai Singh II", "Akbar"]
 kahan: ["Amber", "Jaipur", "Dhundhar", "Maota Lake", "Jaigarh", "Sanganer"]
 saar: "Built on an Aravalli hill about 11 kilometres from Jaipur, Amber Fort is the palace-fortress of the old capital of the Kachhwaha Rajputs. In 1592 Raja Man Singh I began building its present palaces, and Mirza Raja Jai Singh I added parts such as the Sheesh Mahal. The 1562 alliance between Raja Bharmal and Akbar turned the Kachhwahas into one of the most influential Rajput houses of the Mughal empire. In 1727 Sawai Jai Singh II moved the capital to the new city of Jaipur, and in 2013 Amber became a UNESCO World Heritage Site."
+description: "Amber Fort, near Jaipur, was the palace-fortress of the Kachhwaha Rajputs' old capital. Man Singh I began its palaces in 1592; Jai Singh I added to them."
 tags: ["amer", "kachhwaha", "rajput", "fort", "jaipur", "rajasthan"]
 series: { id: kshetriya-shaktiyan, order: 35 }
 sources:

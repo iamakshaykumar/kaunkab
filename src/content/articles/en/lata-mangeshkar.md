@@ -4,6 +4,8 @@ seoTitle: "Lata Mangeshkar (1929–2022): Nightingale"
 era: adhunik
 kab: { start: 1929, end: 2022, month: 9, day: 28, label: "1929–2022" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lata Mangeshkar", "Deenanath Mangeshkar", "Asha Bhosle", "Hridaynath Mangeshkar", "Master Vinayak", "Ghulam Haider", "Kavi Pradeep", "C. Ramchandra", "Jawaharlal Nehru"]
 kahan: ["Indore", "Mumbai", "National Stadium (New Delhi)", "Breach Candy Hospital (Mumbai)", "Shivaji Park (Mumbai)"]
 saar: "Born in Indore on 28 September 1929, Lata Mangeshkar took on the burden of her family after her father's death when she was 13, and with the songs of 'Majboor' and 'Mahal' in 1948–49 became the most beloved voice of Hindi film music. In January 1963, her rendition of 'Ae Mere Watan Ke Logon' at the National Stadium in Delhi moved the whole country, including Prime Minister Nehru. Lata, who sang in more than 36 languages, received the Bharat Ratna in 2001; she died in Mumbai on 6 February 2022."

@@ -4,9 +4,12 @@ seoTitle: "Raja Bhoj (r. 1010–1055): Paramara King"
 era: madhyakaal
 kab: { start: 1010, end: 1055, circa: true, label: "Reign: c. 1010–1055 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raja Bhoj", "Sindhuraja", "Munja", "Jayasimha I"]
 kahan: ["Dhar", "Malwa", "Bhojpur (Raisen)", "Ujjain"]
 saar: "Raja Bhoj of the Paramara dynasty ruled Malwa from Dhar from about 1010 to 1055 CE. Besides being a warrior, he is famous as a scholar and patron of the arts. Several works on grammar, poetics and architecture are linked with his name, and the grand Shiva temple at Bhojpur is regarded as his gift."
+description: "Raja Bhoj of the Paramara dynasty ruled Malwa from Dhar from about 1010 to 1055. A scholar and patron of the arts, he is credited with the Bhojpur Shiva temple."
 tags: ["paramara", "malwa", "madhya-pradesh", "literature", "architecture"]
 series: { id: harsh-se-tarain, order: 20 }
 sources:

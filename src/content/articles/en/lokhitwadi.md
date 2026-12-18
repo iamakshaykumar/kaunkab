@@ -3,9 +3,12 @@ title: Lokhitwadi — Gopal Hari Deshmukh and the 'Shatapatre'
 era: adhunik
 kab: { start: 1823, end: 1892, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gopal Hari Deshmukh 'Lokhitwadi'", "Bapu Gokhale", "Mahadev Govind Ranade"]
 kahan: ["Pune", "Ahmedabad", "Ratlam", "Nashik", "Mumbai", "Gujarat"]
 saar: "Gopal Hari Deshmukh (1823–1892) was one of Maharashtra's early social reformers, who wrote under the name 'Lokhitwadi'. His roughly one hundred letters published in the weekly 'Prabhakar' between 1848 and 1850 came to be called the 'Shatapatre', in which he sharply criticised caste discrimination, child marriage, polygamy and superstition and supported women's education. While working for the British government in posts ranging from translator to judge, he also advanced the work of the Prarthana Samaj and widow remarriage in Ahmedabad. He wrote about 35 books."
+description: "Gopal Hari Deshmukh (1823-1892) wrote as Lokhitwadi. His hundred-odd Shatapatre letters in the weekly Prabhakar (1848-50) voiced reform in Maharashtra."
 tags: ["samajsudhar", "maharashtra", "pune", "patrakarita", "marathi", "gujarat"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 3 }
 sources:

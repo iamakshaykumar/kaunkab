@@ -7,7 +7,7 @@ const L = (p: string) => localize(p, lang);
 import type { Article } from '../lib/content';
 import { slugOf } from '../lib/content';
 import { formatDate, formatKab } from '../lib/dates';
-import { isoDate } from '../lib/seo';
+import { isoDate, personName } from '../lib/seo';
 import { eraTitle, getEra } from '../lib/eras';
 import { findImage } from '../lib/images';
 import Ornament from './Ornament.astro';
@@ -48,8 +48,8 @@ const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
     </button>
   </p>
   <p class="byline">
-    {d.author && <span>{s("लेखक", "Author")}: <strong>{d.author}</strong></span>}
-    {d.reviewedBy && <span>{s("तथ्य-जाँच", "Fact-checked by")}: <strong>{d.reviewedBy}</strong></span>}
+    {d.author && <span>{s("लेखक", "Author")}: <a href={L("/parichay/#sampadak")} rel="author"><strong>{personName(d.author, lang)}</strong></a></span>}
+    {d.reviewedBy && <span>{s("तथ्य-जाँच", "Fact-checked by")}: <a href={L("/parichay/#sampadak")}><strong>{personName(d.reviewedBy, lang)}</strong></a></span>}
     {!d.author && <span>{s("लेखन", "Written by")}: <a href={L("/parichay/#sampadan")}>{s("कौन कब संपादकीय टीम", "the Kaun Kab editorial team")}</a></span>}
     <span>{s("प्रकाशित", "Published")}: <time datetime={isoDate(d.published)}>{formatDate(d.published, lang)}</time></span>
     {updated && <span>{s("अद्यतन", "Updated")}: <time datetime={isoDate(updated)}>{formatDate(updated, lang)}</time></span>}

@@ -3,9 +3,13 @@ title: "The All India Kisan Sabha (1936) — Swami Sahajanand Saraswati and the 
 era: adhunik
 kab: { start: 1936, month: 4, day: 11 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Swami Sahajanand Saraswati", "N. G. Ranga", "Jayaprakash Narayan", "Ram Manohar Lohia", "E. M. S. Namboodiripad", "Indulal Yagnik", "Rahul Sankrityayan"]
 kahan: ["Lucknow", "Faizpur", "Bihta", "Patna, Bihar", "United Provinces"]
 saar: "The All India Kisan Sabha was formed in April 1936 at the time of the Lucknow session of the Congress, with the Bihar peasant leader Swami Sahajanand Saraswati as its first president. The Kisan Manifesto of August 1936 demanded the abolition of the zamindari system and the cancellation of rural debts. The Bakasht movement in Bihar in 1937–38 became its best-known struggle. Later the influence of socialists and communists grew in the organisation, and around 1942 it came under the influence of the Communist Party."
+seoTitle: "All India Kisan Sabha (1936): Founders, Demands, History"
+description: "The All India Kisan Sabha, founded at Lucknow on 11 April 1936 with Swami Sahajanand Saraswati as president: its demands, the Bakasht struggle, later politics."
 tags: ["kisan-sabha", "sahajanand-saraswati", "peasants", "zamindari", "bihar", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 36 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/N._G._Ranga
   - title: "Congress Socialist Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Congress_Socialist_Party
+  - title: "History — All India Kisan Sabha (official site)"
+    url: https://kisansabha.org/history/
 image:
   src: /images/lekh/akhil-bharatiya-kisan-sabha.webp
   alt: "An Indian postage stamp of 2000: a brown portrait of Swami Sahajanand Saraswati with a shaven head in an oval frame, with 'Bharat INDIA' and the value 3.00 above and his name in Hindi and English below"

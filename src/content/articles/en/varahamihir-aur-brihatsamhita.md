@@ -4,9 +4,12 @@ seoTitle: "Varahamihira and the Brihat Samhita"
 era: prachin
 kab: { start: 505, end: 587, circa: true, label: "c. 505–587 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Varahamihira", "Adityadasa", "Bhattotpala"]
 kahan: ["Ujjain", "Avanti (Malwa)"]
 saar: "The 6th-century astronomer and mathematician Varahamihira summarised the five astronomical systems of his time in the 'Panchasiddhantika', and in the 'Brihat Samhita' gathered countless subjects such as weather, farming, building, gems and sculpture in one place. This scholar, linked to the Avanti (Ujjain) region, was remembered with respect by later writers such as Al-Biruni."
+description: "Varahamihira (6th century) summed up five astronomical schools in the Panchasiddhantika and gathered weather, farming, building and gems in the Brihat Samhita."
 tags: ["science", "astronomy", "mathematics", "sanskrit", "malwa"]
 series: { id: prachin-gyan-aur-kala, order: 27 }
 sources:

@@ -3,11 +3,14 @@ title: चंद्रगुप्त मौर्य और सेल्यू�
 era: prachin
 kab: { start: -305, end: -303, circa: true, label: "लगभग 305 – 303 ई.पू." }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चंद्रगुप्त मौर्य, सेल्यूकस प्रथम निकेटर, मेगस्थनीज़]
 kahan: [सिंधु नदी का क्षेत्र, गांधार, अराकोसिया (कंधार क्षेत्र), गेड्रोसिया (मकरान), पाटलिपुत्र]
 saar: सिकंदर की मृत्यु के बाद उसके पूर्वी साम्राज्य पर अधिकार जमाने निकले सेल्यूकस प्रथम का सामना लगभग 305 ई.पू. में चंद्रगुप्त मौर्य से हुआ। संघर्ष का अंत एक संधि से हुआ, जिसमें सेल्यूकस ने सिंधु के पश्चिम के कुछ प्रदेश मौर्यों को दिए और बदले में 500 युद्ध-हाथी पाए। इसके बाद दोनों राज्यों के बीच दूत आने-जाने लगे।
+description: "लगभग 305 ई.पू. में सेल्यूकस प्रथम का सामना चंद्रगुप्त मौर्य से हुआ। संधि में सेल्यूकस ने सिंधु के पश्चिम के प्रदेश दिए और बदले में 500 युद्ध-हाथी पाए।"
 tags: [maurya, chandragupt-maurya, yunani, kootniti, samrajya]
-series: { id: maurya-samrajya-ki-kahani, order: 4 }
+series: { id: maurya-samrajya-ki-kahani, order: 5 }
 sources:
   - title: "Seleucid–Mauryan war — Wikipedia"
     url: https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war

@@ -3,9 +3,12 @@ title: Tatya Tope — The Guerrilla Commander of 1857
 era: adhunik
 kab: { start: 1857, end: 1859 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tatya Tope", "Nana Sahib", "Rani Lakshmibai", "Rao Sahib", "Colin Campbell", "Hugh Rose", "Man Singh (Narwar)"]
 kahan: ["Yeola (Nashik)", "Bithoor", "Kanpur", "Kalpi", "Gwalior", "Rajputana", "Paron forest", "Shivpuri"]
 saar: "Tatya Tope, an associate of Nana Sahib, was among the most determined commanders of the 1857 uprising. After the battles of Kanpur, Kalpi and Gwalior, he waged guerrilla war in Rajputana and central India for about ten months. Captured after a betrayal in April 1859, he was hanged at Shivpuri on 18 April 1859."
+description: "Tatya Tope, Nana Sahib's associate, was a guerrilla commander of 1857. After Kanpur, Kalpi and Gwalior he fought ten months more and was betrayed in April 1859."
 tags: ["revolt-of-1857", "freedom-struggle", "british-rule", "maratha", "madhya-pradesh"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 29 }
 sources:

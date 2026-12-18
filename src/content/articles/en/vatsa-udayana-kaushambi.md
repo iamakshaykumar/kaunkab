@@ -3,9 +3,12 @@ title: Vatsa and Udayana — The Lute-Playing King of Kaushambi
 era: prachin
 kab: { start: -600, end: -450, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Udayana", "Shatanika II", "Mrigavati", "Vasavadatta", "Chanda Pradyota", "Padmavati", "Yaugandharayana", "Bhasa", "Gautama Buddha", "Ghosita"]
 kahan: ["Kaushambi", "Vatsa Mahajanapada", "Yamuna river", "Ujjayini (Avanti)", "Magadha", "Prayagraj"]
 saar: "Vatsa was one of the sixteen Mahajanapadas, with its capital at Kaushambi on the Yamuna. Its most famous king, Udayana, is regarded as a contemporary of Gautama Buddha. The love stories of Udayana, the Avanti princess Vasavadatta and Padmavati of Magadha became immortal in the works of writers such as Bhasa, Harsha and Somadeva. But from the historian's point of view there is little firm information about him, and most of it comes from stories and Buddhist texts."
+description: "Vatsa was one of the sixteen mahajanapadas, with Kaushambi on the Yamuna as capital. King Udayana's love tales of Vasavadatta and Padmavati live in Bhasa."
 tags: ["mahajanapada", "vatsa", "kaushambi", "udayana", "buddhism", "uttar-pradesh"]
 series: { id: vaidik-se-magadh, order: 21 }
 sources:

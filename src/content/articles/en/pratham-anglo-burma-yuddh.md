@@ -3,9 +3,13 @@ title: "The First Anglo-Burmese War and the Treaty of Yandabo (1824–1826)"
 era: adhunik
 kab: { start: 1824, end: 1826 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maha Bandula", "King Bagyidaw", "Lord Amherst", "Archibald Campbell"]
 kahan: ["Assam", "Manipur", "Arakan", "Rangoon (Yangon)", "Yandabo", "Cachar", "Chittagong"]
 saar: "In the early nineteenth century the Konbaung kings of Burma (Myanmar) extended their rule as far as Arakan, Manipur and Assam, which brought them into conflict with the East India Company on the Bengal frontier. War broke out on 5 March 1824; the Burmese general Maha Bandula put up stiff resistance, but the Company's army captured Rangoon by sea. In the Treaty of Yandabo on 24 February 1826 Burma gave up Assam, Manipur, Arakan and Tenasserim and agreed to pay an indemnity of one million pounds. Through this war north-east India came within the sphere of British rule."
+description: "The First Anglo-Burmese War (1824-26): causes, Maha Bandula's resistance, the capture of Rangoon and the terms of the Treaty of Yandabo (24 February 1826)."
+seoTitle: "First Anglo-Burmese War (1824-26) and Treaty of Yandabo"
 tags: ["company-raj", "burma", "myanmar", "assam", "manipur", "northeast-india"]
 series: { id: company-raj, order: 33 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Treaty_of_Yandabo
   - title: "Maha Bandula — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maha_Bandula
+  - title: "G. E. Harvey, History of Burma (1925) — Internet Archive"
+    url: https://archive.org/details/historyofburmafr00harv
+  - title: "A Narrative of the First Burmese War, 1824-26 — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.284842
 image:
   src: /images/lekh/pratham-anglo-burma-yuddh.webp
   alt: "A 19th-century engraving: at the peace talks of 1825, Burmese envoys in turbans and long robes seated on the left and British officers in uniform on the right, one officer holding a paper as he speaks"

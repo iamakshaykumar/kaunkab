@@ -3,9 +3,12 @@ title: "Raigad Fort — Shivaji's Capital"
 era: madhyakaal
 kab: { start: 1656, end: 1818 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhatrapati Shivaji", "Hiroji Indulkar", "Chandrarao More", "Jijabai", "Sambhaji", "Rajaram", "Yesubai", "Bal Gangadhar Tilak"]
 kahan: ["Raigad (Maharashtra)", "Mahad", "Pachad", "Javli", "Sahyadri range"]
 saar: "Built on a high, sheer hill of the Sahyadris near Mahad in Maharashtra, Raigad was Shivaji's capital. Earlier called 'Rairi', the fort was won from the More family in 1656 and rebuilt anew by the architect Hiroji Indulkar. Shivaji was crowned here on 6 June 1674 and died here in 1680. In 2025 it became one of the twelve forts of the UNESCO World Heritage site 'Maratha Military Landscapes of India'."
+description: "Raigad, on a Sahyadri hill, was Shivaji's capital. He was crowned there on 6 June 1674 and died there in 1680; it joined a UNESCO World Heritage site in 2025."
 tags: [maratha, shivaji, qila, raigad, maharashtra, unesco]
 series: { id: maratha-shakti, order: 3 }
 sources:

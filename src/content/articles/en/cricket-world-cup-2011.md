@@ -3,10 +3,13 @@ title: The 2011 Cricket World Cup — The Title at Wankhede After 28 Years
 era: adhunik
 kab: { start: 2011, end: 2011, month: 4, day: 2, label: "19 February – 2 April 2011" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahendra Singh Dhoni", "Sachin Tendulkar", "Yuvraj Singh", "Gautam Gambhir", "Zaheer Khan", "Virender Sehwag", "Gary Kirsten", "Mahela Jayawardene", "Kumar Sangakkara"]
 kahan: ["Mumbai", "Wankhede Stadium", "Mirpur (Dhaka)", "Bengaluru", "Ahmedabad", "Mohali"]
 saar: "On 2 April 2011, at Mumbai's Wankhede Stadium, India beat Sri Lanka by six wickets to win the Cricket World Cup for the second time — 28 years after 1983. Captain Mahendra Singh Dhoni scored 91 not out and finished the match with a six, while Gautam Gambhir added 97 runs. All-rounder Yuvraj Singh, with 362 runs and 15 wickets, became 'Player of the Tournament'. India became the first host nation to win the final on its own soil, and Sachin Tendulkar's dream of winning the World Cup came true in his sixth World Cup."
-description: "Dhoni's six, Gambhir's 97 and Yuvraj's all-round play — the full story of India's second World Cup win in 2011."
+seoTitle: "2011 Cricket World Cup: India Win at Wankhede"
+description: "The 2011 World Cup final: India beat Sri Lanka by six wickets at Wankhede on 2 April, with Dhoni 91 not out, Gambhir 97 and Yuvraj player of the tournament."
 tags: ["cricket", "world-cup", "dhoni", "tendulkar", "yuvraj-singh", "sport", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
 sources:
@@ -16,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup
   - title: "Yuvraj Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Yuvraj_Singh
+  - title: "Match Report: Ind v SL, 2011 CWC Final — BCCI"
+    url: https://www.bcci.tv/news/article/match-report-ind-v-sl-2011-cwc-final
+  - title: "Men's Cricket World Cup 2011 overview — ICC"
+    url: https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-2011-overview
 image:
   src: /images/lekh/cricket-world-cup-2011.webp
   alt: "Wankhede Stadium packed with spectators during the first innings of the World Cup final on 2 April 2011; Indian fielders in blue on the green field and Sri Lanka 19/1 on the scoreboard"

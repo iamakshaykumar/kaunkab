@@ -4,9 +4,12 @@ seoTitle: "C. V. Raman and the Raman Effect (1928)"
 era: adhunik
 kab: { start: 1928, end: 1930, month: 2, day: 28 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["C. V. Raman", "K. S. Krishnan", "Lord Rayleigh"]
 kahan: ["Tiruchirappalli", "Indian Association for the Cultivation of Science, Calcutta", "Indian Institute of Science, Bengaluru", "Stockholm"]
 saar: "On 28 February 1928 in Calcutta, C. V. Raman and his colleague K. S. Krishnan observed that a small part of the light scattered by a transparent substance changes its wavelength. This came to be called the Raman Effect, and for it Raman received the 1930 Nobel Prize in Physics — he was the first Asian to receive this honour in science. National Science Day is celebrated on 28 February in memory of this discovery."
+description: "On 28 February 1928 in Calcutta, C. V. Raman and K. S. Krishnan saw scattered light change wavelength. The Raman Effect won the 1930 Nobel Prize in Physics."
 tags: ["science", "physics", "nobel-prize", "british-rule", "kolkata"]
 series: { id: vigyan-kala-aur-khel, order: 22 }
 sources:

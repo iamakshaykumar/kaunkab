@@ -4,9 +4,12 @@ seoTitle: "Madhava and the Kerala School of Mathematics"
 era: madhyakaal
 kab: { start: 1340, end: 1425, circa: true, label: "Madhava's lifetime c. 1340–1425 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madhava of Sangamagrama", "Parameshvara", "Nilakantha Somayaji", "Jyeshthadeva", "Achyuta Pisharati"]
 kahan: ["Sangamagrama (near Irinjalakuda, Kerala)", "Tirur and Thrissur region (Kerala)"]
 saar: "In the fourteenth-fifteenth century the Kerala mathematician-astronomer Madhava gave infinite series for the sine, the cosine and pi — such series appeared in Europe about two hundred and fifty years later. His line of disciples, called the 'Kerala school', included Nilakantha Somayaji and Jyeshthadeva, whose Malayalam work 'Yuktibhasha' contains the proofs of these series."
+description: "The Kerala mathematician Madhava (14th-15th century) gave infinite series for sine, cosine and pi, some 250 years before Europe; his school wrote Yuktibhasha."
 tags: ["mathematics", "astronomy", "kerala", "science", "infinite-series"]
 series: { id: dakshin-ke-rajvansh, order: 21 }
 sources:

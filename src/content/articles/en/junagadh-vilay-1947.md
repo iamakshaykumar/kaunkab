@@ -4,9 +4,12 @@ seoTitle: "Accession of Junagadh (1947–48)"
 era: adhunik
 kab: { start: 1947, end: 1948, month: 8, day: 15, label: "August 1947 – February 1948" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nawab Muhammad Mahabat Khanji III", "Shah Nawaz Bhutto", "Muhammad Ali Jinnah", "Sardar Vallabhbhai Patel", "Jawaharlal Nehru", "V. P. Menon", "Samaldas Gandhi", "Liaquat Ali Khan"]
 kahan: ["Junagadh", "Kathiawar (Saurashtra, Gujarat)", "Mangrol", "Babariawad", "Veraval", "Karachi", "Bombay", "Rajkot"]
 saar: "On 15 August 1947 the Nawab of Junagadh announced the accession of his state to Pakistan, although about 80 percent of its population was Hindu and the state's land border was entirely surrounded by India. Amid public protest, the 'Arzi Hukumat' and an economic blockade, the Nawab went to Karachi, India took over the administration on 9 November 1947, and in the plebiscite of 20 February 1948 an overwhelming majority voted for India."
+description: "On 15 August 1947 Junagadh's Nawab chose Pakistan. After protests India took over in November 1947, and the 20 February 1948 plebiscite went India's way."
 tags: ["junagadh", "integration-of-princely-states", "sardar-patel", "plebiscite", "india-pakistan-relations", "gujarat", "independent-india"]
 series: { id: naye-bharat-ka-nirman, order: 1 }
 sources:

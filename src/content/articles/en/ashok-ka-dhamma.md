@@ -4,11 +4,14 @@ seoTitle: "Ashoka's Dhamma: Rock and Pillar Edicts"
 era: prachin
 kab: { start: -260, end: -232, circa: true, label: "c. 260 – 232 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka (Devanampiya Piyadasi)", "James Prinsep", "C. Beadon"]
 kahan: ["Girnar (Junagadh, Gujarat)", "Dhauli (Odisha)", "Shahbazgarhi (Pakistan)", "Kandahar (Afghanistan)", "Kalsi (Dehradun, Uttarakhand)", "Maski (Raichur, Karnataka)"]
 saar: "After the Kalinga War the Mauryan emperor Ashoka made 'dhamma' the basis of his rule — non-violence, respect for parents and elders, tolerance towards all sects and the welfare of his subjects. He had these messages engraved on rocks and stone pillars, which James Prinsep brought before the world again in the 1830s by reading the Brahmi script."
+description: "After the Kalinga War, Ashoka made dhamma the basis of rule: non-violence, respect for elders, tolerance and welfare, engraved on rock and pillar edicts."
 tags: ["maurya", "ashoka", "dhamma", "inscriptions", "brahmi", "buddhism", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 10 }
+series: { id: maurya-samrajya-ki-kahani, order: 12 }
 sources:
   - title: "Edicts of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Edicts_of_Ashoka

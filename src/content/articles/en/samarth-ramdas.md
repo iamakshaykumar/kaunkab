@@ -4,9 +4,12 @@ seoTitle: "Samarth Ramdas: Author of the Dasbodh"
 era: madhyakaal
 kab: { start: 1608, end: 1681, circa: true, label: "c. 1608–1681 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Samarth Ramdas (Narayan Suryajipant Thosar)", "Kalyan Swami", "Venabai", "Shivaji", "Sambhaji"]
 kahan: ["Jamb (Jalna district)", "Takali (Nashik)", "Chaphal", "Shivthar Ghal (Raigad district)", "Sajjangad (Satara)"]
 saar: "Samarth Ramdas, a Marathi saint of the seventeenth century, was a devotee of Rama and Hanuman. His works 'Dasbodh' and 'Manache Shlok' are still read in homes across Maharashtra. Along with devotion, he stressed physical strength, organisation and practical wisdom. Historians still debate the nature and timing of his relationship with Shivaji."
+description: "Samarth Ramdas, a seventeenth-century Marathi saint, wrote the Dasbodh and Manache Shlok, stressing devotion, strength and organisation."
 tags: ["bhakti", "sant-poet", "marathi-literature", "maharashtra", "ramdasi-sect"]
 series: { id: bhakti-aur-sufi, order: 45 }
 sources:

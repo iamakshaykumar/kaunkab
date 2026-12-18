@@ -3,9 +3,13 @@ title: रुहेलखंड के रोहिल्ला — अली �
 era: madhyakaal
 kab: { start: 1721, end: 1774 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अली मुहम्मद ख़ाँ, हाफ़िज़ रहमत ख़ाँ, दाऊद ख़ाँ, नजीबुद्दौला, शुजाउद्दौला, फ़ैज़ुल्ला ख़ाँ, वॉरेन हेस्टिंग्स]
 kahan: [रुहेलखंड, बरेली, आँवला, पीलीभीत, मीरानपुर कटरा, रामपुर, लालडांग]
 saar: अठारहवीं सदी में मुग़ल सत्ता कमज़ोर हुई तो गंगा के पूर्व में कटेहर क्षेत्र में अफ़ग़ान मूल के रोहिल्लों ने अपना राज्य बनाया, जो रुहेलखंड कहलाया। अली मुहम्मद ख़ाँ ने इसकी नींव रखी और 1737 में नवाब की उपाधि पाई; 1748 में उनकी मृत्यु के बाद हाफ़िज़ रहमत ख़ाँ लगभग पच्चीस वर्ष तक राज्य के संरक्षक-शासक रहे। 23 अप्रैल 1774 को मीरानपुर कटरा में अवध और ईस्ट इंडिया कंपनी की संयुक्त सेना से लड़ते हुए हाफ़िज़ रहमत ख़ाँ मारे गए और रुहेलखंड अवध में मिला लिया गया, जबकि रामपुर एक छोटी रियासत के रूप में बचा रहा।
+description: "रुहेलखंड के रोहिल्ला (1721–1774): अली मुहम्मद ख़ाँ से हाफ़िज़ रहमत ख़ाँ तक, और 23 अप्रैल 1774 को मीरानपुर कटरा की हार के साथ राज्य का अंत।"
+seoTitle: "रुहेलखंड के रोहिल्ला (1721–74): अली मुहम्मद से रहमत ख़ाँ"
 tags: [rohilla, rohilkhand, bareilly, rampur, awadh, warren-hastings]
 series: { id: kshetriya-shaktiyan, order: 43 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Hafiz_Rahmat_Khan
   - title: "First Rohilla War — Wikipedia"
     url: https://en.wikipedia.org/wiki/First_Rohilla_War
+  - title: "Charles Hamilton, An Historical Relation of the Origin, Progress and Final Dissolution of the Government of the Rohilla Afghans (1788) — Internet Archive"
+    url: https://archive.org/details/historicalrelati00hamiiala
+  - title: "Sir John Strachey, Hastings and the Rohilla War (1892) — Internet Archive"
+    url: https://archive.org/details/hastingsrohillaw00strauoft
 image:
   src: /images/lekh/ruhelkhand-rohilla.webp
   alt: "1814–15 का जलरंग चित्र: बरेली में हाफ़िज़ रहमत ख़ाँ के सफ़ेद मक़बरे का नक्काशीदार मेहराबी प्रवेश, भीतर हरी चादर से ढकी क़ब्र, ऊपर हरा चँदोवा और लटकता दीप; सामने सफ़ेद वस्त्रों में दो बुज़ुर्ग और गुलाबी अंगरखे में एक व्यक्ति, दाईं ओर पेड़"

@@ -3,9 +3,13 @@ title: "M. S. Swaminathan — From Famine to the 'Evergreen Revolution'"
 era: adhunik
 kab: { start: 1925, end: 2023 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["M. S. Swaminathan", "Norman Borlaug", "Mina Swaminathan", "C. Subramaniam", "M. K. Sambasivan"]
 kahan: ["Kumbakonam", "Indian Agricultural Research Institute (Pusa), New Delhi", "Wageningen", "Cambridge", "International Rice Research Institute, Philippines", "Chennai"]
 saar: "M. S. Swaminathan, who turned to agricultural science after being shaken by the Bengal famine of 1943, is regarded as the leading scientist of India's Green Revolution. Together with Norman Borlaug he led the effort to adapt Mexico's dwarf wheat to Indian fields, and later headed ICAR, served on the Planning Commission and led the International Rice Research Institute in the Philippines. After receiving the first World Food Prize in 1987 he set up his research foundation in Chennai and advocated an environment-friendly 'Evergreen Revolution'. He died in 2023 and was awarded the Bharat Ratna posthumously in 2024."
+description: "Moved by the 1943 Bengal famine, M. S. Swaminathan worked with Borlaug on dwarf wheat and led India's Green Revolution. He received the Bharat Ratna in 2024."
+seoTitle: "M. S. Swaminathan: Green Revolution and Bharat Ratna"
 tags: ["science", "agriculture", "green-revolution", "swaminathan", "food-security", "bharat-ratna"]
 series: { id: vigyan-kala-aur-khel, order: 38 }
 sources:

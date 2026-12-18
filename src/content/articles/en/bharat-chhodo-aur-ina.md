@@ -4,9 +4,12 @@ seoTitle: "Quit India Movement and the INA (1942)"
 era: adhunik
 kab: { start: 1942, month: 8, day: 8, end: 1945 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Subhas Chandra Bose", "Aruna Asaf Ali", "Jayaprakash Narayan", "Lakshmi Sahgal"]
 kahan: ["Mumbai (August Kranti Maidan)", "Singapore", "Kohima", "Imphal"]
 saar: "In 1942 Mahatma Gandhi gave the call 'Do or Die' and launched the nationwide 'Quit India' mass revolution, while Netaji Subhas Chandra Bose struck militarily on the frontiers with the 'Indian National Army'. This double pressure started the countdown of British rule."
+description: "In 1942 Gandhi launched Quit India with 'Do or Die', while Subhas Chandra Bose opened a military front with the INA. See how both pressed British rule."
 tags: ["freedom-struggle", "netaji", "ina", "gandhi"]
 series: { id: azadi-ki-raah, order: 42 }
 sources:

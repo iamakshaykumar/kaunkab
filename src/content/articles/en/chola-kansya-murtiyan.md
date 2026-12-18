@@ -3,9 +3,12 @@ title: Chola Bronzes — Nataraja and the Art of the Lost Wax
 era: madhyakaal
 kab: { start: 850, end: 1250, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chola dynasty", "Sembiyan Mahadevi", "Gandaraditya Chola", "Rajaraja Chola I", "Sthapatis (sculptors)"]
 kahan: ["Thanjavur", "Chidambaram", "Swamimalai", "Sivapuram (Tamil Nadu)", "Sripuranthan (Tamil Nadu)"]
 saar: "The bronze images made in the Chola kingdom between about 850 and 1250 CE are counted among the highest achievements of Indian metal art. Most of them were festival images, taken out of the temple in processions on festival days. They were cast by the 'lost-wax' method (madhuchchhishta vidhana), in which every mould can be used only once. The dancing Shiva, Nataraja, is the most famous form of this art."
+description: "Chola bronzes made c. 850-1250 CE, such as Nataraja, were cast by the lost-wax method and carried in festival processions. Learn about the art and technique."
 tags: ["chola", "bronze", "nataraja", "sculpture", "tamil-nadu", "temple"]
 series: { id: dakshin-ke-rajvansh, order: 5 }
 sources:

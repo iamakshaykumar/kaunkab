@@ -3,9 +3,13 @@ title: Bundi and the Hada Chauhans — Taragarh Fort and the City of Murals
 era: madhyakaal
 kab: { start: 1342, end: 1949, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rao Deva Hada", "Rao Bar Singh", "Rao Surjan Hada", "Rao Ratan Singh", "Rao Chhatrasal Hada", "Rao Umaid Singh", "Akbar", "Rudyard Kipling"]
 kahan: ["Bundi", "Taragarh Fort", "Garh Palace", "Kota", "Ranthambore", "Hadoti (Rajasthan)"]
 saar: "Bundi was a small but proud state in the Hadoti region of Rajasthan, ruled for about six hundred years by the Hada branch of the Chauhans. Taragarh Fort on an Aravalli hill and the Garh Palace spread below it are the emblems of this state. In 1569 Rao Surjan Hada made a treaty with Akbar, after which the Hada rulers became renowned warriors in Mughal service. The murals of Bundi's Chitrashala and the 'Bundi style' of miniature painting are still regarded as treasures of Indian art."
+description: "The Hada Chauhans ruled Bundi for about six hundred years. Explore Taragarh Fort, the Garh Palace, the murals, and Rao Surjan Hada's 1569 treaty with Akbar."
+seoTitle: "Bundi and the Hada Chauhans: Taragarh Fort, History"
 tags: ["rajasthan", "rajput", "bundi", "fort", "painting", "hadoti"]
 series: { id: kshetriya-shaktiyan, order: 12 }
 sources:

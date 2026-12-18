@@ -3,11 +3,14 @@ title: हुमायूँ का मक़बरा — मुग़ल ब�
 era: madhyakaal
 kab: { start: 1565, end: 1572, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [हुमायूँ, बेगा बेगम (हाजी बेगम), मीरक मिर्ज़ा ग़ियास, सैयद मुहम्मद, अकबर]
 kahan: [निज़ामुद्दीन, दिल्ली]
 saar: दिल्ली में यमुना के पास बना हुमायूँ का मक़बरा भारतीय उपमहाद्वीप का पहला बड़ा बाग़-मक़बरा है। लगभग 1565 से 1572 के बीच फ़ारसी वास्तुकार मीरक मिर्ज़ा ग़ियास की योजना पर बनी इस इमारत ने आगे ताजमहल तक की मुग़ल वास्तुकला की राह तय की; 1993 में यह यूनेस्को विश्व धरोहर बना।
+description: "दिल्ली का हुमायूँ का मक़बरा (लगभग 1565–72) उपमहाद्वीप का पहला बड़ा बाग़-मक़बरा है। मीरक मिर्ज़ा ग़ियास की योजना ने ताजमहल की राह बनाई; 1993 से विश्व धरोहर।"
 tags: [mughal-samrajya, humayun, sthapatya, dilli, vishwa-dharohar]
-series: { id: mughal-samrajya-ka-uday, order: 10 }
+series: { id: mughal-samrajya-ka-uday, order: 11 }
 sources:
   - title: "Humayun's Tomb — Wikipedia"
     url: https://en.wikipedia.org/wiki/Humayun%27s_Tomb

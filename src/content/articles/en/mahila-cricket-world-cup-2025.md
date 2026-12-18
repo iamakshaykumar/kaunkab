@@ -4,6 +4,8 @@ seoTitle: "Women's Cricket World Cup 2025: India's Win"
 era: adhunik
 kab: { start: 2025, end: 2025, month: 11, day: 2, label: "2 November 2025 (final)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Harmanpreet Kaur", "Smriti Mandhana", "Shafali Verma", "Deepti Sharma", "Jemimah Rodrigues", "Pratika Rawal", "Amol Muzumdar", "Laura Wolvaardt"]
 kahan: ["D. Y. Patil Stadium, Navi Mumbai", "India", "Sri Lanka"]
 saar: "On 2 November 2025, at the D. Y. Patil Stadium in Navi Mumbai, the Indian women's cricket team led by Harmanpreet Kaur defeated South Africa by 52 runs to win the One Day International World Cup for the first time. In the final Shafali Verma scored 87 runs and Deepti Sharma took 5 wickets along with a half-century. Earlier, in the semi-final, India had achieved a record target of 339 runs against Australia thanks to Jemimah Rodrigues's unbeaten 127."

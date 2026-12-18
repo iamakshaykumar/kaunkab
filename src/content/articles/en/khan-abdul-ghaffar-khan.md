@@ -4,10 +4,12 @@ seoTitle: "Khan Abdul Ghaffar Khan: The Frontier Gandhi"
 era: adhunik
 kab: { start: 1890, end: 1988, month: 2, day: 6, label: "6 February 1890 – 20 January 1988" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khan Abdul Ghaffar Khan", "Dr. Khan Sahib", "Mahatma Gandhi", "Jawaharlal Nehru"]
 kahan: ["Utmanzai (Charsadda)", "Peshawar", "North-West Frontier Province", "Jalalabad (Afghanistan)"]
 saar: "Khan Abdul Ghaffar Khan, called Badshah Khan, Bacha Khan and the 'Frontier Gandhi', was a Pathan leader of the North-West Frontier Province. In 1929 he founded the non-violent 'Khudai Khidmatgar' (Red Shirts) movement, opposed the partition of India, and spent about three decades of his life in prisons. In 1987 he was honoured with the Bharat Ratna."
-description: "The life of Khan Abdul Ghaffar Khan, the Frontier Gandhi: the non-violent Khudai Khidmatgar, opposition to Partition, long imprisonment and the Bharat Ratna."
+description: "Khan Abdul Ghaffar Khan, the 'Frontier Gandhi', founded the non-violent Khudai Khidmatgar (Red Shirt) movement in 1929 and opposed Partition."
 tags: ["khan-abdul-ghaffar-khan", "khudai-khidmatgar", "frontier-gandhi", "non-violence", "pashtun", "freedom-struggle", "bharat-ratna"]
 series: { id: aazadi-ke-nayak, order: 14 }
 sources:

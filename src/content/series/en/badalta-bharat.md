@@ -4,7 +4,7 @@ description: "Non-alignment, wars, the Green and White Revolutions, the space pr
 order: 24
 ---
 
-From the Non-Aligned Movement, which grew out of the Bandung conference of 1955, to the Kargil war of 1999, this series covers four and a half decades of independent India in thirty-two parts. It moves between foreign policy, war, the economy, science and domestic politics, in roughly chronological order.
+From the Non-Aligned Movement, which grew out of the Bandung conference of 1955, to the Kargil war of 1999, this series covers four and a half decades of independent India. It moves between foreign policy, war, the economy, science and domestic politics, in roughly chronological order.
 
 The 1960s open with non-alignment and the [war with China in 1962](/en/lekh/bharat-china-yuddh-1962/). Lal Bahadur Shastri's short term as prime minister covers the 1965 war with Pakistan and the Tashkent Declaration. In the same years the space programme began at Thumba, and the [Green Revolution](/en/lekh/harit-kranti/) and, from 1970, Operation Flood changed food and milk production.
 

@@ -3,9 +3,12 @@ title: Hyder Ali and the Rise of Mysore
 era: adhunik
 kab: { start: 1761, end: 1782 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hyder Ali", "Tipu Sultan", "Nanjaraja", "Krishnaraja Wodeyar II", "Peshwa Madhavrao I", "Eyre Coote"]
 kahan: ["Budikote", "Dindigul", "Srirangapatna", "Bednur", "Madras", "Pollilur", "Porto Novo", "Chittoor"]
 saar: Rising from an ordinary soldier, Hyder Ali became the real ruler of the Kingdom of Mysore by 1761. He built an army and artillery in the European manner, forced the British into the Treaty of Madras of 1769 in the First Anglo-Mysore War, and died in 1782 in the middle of the second war.
+description: "Hyder Ali became Mysore's real ruler by 1761, built a European-style army, forced the 1769 Treaty of Madras and died in 1782 during the Second Mysore War."
 tags: ["mysore", "south-india", "british-rule", "east-india-company", "war"]
 series: { id: company-raj, order: 13 }
 sources:

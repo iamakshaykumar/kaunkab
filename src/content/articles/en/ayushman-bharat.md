@@ -3,9 +3,13 @@ title: "Ayushman Bharat — Arogya Mandirs and a Five-Lakh Health Shield (2018)"
 era: adhunik
 kab: { start: 2018, month: 9, day: 23 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Arun Jaitley", "J. P. Nadda", "National Health Authority"]
 kahan: ["Jangla, Bijapur (Chhattisgarh)", "Ranchi, Jharkhand", "India"]
 saar: "Ayushman Bharat was announced in the February 2018 budget. It had two pillars — Health and Wellness Centres (now Ayushman Arogya Mandirs) for primary health care in villages and towns, and the Pradhan Mantri Jan Arogya Yojana (PM-JAY), which gives poor families cashless insurance of up to 5 lakh rupees a year for hospital treatment. The first centre opened in Bijapur on 14 April 2018 and PM-JAY was launched from Ranchi on 23 September 2018. It is called the world's largest government health assurance scheme, although it has also been criticised over private hospital participation, rates and fraud."
+description: "Ayushman Bharat, announced in the February 2018 budget, combines Arogya Mandir health centres with PM-JAY, covering poor families up to five lakh rupees."
+seoTitle: "Ayushman Bharat (2018): Arogya Mandir and PM-JAY"
 tags: ["health", "scheme", "insurance", "poverty", "ayushman", "twenty-first-century"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 36 }
 sources:

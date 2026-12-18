@@ -3,9 +3,12 @@ title: जैसलमेर का किला — रावल जैसल �
 era: madhyakaal
 kab: { start: 1156 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रावल जैसल, भाटी राजपूत, रावल देवराज, अलाउद्दीन ख़िलजी, फ़ीरोज़ शाह तुग़लक़, रावल लूणकरण, महारावल मूलराज, सत्यजित राय]
 kahan: [जैसलमेर, त्रिकूट पहाड़ी, लोद्रवा, थार मरुस्थल, राजस्थान]
 saar: थार मरुस्थल के बीच त्रिकूट पहाड़ी पर बना जैसलमेर का किला 1156 में भाटी राजपूत शासक रावल जैसल ने बनवाना शुरू किया था। पीले बलुआ पत्थर से बना यह किला धूप में सोने जैसा चमकता है, इसलिए इसे 'सोनार क़िला' कहते हैं। व्यापार मार्गों पर बसे इस किले ने ख़िलजी और तुग़लक़ घेरों से लेकर अंग्रेज़ी संधि तक लंबा इतिहास देखा। आज भी इसके भीतर हज़ारों लोग रहते हैं, और 2013 से यह यूनेस्को विश्व धरोहर 'राजस्थान के पहाड़ी किले' का हिस्सा है।
+description: "जैसलमेर का सोनार क़िला: रावल जैसल ने 1156 में त्रिकूट पहाड़ी पर बनवाया, पीले बलुआ पत्थर का दुर्ग, ख़लजी घेरे और 2013 में यूनेस्को दर्जा।"
 tags: [jaisalmer, bhati, rajput, kila, rajasthan, thar]
 series: { id: kshetriya-shaktiyan, order: 2 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/History_of_Jaisalmer
   - title: "Bhati — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhati
+  - title: "Hill Forts of Rajasthan — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/247
 image:
   src: /images/lekh/jaisalmer-kila.webp
   alt: "नीचे से ऊपर की ओर देखने पर जैसलमेर किले की पीले बलुआ पत्थर की ऊँची दीवारें और गोल बुर्ज, जिनके ऊपर झरोखेदार खिड़कियाँ हैं, पीछे नीला आसमान और सफ़ेद बादल"

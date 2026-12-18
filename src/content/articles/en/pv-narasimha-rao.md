@@ -3,9 +3,13 @@ title: "P. V. Narasimha Rao — The Scholar Prime Minister and Leader in Difficu
 era: adhunik
 kab: { start: 1921, end: 2004 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["P. V. Narasimha Rao", "Manmohan Singh", "Swami Ramananda Tirtha", "Indira Gandhi", "Rajiv Gandhi", "Viswanatha Satyanarayana"]
 kahan: ["Laknepalli", "Vangara", "Hyderabad", "Nandyal", "New Delhi"]
 saar: "Pamulaparthi Venkata Narasimha Rao (1921–2004) was a freedom fighter, scholar and Congress leader born in the Telangana region, who was Prime Minister of India from 1991 to 1996. He was the first Prime Minister from South India and completed a full five-year term even while running a minority government. His tenure saw major changes such as economic liberalisation, the 'Look East' policy and full diplomatic relations with Israel, but the demolition of the Babri Masjid and corruption cases also added controversy to his image. In 2024 he was awarded the Bharat Ratna posthumously."
+description: "P. V. Narasimha Rao (1921-2004) was Prime Minister from 1991 to 1996, serving a full term with a minority government. Liberalisation came in his time."
+seoTitle: "P. V. Narasimha Rao (1921-2004): Life and Tenure"
 tags: ["prime-minister", "narasimha-rao", "congress", "telangana", "foreign-policy", "economic-reforms"]
 series: { id: badalta-bharat, order: 10 }
 sources:

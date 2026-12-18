@@ -3,9 +3,13 @@ title: "The Azad Hind Government (21 October 1943) — From Singapore to Port Bl
 era: adhunik
 kab: { start: 1943, end: 1945, month: 10, day: 21 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Subhas Chandra Bose", "Rash Behari Bose", "Lakshmi Swaminathan (Sahgal)", "A. D. Loganathan", "S. A. Ayer", "A. C. Chatterji"]
 kahan: ["Singapore", "Port Blair, Andaman", "Rangoon", "Tokyo", "Ross Island (Netaji Subhas Chandra Bose Island)"]
 saar: "On 21 October 1943, at the Cathay Cinema Hall in Singapore, Subhas Chandra Bose proclaimed the Provisional Government of 'Azad Hind', of which he was head of state, prime minister and minister of war and foreign affairs. This government was recognised by nine states — Japan, Germany and their allies — and in November 1943 Japan handed over nominal administration of the Andaman and Nicobar Islands to it. On 30 December 1943 Bose hoisted the tricolour in Port Blair, although real control of the islands remained with the Japanese military. Historians regard it variously as a government dependent on Japan and as an inspiring symbol of the freedom struggle."
+seoTitle: "Azad Hind Government 1943: Bose, Singapore, Andaman"
+description: "On 21 October 1943 Subhas Chandra Bose proclaimed the Azad Hind government at Singapore: its recognition, the Andaman handover and what historians say."
 tags: ["azad-hind", "subhas-chandra-bose", "ina", "andaman", "port-blair", "singapore", "world-war-ii"]
 series: { id: azadi-ki-raah, order: 46 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Netaji_Subhash_Chandra_Bose_Island
   - title: "Indian National Army — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_National_Army
+  - title: "Testament of Subhas Bose (Rajkamal Publications, Delhi, 1946) — Internet Archive"
+    url: https://archive.org/stream/in.ernet.dli.2015.218145/2015.218145.Testament-Of_djvu.txt
 image:
   src: /images/lekh/azad-hind-sarkar-1943.webp
   alt: "Black-and-white photograph of 21 October 1943: Subhas Chandra Bose in military uniform stands behind a table with an embroidered tablecloth reading from a paper; on the left several uniformed men and a woman sit on chairs, and a flag with a spinning-wheel emblem hangs in the background"

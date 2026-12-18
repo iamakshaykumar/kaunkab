@@ -3,9 +3,13 @@ title: The Kedarnath Temple — The Himalayan Jyotirlinga, Its History and Its S
 era: madhyakaal
 kab: { start: 800, end: 2013, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kedarnath (Shiva)", "The Pandavas", "Adi Shankaracharya", "The Rawal (chief priest)"]
 kahan: ["Kedarnath", "Rudraprayag, Uttarakhand", "Mandakini River", "Ukhimath", "Gaurikund"]
 saar: "Built at a height of about 3,583 metres in the Garhwal Himalaya of Uttarakhand, the Kedarnath temple is the highest of the twelve jyotirlingas. Who built it and when is not certain; tradition links it to the Pandavas and to Adi Shankaracharya, and by the 12th century it had become a major pilgrimage. Made of large grey stones, the temple stood even through the terrible flood of June 2013, when a large rock lodged behind it turned the flow of debris aside."
+description: "Kedarnath Temple, at about 3,583 m in Uttarakhand, is the highest of the twelve Jyotirlingas. Its builder is uncertain, and the shrine survived the 2013 floods."
+seoTitle: "Kedarnath Temple: History, Jyotirlinga and the 2013 Flood"
 tags: ["temple", "kedarnath", "jyotirlinga", "himalaya", "uttarakhand", "char-dham"]
 series: { id: mandir-sthapatya, order: 7 }
 sources:

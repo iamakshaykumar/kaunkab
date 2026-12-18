@@ -3,9 +3,12 @@ title: Mukteshvara Temple — The Gem of Odisha Architecture
 era: madhyakaal
 kab: { start: 950, end: 975, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Somavamshi dynasty", "Yayati I", "Lakulisha", "K. C. Panigrahi", "Percy Brown"]
 kahan: ["Bhubaneswar", "Ekamra Kshetra (Old Bhubaneswar)", "Odisha", "Marichi Kunda"]
 saar: "The Mukteshvara temple in Bhubaneswar is a small tenth-century Shiva temple which, because of its fine carving, is called 'the gem of Odisha architecture'. Its most famous feature is an arched torana, found at no other temple of the Kalinga style. Its jagamohana is regarded as the earliest known example of the pidha deula style. Scholars disagree on its date and builder, but it is generally placed at about 950–975 CE."
+description: "Bhubaneswar's tenth-century Mukteshvara temple is the 'gem of Odisha architecture' for its fine carving and arched torana. It is dated to about 950–975 CE."
 tags: ["temple", "odisha", "bhubaneswar", "kalinga", "architecture", "shiva"]
 series: { id: mandir-sthapatya, order: 10 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Amir Khusrau (1253–1325): 'Parrot of India'"
 era: madhyakaal
 kab: { start: 1253, end: 1325 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amir Khusrau", "Nizamuddin Auliya", "Alauddin Khilji", "Balban", "Ghiyasuddin Tughluq"]
 kahan: ["Patiali (Kasganj, Uttar Pradesh)", "Delhi", "Multan"]
 saar: "Born at Patiali in 1253, Amir Khusrau worked as a poet and historian in the courts of several Sultans of the Delhi Sultanate and was a beloved disciple of the Sufi saint Nizamuddin Auliya. Besides being a great Persian poet, he left a deep mark on the 'Hindavi' language and on the shared tradition of Indian music."
+description: "Amir Khusrau (1253 to 1325), poet-historian of the Delhi Sultanate and disciple of Nizamuddin Auliya, left his mark on Persian poetry, Hindavi and Sufi music."
 tags: ["literature", "sufi", "music", "delhi-sultanate", "hindavi"]
 series: { id: bhakti-aur-sufi, order: 16 }
 sources:

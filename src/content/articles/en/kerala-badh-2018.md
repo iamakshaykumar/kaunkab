@@ -3,9 +3,13 @@ title: "The Kerala Floods — The Worst Disaster in Nearly a Century (2018)"
 era: adhunik
 kab: { start: 2018, month: 8 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pinarayi Vijayan", "J. Mercykutty Amma", "Kerala's fishermen", "Indian Navy", "National Disaster Response Force"]
 kahan: ["Kerala", "Idukki", "Ernakulam", "Pathanamthitta", "Alappuzha", "Thrissur", "Wayanad", "Periyar River"]
 saar: "Between June and August 2018 Kerala received far more rain than normal, and in mid-August the state was hit by its worst floods and landslides in nearly a hundred years. About 480 people lost their lives, more than a million people went to relief camps, and the gates of 35 of the state's 54 dams had to be opened. Along with the Army, Navy, Air Force and the National Disaster Response Force, Kerala's fishermen rescued thousands of people in their boats. Afterwards the state began reconstruction under the 'Rebuild Kerala' initiative."
+description: "Extreme rain in June-August 2018 caused Kerala's worst floods in nearly a century. About 480 people died and over a million moved into relief camps."
+seoTitle: "Kerala Floods 2018: Causes, Toll and Relief"
 tags: ["kerala", "flood", "disaster", "monsoon", "rescue", "twenty-first-century"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 38 }
 sources:

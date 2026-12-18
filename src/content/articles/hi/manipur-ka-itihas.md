@@ -3,9 +3,12 @@ title: मणिपुर (कंगलैपाक) — चेइथारो�
 era: madhyakaal
 kab: { start: 1467, end: 1798 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [नोंगदा लाइरेन पाखंगबा, कियाम्बा, खागेम्बा, "पामहैबा (गरीब निवाज़)", शांतिदास अधिकारी, "भाग्यचंद्र (चिंग-थांग खोम्बा)", राजेश्वर सिंह]
 kahan: [मणिपुर, कंगला, इंफाल, "आवा (बर्मा)", असम, मुर्शिदाबाद]
 saar: मणिपुर घाटी का पुराना नाम कंगलैपाक था, जहाँ निंगथौजा वंश के मैतेई राजा इंफाल के कंगला से शासन करते थे। उनका दरबारी इतिहास 'चेइथारोल कुम्बाबा' अपनी शुरुआत 33 ईस्वी से बताता है, पर उसके नियमित अभिलेख पंद्रहवीं सदी के अंत से भरोसेमंद माने जाते हैं। अठारहवीं सदी में राजा पामहैबा (गरीब निवाज़) ने वैष्णव धर्म को राजधर्म बनाया और बर्मा से युद्ध किए। उनके पोते भाग्यचंद्र ने बर्मी आक्रमण झेलकर राज्य वापस पाया और मणिपुरी रासलीला की परंपरा को रूप दिया।
+description: "मणिपुर (कंगलैपाक) का इतिहास: चेइथारोल कुम्बाबा, राजा पामहैबा के वैष्णव राजधर्म और बर्मा से युद्ध, तथा भाग्यचंद्र के काल तक की कहानी।"
 tags: [manipur, kangleipak, meitei, vaishnav, raslila, northeast]
 series: { id: kshetriya-shaktiyan, order: 20 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Pamheiba
   - title: "Bhagyachandra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhagyachandra
+  - title: "T. C. Hodson, The Meitheis (1908) — Internet Archive"
+    url: https://archive.org/details/TheMeitheis
 image:
   src: /images/lekh/manipur-ka-itihas.webp
   alt: "इंफाल के कंगला परिसर में पुराने राजमहल के अवशेष: ईंटों के ऊँचे गोल स्तंभ और पीछे गुंबददार छत वाली लाल ईंटों की इमारत"

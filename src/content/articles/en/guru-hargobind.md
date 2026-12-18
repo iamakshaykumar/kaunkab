@@ -3,9 +3,12 @@ title: Guru Hargobind — Miri-Piri and the Akal Takht
 era: madhyakaal
 kab: { start: 1606, end: 1644 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Hargobind", "Guru Arjan Dev", "Baba Buddha", "Bhai Gurdas", "Jahangir", "Shah Jahan", "Guru Har Rai"]
 kahan: ["Guru ki Wadali", "Amritsar", "Gwalior Fort", "Kartarpur", "Kiratpur Sahib"]
 saar: "Becoming the sixth Guru at the age of eleven after the martyrdom of his father Guru Arjan Dev in 1606, Hargobind took up the two swords of 'Miri' and 'Piri' and founded the Akal Takht at Amritsar. He organised the Sikh community for self-defence and fought several battles against Mughal forces in the time of Shah Jahan."
+description: "Guru Hargobind became the sixth Sikh Guru in 1606 at eleven, wore the two swords of Miri and Piri, founded the Akal Takht and fought Mughal armies."
 tags: ["sikh-history", "sikh-gurus", "amritsar", "akal-takht", "mughal-empire", "guru-hargobind"]
 series: { id: sikh-itihas, order: 7 }
 sources:

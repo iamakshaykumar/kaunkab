@@ -4,9 +4,12 @@ seoTitle: "Rao Jodha and the Founding of Jodhpur (1459)"
 era: madhyakaal
 kab: { start: 1459, month: 5, day: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rao Jodha", "Rao Ranmal", "Rana Kumbha", "Rawat Chunda", "Karni Mata", "Rao Bika"]
 kahan: ["Mandore", "Jodhpur", "Mehrangarh", "Chittorgarh", "Marwar (Rajasthan)"]
 saar: "After his father's murder and exile, the Rathore ruler Rao Jodha won back Mandore and on 12 May 1459 laid the foundation of Mehrangarh Fort on a high hill. The city that grew up below it was named Jodhpur after him and became the capital of Marwar."
+description: "Rao Jodha won back Mandore and laid Mehrangarh's foundation on 12 May 1459. Jodhpur, named after him, became the capital of Marwar."
 tags: ["marwar", "rathore", "rajput", "rajasthan", "jodhpur", "fort", "rao-jodha"]
 series: { id: kshetriya-shaktiyan, order: 17 }
 sources:

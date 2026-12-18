@@ -3,11 +3,15 @@ title: मौर्य साम्राज्य का पतन — अश�
 era: prachin
 kab: { start: -232, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अशोक, कुणाल, दशरथ मौर्य, संप्रति, शालिशुक, बृहद्रथ, पुष्यमित्र शुंग, सुभागसेन, दिमित्रियस प्रथम]
 kahan: [पाटलिपुत्र, उज्जैन, कश्मीर, गांधार, कलिंग, बैक्ट्रिया]
 saar: लगभग 232 ईसा पूर्व में अशोक की मृत्यु के बाद विशाल मौर्य साम्राज्य लगभग पचास वर्षों में बिखर गया। उनके उत्तराधिकारियों के नाम और क्रम पर पुराणों, बौद्ध और जैन ग्रंथों में मतभेद है, पर यह साफ़ है कि दूर के प्रांत एक-एक करके अलग होते गए और उत्तर-पश्चिम में यूनानी आक्रमण शुरू हो गए। लगभग 185 ईसा पूर्व में सेनापति पुष्यमित्र शुंग ने सेना के निरीक्षण के दौरान अंतिम मौर्य सम्राट बृहद्रथ की हत्या कर दी। पतन के कारणों पर इतिहासकारों ने कई सिद्धांत दिए हैं — कमज़ोर उत्तराधिकारी, अति-केंद्रित प्रशासन, आर्थिक दबाव, अशोक की नीतियाँ — और इनमें से कोई भी अकेला कारण सर्वमान्य नहीं है।
+description: "मौर्य साम्राज्य का पतन (लगभग 232–185 ई.पू.): अशोक के उत्तराधिकारी, यूनानी आक्रमण और 185 ई.पू. में बृहद्रथ की हत्या कर पुष्यमित्र का सत्ता पाना।"
+seoTitle: "मौर्य साम्राज्य का पतन: कारण, उत्तराधिकारी, बृहद्रथ"
 tags: [maurya, patan, brihadratha, pushyamitra, shunga, pataliputra]
-series: { id: maurya-samrajya-ki-kahani, order: 21 }
+series: { id: maurya-samrajya-ki-kahani, order: 23 }
 sources:
   - title: "Brihadratha Maurya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brihadratha_Maurya
@@ -17,6 +21,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Pushyamitra_Shunga
   - title: "Samprati — Wikipedia"
     url: https://en.wikipedia.org/wiki/Samprati
+  - title: "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (1913) — Internet Archive"
+    url: https://archive.org/details/pts_puranatextofdyna_3720-1089
+  - title: "Romila Thapar, Asoka and the Decline of the Mauryas (Oxford University Press)"
 image:
   src: /images/lekh/maurya-samrajya-ka-patan.webp
   alt: "पटना के कुम्हरार में लोहे की जाली के भीतर ईंट के आधारों पर लिटाकर रखा गया, प्राचीन पाटलिपुत्र के मौर्यकालीन सभा-भवन का बलुआ पत्थर का एक विशाल गोल स्तंभ"

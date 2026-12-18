@@ -3,9 +3,13 @@ title: "Rajaraja Chola I — Conquests, the Land Survey and the Golden Age of Th
 era: madhyakaal
 kab: { start: 985, end: 1014 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajaraja Chola I", "Sundara Chola", "Kundavai", "Aditya Karikala", "Uttama Chola", "Rajendra Chola I", "Nambiyandar Nambi", "Satyashraya"]
 kahan: ["Thanjavur", "Kandalur Salai", "Anuradhapura", "Polonnaruwa", "Vengi", "Nagapattinam", "Maldives"]
 saar: "Born Arulmozhi Varman, Rajaraja Chola I ruled from 985 to 1014 CE and made the Chola kingdom the greatest power in south India. He extended his influence over the Chera and Pandya kingdoms, the northern part of Sri Lanka and the Maldives, and forged marriage ties with the Eastern Chalukyas of Vengi. In about 1000 CE he had a wide-ranging survey of land carried out and reorganised taxation and administration afresh. The Brihadeeswarar temple of Thanjavur, completed in 1010, is his most famous legacy."
+description: "Rajaraja Chola I (985-1014 CE): conquests of the Cheras, Pandyas and Sri Lanka, the land survey of about 1000 CE and the Brihadisvara Temple at Thanjavur."
+seoTitle: "Rajaraja Chola I: Conquests, Land Survey, Brihadisvara"
 tags: ["chola", "rajaraja", "thanjavur", "tamilnadu", "navy", "srilanka", "administration"]
 series: { id: dakshin-ke-rajvansh, order: 9 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur
   - title: "Chudamani Vihara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chudamani_Vihara
+  - title: "Great Living Chola Temples — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/250
 image:
   src: /images/lekh/rajaraja-chol.webp
   alt: "An 11th-century mural in the Brihadeeswarar temple at Thanjavur showing two figures; they are traditionally identified as Rajaraja Chola and his guru Karuvur Devar"

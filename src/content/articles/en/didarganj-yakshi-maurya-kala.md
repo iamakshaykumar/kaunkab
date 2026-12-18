@@ -1,13 +1,17 @@
 ---
 title: "Mauryan Art — The Didarganj Yakshi, Polished Pillars and Animal Capitals"
+seoTitle: "Didarganj Yakshi and Mauryan Art: Polish, Pillars, Date"
 era: prachin
 kab: { start: -300, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "D. B. Spooner", "J. N. Samaddar", "E. H. C. Walsh", "John Irwin"]
 kahan: ["Patna (Pataliputra)", "Didarganj", "Kumhrar", "Chunar", "Rampurva", "Sankissa", "Lauriya-Nandangarh", "Vaishali"]
 saar: "In the Maurya period Indian art moved from wood to stone, and its greatest hallmark became a mirror-like shine on stone, known as the 'Mauryan polish'. Ashoka's huge monolithic pillars and the lion, bull and elephant capitals on top of them are the finest examples of this royal art. Found in 1917 on the bank of the Ganga near Patna, the chauri-bearing Didarganj Yakshi was long regarded as Mauryan art because of this very polish, although many scholars now place it in a later period. This article tells the story of these works, their technique and the debates around them."
+description: "The Didarganj Yakshi (found near Patna in 1917) and Mauryan art: polished Ashokan pillars, animal capitals and the scholarly debate over the statue's date."
 tags: ["maurya", "art", "sculpture", "ashoka-pillar", "yakshi", "patna", "bihar"]
-series: { id: maurya-samrajya-ki-kahani, order: 14 }
+series: { id: maurya-samrajya-ki-kahani, order: 16 }
 sources:
   - title: "Didarganj Yakshi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Didarganj_Yakshi
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Pillars_of_Ashoka
   - title: "Kumhrar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kumhrar
+  - title: "The Didarganj Figurine: A Yakshi or a Ganika? — JSTOR Daily"
+    url: https://daily.jstor.org/the-didarganj-figurine-a-yaksi-or-a-ganika
 image:
   src: /images/lekh/didarganj-yakshi-maurya-kala.webp
   alt: "The Didarganj Yakshi of polished brown sandstone in the Bihar Museum, Patna: a standing female figure adorned with jewellery and a waist-cloth, a fly-whisk resting on her shoulder in her right hand and her left arm broken"

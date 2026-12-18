@@ -3,10 +3,12 @@ title: उरी से बालाकोट तक — सर्जिकल �
 era: adhunik
 kab: { start: 2016, end: 2019, month: 9, day: 18, label: "18 सितंबर 2016 – 1 मार्च 2019" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [नरेंद्र मोदी, लेफ़्टिनेंट जनरल रणबीर सिंह, विजय गोखले, विंग कमांडर अभिनंदन वर्धमान, इमरान ख़ान, जैश-ए-मोहम्मद, आदिल अहमद डार]
 kahan: [उरी, नियंत्रण रेखा, पुलवामा, लेथपोरा, "बालाकोट (ख़ैबर पख़्तूनख़्वा)", नौशेरा, बडगाम, जम्मू-कश्मीर]
 saar: सितंबर 2016 में उरी के सैन्य शिविर पर हमले में 19 भारतीय सैनिक मारे गए, जिसके बाद भारत ने नियंत्रण रेखा के पार "सर्जिकल स्ट्राइक" की घोषणा की। फ़रवरी 2019 में पुलवामा में सीआरपीएफ़ के काफ़िले पर आत्मघाती हमले में 40 जवान मारे गए; इसके बाद भारतीय वायुसेना ने पाकिस्तान के बालाकोट में हवाई हमला किया। दोनों घटनाओं के परिणामों पर भारत और पाकिस्तान के दावे अलग-अलग रहे, और 27 फ़रवरी की हवाई झड़प के बाद पकड़े गए विंग कमांडर अभिनंदन 1 मार्च 2019 को लौटाए गए।
-description: उरी हमला और 2016 की सर्जिकल स्ट्राइक, 2019 का पुलवामा हमला और बालाकोट हवाई हमला — घटनाएँ, दोनों देशों के दावे और परिणाम।
+description: "उरी (सितंबर 2016) के बाद नियंत्रण रेखा पार सर्जिकल स्ट्राइक और पुलवामा (फ़रवरी 2019) के बाद बालाकोट हवाई हमला: घटनाक्रम, दावे और प्रतिदावे।"
 tags: [surgical-strike, balakot, pulwama, uri-hamla, bharat-pak-sambandh, bhartiya-vayusena, niyantran-rekha, swatantra-bharat]
 series: { id: ikkisvi-sadi-ka-bharat, order: 31 }
 sources:
@@ -16,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/2019_Pulwama_attack
   - title: "2019 Balakot airstrike — Wikipedia"
     url: https://en.wikipedia.org/wiki/2019_Balakot_airstrike
+  - title: "From Surgical Strikes to Operation SINDOOR: tracking 11 years of internal security measures — DD News"
+    url: https://ddnews.gov.in/en/from-surgical-strikes-to-operation-sindoor-tracking-11-years-of-internal-security-measures/
+  - title: "PIB, Ministry of Defence: 'Balakot airstrikes was a message that cross-border terrorism will not be a low-cost option for the adversary, says Raksha Mantri'"
 image:
   src: /images/lekh/surgical-strike-aur-balakot.webp
   alt: "नीले आकाश में उड़ते भारतीय वायुसेना के तीन मिराज 2000 और दो सुखोई-30MKI लड़ाकू विमान (वायुसेना दिवस परेड, हिंडन, 8 अक्टूबर 2019); बालाकोट हमले में मिराज 2000 विमानों का उपयोग हुआ था"

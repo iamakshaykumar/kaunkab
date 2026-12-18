@@ -3,9 +3,13 @@ title: The Thousand Pillar Temple, Hanamkonda — The Kakatiyas' Declaration of 
 era: madhyakaal
 kab: { start: 1163 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rudradeva", "Kakatiya dynasty", "Mir Osman Ali Khan", "Archaeological Survey of India"]
 kahan: ["Hanamkonda", "Warangal (Orugallu)", "Telangana"]
 saar: "The Rudreshwara Swamy temple in Hanamkonda, Telangana, known as the 'Thousand Pillar Temple', was built by the Kakatiya king Rudradeva. Its inscription of 1163 CE is regarded as the oldest document in which the Kakatiyas present themselves not as subordinates of the Chalukyas but as independent rulers. In this star-shaped trikuta temple, Shiva, Vishnu and Surya are all worshipped. Its fallen Kalyana Mandapa was raised again by the ASI in 2024 after nearly two decades of work."
+description: "Kakatiya king Rudradeva built the Thousand Pillar Temple at Hanamkonda; a 1163 CE inscription there declares Kakatiya independence. ASI rebuilt it in 2024."
+seoTitle: "Thousand Pillar Temple, Hanamkonda: Kakatiya History"
 tags: ["temple", "kakatiya", "architecture", "telangana", "warangal", "shaiva"]
 series: { id: mandir-sthapatya, order: 20 }
 sources:

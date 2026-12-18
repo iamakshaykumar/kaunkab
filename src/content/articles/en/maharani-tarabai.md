@@ -1,12 +1,14 @@
 ---
 title: "Maharani Tarabai and the Maratha War of Independence"
-seoTitle: "Maharani Tarabai and the Maratha War (1700–07)"
 era: madhyakaal
 kab: { start: 1700, end: 1707 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharani Tarabai", "Chhatrapati Rajaram", "Shivaji II", "Aurangzeb", "Dhanaji Jadhav", "Chhatrapati Shahu"]
 kahan: ["Sinhagad", "Satara", "Panhala", "Vishalgad", "Malwa", "Gujarat", "Khed", "Kolhapur"]
 saar: "After the death of Chhatrapati Rajaram in March 1700, his wife Tarabai declared her young son Shivaji II Chhatrapati and, as regent, led the Maratha struggle against Aurangzeb's huge army. Until Aurangzeb's death in 1707 Maratha power not only survived but spread into Mughal territories."
+description: "After Rajaram died in March 1700, Tarabai ruled as regent for her son Shivaji II. She led the Maratha resistance until Aurangzeb's death in 1707."
 tags: ["maratha", "heroine", "aurangzeb", "deccan", "kolhapur"]
 series: { id: maratha-shakti, order: 20 }
 sources:

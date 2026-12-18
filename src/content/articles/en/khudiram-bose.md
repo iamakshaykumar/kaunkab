@@ -4,9 +4,12 @@ seoTitle: "Khudiram Bose and the Muzaffarpur Bomb Case"
 era: adhunik
 kab: { start: 1908, month: 4, day: 30 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khudiram Bose", "Prafulla Chaki", "Douglas Kingsford", "Hemchandra Kanungo", "Barindra Kumar Ghose"]
 kahan: ["Muzaffarpur (Bihar)", "Waini (now Khudiram Bose Pusa station)", "Mokama Ghat", "Midnapore (Bengal)"]
 saar: "On 30 April 1908, Khudiram Bose and Prafulla Chaki threw a bomb at a carriage in Muzaffarpur, targeting Judge Kingsford, but it carried two English women, who were killed. After the trial, 18-year-old Khudiram was hanged on 11 August 1908."
+description: "On 30 April 1908 Khudiram Bose and Prafulla Chaki bombed Kingsford's carriage at Muzaffarpur, killing two Englishwomen. Khudiram was hanged on 11 August 1908."
 tags: ["freedom-struggle", "revolution", "bengal", "anushilan-samiti", "khudiram-bose"]
 series: { id: krantikari-andolan, order: 5 }
 sources:

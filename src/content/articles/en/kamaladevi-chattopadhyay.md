@@ -3,9 +3,13 @@ title: "Kamaladevi Chattopadhyay — From the Salt Satyagraha to the Revival of 
 era: adhunik
 kab: { start: 1903, end: 1988 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kamaladevi Chattopadhyay", "Harindranath Chattopadhyay", "Margaret Cousins", "Mahatma Gandhi", "Jawaharlal Nehru"]
 kahan: ["Mangaluru", "Chennai", "London", "Mumbai", "Faridabad", "New Delhi"]
 saar: "Born in Mangaluru in 1903, Kamaladevi Chattopadhyay became in 1926 the first Indian woman to contest an election to the Madras Legislative Council, and was a founding member of the All India Women's Conference. In the 1930 Salt Satyagraha she was in the team that made salt in Bombay, and she went to jail many times. After independence she helped establish Faridabad for Partition refugees, and through the All India Handicrafts Board, the Crafts Council and the Sangeet Natak Akademi she gave new life to Indian handicrafts, handlooms and theatre."
+description: "Kamaladevi Chattopadhyay was the first Indian woman to contest a legislative council election, in 1926. She joined the Salt Satyagraha and revived handicrafts."
+seoTitle: "Kamaladevi Chattopadhyay: Life, Salt March, Handicrafts"
 tags: ["kamaladevi-chattopadhyay", "women", "handicrafts", "salt-satyagraha", "theatre", "freedom-movement"]
 series: { id: aazadi-ke-nayak, order: 23 }
 sources:

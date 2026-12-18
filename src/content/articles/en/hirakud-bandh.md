@@ -3,9 +3,13 @@ title: The Hirakud Dam — Free India's First Big Multipurpose Dam on the Mahana
 era: adhunik
 kab: { start: 1946, end: 1957, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "M. Visvesvaraya", "A. N. Khosla", "B. R. Ambedkar", "Sir Hawthorne Lewis"]
 kahan: ["Hirakud", "Sambalpur", "Burla", "Chiplima", "Mahanadi", "Cuttack", "Odisha"]
 saar: "After repeated floods of the Mahanadi, especially the flood of 1937, a big dam near Sambalpur was planned to protect Odisha's delta. Its foundation stone was laid on 15 March 1946, Nehru poured the first concrete in 1948, and he formally inaugurated it on 13 January 1957. With a main dam about 4.8 km long and embankments on both sides, it is counted among the longest earthen dams in the world, serving irrigation, power and flood control together. But hundreds of villages and more than 200 temples were submerged in its reservoir, and the question of compensation for the displaced is still raised today."
+description: "Hirakud Dam on the Mahanadi, begun in 1946 to tame floods in Odisha, was inaugurated by Nehru on 13 January 1957 as free India's first big multipurpose dam."
+seoTitle: "Hirakud Dam: Free India's First Big Multipurpose Dam"
 tags: ["dam", "mahanadi", "odisha", "irrigation", "new-india", "modern"]
 series: { id: naye-bharat-ka-nirman, order: 5 }
 sources:

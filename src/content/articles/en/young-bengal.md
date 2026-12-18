@@ -3,9 +3,12 @@ title: "Derozio and the Young Bengal Movement"
 era: adhunik
 kab: { start: 1826, end: 1831, label: "1826–1831" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Henry Louis Vivian Derozio", "Ramgopal Ghosh", "Ramtanu Lahiri", "Dakshinaranjan Mukherjee", "Krishna Mohan Banerjee", "Peary Chand Mitra", "Radhanath Sikdar"]
 kahan: ["Calcutta", "Hindu College (Calcutta)"]
 saar: "In 1826 the seventeen-year-old Henry Louis Vivian Derozio became a teacher at the Hindu College in Calcutta. His students, who asked open questions, were called 'Young Bengal' or the 'Derozians', and they openly challenged superstition, caste restrictions and orthodoxy. After opposition from conservative guardians Derozio was removed from the college in April 1831, and he died in December of the same year at the age of only 22."
+description: "In 1826 Henry Derozio became a teacher at Hindu College, Calcutta. His pupils, called Young Bengal, openly challenged superstition, caste bonds and custom."
 tags: ["renaissance", "social-reform", "bengal", "education", "young-bengal", "derozio", "modern-india"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 6 }
 sources:

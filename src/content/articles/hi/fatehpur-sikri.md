@@ -3,11 +3,14 @@ title: फ़तेहपुर सीकरी — अकबर की ला�
 era: madhyakaal
 kab: { start: 1571, end: 1585 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अकबर, शेख़ सलीम चिश्ती, जहाँगीर (सलीम)]
 kahan: [फ़तेहपुर सीकरी, आगरा (उत्तर प्रदेश)]
 saar: 1571 में अकबर ने आगरा के पास सीकरी गाँव में सूफ़ी संत शेख़ सलीम चिश्ती के सम्मान में नई राजधानी बसाई। लाल बलुआ पत्थर से बनी इस नगरी में जामा मस्जिद, बुलंद दरवाज़ा, दीवान-ए-ख़ास और पंच महल जैसी इमारतें हैं, पर लगभग 14 वर्ष बाद ही दरबार यहाँ से चला गया।
+description: "1571 में अकबर ने शेख़ सलीम चिश्ती के सम्मान में आगरा के पास फ़तेहपुर सीकरी बसाई। जामा मस्जिद, बुलंद दरवाज़ा, पंच महल हैं, पर लगभग 14 साल बाद दरबार चला गया।"
 tags: [mughal-samrajya, akbar, sthapatya, vishwa-dharohar, uttar-pradesh]
-series: { id: mughal-samrajya-ka-uday, order: 11 }
+series: { id: mughal-samrajya-ka-uday, order: 12 }
 sources:
   - title: "NCERT, भारतीय इतिहास के कुछ विषय भाग-2 (कक्षा 12), अध्याय: शासक और इतिवृत्त — मुग़ल दरबार"
   - title: "Catherine B. Asher — Architecture of Mughal India (The New Cambridge History of India)"

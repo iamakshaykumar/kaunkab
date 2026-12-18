@@ -1,12 +1,15 @@
 ---
 title: Tirukkural — Thiruvalluvar's Book of Ethics in 1330 Kurals
-seoTitle: "Tirukkural: Thiruvalluvar's Book of Ethics"
 era: prachin
 kab: { start: 300, end: 500, circa: true, label: "Date of composition disputed — c. 300–500 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Thiruvalluvar", "Parimelazhagar", "Costanzo Beschi", "G. U. Pope", "Leo Tolstoy", "Mahatma Gandhi"]
 kahan: ["Tamilakam", "Kanyakumari (Tamil Nadu)"]
 saar: "The Tirukkural is a famous Tamil book of ethics linked to the saint Thiruvalluvar. It has 1330 short couplets (kurals) divided into 133 chapters, which teach life's lessons in three parts: virtue, wealth and polity, and love. Its date of composition is disputed, but most scholars place it at around the fifth century CE."
+seoTitle: "Tirukkural: Thiruvalluvar's Book of Ethics"
+description: "The Tirukkural is a Tamil ethics classic linked to Thiruvalluvar: 1330 couplets in 133 chapters on virtue, wealth and love. Its date of composition is disputed."
 tags: ["literature", "tamil-literature", "ethics", "south-india", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 8 }
 sources:

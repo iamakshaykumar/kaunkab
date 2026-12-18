@@ -1,12 +1,15 @@
 ---
 title: "Maulana Abul Kalam Azad — Scholar, Journalist and First Education Minister"
-seoTitle: "Maulana Abul Kalam Azad (1888–1958)"
 era: adhunik
 kab: { start: 1888, end: 1958, month: 11, day: 11, label: "1888–1958" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maulana Abul Kalam Azad", "Mahatma Gandhi", "Jawaharlal Nehru", "Vallabhbhai Patel", "Muhammad Ali Jinnah"]
 kahan: ["Mecca", "Calcutta", "Ranchi", "Delhi", "Ramgarh", "Ahmednagar Fort"]
 saar: "Born at Mecca on 11 November 1888, Maulana Abul Kalam Azad brought out the Urdu weekly 'Al-Hilal' from Calcutta in 1912 and awakened nationalist consciousness among Muslims. In 1923 he became the youngest Congress president, and was president again from 1940 to 1946. A staunch opponent of Partition, Azad was the first education minister of independent India from 1947 to 1958."
+description: "Abul Kalam Azad launched Al-Hilal in 1912, became the youngest Congress president in 1923 and opposed Partition. He was India's first Education Minister, 1947–58."
+seoTitle: "Maulana Azad: Life, Al-Hilal, First Education Minister"
 tags: ["maulana-azad", "freedom-struggle", "congress", "education", "hindu-muslim-unity", "biography"]
 series: { id: aazadi-ke-nayak, order: 10 }
 sources:

@@ -1,12 +1,14 @@
 ---
 title: "The Founding of the All-India Muslim League (1906)"
-seoTitle: "Founding of the Muslim League (1906)"
 era: adhunik
 kab: { start: 1906, month: 12, day: 30 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aga Khan III", "Nawab Salimullah", "Nawab Viqar-ul-Mulk", "Nawab Mohsin-ul-Mulk", "Lord Minto", "Hakim Ajmal Khan", "Mohammad Ali Jauhar"]
 kahan: ["Dhaka (today Bangladesh)", "Shimla", "Aligarh", "Lucknow"]
 saar: In October 1906 a delegation of Muslim representatives led by the Aga Khan met the Viceroy Lord Minto at Shimla and demanded separate representation for Muslims. A few weeks later, on 30 December 1906, the All-India Muslim League was founded at Dhaka on the occasion of the All-India Muhammadan Educational Conference, and went on to become a major force in Indian politics.
+description: "In October 1906 the Aga Khan led Muslims to Lord Minto at Simla seeking separate representation. The Muslim League was founded at Dhaka on 30 December 1906."
 tags: ["freedom-struggle", "muslim-league", "british-rule", "separate-electorates", "bengal", "dhaka"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 50 }
 sources:

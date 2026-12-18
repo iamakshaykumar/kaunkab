@@ -3,9 +3,12 @@ title: The Tripitaka — How the Buddha's Teachings Were Compiled
 era: prachin
 kab: { start: -480, end: -29, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gautama Buddha", "Mahakashyapa", "Ananda", "Upali", "Moggaliputta Tissa", "Ashoka", "Vattagamani Abhaya"]
 kahan: ["Rajagriha", "Vaishali", "Pataliputra", "Aluvihare (Sri Lanka)", "Mandalay (Myanmar)", "Haeinsa (South Korea)"]
 saar: "The Tripitaka, the 'three baskets', is the collection of the core texts of Buddhism: the Vinaya Pitaka (monastic rules), the Sutta Pitaka (the Buddha's discourses) and the Abhidhamma Pitaka (a systematic analysis of doctrine). According to tradition, at the First Council in Rajagriha after the Buddha's mahaparinirvana, Ananda and Upali recited the teachings and the rules, and for centuries they were passed on orally. The Pali Tripitaka was first written down on palm leaves in Sri Lanka in the first century BCE. Today versions of it survive in Pali, Chinese and Tibetan."
+description: "The Tripitaka is Buddhism's core textual collection: the Vinaya, Sutta and Abhidhamma Pitakas. Learn how, by tradition, the Buddha's teachings were compiled."
 tags: ["tripitaka", "buddha", "pali", "buddhism", "councils", "scripture"]
 series: { id: vaidik-se-magadh, order: 33 }
 sources:

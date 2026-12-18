@@ -4,9 +4,12 @@ seoTitle: "Alvars and Nayanars: Tamil Bhakti Saint-Poets"
 era: madhyakaal
 kab: { start: 700, circa: true, label: "c. 6th to 9th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Andal", "Nammalvar", "Periyalvar", "Appar (Tirunavukkarasar)", "Sambandar", "Sundarar", "Manikkavacakar", "Karaikkal Ammaiyar", "Nathamuni", "Nambiyandar Nambi", "Sekkizhar"]
 kahan: ["Tamil Nadu", "Srivilliputtur", "Srirangam", "Chidambaram", "Kanchipuram"]
 saar: "Between the 6th and 9th centuries, the twelve Vishnu-devotee Alvars and the sixty-three Shiva-devotee Nayanars of the Tamil country wandered from temple to temple singing devotional songs in Tamil. Their hymns were compiled in the 'Nalayira Divya Prabandham' and the 'Tevaram' and later became the foundation of the bhakti movement across India."
+description: "Between the 6th and 9th centuries the twelve Alvars and sixty-three Nayanars sang Tamil devotional hymns, collected in the Divya Prabandham and Tevaram."
 tags: ["bhakti", "alvar", "nayanar", "tamil-literature", "south-india", "saint-poets"]
 series: { id: bhakti-aur-sufi, order: 2 }
 sources:

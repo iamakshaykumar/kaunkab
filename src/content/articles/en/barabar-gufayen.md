@@ -3,11 +3,15 @@ title: "The Barabar and Nagarjuni Caves — India's First Rock-Cut Caves, Made f
 era: prachin
 kab: { start: -261, end: -230, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Dasharatha Maurya", "Makkhali Gosala", "Anantavarman Maukhari", "E. M. Forster"]
 kahan: ["Barabar Hill", "Nagarjuni Hill", "Jehanabad", "Gaya", "Bihar"]
 saar: "The seven caves in the Barabar and Nagarjuni hills of Bihar's Jehanabad district are India's oldest surviving caves cut out of rock. Three of them were donated by Ashoka in the 12th and 19th years of his reign, and three by his grandson Dasharatha, to ascetics of the Ajivika sect. Cut into hard granite, the inner walls of these caves shine like glass, and the doorway of the Lomas Rishi cave became the model for later Indian cave architecture. These caves also bear witness to the religious tolerance of the Mauryan state and to a sect that has since vanished, the Ajivikas."
+seoTitle: "Barabar and Nagarjuni Caves: Ashoka, Ajivikas, Lomas Rishi"
+description: "The Barabar and Nagarjuni caves in Bihar: India's oldest surviving rock-cut caves, given to the Ajivikas by Ashoka and Dasharatha, with the Lomas Rishi facade."
 tags: ["maurya", "ashoka", "cave-architecture", "ajivika", "bihar", "jehanabad"]
-series: { id: maurya-samrajya-ki-kahani, order: 15 }
+series: { id: maurya-samrajya-ki-kahani, order: 17 }
 sources:
   - title: "Barabar Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Barabar_Caves
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Lomas_Rishi_Cave
   - title: "Ajivika — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ajivika
+  - title: "Barabar Caves & The Lost Ajivikas — Live History India"
+    url: https://www.livehistoryindia.com/story/amazing-india/barabar-caves-the-lost-ajivikas
 image:
   src: /images/lekh/barabar-gufayen.webp
   alt: "The arched entrance of the Lomas Rishi cave at Barabar, carved in granite: an arch with shapes like wooden rafters, inside it a lattice band and a row of elephants moving towards stupas, with a dark doorway in the middle"

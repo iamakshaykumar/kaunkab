@@ -3,9 +3,13 @@ title: "The Peacock Throne and the Koh-i-Noor — Two Enduring Symbols of Mughal
 era: madhyakaal
 kab: { start: 1635, end: 1850 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Jahan", "Said Gilani (Bebadal Khan)", "Nadir Shah", "Ahmad Shah Durrani", "Shah Shuja", "Maharaja Ranjit Singh", "Maharaja Duleep Singh", "Queen Victoria"]
 kahan: ["Delhi", "Red Fort (Diwan-i-Khas)", "Karnal", "Kabul", "Lahore", "London"]
 saar: "After his accession Shah Jahan had a jewelled throne made that later came to be called the 'Takht-i-Taus', the Peacock Throne, and was first displayed at court in 1635. In 1739 Nadir Shah carried both this throne and the famous Koh-i-Noor diamond off to Iran. The throne vanished within a few years, but the Koh-i-Noor passed through Afghan rulers and Maharaja Ranjit Singh and reached the British Crown after the Treaty of Lahore of 1849. Several countries still lay claim to it today."
+seoTitle: "Peacock Throne and Koh-i-Noor: History, 1635 to 1849"
+description: "Shah Jahan's Peacock Throne was first shown in 1635; in 1739 Nadir Shah took it and the Koh-i-Noor to Iran. See how the diamond reached the British crown."
 tags: ["mughal", "shahjahan", "kohinoor", "peacock-throne", "nadir-shah", "ranjit-singh", "delhi"]
 series: { id: mughal-shikhar-aur-patan, order: 14 }
 sources:

@@ -4,11 +4,14 @@ seoTitle: "Nawabs of Awadh (1722–1856)"
 era: madhyakaal
 kab: { start: 1722, end: 1856 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Saadat Khan Burhan-ul-Mulk", "Safdarjung", "Shuja-ud-Daula", "Asaf-ud-Daula", "Bahu Begum", "Wajid Ali Shah"]
 kahan: ["Awadh", "Faizabad", "Lucknow", "Delhi", "Karnal", "Buxar"]
 saar: "Saadat Khan, who came from Nishapur in Iran, became governor of Awadh in 1722, and gradually the province turned into a hereditary nawabi. Safdarjung and Shuja-ud-Daula were major players in Mughal politics, while Asaf-ud-Daula brought the capital to Lucknow and made it a centre of culture. In 1856 the British annexed Awadh."
+description: "Saadat Khan became governor of Awadh in 1722 and the province turned hereditary. Learn about the Nawabs, the culture of Lucknow and the 1856 annexation."
 tags: ["awadh", "lucknow", "uttar-pradesh", "mughal-decline", "nawab", "east-india-company"]
-series: { id: mughal-shikhar-aur-patan, order: 27 }
+series: { id: mughal-shikhar-aur-patan, order: 28 }
 sources:
   - title: "Nawab of Awadh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nawab_of_Awadh

@@ -4,9 +4,12 @@ seoTitle: "Brihadeeswarar Temple, Thanjavur (1010 CE)"
 era: madhyakaal
 kab: { start: 1010, label: "Built c. 1003–1010 CE; consecrated 1010 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajaraja I", "Chola dynasty", "Maratha rulers of Thanjavur"]
 kahan: ["Thanjavur (Tamil Nadu)", "Kaveri delta"]
 saar: "The Brihadeeswarar Temple of Thanjavur, built by the Chola emperor Rajaraja I under the name 'Rajarajeswaram', was completed in 1010 CE. Its granite vimana, more than 60 metres high, was among the tallest temple structures of its time. It has been a UNESCO World Heritage Site since 1987 and worship is still held here today."
+description: "Rajaraja I built the Brihadeeswarar Temple at Thanjavur, completed in 1010 CE. Its 60-metre granite vimana defines it; UNESCO listed it in 1987."
 tags: ["temple", "architecture", "chola-dynasty", "tamil-nadu", "dravidian-style", "world-heritage"]
 series: { id: mandir-sthapatya, order: 12 }
 sources:

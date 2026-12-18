@@ -3,9 +3,12 @@ title: The Chipko Movement (1973)
 era: adhunik
 kab: { start: 1973 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gaura Devi", "Chandi Prasad Bhatt", "Sunderlal Bahuguna", "Hemwati Nandan Bahuguna"]
 kahan: ["Gopeshwar (Chamoli)", "Mandal (Chamoli)", "Reni (Chamoli)", "Uttarakhand (then Uttar Pradesh)"]
 saar: In the 1970s villagers of the Garhwal Himalaya hugged trees in nonviolent protest to stop commercial felling. In March 1974 Gaura Devi of Reni village and her fellow women forced the contractors' labourers to turn back, and Chipko became a symbol of environmental movements across the world.
+description: "In the 1970s Garhwal villagers hugged trees to stop commercial felling. Gaura Devi of Reni gave it new force in 1974. The story of the Chipko movement."
 tags: ["independent-india", "chipko", "environment", "forest-conservation", "uttarakhand", "gaura-devi", "womens-movement"]
 series: { id: badalta-bharat, order: 15 }
 sources:

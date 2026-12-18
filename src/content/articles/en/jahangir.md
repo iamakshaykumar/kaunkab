@@ -1,12 +1,15 @@
 ---
 title: Jahangir — The Chain of Justice, the Tuzuk and the Nature-Loving Emperor
-seoTitle: "Jahangir (r. 1605–1627): Mughal Emperor"
 era: madhyakaal
 kab: { start: 1605, end: 1627, month: 11, day: 3 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jahangir", "Akbar", "Khusrau", "Nur Jahan", "Khurram (Shah Jahan)", "Mahabat Khan", "Ustad Mansur"]
 kahan: ["Fatehpur Sikri", "Agra", "Lahore", "Kashmir", "Kangra", "Kandahar"]
 saar: "Akbar's son Salim became emperor in 1605 under the name 'Nur-ud-din Muhammad Jahangir'. His 22-year reign is remembered for the golden chain of justice, the autobiography 'Tuzuk-i-Jahangiri' and a deep interest in nature and painting — but the rebellion of his son Khusrau, the martyrdom of Guru Arjan Dev and the court struggles of his last years are also part of the same era."
+description: "Jahangir (r. 1605–27), Akbar's son, is remembered for the chain of justice, the Tuzuk-i-Jahangiri and painting, but also Khusrau's revolt and Arjan's death."
+seoTitle: "Jahangir: Chain of Justice, Tuzuk and Rule (1605–27)"
 tags: ["mughal-empire", "jahangir", "administration", "painting", "agra"]
 series: { id: mughal-shikhar-aur-patan, order: 2 }
 sources:

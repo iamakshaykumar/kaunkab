@@ -3,9 +3,13 @@ title: "The Shah Bano Case — The Maintenance Judgment and the 1986 Law"
 era: adhunik
 kab: { start: 1985, end: 1986, month: 4, day: 23 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Bano Begum", "Mohammed Ahmed Khan", "Chief Justice Y. V. Chandrachud", "Rajiv Gandhi", "Arif Mohammad Khan", "Danial Latifi"]
 kahan: ["Indore", "New Delhi", "Supreme Court"]
 saar: "In 1978, 62-year-old Shah Bano of Indore was divorced by her lawyer husband, after which she sought maintenance under Section 125 of the Code of Criminal Procedure. On 23 April 1985 a five-judge bench of the Supreme Court unanimously ruled in her favour. The judgment set off a fierce nationwide debate, and in 1986 the Rajiv Gandhi government passed the Muslim Women (Protection of Rights on Divorce) Act. The case remains a key reference point in debates on personal law, women's rights and a uniform civil code."
+description: "In 1978 Shah Bano, 62, of Indore sought maintenance under Section 125; the Supreme Court ruled for her on 23 April 1985, and a new law followed in 1986."
+seoTitle: "Shah Bano Case (1985): Judgment, Debate, 1986 Act"
 tags: ["shah-bano", "supreme-court", "personal-law", "womens-rights", "rajiv-gandhi", "law"]
 series: { id: badalta-bharat, order: 44 }
 sources:

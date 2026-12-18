@@ -4,9 +4,12 @@ seoTitle: "Surat Split (1907): Moderates vs Extremists"
 era: adhunik
 kab: { start: 1907, month: 12, day: 26 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bal Gangadhar Tilak", "Gopal Krishna Gokhale", "Pherozeshah Mehta", "Rash Behari Ghosh", "Lala Lajpat Rai", "Aurobindo Ghose", "Surendranath Banerjee", "Bipin Chandra Pal"]
 kahan: ["Surat (Gujarat)", "Nagpur", "Allahabad", "Mandalay (Burma)"]
 saar: "The session of the Indian National Congress held at Surat in December 1907 broke up in a clash between the Moderates and the Extremists, and the Congress split into two factions. Deep differences over the presidency, the resolutions on swadeshi and boycott, and the methods of struggle lay at its root. The two factions came together again at the Lucknow session of 1916."
+description: "At the Surat session of December 1907, Moderates and Extremists clashed and the Congress split over the presidency and swadeshi; they reunited in 1916."
 tags: ["freedom-struggle", "congress", "moderates", "extremists", "tilak", "swadeshi", "gujarat"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 51 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "Theosophical Society and Annie Besant"
 era: adhunik
 kab: { start: 1882, month: 12, label: "December 1882 — headquarters at Adyar" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Helena Blavatsky", "Henry Steel Olcott", "William Quan Judge", "Annie Besant", "Charles Leadbeater", "Jiddu Krishnamurti"]
 kahan: ["Adyar (Madras, now Chennai)", "New York (USA)", "Bombay", "Banaras"]
 saar: "Founded in New York in 1875, the Theosophical Society set up its headquarters at Adyar near Madras in 1882. The society promoted respect for Indian religion and philosophy, Sanskrit texts and ancient culture. Annie Besant, who came to India in 1893, opened the Central Hindu College in Banaras, served as the society's president from 1907 to 1933, and later played a major role in the Home Rule movement and in Congress politics."
@@ -17,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Annie_Besant
   - title: "Theosophical Society — Wikipedia"
     url: https://en.wikipedia.org/wiki/Theosophical_Society
+  - title: "Theosophical Society is Founded — EBSCO Research Starters"
+    url: https://www.ebsco.com/research-starters/history/theosophical-society-founded/
+  - title: "Theosophical Societies, History of — Theosophy World"
+    url: https://www.theosophy.world/encyclopedia/theosophical-societies-history
 image:
   src: /images/lekh/theosophical-society-annie-besant.webp
   alt: "Black-and-white portrait of Annie Besant, seated, wearing loose white robes and a bead necklace"

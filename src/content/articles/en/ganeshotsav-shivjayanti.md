@@ -3,9 +3,13 @@ title: "The Public Ganeshotsav (1893) and the Shivaji Festival — Awakening the
 era: adhunik
 kab: { start: 1893, end: 1896 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bal Gangadhar Tilak", "Bhausaheb Rangari", "Krishnajipant Khasgiwale", "Jyotirao Phule", "Mahadev Govind Ranade", "Senapati Dabhade", "Sayajirao Gaekwad"]
 kahan: ["Pune", "Gwalior", "Bombay", "Raigad Fort", "Hira Baug", "Mahad"]
 saar: "In the Peshwa era the Ganesh festival in Pune was held under state patronage, but under British rule it shrank to the home. In 1892 Bhausaheb Rangari installed the first public Ganesh idol in Pune, and from 1893 Bal Gangadhar Tilak, through 'Kesari', turned it into a large collective festival. In 1895 Tilak led a campaign to restore Shivaji's samadhi on Raigad and from 1896 began the Shivaji festival. These festivals brought people together across the walls of caste and carried nationalism to ordinary people, although their religious colouring was also criticised."
+description: "Tilak made the public Ganeshotsav (1893) and Shivaji festival (1896) tools of mass nationalism in Maharashtra. Read their origins, impact and criticism."
+seoTitle: "Public Ganeshotsav (1893) and Shivaji Festival: Tilak"
 tags: ["ganeshotsav", "shiv-jayanti", "tilak", "pune", "maharashtra", "nationalism", "festivals"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 47 }
 sources:

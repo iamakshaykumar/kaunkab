@@ -3,9 +3,12 @@ title: "Kol Rebellion (1831–32)"
 era: adhunik
 kab: { start: 1831, end: 1832, month: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Budhu Bhagat", "Joa Bhagat", "Sindrai Manki", "Bindrai Manki", "Surga Manki", "Thomas Wilkinson"]
 kahan: ["Chotanagpur", "Sonepur pargana", "Tamar", "Ranchi", "Singhbhum", "Palamau", "Hazaribagh", "Manbhum"]
 saar: "In late 1831 the Munda, Ho, Oraon and Bhumij communities of Chotanagpur took up arms against outside contractors, moneylenders and the Company's new administration, in what British records call the 'Kol Rebellion'. The army crushed it in 1832, but afterwards the British had to create a separate administrative arrangement for the region — the South-West Frontier Agency."
+description: "In 1831-32 the Munda, Ho, Oraon and Bhumij of Chotanagpur rose against outside contractors and moneylenders. The army crushed the Kol revolt, but rule changed."
 tags: ["adivasi-movement", "munda", "ho", "jharkhand", "anti-british", "rebellion"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 17 }
 sources:

@@ -3,6 +3,8 @@ title: "Kalpana Chawla: From Karnal to Space"
 era: adhunik
 kab: { start: 1997, end: 2003, month: 11, day: 19, label: "19 November 1997 (first flight) – 1 February 2003 (Columbia disaster)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kalpana Chawla", "Jean-Pierre Harrison", "Rick Husband", "William McCool", "Ilan Ramon"]
 kahan: ["Karnal (Haryana)", "Chandigarh", "Texas (USA)", "Kennedy Space Center, Florida"]
 saar: "Born in Karnal, Haryana, Kalpana Chawla was the first woman of Indian origin to go into space. On 19 November 1997 she flew into space for the first time aboard the American space shuttle Columbia (STS-87). While returning from her second flight, STS-107, on 1 February 2003, the Columbia shuttle broke apart as it re-entered the Earth's atmosphere, and all seven crew members, including Kalpana, were killed."

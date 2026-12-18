@@ -3,9 +3,12 @@ title: Chand Bibi — Defender of Ahmednagar
 era: madhyakaal
 kab: { start: 1595, end: 1600 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chand Bibi", "Hussain Nizam Shah I", "Ali Adil Shah I", "Ibrahim Adil Shah II", "Bahadur Nizam Shah", "Prince Murad", "Abdul Rahim Khan-i-Khanan", "Prince Daniyal"]
 kahan: ["Ahmednagar (Ahilyanagar)", "Bijapur", "Berar", "Deccan"]
 saar: Chand Bibi, princess of Ahmednagar and queen of Bijapur, acted as regent in two Deccan sultanates. In 1595–96 she successfully defended the fort of Ahmednagar against a Mughal siege, but she was killed by her own soldiers during the second siege in 1600.
+description: "Chand Bibi defended Ahmednagar fort against the Mughal siege of 1595-96, but was killed by her own soldiers during the second siege in 1600. Read her story."
 tags: ["warrior-queen", "deccan", "ahmadnagar", "nizamshahi", "mughal-empire", "maharashtra"]
 series: { id: kshetriya-shaktiyan, order: 36 }
 sources:

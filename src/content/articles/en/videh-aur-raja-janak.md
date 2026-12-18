@@ -1,11 +1,15 @@
 ---
 title: "Videha and King Janaka — Mithila, Yajnavalkya and the Philosophers' Court"
+seoTitle: "Videha and King Janaka: Mithila, Yajnavalkya, Upanishads"
 era: prachin
 kab: { start: -900, end: -600, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["King Janaka", "Yajnavalkya", "Gargi Vachaknavi", "Uddalaka Aruni", "Vidagdha Shakalya", "Videgha Mathava", "Gotama Rahugana"]
 kahan: ["Mithila", "Videha", "Sadanira (Gandak)", "Janakpur", "Vaishali"]
 saar: "Videha was a Vedic kingdom spread across north Bihar and the Terai region of today's Nepal, with Mithila as its capital. A story in the Shatapatha Brahmana tells how the Vedic fire and the culture of sacrifice crossed the Sadanira river to reach it. The court of King Janaka, of about the 8th–7th century BCE, became a centre for philosophers such as Yajnavalkya, Gargi and Uddalaka Aruni, whose dialogues are preserved in the Brihadaranyaka Upanishad. Later Videha became part of the Vajji confederacy and was finally absorbed into Magadha."
+description: "Videha and King Janaka: Mithila, the dialogues with Yajnavalkya, Gargi and Uddalaka Aruni, and the kingdom's path from the Vajji confederacy to Magadha."
 tags: ["videha", "mithila", "janaka", "upanishad", "bihar", "vedic-period"]
 series: { id: vaidik-se-magadh, order: 9 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Janaka
   - title: "Brihadaranyaka Upanishad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad
+  - title: "The legend of Janaka and Yajnavalkya — Brihadaranyaka Upanishad study (Borthakur Madhusnita), WisdomLib"
+    url: https://www.wisdomlib.org/hinduism/essay/brihadaranyaka-upanishad-study/d/doc1888714.html
+  - title: "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin, 2002)"
 image:
   src: /images/lekh/videh-aur-raja-janak.webp
   alt: "The Janaki Mandir at Janakpur, Nepal — a vast white building with domed towers and colourful lattice windows, with people walking in the open courtyard in front"

@@ -3,9 +3,12 @@ title: ऐरावतेश्वर मंदिर, दारासुरम 
 era: madhyakaal
 kab: { start: 1150, end: 1166, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [राजराज द्वितीय, कुलोत्तुंग तृतीय, सेक्किलार, 63 नायनार]
 kahan: [दारासुरम, कुंभकोणम, "तंजावुर ज़िला, तमिलनाडु", गंगैकोंडचोलपुरम]
 saar: ऐरावतेश्वर मंदिर तमिलनाडु में कुंभकोणम के पास दारासुरम में स्थित शिव मंदिर है, जिसे चोल राजा राजराज द्वितीय (शासन लगभग 1146–1173) ने 12वीं सदी के मध्य में बनवाया। यह तंजावुर और गंगैकोंडचोलपुरम के विशाल मंदिरों से छोटा है, पर अपनी बारीक मूर्तिकला, रथ के आकार के मंडप और 'गाने वाली सीढ़ियों' के लिए प्रसिद्ध है। इसकी दीवारों पर 63 नायनार शैव संतों की कथाएँ उकेरी गई हैं। 2004 में इसे 'महान जीवित चोल मंदिर' समूह के हिस्से के रूप में यूनेस्को विश्व धरोहर सूची में जोड़ा गया।
+description: "दारासुरम का ऐरावतेश्वर मंदिर, राजराज द्वितीय (12वीं सदी) का चोल शिव मंदिर: पत्थर के रथ-मंडप, नायनार मूर्तियाँ, गाने वाली सीढ़ियाँ और यूनेस्को विश्व धरोहर।"
 tags: [chola, temple, darasuram, kumbakonam, tamilnadu, unesco, architecture, shaiva]
 series: { id: mandir-sthapatya, order: 19 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Rajaraja_II
   - title: "Great Living Chola Temples — Wikipedia"
     url: https://en.wikipedia.org/wiki/Great_Living_Chola_Temples
+  - title: "Great Living Chola Temples — Archaeological Survey of India"
+    url: https://asi.nic.in/pages/WorldHeritageCholaTemples
 image:
   src: /images/lekh/airavatesvara-darasuram.webp
   alt: "दारासुरम के ऐरावतेश्वर मंदिर का भीतरी प्रांगण: दाईं ओर नक़्क़ाशीदार विमान, बीच में छोटा देवालय, बाईं ओर स्तंभों वाला गलियारा और आगे एक नक़्क़ाशीदार खंभा"

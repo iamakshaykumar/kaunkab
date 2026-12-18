@@ -3,10 +3,12 @@ title: भारत-श्रीलंका समझौता (1987) और �
 era: adhunik
 kab: { start: 1987, end: 1990, month: 7, day: 29, label: "29 जुलाई 1987 – 24 मार्च 1990" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [राजीव गांधी, जे. आर. जयवर्धने, रणसिंघे प्रेमदास, वेलुपिल्लई प्रभाकरन, लेफ़्टिनेंट जनरल दीपिंदर सिंह, लेफ़्टिनेंट जनरल ए. एस. कालकट, मेजर रामास्वामी परमेश्वरन, वी. पी. सिंह]
 kahan: [श्रीलंका, कोलंबो, जाफ़ना, त्रिंकोमाली, पलाली, "उत्तरी और पूर्वी प्रांत"]
 saar: 29 जुलाई 1987 को कोलंबो में प्रधानमंत्री राजीव गांधी और श्रीलंका के राष्ट्रपति जे. आर. जयवर्धने ने भारत-श्रीलंका समझौते पर हस्ताक्षर किए, जिसका उद्देश्य तमिल उग्रवादी संगठनों के हथियार डलवाकर श्रीलंका के जातीय संघर्ष का राजनीतिक हल निकालना था। इसके तहत गई भारतीय शांति सेना (IPKF) को जल्द ही लिट्टे से युद्ध लड़ना पड़ा। लगभग ढाई साल में 1,165 भारतीय सैनिक मारे गए और मार्च 1990 में सेना लौट आई।
-description: "भारत-श्रीलंका समझौता (29 जुलाई 1987) और भारतीय शांति सेना (IPKF): ऑपरेशन पूमलाई, ऑपरेशन पवन, लिट्टे से युद्ध और 1990 में वापसी।"
+description: "भारत-श्रीलंका समझौता (29 जुलाई 1987) और भारतीय शांति सेना: ऑपरेशन पूमलाई, ऑपरेशन पवन, LTTE से युद्ध, भारी क्षति और मार्च 1990 में वापसी।"
 tags: [ipkf, shanti-sena, shrilanka, ltte, rajiv-gandhi, bhartiya-sena, videsh-niti, swatantra-bharat, "1987"]
 series: { id: badalta-bharat, order: 26 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Indo-Sri_Lanka_Accord
   - title: "Ramaswamy Parameswaran — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramaswamy_Parameswaran
+  - title: "Brig. S. P. Sinha, Unmasking of Prabhakaran — Indian Defence Review (via SATP)"
+    url: https://www.satp.org/satporgtp/publication/idr/vol_17(2)/sp_sinha.htm
 image:
   src: /images/lekh/ipkf-sri-lanka-1987.webp
   alt: "कोलंबो (श्रीलंका) में भारतीय शांति सेना स्मारक — सैनिक की सफ़ेद प्रतिमा के सामने तिरंगे रंगों की पुष्पमाला, सलामी देते भारतीय सेना के अधिकारी और बिगुल बजाते जवान (1 दिसंबर 2015)"

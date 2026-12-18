@@ -3,9 +3,13 @@ title: "The Bhagavad Gita — Its Setting in the Mahabharata, Teachings and Comm
 era: prachin
 kab: { start: -200, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Krishna", "Arjuna", "Sanjaya", "Dhritarashtra", "Vedavyasa", "Adi Shankaracharya", "Ramanujacharya", "Madhvacharya", "Sant Dnyaneshwar", "Bal Gangadhar Tilak", "Mahatma Gandhi", "Charles Wilkins"]
 kahan: ["Kurukshetra", "Hastinapura", "Mandalay", "London"]
 saar: "The Bhagavad Gita is part of the Bhishma Parva of the Mahabharata and contains the dialogue between Krishna and Arjuna just before the Kurukshetra war. With 18 chapters and 700 verses, the work teaches duty, desireless action, knowledge and devotion. Most scholars date it to around the second–first century BCE, while tradition regards it as the work of Vedavyasa. Many thinkers, from Shankaracharya to Tilak and Gandhi, interpreted it in different ways, and in 1785 it was among the first Sanskrit works to be translated into English."
+description: "The Bhagavad Gita, in the Mahabharata's Bhishma Parva, is Krishna's dialogue with Arjuna in 18 chapters and 700 verses on duty, action, knowledge and devotion."
+seoTitle: "Bhagavad Gita: Setting, Teachings and Commentaries"
 tags: ["gita", "mahabharata", "philosophy", "sanskrit", "religion"]
 series: { id: prachin-gyan-aur-kala, order: 8 }
 sources:

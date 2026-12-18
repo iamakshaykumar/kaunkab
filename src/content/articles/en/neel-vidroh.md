@@ -3,9 +3,12 @@ title: The Indigo Revolt (1859–60)
 era: adhunik
 kab: { start: 1859, end: 1860 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Digambar Biswas", "Bishnucharan Biswas", "Dinabandhu Mitra", "Harish Chandra Mukherjee", "Reverend James Long"]
 kahan: ["Nadia (Bengal)", "Chaugachha", "Jessore", "Pabna", "Murshidabad"]
 saar: In 1859–60, the peasants of Bengal collectively refused to grow indigo under compulsion for European planters. This organised peasant revolt forced the government to appoint the Indigo Commission, and Dinabandhu Mitra's play 'Nil Darpan' made its suffering immortal.
+description: "In 1859–60 Bengal's peasants collectively refused to grow indigo for European planters. The revolt led to the Indigo Commission; the play Nil Darpan made it famous."
 tags: ["peasant-movement", "bengal", "british-rule", "literature", "indigo"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 35 }
 sources:

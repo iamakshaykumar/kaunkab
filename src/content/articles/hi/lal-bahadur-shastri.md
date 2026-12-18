@@ -3,9 +3,12 @@ title: लाल बहादुर शास्त्री — "जय जव�
 era: adhunik
 kab: { start: 1964, end: 1966, month: 6, day: 9 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लाल बहादुर शास्त्री, जवाहरलाल नेहरू, अयूब ख़ान, अलेक्सेई कोसिगिन, ललिता शास्त्री]
 kahan: [मुग़लसराय, वाराणसी (काशी विद्यापीठ), इलाहाबाद, नई दिल्ली, ताशकंद (उज़्बेकिस्तान)]
 saar: सादगी के लिए प्रसिद्ध लाल बहादुर शास्त्री (1904–1966) 9 जून 1964 को नेहरू के बाद भारत के प्रधानमंत्री बने। अनाज की कमी और 1965 के भारत-पाक युद्ध के कठिन दौर में उन्होंने "जय जवान, जय किसान" का नारा दिया। 10 जनवरी 1966 को उन्होंने ताशकंद घोषणा पर हस्ताक्षर किए और अगले ही दिन, 11 जनवरी 1966 को ताशकंद में उनका निधन हो गया।
+description: "लाल बहादुर शास्त्री (1904–1966): 9 जून 1964 को प्रधानमंत्री, 1965 का युद्ध, 'जय जवान, जय किसान' का नारा और 10 जनवरी 1966 का ताशकंद समझौता।"
 tags: [swatantra-bharat, pradhanmantri, bharat-pak-yuddh-1965, harit-kranti, uttarpradesh]
 series: { id: badalta-bharat, order: 4 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Tashkent_Declaration
   - title: "Indo-Pakistani war of 1965 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1965
+  - title: "Shri Lal Bahadur Shastri — Prime Minister of India (PMO)"
+    url: https://www.pmindia.gov.in/en/former_pm/shri-lal-bahadur-shastri/
 image:
   src: /images/lekh/lal-bahadur-shastri.webp
   alt: "1966 के भारतीय डाक टिकट से लिया गया लाल बहादुर शास्त्री का चित्र — सफ़ेद गांधी टोपी और कुर्ता पहने, हल्की मुस्कान के साथ"

@@ -3,9 +3,13 @@ title: "PSLV-C37 — When One Rocket Carried 104 Satellites into Space"
 era: adhunik
 kab: { start: 2017, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indian Space Research Organisation (ISRO)", "A. S. Kiran Kumar", "Antrix Corporation", "Planet Labs"]
 kahan: ["Sriharikota (Satish Dhawan Space Centre)", "Andhra Pradesh", "Bengaluru"]
 saar: "On 15 February 2017 ISRO's PSLV-C37 rocket carried 104 satellites into space from Sriharikota in a single flight, then the world record for satellites launched by one rocket. The main satellite was a 714 kg Cartosat-2 series Earth-observation satellite; the other 103 were small nano-satellites, 101 of them belonging to foreign customers. The previous record was Russia's 37 satellites in 2014. This mission raised India's standing in the commercial launch of small satellites."
+description: "On 15 February 2017 ISRO's PSLV-C37 launched 104 satellites from Sriharikota in one flight, a record then. Of these, 101 were foreign nano-satellites."
+seoTitle: "PSLV-C37 (2017): 104 Satellites on One Rocket"
 tags: ["isro", "space", "science", "pslv", "2017"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 35 }
 sources:

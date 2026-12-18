@@ -3,9 +3,13 @@ title: The Madurai Sultanate and Kumara Kampana — The Story of 'Madhura Vijaya
 era: madhyakaal
 kab: { start: 1335, end: 1378, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jalaluddin Ahsan Shah", "Ghiyasuddin Damghani", "Ibn Battuta", "Vira Ballala III", "Kumara Kampana", "Gangadevi", "Gopana", "Ala-ud-Din Sikandar Shah", "Bukka Raya I"]
 kahan: ["Madurai", "Srirangam", "Kanchipuram", "Kannanur Koppam", "Vijayanagara", "Tirupati"]
 saar: "Around 1335 Jalaluddin Ahsan Shah, a governor of the Delhi Sultanate, set up an independent sultanate at Madurai that lasted about four decades. The Moroccan traveller Ibn Battuta described the court of one of its sultans, and in 1343 the Hoysala king Vira Ballala III was killed fighting this sultanate. The Vijayanagara prince Kumara Kampana conquered Madurai around 1370, and by 1378 the sultanate had ended completely. Kampana's wife Gangadevi wrote the Sanskrit poem 'Madhura Vijayam' about this campaign."
+description: "Around 1335 Jalaluddin Ahsan Shah set up an independent Madurai Sultanate lasting about four decades. Kumara Kampana of Vijayanagara conquered it."
+seoTitle: "Madurai Sultanate and Kumara Kampana's Conquest"
 tags: ["madurai", "vijayanagara", "sultanate", "tamil-nadu", "srirangam", "south-india"]
 series: { id: dakshin-ke-rajvansh, order: 18 }
 sources:

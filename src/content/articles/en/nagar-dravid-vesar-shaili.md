@@ -3,9 +3,13 @@ title: "Nagara, Dravida and Vesara — The Three Styles of Indian Temple Archite
 era: prachin
 kab: { start: 600, end: 1300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guptas", "Chalukyas", "Pallavas", "Cholas", "Chandelas", "Hoysalas", "Adam Hardy"]
 kahan: ["Khajuraho", "Bhubaneswar", "Thanjavur", "Kanchipuram", "Pattadakal", "Belur, Karnataka"]
 saar: "Indian temples are broadly divided into three styles — the Nagara of the north, the Dravida of the south and the mixed Vesara of the Deccan. Nagara temples are recognised by the curving shikhara rising above the sanctum, while Dravida temples have a stepped, pyramid-like vimana, high enclosure walls and huge gopurams. The Vesara style, which developed mainly in Karnataka, combines features of both. This classification is useful, but scholars remind us that real temples are often far more varied than these categories."
+description: "Nagara, Dravida and Vesara temple styles: how to tell the shikhara, vimana and gopuram apart, famous examples, and how each style grew between 600 and 1300 CE."
+seoTitle: "Nagara, Dravida, Vesara: Indian Temple Architecture Styles"
 tags: ["temple-architecture", "nagara", "dravida", "vesara", "shilpa-shastra", "art"]
 series: { id: mandir-sthapatya, order: 2 }
 sources:
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Dravidian_architecture
   - title: "Vesara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vesara
+  - title: "Percy Brown, Indian Architecture (Buddhist and Hindu Periods) — Internet Archive"
+    url: https://archive.org/details/indianarchitectu0001unse
+  - title: "Khajuraho Group of Monuments — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/240
+  - title: "Group of Monuments at Pattadakal — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/239
 image:
   src: /images/lekh/nagar-dravid-vesar-shaili.webp
   alt: "The Galaganatha temple group at Pattadakal, Karnataka: a sandstone temple with a curving shikhara under a blue sky, other ancient temples around it and a green lawn in front"

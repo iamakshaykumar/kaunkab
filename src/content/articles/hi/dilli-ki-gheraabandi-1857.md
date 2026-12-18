@@ -3,9 +3,12 @@ title: दिल्ली की घेराबंदी (1857) — रिज �
 era: adhunik
 kab: { start: 1857, end: 1857, month: 6, day: 8 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बहादुर शाह ज़फ़र, बख़्त ख़ान, मिर्ज़ा मुग़ल, हेनरी बर्नार्ड, आर्चडेल विल्सन, जॉन निकोलसन, विलियम हॉडसन]
 kahan: [दिल्ली, दिल्ली रिज, "बदली-की-सराय", कश्मीरी गेट, लाल क़िला, हुमायूँ का मक़बरा, खूनी दरवाज़ा]
 saar: मई 1857 में मेरठ के विद्रोही सिपाहियों ने दिल्ली पहुँचकर बहादुर शाह ज़फ़र को अपना बादशाह घोषित किया, जिससे दिल्ली पूरे विद्रोह का प्रतीक बन गई। 8 जून से 21 सितंबर 1857 तक अंग्रेज़ी सेना ने शहर के उत्तर में रिज पर डेरा डालकर दिल्ली की घेराबंदी की। 14 सितंबर को कश्मीरी गेट उड़ाकर हमला हुआ और कई दिन की सड़क-लड़ाई के बाद शहर अंग्रेज़ों के हाथ आ गया। बादशाह को हुमायूँ के मक़बरे से गिरफ़्तार कर बाद में रंगून निर्वासित किया गया, और शहर पर लूट और बदले की कार्रवाई का कहर टूटा।
+description: "1857 में दिल्ली की घेराबंदी: 8 जून से 21 सितंबर तक रिज से कश्मीरी गेट तक की लड़ाई, 14 सितंबर का हमला और बहादुर शाह ज़फ़र की गिरफ़्तारी।"
 tags: [1857-vidroh, dilli, bahadur-shah-zafar, kashmiri-gate, mughal, sainik-itihas]
 series: { id: angrezon-ke-viruddh-vidroh, order: 33 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi
   - title: "Mutiny Memorial (Ajitgarh) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mutiny_Memorial
+  - title: "Charles John Griffiths, A Narrative of the Siege of Delhi (Project Gutenberg)"
+    url: https://www.gutenberg.org/ebooks/10856
 image:
   src: /images/lekh/dilli-ki-gheraabandi-1857.webp
   alt: "1858 की श्वेत-श्याम तस्वीर: गोलाबारी से छलनी दीवारों वाला दिल्ली का कश्मीरी गेट, सामने सूखी खाई पर छोटा पुल और किनारे पर बैठे कुछ लोग"

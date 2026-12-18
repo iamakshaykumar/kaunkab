@@ -1,11 +1,15 @@
 ---
 title: "The Sufi Orders of India — Chishti, Suhrawardi, Qadiri and Naqshbandi"
+seoTitle: "Sufi Silsilas of India: Chishti, Suhrawardi, Qadiri"
 era: madhyakaal
 kab: { start: 1193, end: 1762, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khwaja Moinuddin Chishti", "Bahauddin Zakariya", "Abdul Qadir Gilani", "Mian Mir", "Khwaja Baqi Billah", "Shaikh Ahmad Sirhindi", "Shah Waliullah", "Dara Shikoh"]
 kahan: ["Ajmer", "Delhi", "Multan", "Uch", "Lahore", "Sirhind", "Pakpattan"]
 saar: "From the end of the twelfth century several silsilas, or master-disciple lineages, of Sufi saints spread in India, of which the Chishti, Suhrawardi, Qadiri and Naqshbandi were the most prominent. The Chishti saints were known for keeping away from the court, for simplicity and for sama (music); the Suhrawardis for closeness to rulers and well-organised khanqahs; the Qadiris for names such as Mian Mir of Lahore and Dara Shikoh; and the Naqshbandis for their emphasis on the sharia and for Shaikh Ahmad Sirhindi. Through khanqahs, langars and dargahs these orders left a deep mark on Indian society, language and music."
+description: "The four main Sufi orders of India (Chishti, Suhrawardi, Qadiri, Naqshbandi): founders, leading saints, how they differed and their effect on society."
 tags: ["sufi", "chishti", "suhrawardi", "qadiri", "naqshbandi", "medieval", "religion"]
 series: { id: bhakti-aur-sufi, order: 12 }
 sources:
@@ -21,6 +25,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ahmad_Sirhindi
   - title: "Mian Mir — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mian_Mir
+  - title: "Sufi Movement in India: Silsilas, Saints, and Syncretic Culture — Anantam IAS"
+    url: https://anantamias.com/sufi-movement-india/
+  - title: "Richard M. Eaton, Essays on Islam and Indian History (Oxford University Press, 2000)"
+  - title: "NCERT, Themes in Indian History Part II, Chapter 6: Bhakti-Sufi Traditions"
 image:
   src: /images/lekh/sufi-silsile.webp
   alt: "A page from a seventeenth-century Mughal album: within a blue-and-gold border of golden flowers, the faces of six turbaned, bearded spiritual teachers drawn in light lines, each with his name written beside him in Persian"

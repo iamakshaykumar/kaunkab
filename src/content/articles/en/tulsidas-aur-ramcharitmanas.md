@@ -3,9 +3,12 @@ title: Tulsidas and the Ramcharitmanas
 era: madhyakaal
 kab: { start: 1574, label: "1574 CE (start of the Ramcharitmanas, according to tradition)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Goswami Tulsidas", "Narharidas"]
 kahan: ["Ayodhya", "Varanasi (Kashi)", "Chitrakoot", "Rajapur"]
 saar: "The sixteenth-century poet-saint Goswami Tulsidas began writing the 'Ramcharitmanas' in the Awadhi language on Ram Navami of Vikram Samvat 1631 (1574 CE). Written in a popular language instead of Sanskrit, this telling of the Ram story carried Ram's tale into every home of northern India and gave birth to the Ramlila tradition of Kashi."
+description: "Tulsidas began the Ramcharitmanas in Awadhi on Ram Navami of Vikram Samvat 1631 (1574 CE). Written in a popular tongue, it reached homes across north India."
 tags: ["bhakti", "ram-bhakti", "hindi-literature", "awadhi", "varanasi"]
 series: { id: bhakti-aur-sufi, order: 41 }
 sources:

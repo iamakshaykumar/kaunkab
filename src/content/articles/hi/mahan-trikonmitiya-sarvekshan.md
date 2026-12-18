@@ -1,11 +1,15 @@
 ---
 title: महान त्रिकोणमितीय सर्वेक्षण — लैम्बटन, एवरेस्ट और राधानाथ सिकदर
+seoTitle: "महान त्रिकोणमितीय सर्वेक्षण: लैम्बटन, एवरेस्ट, सिकदर"
 era: adhunik
 kab: { start: 1802, end: 1871 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [विलियम लैम्बटन, जॉर्ज एवरेस्ट, एंड्रयू स्कॉट वॉ, राधानाथ सिकदर, जेम्स वॉकर, नैन सिंह रावत, किशन सिंह रावत]
 kahan: [मद्रास (सेंट टॉमस माउंट), कन्याकुमारी, हिंगणघाट, देहरादून, कलकत्ता, हिमालय]
 saar: 1802 में मद्रास के पास विलियम लैम्बटन ने भारत को वैज्ञानिक सटीकता से नापने का जो काम शुरू किया, वह 'महान त्रिकोणमितीय सर्वेक्षण' के नाम से लगभग 70 साल चला और 1871 में पूरा हुआ। जॉर्ज एवरेस्ट ने दक्षिण से हिमालय तक फैले 'ग्रेट आर्क' को पूरा कराया, और कलकत्ता के गणितज्ञ राधानाथ सिकदर ने 1852 में 'पीक XV' की ऊँचाई की गणना की, जिसे बाद में दुनिया की सबसे ऊँची चोटी घोषित किया गया। इस सर्वेक्षण ने भारत के आधुनिक नक़्शों की नींव रखी, हालाँकि इसका एक बड़ा उद्देश्य कंपनी के शासन और विस्तार में मदद करना भी था।
+description: "महान त्रिकोणमितीय सर्वेक्षण (1802–1871): लैम्बटन, एवरेस्ट और राधानाथ सिकदर, 1852 में 'पीक XV' की ऊँचाई और भारत के आधुनिक नक़्शों की नींव।"
 tags: [company-raj, vigyan, sarvekshan, everest, ganit, survey-of-india]
 series: { id: company-raj, order: 27 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/George_Everest
   - title: "Radhanath Sikdar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Radhanath_Sikdar
+  - title: "Mapping India — The Royal Society"
+    url: https://royalsociety.org/blog/2023/09/mapping-india/
+  - title: "Mount Everest — Nature, 1933"
+    url: https://www.nature.com/articles/131010a0
 image:
   src: /images/lekh/mahan-trikonmitiya-sarvekshan.webp
   alt: "1870 का महान त्रिकोणमितीय सर्वेक्षण का सूचक-मानचित्र: भारत के नक़्शे पर उत्तर-दक्षिण और पूर्व-पश्चिम दौड़ती त्रिभुजों की शृंखलाएँ जाल की तरह फैली हैं; दोनों ओर उसी मानचित्र का धुँधला विस्तार है"

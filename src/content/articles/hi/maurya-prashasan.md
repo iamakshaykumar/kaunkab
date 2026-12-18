@@ -3,11 +3,14 @@ title: मौर्य प्रशासन — प्रांत, अधि�
 era: prachin
 kab: { start: -322, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चंद्रगुप्त मौर्य, बिंदुसार, अशोक, कौटिल्य, मेगस्थनीज़, पुष्यगुप्त]
 kahan: [पाटलिपुत्र, तक्षशिला, उज्जयिनी, तोसली, सुवर्णगिरि, "गिरनार, सौराष्ट्र"]
 saar: मौर्य साम्राज्य (लगभग 322–185 ई.पू.) ने भारत में पहली बार इतने बड़े क्षेत्र को एक प्रशासनिक ढाँचे में बाँधा। राजधानी पाटलिपुत्र से मगध पर सीधा शासन होता था, जबकि तक्षशिला, उज्जयिनी, तोसली और सुवर्णगिरि जैसे प्रांतों में राजकुमार राज्यपाल होते थे। अशोक के अभिलेख राजुक, प्रादेशिक, युक्त और महामात्र जैसे अधिकारियों के नाम बताते हैं, मेगस्थनीज़ नगर-प्रशासन और सेना का वर्णन करता है, और अर्थशास्त्र कर-व्यवस्था और गुप्तचरों का विस्तृत चित्र देता है। पर अर्थशास्त्र का रचना-काल विवादित है, इसलिए इतिहासकार हर स्रोत को सावधानी से परखते हैं।
+description: "मौर्य प्रशासन (लगभग 322–185 ई.पू.): पाटलिपुत्र और चार प्रांत, राजुक जैसे अधिकारी, गुप्तचर तंत्र और कर-व्यवस्था, अर्थशास्त्र व अशोक के अभिलेखों से।"
 tags: [maurya, prashasan, arthashastra, megasthenes, ashok, abhilekh, rajasva]
-series: { id: maurya-samrajya-ki-kahani, order: 12 }
+series: { id: maurya-samrajya-ki-kahani, order: 14 }
 sources:
   - title: "Maurya Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maurya_Empire
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indica_(Megasthenes)
   - title: "Edicts of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Edicts_of_Ashoka
+  - title: "NCERT, Themes in Indian History Part I, Chapter 2: Kings, Farmers and Towns"
+    url: https://ncert.nic.in/textbook/pdf/lehs102.pdf
+  - title: "Kautilya's Arthashastra (R. Shamasastry translation) — Internet Archive"
+    url: https://archive.org/details/kautilyas-arthashastra
 image:
   src: /images/lekh/maurya-prashasan.webp
   alt: "ओडिशा के धौली में चट्टान पर खुदे अशोक के पहले पृथक शिलालेख की काली-सफ़ेद छाप: अँधेरी सतह पर सफ़ेद दिखते ब्राह्मी अक्षरों की लगभग 26 पंक्तियाँ, किनारों पर पंक्ति-संख्याएँ और ऊपर 'DHAULI ROCK; LEFT COLUMN' लिखा है"

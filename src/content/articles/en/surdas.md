@@ -3,9 +3,12 @@ title: Surdas — The Krishna-Devotee Poet of Braj
 era: madhyakaal
 kab: { start: 1478, end: 1583, circa: true, label: "Traditional dates: c. 1478–1583 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Surdas", "Vallabhacharya", "Vitthalanatha", "Akbar"]
 kahan: ["Braj", "Govardhan", "Sihi (Haryana)", "Mathura"]
 saar: "The sixteenth-century poet Surdas composed verses in Braj Bhasha on Krishna's childhood pastimes and the love of Radha and Krishna, which made Braj Bhasha a language of literature. His verses, compiled in the 'Sursagar', are still sung today in temples and music gatherings."
+description: "The sixteenth-century poet Surdas wrote Braj Bhasha verses on Krishna's childhood and Radha-Krishna's love, collected in the Sursagar and still sung in temples."
 tags: ["bhakti", "krishna-devotion", "saint-poet", "hindi-literature", "braj-bhasha"]
 series: { id: bhakti-aur-sufi, order: 32 }
 sources:

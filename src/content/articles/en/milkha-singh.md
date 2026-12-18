@@ -3,6 +3,8 @@ title: "Milkha Singh — The 'Flying Sikh'"
 era: adhunik
 kab: { start: 1929, end: 2021, month: 11, day: 20, label: "20 November 1929 – 18 June 2021" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Milkha Singh", "Nirmal Kaur", "Jeev Milkha Singh", "Abdul Khaliq", "Ayub Khan", "Malcolm Spence"]
 kahan: ["Govindpura", "Delhi", "Cardiff", "Rome", "Lahore", "Chandigarh"]
 saar: "Having lost his family in the violence of Partition, the refugee Milkha Singh began running after joining the army and became India's most famous sprinter. In 1958 he won two golds at the Asian Games and the 440-yard gold at the Cardiff Commonwealth Games, independent India's first Commonwealth Games gold. At the 1960 Rome Olympics he finished fourth in the 400-metre final by a very narrow margin, but his time of 45.73 seconds remained the national record for nearly 40 years. The 'Flying Sikh' died in Chandigarh on 18 June 2021."

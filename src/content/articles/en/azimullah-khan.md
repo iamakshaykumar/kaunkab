@@ -3,9 +3,12 @@ title: "Azimullah Khan — Nana Saheb's Envoy and 1857"
 era: adhunik
 kab: { start: 1830, end: 1859, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Azimullah Khan", "Nana Saheb", "Baji Rao II", "Lucie Duff-Gordon", "William Howard Russell", "General Hugh Wheeler"]
 kahan: ["Kanpur", "Bithoor", "London", "Constantinople (Istanbul)", "Crimea", "Nepal Terai"]
 saar: "Azimullah Khan was born into a humble family in Kanpur, learned English and French at a mission school, and later became Nana Saheb's secretary and adviser. In 1853–55 he went to London to press Nana Saheb's pension claim, where his mission failed; on the way back he travelled to Constantinople and the battlefields of the Crimea. In the Kanpur uprising of 1857 he was Nana Saheb's chief political adviser and was involved in negotiating the terms of surrender of General Wheeler's force. There is no certain information about his death; most accounts point to death from illness in the Nepal Terai in 1859."
+description: "Azimullah Khan, Nana Saheb's secretary and adviser, went to London in 1853 to 1855 to press the pension claim and was a key associate in the 1857 Kanpur revolt."
 tags: ["azimullah-khan", "1857", "kanpur", "nana-saheb", "revolt"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 15 }
 sources:

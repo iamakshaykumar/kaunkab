@@ -4,6 +4,8 @@ seoTitle: "Article 370 Abrogation (2019): Jammu and Kashmir"
 era: adhunik
 kab: { start: 2019, end: 2023, month: 8, day: 5, label: "5 August 2019 – 11 December 2023" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Amit Shah", "Ram Nath Kovind", "Justice D. Y. Chandrachud", "Omar Abdullah", "Mehbooba Mufti", "Farooq Abdullah"]
 kahan: ["Jammu and Kashmir", "Ladakh", "Srinagar", "Jammu", "Leh", "Kargil", "New Delhi"]
 saar: "On 5 August 2019, through a Presidential Order and a resolution of Parliament, the Central Government ended the special status given to Jammu and Kashmir under Article 370, and Article 35A also became inoperative. Under the Jammu and Kashmir Reorganisation Act, from 31 October 2019 the state was divided into two union territories — Jammu and Kashmir, and Ladakh. On 11 December 2023 a five-judge bench of the Supreme Court unanimously upheld the decision."

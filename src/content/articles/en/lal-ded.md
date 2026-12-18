@@ -4,9 +4,12 @@ seoTitle: "Lal Ded (Lalleshwari): Kashmiri Mystic Poet"
 era: madhyakaal
 kab: { start: 1320, end: 1392, circa: true, label: "c. 14th century" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lal Ded (Lalleshwari)", "Siddha Srikantha", "Nund Rishi (Sheikh Nooruddin)"]
 kahan: ["Pandrethan (near Srinagar)", "Kashmir Valley"]
 saar: "The fourteenth-century Kashmiri saint-poetess Lal Ded composed short 'vakhs', which are considered the oldest surviving poetry in the Kashmiri language. Her verses, linked to Kashmir Shaivism, are still sung and heard with equal respect by both Hindus and Muslims."
+description: "The fourteenth-century Kashmiri mystic Lal Ded composed short vakhs, regarded as the oldest surviving Kashmiri poetry and rooted in Shaiva philosophy."
 tags: ["bhakti", "saint-poet", "kashmir", "kashmiri-literature", "shaiva-philosophy", "women-history"]
 series: { id: bhakti-aur-sufi, order: 21 }
 sources:

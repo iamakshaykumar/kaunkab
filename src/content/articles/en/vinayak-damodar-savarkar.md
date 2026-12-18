@@ -4,10 +4,12 @@ seoTitle: "V. D. Savarkar (1883–1966): Revolutionary"
 era: adhunik
 kab: { start: 1883, end: 1966, month: 5, day: 28, label: "28 May 1883 – 26 February 1966" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vinayak Damodar Savarkar", "Ganesh Damodar Savarkar", "Shyamji Krishna Varma", "Madan Lal Dhingra", "Anant Laxman Kanhere", "Mahatma Gandhi"]
 kahan: ["Bhagur (Nashik)", "Pune", "India House (London)", "Marseille", "Cellular Jail (Port Blair)", "Ratnagiri", "Bombay"]
 saar: "Born on 28 May 1883 at Bhagur near Nashik, Vinayak Damodar Savarkar founded the revolutionary organisation 'Abhinav Bharat' in his youth and, in London, wrote a book describing the revolt of 1857 as a 'war of independence'. After his arrest in 1910 he was given two sentences of transportation for life and was held in the Cellular Jail in the Andamans. While confined to Ratnagiri he put forward the concept of 'Hindutva' in 1923, and later became president of the Hindu Mahasabha. His legacy is still a subject of political debate."
-description: "Vinayak Damodar Savarkar — Abhinav Bharat, the book on 1857, the Cellular Jail, the concept of Hindutva and his contested legacy."
+description: "Born 28 May 1883, Savarkar founded Abhinav Bharat, wrote a book on 1857, was held in the Cellular Jail and shaped the idea of Hindutva; his legacy is contested."
 tags: ["freedom-struggle", "savarkar", "abhinav-bharat", "cellular-jail", "hindutva", "hindu-mahasabha", "revolutionaries"]
 series: { id: krantikari-andolan, order: 18 }
 sources:

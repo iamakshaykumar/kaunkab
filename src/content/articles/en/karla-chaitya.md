@@ -1,11 +1,15 @@
 ---
 title: "The Karla Chaitya — The Great Buddhist Cave Hall of the Deccan"
+seoTitle: "Karla Caves Great Chaitya: Date, History, Inscriptions"
 era: prachin
 kab: { start: 50, end: 120, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhutapala (setthi of Vaijayanti)", "Nahapana", "Ushavadata", "Vasishthiputra Pulumavi", "Yavana donors", "James Fergusson"]
 kahan: ["Karla (Karle)", "Lonavala", "Pune district, Maharashtra", "Vaijayanti (Banavasi)", "Bhaja", "Nashik"]
 saar: "The 'Great Chaitya', cut into the rock of the Karla hill near Lonavala in Pune district, is regarded as the largest and best-preserved Buddhist chaitya hall of ancient India. On the basis of the script of its inscriptions it is dated to about the first century CE, though scholars differ on the date. Its pillars carry donation records of merchants, Yavanas and kings, and the original wooden ribs are still in place in its roof. It is a unique example of trade, religion and art coming together."
+description: "The Great Chaitya at Karla (Pune, c. 1st century CE): the largest, best-preserved Buddhist chaitya hall of ancient India, its inscriptions and dating debate."
 tags: ["buddhism", "caves", "chaitya", "architecture", "satavahana", "maharashtra"]
 series: { id: prachin-gyan-aur-kala, order: 12 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Chaitya
   - title: "Ekvira — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ekvira
+  - title: "Karla Caves — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/maharashtra/pune/karla-caves
 image:
   src: /images/lekh/karla-chaitya.webp
   alt: "A wide panoramic view inside the Great Chaitya at Karla: rows of octagonal pillars on both sides topped with sculptures, wooden ribs in the vaulted roof above, and light coming in through the entrance ahead"

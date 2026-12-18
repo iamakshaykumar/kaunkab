@@ -4,6 +4,8 @@ seoTitle: "Singh Sabha Movement (1873)"
 era: adhunik
 kab: { start: 1873, label: "1873 — Amritsar Singh Sabha" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Thakur Singh Sandhawalia", "Baba Khem Singh Bedi", "Giani Gian Singh", "Professor Gurmukh Singh", "Bhai Ditt Singh", "Bhai Kahn Singh Nabha", "Bhai Vir Singh"]
 kahan: ["Amritsar", "Lahore", "Punjab"]
 saar: "The first Singh Sabha, formed in Amritsar in 1873, began a movement for the religious, educational and cultural renaissance of the Sikhs. Worried by the preaching of Christian missionaries, incidents of conversion and the decline in the gurdwaras, Sikh leaders worked to return to the original teachings of the Gurus, to print Punjabi literature in Gurmukhi and to open schools and colleges for modern education. The 'Tat Khalsa' stream of the Lahore Singh Sabha, formed in 1879, placed special emphasis on a distinct Sikh identity."

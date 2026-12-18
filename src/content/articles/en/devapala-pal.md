@@ -3,9 +3,12 @@ title: Devapala — The Peak of the Pala Empire
 era: madhyakaal
 kab: { start: 810, end: 860, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Devapala", "Dharmapala", "Rannadevi", "Balaputradeva", "Viradeva", "Mihira Bhoja (Bhoja I)", "Amoghavarsha", "Mahendrapala"]
 kahan: ["Bengal", "Magadha (Bihar)", "Nalanda", "Munger (Monghyr)", "Suvarnadvipa (Sumatra)", "Pragjyotisha (Assam)", "Utkala (Odisha)"]
 saar: "Devapala was the third king of the Pala dynasty, and in his reign of about forty years the Pala empire reached its greatest extent and prosperity. The dates of his reign are disputed, but it is generally placed in the ninth century, somewhere between about 810 and 860 CE. Inscriptions claim his victories over the Utkalas, Pragjyotisha, the Hunas, Dravidas and Gurjaras, which historians regard as somewhat exaggerated. A patron of Buddhism, Devapala granted five villages for a monastery at Nalanda at the request of Balaputradeva, the Shailendra king of Sumatra-Java."
+description: "Devapala, third Pala king, ruled c. 810-860 CE, when the Pala empire reached its greatest extent and prosperity. Inscriptions, conquests and dating disputes."
 tags: ["pala", "bengal", "bihar", "nalanda", "buddhism", "dynasty"]
 series: { id: harsh-se-tarain, order: 14 }
 sources:

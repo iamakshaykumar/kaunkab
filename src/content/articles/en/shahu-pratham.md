@@ -3,9 +3,13 @@ title: "Chhatrapati Shahu I — From Mughal Captivity to the Throne of Satara"
 era: madhyakaal
 kab: { start: 1682, end: 1749 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shahu I", "Yesubai", "Aurangzeb", "Azam Shah", "Maharani Tarabai", "Balaji Vishwanath", "Bajirao I", "Dhanaji Jadhav"]
 kahan: ["Raigad", "Satara", "Khed", "Kolhapur", "Delhi", "Ahmednagar"]
 saar: "Shahu, the son of Sambhaji Maharaj, became a prisoner of the Mughals with his mother Yesubai at the age of only seven after the fall of Raigad in 1689, and spent about eighteen years in Aurangzeb's camp. Released after Aurangzeb's death in 1707, he defeated Tarabai's side at the battle of Khed and was crowned at Satara in January 1708. By making Balaji Vishwanath Peshwa in 1713 he began the arrangement through which Maratha power spread into north India. His reign of about 41 years, until his death in 1749, was the longest of any Chhatrapati."
+description: "Sambhaji's son Shahu was captured by the Mughals aged seven in 1689. Freed in 1707, he beat Tarabai's side at Khed and was crowned at Satara in January 1708."
+seoTitle: "Chhatrapati Shahu I: From Mughal Captive to Satara Throne"
 tags: ["maratha", "shahu", "chhatrapati", "satara", "peshwa", "mughal", "aurangzeb"]
 series: { id: maratha-shakti, order: 16 }
 sources:

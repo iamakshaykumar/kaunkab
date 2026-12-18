@@ -3,9 +3,13 @@ title: The Panwar (Parmar) Dynasty of Garhwal — Ajay Pal and Srinagar
 era: madhyakaal
 kab: { start: 1500, end: 1519, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kanak Pal", "Ajay Pal", "Mahipat Shah", "Rani Karnavati", "Prithvi Shah", "Fateh Shah", "Sudarshan Shah", "Manabendra Shah"]
 kahan: ["Chandpur Garhi", "Devalgarh", "Srinagar (Garhwal)", "Alaknanda", "Tehri", "Narendranagar"]
 saar: "Garhwal was once divided into 52 small garhs (forts). According to tradition, Kanak Pal, a Panwar (Parmar) prince from Malwa, founded this dynasty at Chandpur Garhi, and later King Ajay Pal joined these garhs into one kingdom and moved the capital first to Devalgarh and then to Srinagar on the Alaknanda. Ajay Pal's period is disputed: some historians place him in the fourteenth century and some around 1500–1519. The same dynasty continued as the princely state of Tehri until 1949."
+description: "King Ajay Pal united Garhwal's 52 forts into one kingdom, with Srinagar as capital. The Panwar line lasted till 1949 as Tehri state; his dating is disputed."
+seoTitle: "Panwar Dynasty of Garhwal: Ajay Pal and Srinagar"
 tags: ["garhwal", "uttarakhand", "panwar", "srinagar", "ajay-pal", "himalaya"]
 series: { id: kshetriya-shaktiyan, order: 22 }
 sources:

@@ -1,12 +1,15 @@
 ---
 title: Guru Nanak Dev — The Message of One Ik Onkar and Equality
-seoTitle: "Guru Nanak Dev (1469–1539): Founder of Sikhism"
 era: madhyakaal
 kab: { start: 1469, end: 1539 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Nanak Dev", "Bhai Mardana", "Bebe Nanaki", "Guru Angad Dev"]
 kahan: ["Talwandi (Nankana Sahib)", "Sultanpur Lodhi", "Kartarpur"]
 saar: "Born in 1469 at Talwandi (today's Nankana Sahib, Pakistan), Guru Nanak Dev was the first Guru of the Sikh tradition. He gave the message of devotion to one God, honest labour, sharing food, and the equality of all beyond caste distinctions, and after long journeys he settled a community living together at Kartarpur."
+description: "Guru Nanak Dev (born 1469 at Talwandi), the first Sikh Guru, taught one God, honest work, sharing and equality beyond caste, and founded Kartarpur."
+seoTitle: "Guru Nanak Dev (1469–1539): Founder of Sikhism"
 tags: ["sikhism", "guru", "bhakti", "punjab", "social-reform"]
 series: { id: sikh-itihas, order: 1 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Guru Ravidas: The Saint of Begumpura"
 era: madhyakaal
 kab: { start: 1450, end: 1520, circa: true, label: "15th–16th century CE (dates uncertain)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Ravidas (Raidas)", "Lona Devi", "Ramananda", "Kabir", "Mirabai", "Anantdas"]
 kahan: ["Seer Govardhanpur (Varanasi)", "Kashi", "Chittor"]
 saar: "Guru Ravidas, a saint-poet of the fifteenth-sixteenth century, was born in a cobbler family of Kashi and became a major voice of nirguna bhakti. Rejecting caste distinctions, he imagined 'Begumpura', a city free from sorrow and discrimination. About 40 of his hymns are included in the Guru Granth Sahib."
+description: "Guru Ravidas, a 15th-16th century saint-poet of a Kashi cobbler family, rejected caste and imagined 'Begumpura'; about 40 hymns are in the Guru Granth Sahib."
 tags: ["bhakti", "sant-poet", "nirguna-bhakti", "varanasi", "guru-granth-sahib", "social-reform"]
 series: { id: bhakti-aur-sufi, order: 28 }
 sources:

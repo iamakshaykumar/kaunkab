@@ -3,9 +3,13 @@ title: "Andal — The Only Woman Alvar, the Tiruppavai and Srivilliputhur"
 era: madhyakaal
 kab: { start: 700, end: 799, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Andal (Kodhai)", "Periyalvar (Vishnuchittar)", "Ranganatha (Vishnu)"]
 kahan: ["Srivilliputhur", "Srirangam", "Tamil Nadu"]
 saar: "Andal is the only woman among the twelve Alvar saints of Tamil Vaishnava bhakti, and she is usually dated to the eighth century. According to tradition, Periyalvar found her under a tulasi plant in the temple garden at Srivilliputhur. Her works, the 'Tiruppavai' (30 verses) and the 'Nachiyar Tirumozhi', are still sung in homes during the month of Margazhi. She is believed to have 'married' Ranganatha of Srirangam and merged into him."
+description: "Andal is the only woman among the twelve Alvar saints, usually dated to the eighth century. Read about her Tiruppavai and the tradition of Srivilliputhur."
+seoTitle: "Andal: The Woman Alvar and Her Tiruppavai"
 tags: ["bhakti", "alvar", "tamil", "vaishnava", "tamil-nadu", "women-saints"]
 series: { id: bhakti-aur-sufi, order: 3 }
 sources:

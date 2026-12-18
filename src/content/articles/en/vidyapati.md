@@ -3,9 +3,12 @@ title: "Vidyapati — The Maithili Cuckoo-Poet"
 era: madhyakaal
 kab: { start: 1352, end: 1448, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vidyapati", "Kirtisimha", "Devasimha", "Shivasimha", "Lakhima Devi", "Chaitanya Mahaprabhu", "Rabindranath Tagore"]
 kahan: ["Bisfi (Madhubani, Bihar)", "Mithila", "Rajbanauli (now in Nepal)", "Bengal", "Darbhanga"]
 saar: "The 14th-15th century poet Vidyapati (c. 1352–1448) was associated with the court of the Oinwar kings of Mithila. He wrote in Sanskrit, Avahattha and Maithili and made Maithili a language of literature. Famous for his love songs of Radha and Krishna and his devotional verses to Shiva, the 'Maithili Kavi Kokil' influenced the Vaishnava padavali of Bengal and the Brajabuli language."
+description: "Vidyapati (c. 1352-1448), court poet of the Oinwar kings of Mithila, wrote in Sanskrit, Avahatta and Maithili, and is famed for his Radha-Krishna love songs."
 tags: ["vidyapati", "maithili", "mithila", "bhakti-movement", "bihar", "poetry"]
 series: { id: bhakti-aur-sufi, order: 23 }
 sources:

@@ -3,11 +3,14 @@ title: "Fatehpur Sikri — Akbar's Red Sandstone Capital"
 era: madhyakaal
 kab: { start: 1571, end: 1585 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Sheikh Salim Chishti", "Jahangir (Salim)"]
 kahan: ["Fatehpur Sikri", "Agra (Uttar Pradesh)"]
 saar: "In 1571 Akbar founded a new capital at the village of Sikri near Agra in honour of the Sufi saint Sheikh Salim Chishti. This city of red sandstone has buildings such as the Jama Masjid, Buland Darwaza, Diwan-i-Khas and Panch Mahal, but after only about 14 years the court moved away from here."
+description: "In 1571 Akbar built Fatehpur Sikri by Agra to honour Shaikh Salim Chishti. Its Jama Masjid, Buland Darwaza and Panch Mahal remain; the court left in 14 years."
 tags: ["mughal-empire", "akbar", "architecture", "world-heritage", "uttar-pradesh"]
-series: { id: mughal-samrajya-ka-uday, order: 11 }
+series: { id: mughal-samrajya-ka-uday, order: 12 }
 sources:
   - title: "NCERT, Themes in Indian History Part II (Class 12), Chapter: Kings and Chronicles — The Mughal Courts"
   - title: "Catherine B. Asher — Architecture of Mughal India (The New Cambridge History of India)"

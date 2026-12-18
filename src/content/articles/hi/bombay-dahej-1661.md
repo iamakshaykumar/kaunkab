@@ -3,9 +3,13 @@ title: बंबई का दहेज — कैथरीन ऑफ़ ब्�
 era: madhyakaal
 kab: { start: 1661, end: 1668 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [कैथरीन ऑफ़ ब्रगान्ज़ा, चार्ल्स द्वितीय, हम्फ़्री कुक, जॉर्ज ऑक्सेंडेन, जेराल्ड औंगियर, सिद्दी याक़ूत ख़ान]
 kahan: [बंबई (मुंबई), पुर्तगाल, इंग्लैंड, सूरत, बसई (वसई), टैंजियर]
 saar: 23 जून 1661 को इंग्लैंड के राजा चार्ल्स द्वितीय और पुर्तगाल की राजकुमारी कैथरीन ऑफ़ ब्रगान्ज़ा की विवाह-संधि हुई, जिसके दहेज में टैंजियर और बंबई के द्वीप इंग्लैंड को मिले। पुर्तगाली अधिकारियों की आनाकानी के कारण अंग्रेज़ 1665 में ही बंबई पर कब्ज़ा कर पाए। 1668 में चार्ल्स ने यह द्वीप मात्र 10 पाउंड सालाना किराए पर ईस्ट इंडिया कंपनी को दे दिया। जेराल्ड औंगियर जैसे गवर्नरों के समय यह छोटा-सा द्वीप व्यापार का केंद्र बनने लगा और आगे चलकर आज की महानगरी मुंबई बना।
+seoTitle: "बंबई का दहेज 1661: कैथरीन ऑफ़ ब्रगान्ज़ा, चार्ल्स द्वितीय"
+description: "1661 की विवाह-संधि में कैथरीन ऑफ़ ब्रगान्ज़ा के दहेज के रूप में बंबई इंग्लैंड को मिला; 1665 में कब्ज़ा और 1668 में कंपनी को 10 पाउंड सालाना पर पट्टा।"
 tags: [company-raj, mumbai, bombay, east-india-company, portugal, maharashtra]
 series: { id: company-raj, order: 6 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/History_of_Bombay_under_British_rule
   - title: "Catherine of Braganza — Wikipedia"
     url: https://en.wikipedia.org/wiki/Catherine_of_Braganza
+  - title: "Portugal gifted Bombay to Britain in 1661 — Scroll.in"
+    url: https://scroll.in/article/940976/portugal-gifted-bombay-to-britain-in-1661-so-why-did-a-portuguese-militia-stay-behind
+  - title: "History — Mumbai City district website"
+    url: https://mumbaicity.gov.in/en/history/
 image:
   src: /images/lekh/bombay-dahej-1661.webp
   alt: "तैलचित्र: 1662 में लिस्बन के बंदरगाह से कैथरीन ऑफ़ ब्रगान्ज़ा की विदाई — बाईं ओर गुंबद वाला महल और क़िले की दीवार, पानी में झंडे लहराते बड़े पाल वाले जहाज़ और छोटी नावें"

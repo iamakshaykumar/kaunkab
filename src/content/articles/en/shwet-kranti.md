@@ -3,9 +3,12 @@ title: "The White Revolution and Operation Flood (1970)"
 era: adhunik
 kab: { start: 1970, end: 1996, label: "1970–1996" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Verghese Kurien", "Tribhuvandas Patel", "H. M. Dalaya", "Lal Bahadur Shastri"]
 kahan: ["Anand (Kheda district, Gujarat)", "Delhi", "Mumbai", "Kolkata", "Chennai"]
 saar: "In 1970 the National Dairy Development Board (NDDB) launched 'Operation Flood', which became the world's largest dairy development programme. By spreading the cooperative model of Amul at Anand in Gujarat across the whole country, it turned India from a milk-deficient country into the world's largest milk producer."
+description: "In 1970 the NDDB launched Operation Flood. Spreading Amul's cooperative model nationwide, it made India the world's largest milk producer."
 tags: ["independent-india", "white-revolution", "operation-flood", "amul", "verghese-kurien", "cooperatives", "agriculture"]
 series: { id: badalta-bharat, order: 8 }
 sources:

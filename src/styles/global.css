@@ -243,4 +243,7 @@ body {
   .link-arrow, .st-read, .site-footer .bottom a, .aside .edit, .share { display: inline-flex; align-items: center; min-height: 44px; }
   .aside .toc summary { min-height: 44px; display: flex; align-items: center; }
   .sources li a { display: inline-block; padding-block: .6rem; }
+  .byline a, .see-also li a, .series-nav li a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+/* short button labels on the home page hero should not break onto two lines */
+.st-play, .st-read { white-space: nowrap; }

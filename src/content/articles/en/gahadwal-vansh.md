@@ -1,12 +1,15 @@
 ---
 title: "The Gahadavala Dynasty — The Last Great Rajput Rulers of Varanasi and Kannauj"
-seoTitle: "Gahadavala Dynasty of Varanasi and Kannauj"
 era: madhyakaal
 kab: { start: 1089, end: 1194, circa: true, label: "c. 1089–1194 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandradeva", "Govindachandra", "Kumaradevi", "Lakshmidhara", "Jayachandra", "Muhammad Ghori", "Qutb-ud-din Aibak"]
 kahan: ["Varanasi", "Kannauj", "Sarnath", "Chandawar (near Firozabad, Uttar Pradesh)"]
 saar: "The Gahadavala dynasty ruled a large part of the Ganga valley from Varanasi and Kannauj from about 1089 to 1194 CE. The kingdom was at its peak under Govindachandra. With Jayachandra's defeat and death in the Battle of Chandawar in 1194, the power of the dynasty was broken."
+description: "The Gahadavalas ruled the Ganga valley from Varanasi and Kannauj c. 1089–1194 CE, peaking under Govindachandra and falling with Jayachandra in 1194."
+seoTitle: "Gahadavala Dynasty of Varanasi and Kannauj"
 tags: ["dynasty", "rajput", "kannauj", "varanasi", "battle-of-chandawar", "ghori"]
 series: { id: harsh-se-tarain, order: 32 }
 sources:

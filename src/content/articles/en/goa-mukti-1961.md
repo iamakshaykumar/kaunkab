@@ -3,9 +3,12 @@ title: The Liberation of Goa (1961)
 era: adhunik
 kab: { start: 1961, month: 12, day: 19, label: "18–19 December 1961" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ram Manohar Lohia", "Julião Menezes", "Jawaharlal Nehru", "Manuel António Vassalo e Silva", "António de Oliveira Salazar"]
 kahan: ["Goa (Panaji, Margao, Mormugao)", "Daman", "Diu", "Dadra and Nagar Haveli"]
 saar: "India became independent in 1947, but Goa, Daman and Diu remained under Portuguese rule. After the mass movement that began in 1946 at Lohia's call, the satyagraha of 1955 and years of failed diplomacy, the Indian Army launched 'Operation Vijay' in December 1961, and on 19 December the nearly 450-year-old Portuguese rule came to an end."
+description: "On 19 December 1961 India's Operation Vijay ended some 450 years of Portuguese rule in Goa, Daman and Diu, after mass movements and failed diplomacy."
 tags: ["goa", "operation-vijay", "portuguese-rule", "independent-india", "nehru"]
 series: { id: naye-bharat-ka-nirman, order: 32 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "Formation of North-Eastern States (1963–87)"
 era: adhunik
 kab: { start: 1963, end: 1987, month: 12, day: 1, label: "1 December 1963 (Nagaland) – 20 February 1987 (Mizoram and Arunachal Pradesh)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "P. Shilu Ao", "Williamson A. Sangma", "Laldenga", "Rajiv Gandhi", "Indira Gandhi"]
 kahan: ["Kohima", "Shillong", "Imphal", "Agartala", "Aizawl", "Itanagar", "Assam"]
 saar: "At independence most of the North-East lay within the province of Assam, while Manipur and Tripura were princely states. Amid demands for a separate identity and self-rule, Nagaland became India's 16th state on 1 December 1963. On 21 January 1972 Meghalaya, Manipur and Tripura became full states, and Mizoram and Arunachal Pradesh union territories. After the Mizo Peace Accord of 30 June 1986, Mizoram became a full state on 20 February 1987, and Arunachal Pradesh did too on the same day."

@@ -4,9 +4,12 @@ seoTitle: "Chera Dynasty: Muziris and the Pepper Trade"
 era: prachin
 kab: { start: -300, end: 1124, circa: true, label: "c. 3rd century BCE to the early 12th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Udiyan Cheralatan", "Nedum Cheralatan", "Senguttuvan", "Ashoka", "Pliny", "Sthanu Ravi"]
 kahan: ["Karur (Vanji)", "Muziris (Muchiri)", "Pattanam", "Tondi", "Pugalur", "Kodungallur", "Kerala"]
 saar: The Chera dynasty, one of the three ancient dynasties of Tamilakam, ruled present-day Kerala and western Tamil Nadu. Sangam poems praise its kings, and its port Muziris was a major centre of the trade that brought Roman gold in exchange for pepper. From the ninth to the twelfth century the Chera Perumals of Kodungallur revived the name.
+description: "The Cheras ruled today's Kerala and western Tamil Nadu. Read about Sangam poetry, Muziris and its Roman pepper trade, and the Chera Perumals of Kodungallur."
 tags: ["south-india", "kerala", "sangam", "trade", "rome", "chera"]
 series: { id: prachin-dakshin-bharat, order: 3 }
 sources:

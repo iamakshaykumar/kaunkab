@@ -3,9 +3,13 @@ title: "The Anglo-Manipur War (1891) — Tikendrajit, Khongjom and the End of Ma
 era: adhunik
 kab: { start: 1890, end: 1891 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tikendrajit Singh", "Kulachandra Singh", "Surachandra Singh", "Thangal General", "Paona Brajabasi", "James Quinton", "Frank Grimwood", "Ethel Grimwood", "Churachand Singh"]
 kahan: ["Manipur", "Imphal", "Kangla", "Khongjom", "Kohima", "Silchar", "Tamu"]
 saar: "In 1890, after a power struggle in Manipur's royal family in which the senapati Tikendrajit played a role, King Surachandra Singh left the throne and Kulachandra Singh became king. In March 1891 the Chief Commissioner of Assam, Quinton, came to Imphal to arrest Tikendrajit, but in the clash Quinton, Grimwood and several British officers were killed. After this a British army coming from three directions captured Imphal on 27 April 1891, following the Battle of Khongjom. On 13 August 1891 Tikendrajit and Thangal General were publicly hanged, and Manipur came under British subordination as a princely state."
+seoTitle: "Anglo-Manipur War 1891: Causes, Khongjom, Tikendrajit"
+description: "The Anglo-Manipur War of 1891: Quinton's death, the Battle of Khongjom, the fall of Imphal on 27 April and Tikendrajit's hanging on 13 August 1891."
 tags: ["manipur", "northeast", "british-raj", "khongjom", "imphal", "war"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 39 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Paona_Brajabasi
   - title: "Ethel Grimwood — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ethel_Grimwood
+  - title: "Patriots' Day: Remembering the Fallen Heroes of Anglo-Manipuri War — MyGov"
+    url: https://blog.mygov.in/patriots-day-remembering-the-fallen-heroes-of-anglo-manipuri-war/
+  - title: "Revisiting the 1891 Anglo-Manipur — Imphal Times"
+    url: https://www.imphaltimes.com/guest-column/revisiting-the-1891-anglo-manipur/
 image:
   src: /images/lekh/anglo-manipur-yuddh-1891.webp
   alt: "The white Shaheed Minar in Bir Tikendrajit Park, Imphal, with a fountain playing in front of it and palm trees on both sides"

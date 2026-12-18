@@ -4,9 +4,12 @@ seoTitle: "Zamorins of Calicut and the Spice Trade"
 era: madhyakaal
 kab: { start: 1300, end: 1766, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Zamorin (Samuthiri)", "Kunjali Marakkars (four)", "Ibn Battuta", "Zheng He", "Vasco da Gama", "Pedro Álvares Cabral", "Afonso de Albuquerque", "Hyder Ali"]
 kahan: ["Calicut (Kozhikode)", "Tirunavaya", "Ponnani", "Kottakkal (Iringal)", "Chaliyam", "Cochin", "Goa", "Kappad"]
 saar: "The Zamorins of Calicut (Kozhikode), called Samuthiri in Malayalam, were the most powerful rulers of the Malabar coast from roughly the 14th to the 18th century. The trade in pepper and spices made Calicut a great port for Arab, Chinese and later European merchants. After the arrival of the Portuguese in 1498 the Zamorins resisted them for about a century, in which the Kunjali Marakkar admirals played a large part. Their independent rule ended with Hyder Ali's invasion in 1766."
+description: "The Zamorins (Samuthiri) of Calicut were the Malabar coast's top rulers from about the 14th to 18th century; the spice trade made Calicut a great port."
 tags: ["kerala", "maritime-trade", "navy", "portuguese", "malabar"]
 series: { id: kshetriya-shaktiyan, order: 11 }
 sources:

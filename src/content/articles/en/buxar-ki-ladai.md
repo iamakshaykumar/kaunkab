@@ -4,9 +4,12 @@ seoTitle: "Battle of Buxar (1764) and the Diwani"
 era: adhunik
 kab: { start: 1764, end: 1765, month: 10, day: 22 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Hector Munro", "Mir Qasim", "Shuja-ud-Daula", "Shah Alam II", "Robert Clive"]
 kahan: ["Buxar (Bihar)", "Allahabad (Prayagraj)", "Bengal"]
 saar: On 22-23 October 1764 at Buxar, the East India Company defeated the combined army of Mir Qasim, Shuja-ud-Daula, the Nawab of Awadh, and the Mughal emperor Shah Alam II. The Diwani obtained at Allahabad in August 1765 gave the Company the right to collect the revenue of Bengal, Bihar and Orissa.
+description: "On 22-23 October 1764 the Company beat Mir Qasim, Shuja-ud-Daula and Shah Alam II at Buxar and won the Diwani in 1765. Read causes and results."
 tags: ["war", "british-rule", "bengal", "bihar", "mughal-empire"]
 series: { id: company-raj, order: 11 }
 sources:

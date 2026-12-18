@@ -3,9 +3,12 @@ title: सिंध का विलय (1843) — मियानी की ल
 era: adhunik
 kab: { start: 1843, month: 2, day: 17 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चार्ल्स नेपियर, लॉर्ड एलनबरो, जेम्स आउट्रम, मीर नसीर ख़ान तालपुर, मीर शेर मुहम्मद तालपुर, होश मुहम्मद शीदी]
 kahan: [सिंध, हैदराबाद (सिंध), मियानी, दब्बा, कराची, ख़ैरपुर]
 saar: 1783 से सिंध पर बलोच मूल के तालपुर अमीरों का शासन था, जिनसे ईस्ट इंडिया कंपनी ने व्यापार और सिंधु नदी के रास्ते के लिए संधियाँ की थीं। अफ़ग़ान युद्ध के बाद गवर्नर-जनरल एलनबरो ने चार्ल्स नेपियर को सिंध भेजा, जिसने कड़ी नई शर्तें थोपीं और 17 फ़रवरी 1843 को मियानी तथा 24 मार्च को दब्बा (हैदराबाद) में अमीरों की सेनाओं को हराया। सिंध को बंबई प्रेसीडेंसी में मिला लिया गया। इस विलय को कई ब्रिटिश अधिकारियों ने भी अन्यायपूर्ण कहा था।
+description: "सिंध का विलय 1843: मियानी (17 फ़रवरी) और दब्बा (24 मार्च) में नेपियर की जीत से तालपुर अमीरों का राज ख़त्म हुआ और सिंध बंबई प्रेसीडेंसी में मिला।"
 tags: [company-raj, sindh, talpur, napier, karachi, east-india-company, yuddh]
 series: { id: company-raj, order: 40 }
 sources:
@@ -15,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Charles_James_Napier
   - title: "Talpur dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Talpur_dynasty
+  - title: "17 February in military history: Battle of Miani, 1843 — Echoes of Battle"
+    url: https://echoesofbattle.com/blog/on-this-day-february-17
+  - title: "William Napier, The Conquest of Scinde (1845)"
 image:
   src: /images/lekh/sindh-vilay-1843.webp
   alt: "मियानी की लड़ाई (17 फ़रवरी 1843) का श्वेत-श्याम चित्र: अग्रभूमि में ढाल-तलवार लिए बलोच योद्धा और बंदूक़ों वाले कंपनी सैनिक आमने-सामने भिड़ रहे हैं, पीछे टीले पर घुड़सवार हैं; नीचे अंग्रेज़ी में शीर्षक छपा है"

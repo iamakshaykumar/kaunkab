@@ -4,7 +4,7 @@ description: "From Shankaracharya and Ramanuja to Basavanna, Kabir, Chaitanya, M
 order: 10
 ---
 
-More than a thousand years of devotional poetry and teaching are gathered in this series, from the Tamil Alvars and Nayanars of roughly the sixth to ninth centuries to Tukaram and Samarth Ramdas in seventeenth-century Maharashtra. Its thirty-one parts include philosophers, Sufi masters and poets who wrote in many of India's languages.
+More than a thousand years of devotional poetry and teaching are gathered in this series, from the Tamil Alvars and Nayanars of roughly the sixth to ninth centuries to Tukaram and Samarth Ramdas in seventeenth-century Maharashtra. Its parts include philosophers, Sufi masters and poets who wrote in many of India's languages.
 
 An overview of the [Bhakti movement](/en/lekh/bhakti-andolan/) comes first, followed by the [Alvars and Nayanars](/en/lekh/alvar-aur-nayanar/) and the teachers Shankaracharya and Ramanujacharya. The Nath yogis and the Kannada vachana poets Akka Mahadevi and Basavanna show the movement taking different forms in the twelfth century.
 

@@ -1,12 +1,15 @@
 ---
 title: The Heliodorus Pillar — A Greek Ambassador's Garuda Standard
-seoTitle: "Heliodorus Pillar: A Greek Envoy's Garuda Pillar"
 era: prachin
 kab: { start: -113, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Heliodorus", "Antialcidas", "Kashiputra Bhagabhadra", "Alexander Cunningham", "D. R. Bhandarkar"]
 kahan: ["Besnagar (Vidisha, Madhya Pradesh)", "Taxila", "Vidisha", "Udayagiri", "Sanchi"]
 saar: The stone pillar standing at Besnagar near Vidisha was raised in about 113 BCE by Heliodorus, a Greek of Taxila, as a Garuda standard in honour of Vasudeva. He was the ambassador of the Indo-Greek king Antialcidas and calls himself a 'Bhagavata' in the inscription. Local people have worshipped it as 'Khamb Baba'.
+description: "The Heliodorus Pillar at Besnagar (Vidisha) was raised c. 113 BCE by the Greek envoy Heliodorus as a Garuda standard for Vasudeva; he calls himself a Bhagavata."
+seoTitle: "Heliodorus Pillar, Besnagar: A Greek Envoy's Garuda Pillar"
 tags: ["shunga-period", "indo-greek", "inscription", "bhagavata-dharma", "madhya-pradesh"]
 series: { id: maurya-se-gupta, order: 5 }
 sources:

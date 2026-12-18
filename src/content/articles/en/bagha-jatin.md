@@ -3,9 +3,12 @@ title: "Bagha Jatin — The Last Battle at Balasore (1915)"
 era: adhunik
 kab: { start: 1879, end: 1915 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jatindranath Mukherjee (Bagha Jatin)", "Chittapriya Ray Chaudhuri", "Manoranjan Sengupta", "Nirendranath Dasgupta", "Jyotish Pal", "Narendranath Bhattacharya (M. N. Roy)", "Charles Tegart"]
 kahan: ["Kayagram (Kushtia)", "Calcutta", "Balasore", "Kaptipada (Mayurbhanj)", "Chashakhand", "Burhabalang river"]
 saar: "Jatindranath Mukherjee, called 'Bagha Jatin' for fighting a tiger bare-handed, was a leading figure of Bengal's Jugantar group. During the First World War he planned an armed uprising with arms from Germany, which failed because of the British intelligence network. On 9 September 1915, at Chashakhand near Balasore in Odisha, he and four companions held off police and troops for about 75 minutes. Gravely wounded, Jatin died in the Balasore hospital on 10 September 1915."
+description: "Jatindranath Mukherjee, 'Bagha Jatin', led Bengal's Jugantar group. His World War I plan for a German-armed revolt failed; he died at Balasore in 1915."
 tags: ["revolutionary", "jugantar", "bengal", "odisha", "balasore", "first-world-war"]
 series: { id: krantikari-andolan, order: 2 }
 sources:

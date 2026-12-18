@@ -1,12 +1,15 @@
 ---
 title: The Green Revolution — New Wheat Seeds and Self-Reliance in Food Grain
-seoTitle: "Green Revolution in India (1960s)"
 era: adhunik
 kab: { start: 1966, circa: true, label: "From the mid-1960s" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["M. S. Swaminathan", "Norman Borlaug", "C. Subramaniam", "Lal Bahadur Shastri", "Indira Gandhi"]
 kahan: ["Punjab", "Haryana", "Western Uttar Pradesh", "Indian Agricultural Research Institute (Pusa), New Delhi", "Mexico"]
 saar: In the mid-1960s, amid repeated droughts and dependence on food-grain imports, India adopted a new way of farming based on high-yielding dwarf wheat seeds brought from Mexico, chemical fertilisers and irrigation. This 'Green Revolution', associated with M. S. Swaminathan and Norman Borlaug, rapidly increased wheat production in Punjab, Haryana and western Uttar Pradesh, though its environmental and social side effects are also criticised.
+description: "In the mid-1960s India's Green Revolution used dwarf high-yield wheat, fertiliser and irrigation to raise output in Punjab and Haryana; its costs are debated."
+seoTitle: "Green Revolution in India: High-Yield Wheat, Results"
 tags: ["green-revolution", "agriculture", "swaminathan", "punjab", "wheat", "economy", "independent-india"]
 series: { id: badalta-bharat, order: 7 }
 sources:

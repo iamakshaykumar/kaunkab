@@ -3,6 +3,8 @@ title: "Sittanavasal — The Jain Cave and Its Murals"
 era: prachin
 kab: { start: 600, end: 900, circa: true, label: "c. 7th to 9th century CE (cave temple and murals)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jain monks", "Pandya kings", "Mahendravarman I (Pallava)", "Gopinatha Rao", "Jouveau-Dubreuil"]
 kahan: ["Sittanavasal", "Pudukkottai district (Tamil Nadu)", "Arivar Koil", "Eladipattam"]
 saar: "On the hill of Sittanavasal in Tamil Nadu's Pudukkottai district is a Jain cave temple called 'Arivar Koil', whose ceiling bears colourful murals of a lotus pond with fish, elephants and people gathering lotuses. The cave is believed to date from about the 7th century, and most of the paintings from the 9th-century Pandya period. Nearby, at 'Eladipattam', are stone beds of Jain monks and a Tamil-Brahmi inscription of the 1st century BCE."

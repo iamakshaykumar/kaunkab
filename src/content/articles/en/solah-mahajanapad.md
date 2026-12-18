@@ -4,9 +4,12 @@ seoTitle: "Sixteen Mahajanapadas of Ancient India"
 era: prachin
 kab: { start: -600, end: -345, circa: true, label: "c. 6th–4th century BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bimbisara", "Ajatashatru", "Prasenajit", "Udayana", "Chanda Pradyota"]
 kahan: ["Magadha", "Kosala", "Vatsa", "Avanti", "Vajji", "Gandhara", "Gangetic plain"]
 saar: "In about the sixth century BCE, northern India moved beyond small janapadas and was divided into sixteen large states — the Mahajanapadas. A list of them is found in the Buddhist text Anguttara Nikaya. Some were monarchies and some were gana-sanghas (republics), and in time Magadha absorbed almost all of them."
+description: "Around the sixth century BCE north India had sixteen Mahajanapadas, listed in the Anguttara Nikaya. Some were monarchies, some republics; Magadha absorbed most."
 tags: ["mahajanapada", "magadha", "republic", "buddhism", "ancient-india", "bihar"]
 series: { id: vaidik-se-magadh, order: 14 }
 sources:

@@ -3,9 +3,13 @@ title: "Kumaragupta I — A Long, Peaceful Reign and the Foundation of Nalanda"
 era: prachin
 kab: { start: 415, end: 455, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kumaragupta I (Mahendraditya)", "Chandragupta II", "Dhruvadevi", "Skandagupta", "Purugupta", "Bandhuvarman", "Xuanzang"]
 kahan: ["Pataliputra", "Nalanda", "Mandsaur (Dashapura)", "Bilsad", "Damodarpur", "Bayana"]
 saar: "Kumaragupta I, the son of Chandragupta II and Dhruvadevi, ruled the Gupta Empire from about 415 to 455 CE — nearly forty years. The empire, stretching from Gujarat to Bengal, remained stable and prosperous in his time; at least 18 inscriptions of his reign survive, along with more types of gold coins than any other Gupta king issued. Most scholars identify the king 'Shakraditya', whom Xuanzang names as the builder of the first monastery at Nalanda, with Kumaragupta I. In his final years crises such as the Pushyamitras and the Hunas had begun to appear."
+description: "Kumaragupta I ruled the Gupta empire from about 415 to 455 CE. His long reign was largely peaceful, and tradition links the founding of Nalanda to him."
+seoTitle: "Kumaragupta I: Gupta Emperor and Nalanda's Foundation"
 tags: ["gupta", "nalanda", "coins", "inscriptions", "ashvamedha", "ancient-india"]
 series: { id: maurya-se-gupta, order: 30 }
 sources:

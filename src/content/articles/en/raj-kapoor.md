@@ -3,9 +3,13 @@ title: Raj Kapoor — Hindi Cinema's 'Showman' and Its Innocent Vagabond
 era: adhunik
 kab: { start: 1924, end: 1988, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raj Kapoor", "Prithviraj Kapoor", "Nargis", "Shankar–Jaikishan", "Shailendra", "Mukesh", "Rishi Kapoor"]
 kahan: ["Peshawar", "Mumbai (Bombay)", "Chembur (Mumbai)", "Moscow", "New Delhi"]
 saar: "Born in Peshawar in 1924, Raj Kapoor was the son of the actor Prithviraj Kapoor. In 1948 he founded R. K. Films and, with films such as 'Barsaat', 'Awaara' and 'Shree 420', rose to become one of the biggest names in Hindi cinema. His innocent 'vagabond' character, inspired by Charlie Chaplin, became hugely popular in many countries including the Soviet Union. He received the Padma Bhushan and the Dadasaheb Phalke Award, and died in 1988."
+description: "Raj Kapoor (born 1924, Peshawar) founded R. K. Films in 1948 and became a major name in Hindi cinema with Awaara and Shree 420. He died in 1988."
+seoTitle: "Raj Kapoor: Life, R. K. Films and Famous Films"
 tags: ["cinema", "art", "bollywood", "mumbai", "peshawar", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 37 }
 sources:

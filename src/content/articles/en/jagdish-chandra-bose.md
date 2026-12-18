@@ -1,12 +1,15 @@
 ---
 title: Jagadish Chandra Bose — From Radio Waves to the Pulse of Plants
-seoTitle: "Jagadish Chandra Bose: Radio Waves and Plants"
 era: adhunik
 kab: { start: 1858, end: 1937, month: 11, day: 30 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jagadish Chandra Bose", "Father Eugène Lafont", "Abala Bose", "Guglielmo Marconi"]
 kahan: ["Mymensingh (Bangladesh)", "Presidency College, Calcutta", "Cambridge", "Royal Institution, London", "Bose Institute, Kolkata", "Giridih"]
 saar: "Between 1894 and 1896 Jagadish Chandra Bose (1858–1937) carried out pioneering experiments at Presidency College, Calcutta, sending wireless signals using millimetre waves (microwaves). He later built instruments such as the crescograph to show that plants too respond to stimuli. On 30 November 1917 he founded the Bose Institute in Calcutta."
+description: "J. C. Bose (1858–1937) pioneered wireless signalling with millimetre waves in 1894–96, showed plant responses with the crescograph and founded Bose Institute."
+seoTitle: "J. C. Bose: Wireless Waves and Plant Response"
 tags: ["science", "physics", "botany", "british-rule", "bengal"]
 series: { id: vigyan-kala-aur-khel, order: 3 }
 sources:

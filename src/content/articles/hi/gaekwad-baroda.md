@@ -1,11 +1,15 @@
 ---
 title: बड़ौदा के गायकवाड़ — मराठा सरदारों से सुधारवादी रियासत तक
+seoTitle: "बड़ौदा के गायकवाड़ का इतिहास: संस्थापक, सयाजीराव III"
 era: madhyakaal
 kab: { start: 1721, end: 1949 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [पिलाजी राव गायकवाड़, दमाजी राव गायकवाड़, मल्हारराव गायकवाड़, सयाजीराव गायकवाड़ तृतीय, महारानी जमनाबाई, बी. आर. आंबेडकर, प्रतापसिंहराव गायकवाड़]
 kahan: [बड़ौदा (वडोदरा), सोनगढ़, डभोई, अहमदाबाद, पाटन, गुजरात]
 saar: गायकवाड़ परिवार अठारहवीं सदी की शुरुआत में गुजरात में मराठा विस्तार के साथ उभरा। पिलाजी राव गायकवाड़ ने 1721 के आसपास सोनगढ़ को आधार बनाया और उनके पुत्र दमाजी ने 1734 के आसपास बड़ौदा पर अधिकार किया, जो आगे चलकर इस राजवंश की राजधानी बना। पेशवाओं और फिर अंग्रेज़ों के साथ बदलते संबंधों के बीच बड़ौदा भारत की सबसे धनी रियासतों में गिना गया। सयाजीराव गायकवाड़ तृतीय (1875–1939) के समय यह अनिवार्य प्राथमिक शिक्षा, पुस्तकालयों और सामाजिक सुधारों के लिए प्रसिद्ध हुआ, और 1949 में भारतीय संघ में इसका विलय हुआ।
+description: "बड़ौदा के गायकवाड़ राजवंश का इतिहास: पिलाजी राव (1721) से सयाजीराव तृतीय के सुधारों तक, अनिवार्य शिक्षा और 1949 में भारत में विलय।"
 tags: [maratha, gaekwad, baroda, vadodara, gujarat, riyasat, sayajirao]
 series: { id: maratha-shakti, order: 26 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Sayajirao_Gaekwad_III
   - title: "Pilaji Rao Gaekwad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pilaji_Rao_Gaekwad
+  - title: "Maharaja Sayajirao III's Baroda — Sahapedia"
+    url: https://www.sahapedia.org/maharaja-sayajirao-iii%E2%80%99s
+  - title: "Baroda — Encyclopedia.com"
+    url: https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/baroda
 image:
   src: /images/lekh/gaekwad-baroda.webp
   alt: "वडोदरा का लक्ष्मी विलास पैलेस: हरे लॉन के पीछे गुंबदों और ऊँची मीनार वाला विशाल इंडो-सारसेनिक महल"

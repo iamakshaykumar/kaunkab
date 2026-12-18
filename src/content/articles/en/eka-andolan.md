@@ -3,9 +3,12 @@ title: The Eka Movement — Awadh's Peasants and Their Oath of Unity
 era: adhunik
 kab: { start: 1921, end: 1922, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madari Pasi", "Sahdev", "Baba Ramchandra", "Mahatma Gandhi", "Tenants and small zamindars of Awadh"]
 kahan: ["Hardoi", "Bahraich", "Sitapur", "Barabanki", "Lucknow", "Unnao", "United Provinces (Awadh)"]
 saar: "At the end of 1921 peasants in the northern districts of Awadh — Hardoi, Bahraich, Sitapur and Barabanki — began the 'Eka', or unity, movement. They swore that they would pay no more than the recorded rent, do no forced labour and resist eviction. It began with help from Congress and Khilafat workers, but leadership later passed to Madari Pasi and the movement moved away from non-violence. In early 1922 police repression broke it up."
+description: "In late 1921, peasants of Hardoi, Bahraich, Sitapur and Barabanki in Awadh began the Eka movement, vowing to pay only recorded rent and refuse forced labour."
 tags: ["peasants", "awadh", "eka", "madari-pasi", "uttar-pradesh", "non-cooperation"]
 series: { id: azadi-ki-raah, order: 26 }
 sources:

@@ -3,9 +3,13 @@ title: "The Kosala Mahajanapada — Shravasti, Prasenajit and the Rivalry with M
 era: prachin
 kab: { start: -600, end: -450, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahakosala", "Prasenajit (Pasenadi)", "Vidudabha", "Bimbisara", "Ajatashatru", "Gautama Buddha", "Anathapindika", "Digha Karayana"]
 kahan: ["Shravasti", "Saketa", "Ayodhya", "Kashi", "Kapilavastu", "Rajagriha"]
 saar: "Kosala was one of the most powerful of the sixteen Mahajanapadas of the sixth and fifth centuries BCE, with Shravasti as its capital. King Mahakosala conquered Kashi and married his daughter to Bimbisara of Magadha. His son Prasenajit was a famous lay follower of the Buddha, but at the end of his reign his son Vidudabha seized the throne. Soon afterwards Ajatashatru's Magadha absorbed Kosala."
+description: "Kosala was a powerful sixth-fifth century BCE mahajanapada with Shravasti as capital. It backed the Buddha under Prasenajit, then lost to Magadha's Ajatashatru."
+seoTitle: "Kosala Mahajanapada: Shravasti, Prasenajit and Magadha"
 tags: ["mahajanapada", "kosala", "shravasti", "prasenajit", "magadha", "buddhism", "uttar-pradesh"]
 series: { id: vaidik-se-magadh, order: 19 }
 sources:

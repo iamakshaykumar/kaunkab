@@ -3,9 +3,13 @@ title: The Mughal Economy — Land Revenue, the Port of Surat, Textiles and Silv
 era: madhyakaal
 kab: { start: 1556, end: 1707 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Raja Todar Mal", "Sher Shah Suri", "Jahangir", "Sir Thomas Roe", "Virji Vora", "Shivaji", "Aurangzeb"]
 kahan: ["Surat", "Agra", "Bengal", "Dhaka", "Gujarat", "Coromandel Coast", "Masulipatnam", "Hooghly"]
 saar: "The economy of the Mughal Empire rested mainly on agriculture, and the state's largest source of income was land revenue, which Akbar and Todar Mal organised through the 'zabt' and 'dahsala' systems. The Mughals made the silver rupee introduced by Sher Shah the standard across the empire. From ports such as Surat, Indian cotton and silk cloth went all over the world, and in return European merchants brought huge quantities of silver. In historians' estimates Mughal India at its peak was among the largest economies in the world, though such figures are only estimates."
+description: "The Mughal economy rested on farming, with land revenue as chief income, organised by Akbar and Todar Mal's zabt system. Surat exported cloth and imported silver."
+seoTitle: "Mughal Economy: Land Revenue, Surat, Textiles, Silver"
 tags: ["mughal", "economy", "trade", "surat", "akbar", "textiles"]
 series: { id: mughal-shikhar-aur-patan, order: 6 }
 sources:

@@ -3,9 +3,12 @@ title: Ibn Battuta's Journey to India
 era: madhyakaal
 kab: { start: 1333, end: 1342, month: 9, day: 12 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ibn Battuta", "Muhammad bin Tughluq", "Ibn Juzayy"]
 kahan: ["Indus River", "Multan", "Delhi", "Calicut (Kozhikode)", "Maldives"]
 saar: The traveller Ibn Battuta, who set out from Tangier in Morocco, reached the Indus river on 12 September 1333 and became the qazi of Delhi at the court of Muhammad bin Tughluq. In about 1342 the Sultan made him head of an embassy sent to China. His travel account, the 'Rihla', is a vivid picture of fourteenth-century India.
+description: "Moroccan traveller Ibn Battuta reached the Indus in 1333 and served Muhammad bin Tughlaq as Delhi's qazi; his Rihla portrays 14th-century India vividly."
 tags: ["travel-account", "ibn-battuta", "delhi-sultanate", "tughlaq-dynasty", "trade"]
 series: { id: dilli-saltanat-ki-kahani, order: 22 }
 sources:

@@ -3,9 +3,13 @@ title: "C. Rajagopalachari (Rajaji) — The Last Governor-General and an Indepen
 era: adhunik
 kab: { start: 1878, end: 1972 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["C. Rajagopalachari", "Mahatma Gandhi", "Jawaharlal Nehru", "K. Kamaraj", "Muhammad Ali Jinnah", "Minoo Masani", "C. N. Annadurai"]
 kahan: ["Thorapalli (Hosur)", "Salem", "Madras", "Vedaranyam", "Calcutta", "New Delhi"]
 saar: "Chakravarti Rajagopalachari (1878–1972), known as Rajaji, went from being a Salem lawyer to a close associate of Gandhi, and broke the salt law at Vedaranyam in 1930. He was Premier of the Madras Presidency, Governor of West Bengal and, in 1948–50, the last (and only Indian) Governor-General of India. Later, as a critic of Nehru's policies, he founded the Swatantra Party. His retellings of the Ramayana and Mahabharata are still widely read, and in 1954 he received one of the first Bharat Ratna awards."
+description: "C. Rajagopalachari (Rajaji, 1878-1972): the Vedaranyam salt march, Madras premier, last Governor-General of India (1948-50) and founder of the Swatantra Party."
+seoTitle: "Rajaji (C. Rajagopalachari): Last Governor-General, Life"
 tags: ["freedom-struggle", "rajaji", "madras", "governor-general", "swatantra-party", "bharat-ratna"]
 series: { id: aazadi-ke-nayak, order: 16 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Swatantra_Party
   - title: "Interim Government of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Interim_Government_of_India
+  - title: "Rajmohan Gandhi, Rajaji: A Life (1997) — Internet Archive"
+    url: https://archive.org/details/rajajilife0000gand
+  - title: "Rajmohan Gandhi, The Rajaji Story: A Warrior from the South (1978) — Internet Archive"
+    url: https://archive.org/details/warriorfromsouth00rajm
 image:
   src: /images/lekh/rajaji.webp
   alt: "26 January 1950, New Delhi: Governor-General C. Rajagopalachari standing on the dais in the Durbar Hall of Rashtrapati Bhavan reading the proclamation of India becoming a republic, with guests seated in front and officials standing behind (black-and-white photograph)"

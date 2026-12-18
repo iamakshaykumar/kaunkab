@@ -3,9 +3,12 @@ title: The 'Seven Cities' of Delhi — From Lal Kot to Shahjahanabad
 era: madhyakaal
 kab: { start: 1052, end: 1648, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Anangpal Tomar", "Prithviraj Chauhan", "Alauddin Khalji", "Ghiyasuddin Tughlaq", "Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Humayun", "Sher Shah Suri", "Shah Jahan"]
 kahan: ["Lal Kot (Qila Rai Pithora)", "Siri", "Tughlaqabad", "Jahanpanah", "Firozabad (Firoz Shah Kotla)", "Dinpanah (Purana Qila)", "Shahjahanabad"]
 saar: "It is said that Delhi was settled seven times. These 'seven cities' are usually counted as Lal Kot (Qila Rai Pithora), Siri, Tughlaqabad, Jahanpanah, Firozabad, Dinpanah and Shahjahanabad, built by different dynasties between the eleventh and seventeenth centuries. Each new ruler settled his capital in a different place, so the ruins of all of them are scattered across today's Delhi. Historians also remind us that the real count of Delhi's cities is much higher than seven."
+description: "Delhi's 'seven cities' are Lal Kot, Siri, Tughlaqabad, Jahanpanah, Firozabad, Dinpanah and Shahjahanabad, built from the 11th to 17th century. Each one's story."
 tags: ["delhi", "qila", "sthapatya", "delhisultanate", "mughal", "shahar"]
 series: { id: dilli-saltanat-ki-kahani, order: 1 }
 sources:

@@ -3,9 +3,12 @@ title: Rani Avantibai — The Warrior Queen of Ramgarh
 era: adhunik
 kab: { start: 1831, end: 1858, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Avantibai Lodhi", "Rao Jujhar Singh", "Raja Vikramaditya Singh", "Raja Laxman Singh", "Raja Shankar Shah", "Waddington", "Raja of Rewa"]
 kahan: ["Ramgarh", "Mandla", "Dindori", "Seoni", "Mankehadi", "Khairi", "Devharigarh", "Sukhi Talaiya"]
 saar: "Rani Avantibai Lodhi was the queen of Ramgarh (today's Dindori, Madhya Pradesh), a small state in central India. When her husband fell ill and her sons were minors she took charge of the state, and when the British placed it under the 'Court of Wards' she expelled their officials. In the 1857 revolt she raised an army of about four thousand and near Khairi forced the troops of Waddington, Deputy Commissioner of Mandla, to retreat. Seeing defeat near, she took her own life with her sword on 20 March 1858."
+description: "Rani Avantibai of Ramgarh (Dindori) raised about 4,000 men in the 1857 revolt and drove back British troops near Khairi. She took her own life on 20 March 1858."
 tags: ["vidroh", "sattavan", "madhyapradesh", "mandla", "rani", "angrez"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 18 }
 sources:

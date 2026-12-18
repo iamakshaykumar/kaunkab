@@ -3,9 +3,12 @@ title: The Kailasa Temple at Ellora and the Rashtrakutas
 era: madhyakaal
 kab: { start: 756, end: 773, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Krishna I", "Dantidurga", "Rashtrakuta dynasty"]
 kahan: ["Ellora (Elapura)", "Chhatrapati Sambhajinagar (Aurangabad)", "Maharashtra"]
 saar: "The Kailasa Temple in Cave 16 at Ellora is a huge Shiva temple carved from a single rock, cut from the top downwards. Its construction is generally linked to the time of the Rashtrakuta king Krishna I (c. 756–773 CE)."
+description: "The Kailasa Temple in Ellora's Cave 16 is a huge Shiva temple cut from one rock, top down, usually linked to the Rashtrakuta king Krishna I (c. 756-773 CE)."
 tags: ["rashtrakuta", "temple", "architecture", "maharashtra", "deccan"]
 series: { id: mandir-sthapatya, order: 6 }
 sources:

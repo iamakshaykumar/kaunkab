@@ -3,11 +3,14 @@ title: मुग़ल बाग़ — बाबर के आराम बा�
 era: madhyakaal
 kab: { start: 1526, end: 1642, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बाबर, अकबर, जहाँगीर, नूरजहाँ, शाहजहाँ, आसफ़ ख़ाँ, अली मर्दान ख़ाँ]
 kahan: [आगरा, काबुल, दिल्ली, श्रीनगर, लाहौर, पिंजौर]
 saar: चारबाग़ यानी चार हिस्सों में बँटा, नहरों और रास्तों से सजा बाग़ — यह फ़ारसी परंपरा मुग़ल बादशाह बाबर के साथ भारत आई। आगरा में यमुना किनारे बना आराम बाग़ भारत का सबसे पुराना मुग़ल चारबाग़ माना जाता है। आगे चलकर हुमायूँ के मक़बरे, ताजमहल, कश्मीर के शालीमार और निशात बाग़ तथा लाहौर के शालीमार बाग़ में यह शैली अपने शिखर पर पहुँची। पानी, छायादार पेड़ और ज्यामितीय योजना इन बाग़ों की पहचान हैं।
+description: "मुग़ल बाग़ और चारबाग़ की कहानी: बाबर के आगरा के आराम बाग़ से हुमायूँ के मक़बरे, ताजमहल और कश्मीर व लाहौर के शालीमार बाग़ तक का सफ़र।"
 tags: [mughal, charbagh, garden, architecture, babur, jahangir, shahjahan, kashmir]
-series: { id: mughal-samrajya-ka-uday, order: 14 }
+series: { id: mughal-samrajya-ka-uday, order: 15 }
 sources:
   - title: "Charbagh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Charbagh
@@ -21,6 +24,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Shalimar_Gardens,_Lahore
   - title: "Nishat Bagh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nishat_Bagh
+  - title: "The Babur-nama in English (Memoirs of Babur), trans. A. S. Beveridge — Internet Archive"
+    url: https://archive.org/details/baburnamainengli01babuuoft
+  - title: "Fort and Shalamar Gardens in Lahore — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/171
+  - title: "Humayun's Tomb, Delhi — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/232
 image:
   src: /images/lekh/mughal-bagh-char-bagh.webp
   alt: "श्रीनगर का शालीमार बाग़: बीच की पत्थर की नहर में फव्वारा, आगे सीढ़ीनुमा झरने से गिरता पानी, दोनों ओर हरे लॉन, झाड़ियाँ और ऊँचे चिनार के पेड़, और पीछे हरी छतों वाला मंडप"

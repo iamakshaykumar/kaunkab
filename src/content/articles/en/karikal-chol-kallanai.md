@@ -3,9 +3,13 @@ title: "Karikala Chola and the Kallanai — A Two-Thousand-Year-Old Dam on the K
 era: prachin
 kab: { start: 100, end: 200, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Karikala Chola", "Ilamchetchenni", "Arthur Cotton", "K. A. Nilakanta Sastri"]
 kahan: ["Kallanai (Grand Anicut)", "Kaveri River", "Uraiyur", "Puhar (Kaveripattinam)", "Venni", "Tiruchirappalli", "Thanjavur"]
 saar: "Karikala was the most famous early Chola king of the Sangam age, who secured his power by defeating an alliance of Chera and Pandya kings at the battle of Venni. Tradition regards him as the builder of the Kallanai (Grand Anicut) on the Kaveri river — this structure of unhewn stone, about 329 metres long, still works today and is counted among the oldest functioning water-regulation structures in the world. Karikala's time is placed around the second century CE, but scholars disagree on his date and on many of his achievements. The Kallanai is still the lifeline of farming in the Kaveri delta."
+description: "Karikala was a famed early Chola king of the Sangam age who won at Venni. Tradition credits him with the Kallanai dam on the Kaveri, still in use today."
+seoTitle: "Karikala Chola and the Kallanai Dam on the Kaveri"
 tags: ["chola", "sangam", "tamil-nadu", "kaveri", "irrigation", "ancient-india"]
 series: { id: prachin-dakshin-bharat, order: 11 }
 sources:

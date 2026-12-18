@@ -3,9 +3,13 @@ title: The Bijolia Peasant Movement — A Struggle of Nearly Half a Century (189
 era: adhunik
 kab: { start: 1897, end: 1941, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sadhu Sitaram Das", "Vijay Singh Pathik", "Manikya Lal Verma", "Fateh Karan Charan", "Ganesh Shankar Vidyarthi", "Jamnalal Bajaj", "Haribhau Upadhyay"]
 kahan: ["Bijolia (Bhilwara)", "Mewar", "Udaipur", "Ajmer", "Girdharipura"]
 saar: "From 1897 the peasants of the Bijolia jagir in Mewar state began a struggle against heavy land revenue, dozens of lag-bag (cesses) and forced labour. After Sadhu Sitaram Das, Vijay Singh Pathik organised the movement in 1916 by forming the 'Bijolia Kisan Panchayat' and carried it across the country through newspapers. In 1922 an agreement was reached in the presence of British officials, but it was not implemented and the struggle went on. The movement is generally held to have ended around 1941 with a settlement brought about through the efforts of Manikya Lal Verma."
+description: "Peasants of Mewar's Bijolia estate fought heavy rent, cesses and forced labour from 1897. Read how Sitaram Das and Vijay Singh Pathik led the struggle."
+seoTitle: "Bijolia Peasant Movement (1897-1941): Causes, Leaders"
 tags: ["peasants", "rajasthan", "mewar", "movement", "bhilwara", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 24 }
 sources:

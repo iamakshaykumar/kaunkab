@@ -4,10 +4,12 @@ seoTitle: "Guru Har Rai and Guru Har Krishan"
 era: madhyakaal
 kab: { start: 1644, end: 1664, label: "1644–1664 CE (the guruships of both Gurus)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Har Rai", "Guru Har Krishan", "Guru Hargobind", "Baba Gurditta", "Ram Rai", "Dara Shikoh", "Aurangzeb", "Mirza Raja Jai Singh", "Guru Tegh Bahadur"]
 kahan: ["Kiratpur Sahib", "Delhi", "Bangla Sahib (Delhi)", "Bakala", "Dehradun"]
 saar: "Guru Har Rai (1630–1661) became the seventh Sikh Guru in 1644 at the age of fourteen. He maintained Guru Hargobind's army but avoided war, kept a garden of medicinal plants and an animal enclosure at Kiratpur, and disinherited his elder son Ram Rai for altering the meaning of Gurbani. His younger son Guru Har Krishan became the eighth Guru at about five years of age and died in Delhi in 1664 of smallpox, contracted while serving the sick."
-description: "The lives of the seventh Sikh Guru Har Rai and the 'child Guru' Har Krishan — Kiratpur, Dara Shikoh, the Ram Rai dispute, Delhi's smallpox epidemic and 'Baba Bakale'."
+description: "The seventh Sikh Guru Har Rai and 'child Guru' Har Krishan: Kiratpur, Dara Shikoh, the Ram Rai dispute, Delhi's smallpox epidemic and Baba Bakale."
 tags: ["sikh-gurus", "guru-har-rai", "guru-har-krishan", "sikh-history", "kiratpur-sahib", "bangla-sahib", "mughal-era"]
 series: { id: sikh-itihas, order: 8 }
 sources:
@@ -17,6 +19,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Guru_Har_Krishan
   - title: "Gurdwara Bangla Sahib — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gurudwara_Bangla_Sahib
+  - title: "Guru Har Rai — SikhiWiki"
+    url: https://www.sikhiwiki.org/index.php/Guru_Har_Rai
+  - title: "Guru Har Krishan — SikhiWiki"
+    url: https://www.sikhiwiki.org/index.php/Guru_Har_Krishan_Sahib_Ji
+  - title: "Sri Guru Har Krishan Ji — SGPC, Amritsar"
+    url: https://sgpc.net/?p=306
 image:
   src: /images/lekh/guru-har-rai-aur-guru-harkrishan.webp
   alt: "An old miniature kept in the Kartarpur Bir: Guru Har Rai holding a staff, in a white robe and striped trousers, with the boy Guru Har Krishan behind him in orange clothes waving a fly-whisk"

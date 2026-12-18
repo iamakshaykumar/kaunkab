@@ -3,9 +3,12 @@ title: "The Bengal Famine of 1770 — 'The Great Calamity of '76'"
 era: adhunik
 kab: { start: 1769, end: 1770 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["East India Company", "Robert Clive", "Shah Alam II", "Nawab Najmuddaula", "Muhammad Reza Khan", "Richard Becher", "Warren Hastings", "Bankim Chandra Chattopadhyay"]
 kahan: ["Bengal", "Bihar", "Murshidabad", "Calcutta", "Purnea", "Tirhut", "Burdwan"]
 saar: "In 1769–70 a terrible famine struck Bengal and Bihar, remembered in Bengali as 'Chhiattorer Manwantar' (the calamity of '76). Along with drought and crop failure, the East India Company's harsh revenue collection, grain hoarding and weak relief made matters worse. Contemporary British officials wrote of about one-third of the population dying, but modern historians are divided over the death toll. The famine hastened the end of the Company's 'dual government' and later inspired literature such as 'Anandamath'."
+description: "A terrible famine struck Bengal and Bihar in 1769 to 1770, the 'calamity of '76'. Drought and harsh Company taxation worsened it; death tolls are disputed."
 tags: ["famine", "bengal", "bihar", "company", "diwani", "warren-hastings", "anandamath"]
 series: { id: company-raj, order: 14 }
 sources:

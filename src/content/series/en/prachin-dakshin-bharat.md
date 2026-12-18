@@ -4,7 +4,7 @@ description: "Sangam poetry, the Pandyas, Amaravati, the Pallavas and the Chaluk
 order: 5
 ---
 
-South India's early history, from the Sangam poems of roughly 300 BCE–300 CE to the Chalukyas of Badami in the seventh century CE, is told here in fourteen parts. The story is built from two kinds of evidence: Tamil literature, and the stone, coins and inscriptions left by traders and kings.
+South India's early history, from the Sangam poems of roughly 300 BCE–300 CE to the Chalukyas of Badami in the seventh century CE, is told here. The story is built from two kinds of evidence: Tamil literature, and the stone, coins and inscriptions left by traders and kings.
 
 It begins with the [Sangam age](/en/lekh/sangam-kaal/) and the three early Tamil dynasties, the Cheras, Cholas and Pandyas, with the Cheras and Pandyas given parts of their own. Their ports were linked to the Mediterranean, and the part on [India–Rome trade](/en/lekh/roman-vyapar-arikamedu/) looks at Arikamedu, the Muziris papyrus and hoards of Roman coins. Three literary works follow: the epics Silappatikaram and Manimekalai, and the [Tirukkural](/en/lekh/tirukkural/), whose date of composition is still debated.
 

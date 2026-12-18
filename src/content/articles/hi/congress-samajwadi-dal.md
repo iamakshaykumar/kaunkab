@@ -3,9 +3,13 @@ title: कांग्रेस समाजवादी पार्टी (193
 era: adhunik
 kab: { start: 1934, end: 1948, month: 10, day: 22 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जयप्रकाश नारायण, आचार्य नरेंद्र देव, मीनू मसानी, राम मनोहर लोहिया, अच्युत पटवर्धन, अशोक मेहता, यूसुफ़ मेहरअली, कमलादेवी चट्टोपाध्याय]
 kahan: [पटना, बंबई, नासिक, रामगढ़, हज़ारीबाग]
 saar: 1934 में जेल से छूटे युवा कांग्रेसियों ने कांग्रेस के भीतर ही एक समाजवादी दल — कांग्रेस समाजवादी पार्टी — बनाया। 17 मई 1934 को पटना में इसकी नींव पड़ी और 22–23 अक्टूबर 1934 को बंबई में अखिल भारतीय दल बना, जिसके अध्यक्ष आचार्य नरेंद्र देव और महासचिव जयप्रकाश नारायण थे। पार्टी ने किसानों-मज़दूरों को संगठित करने और कांग्रेस को अधिक क्रांतिकारी दिशा देने का प्रयास किया, और भारत छोड़ो आंदोलन में इसके नेताओं की भूमिका बड़ी रही। 1948 में यह कांग्रेस से अलग होकर सोशलिस्ट पार्टी बन गई।
+seoTitle: "कांग्रेस समाजवादी पार्टी 1934: स्थापना, नेता, उद्देश्य"
+description: "कांग्रेस समाजवादी पार्टी (1934): पटना और बंबई में स्थापना, जयप्रकाश नारायण और नरेंद्र देव की भूमिका, किसान-मज़दूर संगठन और 1948 में कांग्रेस से अलग होना।"
 tags: [congress-socialist-party, socialism, jayaprakash-narayan, narendra-deva, lohia, freedom-struggle]
 series: { id: azadi-ki-raah, order: 35 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Jayaprakash_Narayan
   - title: "Narendra Deva — Wikipedia"
     url: https://en.wikipedia.org/wiki/Narendra_Deva
+  - title: "Acharya Narendra Deva, Socialism and the National Revolution (Padma Publications, Bombay, 1946) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.52400
 image:
   src: /images/lekh/congress-samajwadi-dal.webp
   alt: "पुरानी श्वेत-श्याम तस्वीर: एक इमारत के सामने मंच पर सफ़ेद कपड़ों में खड़े तीन व्यक्ति, जिनमें दाईं ओर का व्यक्ति हाथ ऊपर उठाकर भाषण दे रहा है और सामने श्रोताओं के सिर दिख रहे हैं"

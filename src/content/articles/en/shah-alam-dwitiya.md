@@ -3,11 +3,14 @@ title: "Shah Alam II — 'Sultanat-e-Shah Alam, az Dilli ta Palam'"
 era: adhunik
 kab: { start: 1759, end: 1806 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Alam II (Ali Gauhar)", "Alamgir II", "Mir Qasim", "Shuja-ud-Daula", "Robert Clive", "Mahadji Shinde", "Ghulam Qadir", "Lord Lake"]
 kahan: ["Delhi", "Buxar", "Allahabad", "Patna", "Palam", "Mehrauli"]
 saar: "Shah Alam II was Mughal emperor for about 47 years, from 1759 to 1806, but his real authority was confined to a very small area. After the defeat at Buxar, through the Treaty of Allahabad of 1765 he handed the diwani of Bengal, Bihar and Orissa to the East India Company. In 1772 he returned to Delhi with Maratha help, in 1788 the Rohilla chief Ghulam Qadir blinded him, and in 1803 he came under British protection. He was also a poet under the pen-name 'Aftab'."
+description: "Shah Alam II was Mughal emperor from 1759 to 1806 with little power; in the 1765 Treaty of Allahabad he gave the Company the diwani of Bengal, Bihar and Orissa."
 tags: ["mughal", "shah-alam", "buxar", "allahabad-treaty", "east-india-company", "marathas", "delhi"]
-series: { id: mughal-shikhar-aur-patan, order: 33 }
+series: { id: mughal-shikhar-aur-patan, order: 34 }
 sources:
   - title: "Shah Alam II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shah_Alam_II

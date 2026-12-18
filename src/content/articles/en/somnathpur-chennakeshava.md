@@ -3,9 +3,13 @@ title: The Keshava Temple of Somanathapura — The Star-Shaped Final Peak of Hoy
 era: madhyakaal
 kab: { start: 1268, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Somanatha Dandanayaka", "Narasimha III", "Hoysala dynasty", "George Michell"]
 kahan: ["Somanathapura", "Mysuru, Karnataka", "Kaveri River", "Belur", "Halebidu"]
 saar: "On the bank of the Kaveri river in Karnataka, the Keshava (Chennakeshava) temple of Somanathapura is regarded as the last great and most refined example of the Hoysala style. It was built by Somanatha Dandanayaka, a general of the Hoysala king Narasimha III; most sources date it to 1268 CE, some to 1258. Standing on a star-shaped platform, this trikuta temple has three sanctums for Keshava, Janardana and Venugopala. In 2023 it became a UNESCO World Heritage Site along with Belur and Halebidu."
+description: "The Keshava temple at Somanathapura on the Kaveri is the last refined Hoysala temple, mostly dated 1268 CE, and became a UNESCO World Heritage Site in 2023."
+seoTitle: "Keshava Temple, Somanathapura: Star-Shaped Hoysala Gem"
 tags: ["temple", "hoysala", "architecture", "karnataka", "unesco", "vaishnava"]
 series: { id: mandir-sthapatya, order: 24 }
 sources:

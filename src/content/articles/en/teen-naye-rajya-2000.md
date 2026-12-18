@@ -1,12 +1,15 @@
 ---
 title: Three New States — Chhattisgarh, Uttarakhand and Jharkhand (November 2000)
+seoTitle: "Chhattisgarh, Uttarakhand, Jharkhand: Formed in 2000"
 era: adhunik
 kab: { start: 2000, end: 2000, month: 11, label: "1, 9 and 15 November 2000" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Atal Bihari Vajpayee", "Ajit Jogi", "Nityanand Swami", "Babulal Marandi", "Jaipal Singh Munda", "Shibu Soren", "Khubchand Baghel"]
 kahan: ["Chhattisgarh", "Uttarakhand", "Jharkhand", "Raipur", "Dehradun", "Ranchi", "Khatima", "Mussoorie", "Rampur Tiraha (Muzaffarnagar)"]
 saar: "Within fifteen days in November 2000, three new states were added to the map of India — Chhattisgarh from Madhya Pradesh on 1 November, Uttaranchal (today's Uttarakhand) from Uttar Pradesh on 9 November, and Jharkhand from Bihar on 15 November. Behind all three lay movements decades old, which raised questions of identity, backwardness and neglect by distant state capitals. Unlike the older states formed on a linguistic basis, these states were created mainly on the basis of regional, geographical and tribal identity."
-description: "Chhattisgarh, Uttarakhand and Jharkhand, formed in November 2000 — the movements behind them, the three laws passed by Parliament, and the picture 25 years later."
+description: "Three new Indian states of November 2000: Chhattisgarh (1 Nov), Uttaranchal/Uttarakhand (9 Nov) and Jharkhand (15 Nov), and how and why they were formed."
 tags: ["chhattisgarh", "uttarakhand", "jharkhand", "state-formation", "federalism", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 1 }
 sources:
@@ -16,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Jharkhand_movement
   - title: "Chhattisgarh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chhattisgarh
+  - title: "State Formation in the Hindi Heartland: The Birth of Jharkhand, Chhattisgarh, and Uttarakhand — PolSci Institute"
+    url: https://polsci.institute/state-politics-india/state-formation-hindi-heartland-jharkhand-chhattisgarh-uttarakhand/
+  - title: "Parliament of India: Madhya Pradesh Reorganisation Act, 2000; Uttar Pradesh Reorganisation Act, 2000; Bihar Reorganisation Act, 2000"
 image:
   src: /images/lekh/teen-naye-rajya-2000.webp
   alt: "The new Chhattisgarh Legislative Assembly building in Nava Raipur (Atal Nagar): a long cream-coloured building with domes under a blue sky with clouds, with a round lawn and green trees in front"

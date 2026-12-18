@@ -3,9 +3,13 @@ title: Keshab Chandra Sen — The Charismatic Brahmo Leader and Two Great Splits
 era: adhunik
 kab: { start: 1838, end: 1884, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Keshab Chandra Sen", "Debendranath Tagore", "Sivanath Sastri", "Ananda Mohan Bose", "Suniti Devi", "Nripendra Narayan", "Ramakrishna Paramahamsa"]
 kahan: ["Calcutta", "Cooch Behar", "England"]
 saar: "Keshab Chandra Sen of Calcutta joined the Brahmo Samaj in 1857 and soon became its most fiery speaker. Over caste symbols and social reform he broke with Debendranath Tagore in 1866 and formed the 'Bharatvarshiya Brahmo Samaj'. He played a big part behind the marriage law of 1872, but in 1878, when he married his under-age daughter to the prince of Cooch Behar, his followers split again and the 'Sadharan Brahmo Samaj' was formed. In his last years he founded the 'Nava Vidhan'."
+description: "Keshab Chandra Sen joined the Brahmo Samaj in 1857, split from Debendranath Tagore in 1866 to form a new Brahmo Samaj, and faced a second split in 1878."
+seoTitle: "Keshab Chandra Sen: Brahmo Samaj Leader and the Splits"
 tags: ["brahmo-samaj", "bengal", "reform", "religion", "kolkata"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 16 }
 sources:

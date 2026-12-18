@@ -3,6 +3,8 @@ title: "Usha Mehta and the Secret Congress Radio (1942)"
 era: adhunik
 kab: { start: 1942, end: 1942, month: 8, day: 14, label: "14 August – 12 November 1942" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Usha Mehta", "Ram Manohar Lohia", "Vithalbhai Jhaveri", "Chandrakant Jhaveri", "Babubhai Thakkar", "Nanik Motwane", "Nariman Printer"]
 kahan: ["Bombay (today Mumbai)", "Sea View building, Chowpatty", "Saras (near Surat)", "Yerawada Jail, Pune"]
 saar: "During the Quit India Movement, when newspapers were under strict censorship, 22-year-old student Usha Mehta and her companions ran a secret radio station from Bombay. 'Congress Radio' broadcast news of the movement and messages from leaders from August to November 1942, and repeatedly changed location to escape the police. On 12 November 1942 the police seized the station, and Usha Mehta was sentenced to imprisonment."

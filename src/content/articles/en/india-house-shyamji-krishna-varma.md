@@ -1,12 +1,15 @@
 ---
 title: Shyamji Krishna Varma and India House in London (1905)
-seoTitle: "Shyamji Krishna Varma and India House (1905)"
 era: adhunik
 kab: { start: 1905, end: 1910, month: 7, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shyamji Krishna Varma", "Henry Hyndman", "Dadabhai Naoroji", "Bhikaiji Cama", "S. R. Rana", "Vinayak Damodar Savarkar", "Madan Lal Dhingra", "V. V. S. Aiyar"]
 kahan: ["Mandvi (Kutch, Gujarat)", "Balliol College (Oxford)", "65 Cromwell Avenue (Highgate, London)", "Paris", "Geneva"]
 saar: "Shyamji Krishna Varma, a Sanskrit scholar and lawyer born in Mandvi in Kutch, started the Indian Home Rule Society and the journal 'The Indian Sociologist' in London in 1905, and on 1 July 1905 the 'India House' hostel in Highgate. This lodging for Indian students soon became the biggest centre of revolutionary nationalism abroad."
+description: "In 1905 Shyamji Krishna Varma founded the Indian Home Rule Society and, on 1 July, India House at Highgate, London, a hub of revolutionary nationalism."
+seoTitle: "Shyamji Krishna Varma and India House (1905)"
 tags: ["freedom-struggle", "india-house", "revolution-abroad", "revolution", "gujarat"]
 series: { id: krantikari-andolan, order: 6 }
 sources:

@@ -3,9 +3,13 @@ title: The Navnirman Movement — When Gujarat's Students Brought Down a Governm
 era: adhunik
 kab: { start: 1973, end: 1974 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chimanbhai Patel", "Morarji Desai", "Indira Gandhi", "Jayaprakash Narayan", "Babubhai Jashbhai Patel", "Navnirman Yuvak Samiti"]
 kahan: ["Ahmedabad (L. D. College of Engineering)", "Morbi", "Gujarat", "Patna"]
 saar: "In December 1973 students of the L. D. College of Engineering in Ahmedabad protested against an increase of about 20 per cent in their hostel mess bills. Within weeks it became a mass movement across Gujarat against rising prices and allegations of corruption. On 9 February 1974 Chief Minister Chimanbhai Patel had to resign, and on 16 March 1974 the assembly was dissolved. According to official figures about 100 people were killed, and the movement had a deep effect on the Bihar movement and on national politics that followed."
+description: "A December 1973 protest by Ahmedabad students over mess bills grew into a mass movement against inflation and corruption. Chimanbhai Patel resigned in February 1974."
+seoTitle: "Navnirman Movement 1974: Gujarat Students Topple Govt"
 tags: ["gujarat", "students", "protest", "emergency", "jp-movement", "politics"]
 series: { id: badalta-bharat, order: 39 }
 sources:

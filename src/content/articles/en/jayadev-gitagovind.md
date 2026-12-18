@@ -4,9 +4,12 @@ seoTitle: "Jayadeva and the Gita Govinda"
 era: madhyakaal
 kab: { start: 1170, end: 1245, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jayadeva", "Lakshmana Sena", "Rana Kumbha", "William Jones", "Manaku of Guler"]
 kahan: ["Kenduli Sasan (Odisha)", "Joydev Kenduli (Birbhum, West Bengal)", "Puri", "Nabadwip", "Kurmapataka (near Konark)"]
 saar: "The Gita Govinda of the twelfth-century Sanskrit poet Jayadeva is a lyric poem of the love, separation and union of Radha and Krishna. With twelve cantos and twenty-four songs (ashtapadis), it is among the early works that specify a raga and tala for every song. Its influence extends from the Jagannath Temple at Puri to Odissi dance, Pahari painting and the Guru Granth Sahib."
+description: "Jayadeva's Gita Govinda is a twelfth-century Sanskrit lyric on Radha and Krishna, with twelve cantos and 24 songs set to raga and tala, shaping Odissi."
 tags: ["jayadeva", "gita-govinda", "bhakti-movement", "sanskrit-literature", "odisha", "bengal"]
 series: { id: harsh-se-tarain, order: 37 }
 sources:

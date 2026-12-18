@@ -3,11 +3,15 @@ title: बंगाल के नवाब — मुर्शिद क़ु�
 era: madhyakaal
 kab: { start: 1717, end: 1757 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मुर्शिद क़ुली ख़ान, शुजाउद्दीन, सरफ़राज़ ख़ान, अलीवर्दी ख़ान, रघुजी भोंसले, सिराजुद्दौला, मीर जाफ़र]
 kahan: [मुर्शिदाबाद, ढाका, गिरिया, उड़ीसा, बिहार, कलकत्ता]
 saar: मुग़ल दीवान मुर्शिद क़ुली ख़ान 1717 में बंगाल के सूबेदार बने और मुर्शिदाबाद से एक लगभग स्वतंत्र नवाबी की नींव रखी। अलीवर्दी ख़ान ने 1740 में सत्ता छीनी और दस साल तक मराठा आक्रमणों से जूझे। 1756 में उनके नाती सिराजुद्दौला नवाब बने, जिनकी 1757 में प्लासी में हार के साथ इस स्वतंत्र नवाबी का अंत हो गया।
+description: "1717 में मुर्शिद क़ुली ख़ान बंगाल के सूबेदार बने और लगभग स्वतंत्र नवाबी बनी। अलीवर्दी ख़ान और सिराजुद्दौला के बाद 1757 की प्लासी की लड़ाई में यह सत्ता ढह गई।"
+seoTitle: "बंगाल के नवाब (1717–1757): मुर्शिद क़ुली से सिराजुद्दौला"
 tags: [bangal, bihar, nawab, mughal-patan, east-india-company, maratha]
-series: { id: mughal-shikhar-aur-patan, order: 28 }
+series: { id: mughal-shikhar-aur-patan, order: 29 }
 sources:
   - title: "Nawab of Bengal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nawab_of_Bengal

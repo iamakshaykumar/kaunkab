@@ -4,6 +4,8 @@ seoTitle: "Munshi Premchand (1880–1936): Hindi-Urdu Writer"
 era: adhunik
 kab: { start: 1880, end: 1936, month: 7, day: 31, label: "31 July 1880 – 8 October 1936" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Premchand", "Ajaib Lal", "Shivrani Devi", "Daya Narain Nigam"]
 kahan: ["Lamhi (Varanasi)", "Banaras", "Gorakhpur", "Kanpur", "Lucknow", "Bombay"]
 saar: "Dhanpat Rai Srivastava, known to the world as Premchand, is counted among the greatest storytellers of Hindi and Urdu. He wrote more than three hundred stories and over a dozen novels, among them 'Godaan', 'Gaban', 'Nirmala' and 'Rangbhoomi'. In his writing, the lives of peasants, women, Dalits and ordinary people emerged with such truthfulness for the first time."

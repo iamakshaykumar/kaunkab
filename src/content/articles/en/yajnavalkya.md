@@ -3,9 +3,13 @@ title: Yajnavalkya — The Fearless Sage of the Brihadaranyaka Upanishad
 era: prachin
 kab: { start: -800, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yajnavalkya", "King Janaka", "Gargi Vachaknavi", "Maitreyi", "Katyayani", "Uddalaka Aruni", "Vaishampayana"]
 kahan: ["Videha", "Mithila", "Uchchaith (Madhubani, Bihar)"]
 saar: "Yajnavalkya is a sage and philosopher of the Vedic age, placed by tradition around the eighth century BCE. In the Brihadaranyaka Upanishad he wins great debates at the court of King Janaka of Videha, where the sharp questions of Gargi Vachaknavi are the most famous. His dialogue with his wife Maitreyi is among the best-known passages of Indian philosophy on the Self and immortality. The Shukla Yajurveda, the Shatapatha Brahmana and the later Yajnavalkya Smriti are also linked with his name, but scholars regard the later works as those of a later author."
+seoTitle: "Yajnavalkya: Brihadaranyaka Upanishad Sage"
+description: "Yajnavalkya, a Vedic sage, wins debates at King Janaka's court in the Brihadaranyaka Upanishad; Gargi's questions are famous. Tradition: 8th century BCE."
 tags: ["vedic", "upanishad", "philosophy", "videha", "mithila", "sage"]
 series: { id: vaidik-se-magadh, order: 12 }
 sources:

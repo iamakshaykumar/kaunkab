@@ -4,6 +4,8 @@ seoTitle: "Uri Surgical Strike and Balakot (2016–2019)"
 era: adhunik
 kab: { start: 2016, end: 2019, month: 9, day: 18, label: "18 September 2016 – 1 March 2019" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Lieutenant General Ranbir Singh", "Vijay Gokhale", "Wing Commander Abhinandan Varthaman", "Imran Khan", "Jaish-e-Mohammed", "Adil Ahmad Dar"]
 kahan: ["Uri", "Line of Control", "Pulwama", "Lethpora", "Balakot (Khyber Pakhtunkhwa)", "Nowshera", "Budgam", "Jammu and Kashmir"]
 saar: "In September 2016, 19 Indian soldiers were killed in an attack on an army camp at Uri, after which India announced a \"surgical strike\" across the Line of Control. In February 2019, 40 personnel were killed in a suicide attack on a CRPF convoy at Pulwama; after this the Indian Air Force carried out an air strike at Balakot in Pakistan. India's and Pakistan's claims about the results of both events differed, and Wing Commander Abhinandan, captured after the aerial clash of 27 February, was returned on 1 March 2019."
@@ -17,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/2019_Pulwama_attack
   - title: "2019 Balakot airstrike — Wikipedia"
     url: https://en.wikipedia.org/wiki/2019_Balakot_airstrike
+  - title: "From Surgical Strikes to Operation SINDOOR: tracking 11 years of internal security measures — DD News"
+    url: https://ddnews.gov.in/en/from-surgical-strikes-to-operation-sindoor-tracking-11-years-of-internal-security-measures/
+  - title: "PIB, Ministry of Defence: 'Balakot airstrikes was a message that cross-border terrorism will not be a low-cost option for the adversary, says Raksha Mantri'"
 image:
   src: /images/lekh/surgical-strike-aur-balakot.webp
   alt: "Three Indian Air Force Mirage 2000 and two Su-30MKI fighter jets flying in a blue sky (Air Force Day parade, Hindan, 8 October 2019); Mirage 2000 aircraft were used in the Balakot strike"

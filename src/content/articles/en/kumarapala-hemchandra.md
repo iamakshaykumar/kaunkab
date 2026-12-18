@@ -3,9 +3,13 @@ title: Kumarapala and Acharya Hemachandra — Jainism in Solanki Gujarat
 era: madhyakaal
 kab: { start: 1143, end: 1172, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kumarapala", "Acharya Hemachandra", "Jayasimha Siddharaja", "Devachandra Suri", "Udayana", "Kanhadadeva", "Arnoraja", "Ajayapala"]
 kahan: ["Anahilapataka (Patan)", "Dhandhuka", "Khambhat", "Taranga", "Somnath", "Gujarat"]
 saar: "Kumarapala was the Chaulukya (Solanki) king of Gujarat from 1143 to 1172 CE, and in his reign the kingdom's borders stretched from Chittor to the Vindhyas. The Jain acharya Hemachandra was his adviser and wrote many works on grammar, lexicography, poetics, yoga and history. Jain texts say that Kumarapala adopted Jainism and banned the killing of living beings, but his own inscriptions also describe him as a worshipper of Shiva, so historians are not agreed on this. The Ajitanatha temple of Taranga and the rebuilding of Somnath are linked to his time."
+description: "Kumarapala (1143-1172), Chaulukya king of Gujarat, was advised by the Jain scholar Hemachandra. Jain texts say he turned Jain; his inscriptions say Shaiva."
+seoTitle: "Kumarapala and Hemachandra: Jainism in Solanki Gujarat"
 tags: ["solanki", "chaulukya", "jain", "gujarat", "patan", "literature"]
 series: { id: harsh-se-tarain, order: 34 }
 sources:

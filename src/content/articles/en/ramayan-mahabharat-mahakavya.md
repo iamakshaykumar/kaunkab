@@ -4,9 +4,12 @@ seoTitle: "Ramayana and Mahabharata: Composition of Epics"
 era: prachin
 kab: { start: -500, end: 400, circa: true, label: "Main phases of composition: c. 500 BCE – 400 CE (scholars' estimates)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Valmiki", "Vedavyasa", "V. S. Sukthankar", "G. H. Bhatt"]
 kahan: ["Bhandarkar Oriental Research Institute (Pune)", "Oriental Institute (Vadodara)"]
 saar: "The Ramayana and the Mahabharata are two Sanskrit epics that Indian tradition calls itihasa. Tradition regards them as the works of Valmiki and Vyasa, while modern scholars see them as texts that kept growing in oral form for centuries, with their main structure taking shape between about 500 BCE and 400 CE. In the twentieth century, critical editions of both were prepared in Pune and Vadodara by comparing thousands of manuscripts."
+description: "The Ramayana and Mahabharata are Sanskrit epics. Tradition credits Valmiki and Vyasa; scholars see their main structure forming c. 500 BCE-400 CE."
 tags: ["ramayana", "mahabharata", "sanskrit-literature", "epic", "manuscripts", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 13 }
 sources:

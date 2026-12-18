@@ -4,9 +4,12 @@ seoTitle: "Lal Bahadur Shastri: Jai Jawan, Jai Kisan"
 era: adhunik
 kab: { start: 1964, end: 1966, month: 6, day: 9 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lal Bahadur Shastri", "Jawaharlal Nehru", "Ayub Khan", "Alexei Kosygin", "Lalita Shastri"]
 kahan: ["Mughalsarai", "Varanasi (Kashi Vidyapith)", "Allahabad", "New Delhi", "Tashkent (Uzbekistan)"]
 saar: "Lal Bahadur Shastri (1904–1966), famous for his simplicity, became India's Prime Minister after Nehru on 9 June 1964. In the hard times of food shortage and the 1965 India-Pakistan war, he gave the slogan \"Jai Jawan, Jai Kisan\". On 10 January 1966 he signed the Tashkent Declaration, and the very next day, 11 January 1966, he died in Tashkent."
+description: "Lal Bahadur Shastri (1904-1966): Prime Minister from 9 June 1964, the 1965 war, the slogan 'Jai Jawan, Jai Kisan' and the Tashkent Declaration of January 1966."
 tags: ["independent-india", "prime-minister", "indo-pak-war-1965", "green-revolution", "uttar-pradesh"]
 series: { id: badalta-bharat, order: 4 }
 sources:
@@ -16,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Tashkent_Declaration
   - title: "Indo-Pakistani war of 1965 — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1965
+  - title: "Shri Lal Bahadur Shastri — Prime Minister of India (PMO)"
+    url: https://www.pmindia.gov.in/en/former_pm/shri-lal-bahadur-shastri/
 image:
   src: /images/lekh/lal-bahadur-shastri.webp
   alt: "Portrait of Lal Bahadur Shastri taken from a 1966 Indian postage stamp — wearing a white Gandhi cap and kurta, with a slight smile"

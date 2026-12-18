@@ -3,9 +3,12 @@ title: "Kargil War (1999) — Operation Vijay"
 era: adhunik
 kab: { start: 1999, end: 1999, month: 5, day: 3, label: "3 May – 26 July 1999" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Atal Bihari Vajpayee", "General V. P. Malik", "Nawaz Sharif", "General Pervez Musharraf", "Captain Vikram Batra", "Lieutenant Manoj Kumar Pandey", "Grenadier Yogendra Singh Yadav", "Rifleman Sanjay Kumar", "Captain Saurabh Kalia"]
 kahan: ["Kargil", "Drass", "Batalik", "Mushkoh Valley", "Tololing", "Tiger Hill", "National Highway 1 (Srinagar–Leh)", "Ladakh"]
 saar: "In May 1999 it was discovered that Pakistani soldiers and infiltrators had crossed the Line of Control in Kargil district and occupied high peaks on the Indian side. The Indian Army launched 'Operation Vijay' and the Air Force 'Operation Safed Sagar', and recaptured peaks such as Tololing, Tiger Hill and Point 4875. The fighting ended on 26 July 1999, which India celebrates as 'Kargil Vijay Diwas'; 527 Indian soldiers lost their lives in this war."
+description: "In May-July 1999 Pakistani infiltrators seized Kargil's heights. In Operation Vijay the army retook them, Tiger Hill included; the war ended on 26 July."
 tags: ["kargil-war", "operation-vijay", "india-pakistan-war", "line-of-control", "indian-army", "ladakh", "independent-india"]
 series: { id: badalta-bharat, order: 50 }
 sources:

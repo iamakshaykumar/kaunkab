@@ -4,6 +4,8 @@ seoTitle: "India's IT Revolution and Bengaluru"
 era: adhunik
 kab: { start: 1991, end: 2000, label: "1991 (Software Technology Parks) – 2000 (the post-Y2K boom)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["J. R. D. Tata", "F. C. Kohli", "N. R. Narayana Murthy", "Nandan Nilekani", "Azim Premji"]
 kahan: ["Bengaluru", "Mumbai", "Pune", "Hyderabad", "Chennai"]
 saar: "India's software industry began with the founding of Tata Consultancy Services (TCS) in 1968, and companies such as Infosys were formed in 1981. In 1991 the government set up Software Technology Parks of India (STPI), giving exporters fast satellite links and other facilities, and the economic reforms of the same year opened the way. In the late 1990s the Y2K problem brought Indian companies worldwide recognition, and Bengaluru came to be called 'India's Silicon Valley'."

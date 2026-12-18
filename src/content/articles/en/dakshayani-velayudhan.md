@@ -3,9 +3,13 @@ title: Dakshayani Velayudhan — The Only Dalit Woman in the Constituent Assembl
 era: adhunik
 kab: { start: 1912, end: 1978, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dakshayani Velayudhan", "R. Velayudhan", "Mahatma Gandhi", "Kasturba Gandhi", "B. R. Ambedkar", "H. C. Mookherjee"]
 kahan: ["Mulavukad (Ernakulam)", "Kochi", "Madras", "Sevagram (Wardha)", "Delhi"]
 saar: "Born in 1912 into the Pulaya community on Mulavukad island in the princely state of Cochin, Dakshayani Velayudhan was among the first educated women of her community and is regarded as India's first Scheduled Caste woman graduate. In 1946 she was elected to the Constituent Assembly, where she was among the youngest members and the only Dalit woman. She opposed separate electorates, spoke out against untouchability and argued that a constitution must give society a new framework. In 2019 the Kerala government started an award in her name."
+description: "Dakshayani Velayudhan (b. 1912) was elected to the Constituent Assembly in 1946 as its only Dalit woman member. Read about her education, struggle and role."
+seoTitle: "Dakshayani Velayudhan: Dalit Woman in Constituent Assembly"
 tags: ["constitution", "dalit", "women", "kerala", "constituent-assembly", "modern"]
 series: { id: aazadi-ke-nayak, order: 27 }
 sources:

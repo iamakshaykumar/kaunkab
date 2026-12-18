@@ -3,9 +3,12 @@ title: Ganapatideva — The Greatest King of the Kakatiya Dynasty
 era: madhyakaal
 kab: { start: 1199, end: 1262, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ganapatideva", "Mahadeva Kakatiya", "Recherla Rudra", "Jayapa Senani", "Rudrama Devi", "Jaitrapala Yadava", "Manumasiddhi II"]
 kahan: ["Orugallu (Warangal)", "Anumakonda", "Motupalli", "Nellore", "Palampet", "Krishna delta"]
 saar: "Ganapatideva ruled from about 1199 to 1262 and was the longest-reigning king of the Kakatiya dynasty. Before taking power he was a prisoner of the Yadavas, but after returning he brought almost the whole Telugu-speaking region under Kakatiya influence. He strengthened the capital Orugallu (Warangal), gave protection to the merchants of Motupalli port, and his feudatory Recherla Rudra began building the Ramappa temple in 1213. Having no son, he made his daughter Rudrama Devi his successor."
+description: "Ganapatideva ruled the Kakatiyas c. 1199–1262, brought most of the Telugu country under their sway, strengthened Warangal and made daughter Rudrama Devi heir."
 tags: ["kakatiya", "warangal", "telangana", "andhra", "ramappa", "south-india"]
 series: { id: dakshin-ke-rajvansh, order: 15 }
 sources:

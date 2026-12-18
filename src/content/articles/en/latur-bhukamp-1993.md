@@ -3,9 +3,13 @@ title: "The Latur Earthquake (1993) — That Dawn in Killari"
 era: adhunik
 kab: { start: 1993, month: 9, day: 30 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sharad Pawar", "P. V. Narasimha Rao", "The villagers of Killari", "Indian Army"]
 kahan: ["Killari", "Latur", "Dharashiv (Osmanabad)", "Ausa", "Nilanga", "Maharashtra"]
 saar: "At about 3:56 on the morning of 30 September 1993, an earthquake of magnitude 6.2 struck the Latur and Osmanabad (today Dharashiv) districts of Maharashtra, with its epicentre near the village of Killari. Sleeping people were buried under the rubble of heavy stone-and-mud houses; about ten thousand people died and 52 villages were completely destroyed. It is regarded as the deadliest earthquake recorded in a stable continental region. Large-scale rehabilitation followed and the country turned its attention to earthquake-safe construction, although several problems linked to the rehabilitation remain to this day."
+description: "At about 3:56 am on 30 September 1993 a 6.2 earthquake hit Latur and Osmanabad in Maharashtra, centred near Killari, killing thousands as they slept."
+seoTitle: "Latur Earthquake 1993: Killari, Toll and Rebuilding"
 tags: ["earthquake", "latur", "killari", "disaster", "maharashtra", "rehabilitation"]
 series: { id: badalta-bharat, order: 48 }
 sources:

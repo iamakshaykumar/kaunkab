@@ -3,9 +3,13 @@ title: "Madhvacharya — Dvaita Vedanta and the Krishna Matha of Udupi"
 era: madhyakaal
 kab: { start: 1238, end: 1317, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madhvacharya (Vasudeva, Purnaprajna, Anandatirtha)", "Achyutapreksha", "Padmanabha Tirtha", "Jayatirtha", "Vyasatirtha", "Narayana Panditacharya"]
 kahan: ["Pajaka", "Udupi", "Badrinath", "Dwarka", "Tulunadu"]
 saar: "The thirteenth-century philosopher Madhvacharya was born as Vasudeva in the village of Pajaka near Udupi. Refuting Shankaracharya's Advaita, he founded Dvaita Vedanta (Tattvavada), according to which Vishnu alone is the independent reality, while souls and the world are eternally distinct from him and dependent on him. According to tradition he installed the image of Sri Krishna at Udupi and established eight mathas, which still take turns to manage the worship of the temple. He deeply influenced the Haridasa devotional tradition of Karnataka."
+description: "Madhvacharya, a thirteenth-century philosopher, rejected Advaita and founded Dvaita Vedanta. Tradition says he installed the Krishna image at Udupi."
+seoTitle: "Madhvacharya: Dvaita Vedanta and the Udupi Krishna Matha"
 tags: ["dvaita", "vedanta", "udupi", "karnataka", "vaishnav", "philosophy", "bhakti"]
 series: { id: bhakti-aur-sufi, order: 15 }
 sources:

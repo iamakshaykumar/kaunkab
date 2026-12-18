@@ -3,9 +3,13 @@ title: Indus Art — The 'Dancing Girl', the 'Priest-King' and Clay Figurines
 era: prachin
 kab: { start: -2600, end: -1900, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ernest Mackay", "Kashinath Dikshit", "John Marshall", "Mortimer Wheeler", "Jonathan Mark Kenoyer"]
 kahan: ["Mohenjo-daro", "National Museum, New Delhi", "National Museum, Karachi", "Bhirrana"]
 saar: "The art of the Harappan Civilisation is small but very lively. The bronze 'Dancing Girl' from Mohenjo-daro, about 10.5 centimetres tall, was cast by the lost-wax method and is now in New Delhi. The bearded 'Priest-King' of steatite wears a cloak with trefoil flowers and is kept in Karachi. Together with thousands of small baked-clay figurines and toys, they show how ordinary Harappan people may have dressed up, played and worshipped."
+description: "Harappan art is small but lively. The 10.5 cm bronze 'Dancing Girl' and steatite 'Priest-King' of Mohenjo-daro are its best-known works, with clay figurines."
+seoTitle: "Indus Art: Dancing Girl, Priest-King and Clay Figurines"
 tags: ["harappa", "indus-valley", "art", "sculpture", "mohenjo-daro", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 14 }
 sources:

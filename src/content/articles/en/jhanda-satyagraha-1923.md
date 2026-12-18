@@ -3,9 +3,13 @@ title: "The Flag Satyagraha of Nagpur (1923) — The Fight for the Honour of the
 era: adhunik
 kab: { start: 1923, end: 1923 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jamnalal Bajaj", "Vinoba Bhave", "Sardar Vallabhbhai Patel", "Vithalbhai Patel", "Sarojini Naidu", "Makhanlal Chaturvedi", "Subhadra Kumari Chauhan", "Kanchhedilal Jain"]
 kahan: ["Nagpur", "Jabalpur", "Civil Lines, Nagpur", "Tiger Gap ground, Nagpur", "Central Provinces"]
 saar: "In 1923 a non-violent satyagraha was waged in Jabalpur and Nagpur in the Central Provinces for the right to hoist the national flag (the Swaraj flag) and take out processions with it. In Nagpur, from 1 May, despite Section 144, volunteers marched every day with the flag towards the prohibited Civil Lines and courted arrest; Jamnalal Bajaj and Vinoba Bhave also went to jail. In July the Congress made it a national movement and Sardar Patel took command. On 18 August 1923 a procession with the flag was taken out, and by 3 September all the satyagrahis had been released."
+description: "The 1923 Nagpur Flag Satyagraha was a fight for the right to march with the national flag. Under Patel, a march was held on 18 August and prisoners freed."
+seoTitle: "Nagpur Flag Satyagraha 1923: Causes, Events, Outcome"
 tags: ["satyagraha", "national-flag", "nagpur", "jabalpur", "sardar-patel", "congress"]
 series: { id: azadi-ki-raah, order: 28 }
 sources:

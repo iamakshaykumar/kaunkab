@@ -4,9 +4,12 @@ seoTitle: "Amaravati Stupa: Buddhist Monument on Krishna"
 era: prachin
 kab: { start: -250, end: 250, circa: true, label: "c. 3rd century BCE to 250 CE (in several phases)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Colin Mackenzie", "Vasireddy Venkatadri Naidu", "Walter Elliot"]
 kahan: ["Amaravati (Palnadu district, Andhra Pradesh)", "Dharanikota (ancient Dhanyakataka)", "Krishna river"]
 saar: "The great stupa at Amaravati, on the Krishna river in Andhra Pradesh, was the most famous Buddhist monument of South India, built and decorated in several phases from the 3rd century BCE to about 250 CE. In the 18th-19th centuries it was almost completely destroyed, and its carved slabs are today mainly in the Government Museum in Chennai and the British Museum in London."
+description: "The great stupa at Amaravati on the Krishna was built in phases from the 3rd century BCE to about 250 CE. Its sculptures are now in Chennai and London museums."
 tags: ["buddhism", "andhra-pradesh", "satavahana", "art", "sculpture", "stupa"]
 series: { id: prachin-dakshin-bharat, order: 9 }
 sources:

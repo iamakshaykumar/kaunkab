@@ -3,9 +3,12 @@ title: "Maharani Jind Kaur — the Last Queen of the Sikh Empire"
 era: adhunik
 kab: { start: 1817, end: 1863, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharani Jind Kaur", "Maharaja Ranjit Singh", "Maharaja Duleep Singh", "Jawahar Singh", "Lal Singh", "Henry Lawrence", "Lord Dalhousie", "Jung Bahadur Rana"]
 kahan: ["Gujranwala", "Lahore", "Sheikhupura", "Banaras", "Chunar", "Kathmandu", "Kensington (London)"]
 saar: "Jind Kaur was the youngest queen of Maharaja Ranjit Singh and the mother of Maharaja Duleep Singh, the last ruler of the Sikh Empire. After her five-year-old son came to the throne in 1843 she became his regent, gave up purdah and governed in open court. After the First Anglo-Sikh War the British removed her from power, separated her from her son and imprisoned her, but in 1849 she escaped in disguise from Chunar fort to Nepal. Thirteen years later, in 1861, she met her son in Calcutta, and she died in London on 1 August 1863."
+description: "Jind Kaur, Ranjit Singh's youngest queen, became regent for Duleep Singh in 1843. The British jailed her; she escaped Chunar in 1849 and died in London in 1863."
 tags: ["sikh", "sikh-empire", "lahore-darbar", "women-in-history", "anglo-sikh-war", "punjab"]
 series: { id: sikh-itihas, order: 22 }
 sources:

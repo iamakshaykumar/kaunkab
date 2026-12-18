@@ -3,9 +3,13 @@ title: "The Rigveda — Ten Mandalas, Over a Thousand Hymns and Three Thousand Y
 era: prachin
 kab: { start: -1500, end: -1000, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishvamitra", "Vasishtha", "Vamadeva", "Atri", "Bharadvaja", "Gritsamada", "Shakalya", "Sayana", "Max Muller"]
 kahan: ["Sapta-Sindhu", "Sarasvati river", "Punjab", "Bhandarkar Oriental Research Institute, Pune"]
 saar: "The Rigveda is India's oldest text, believed to have been composed between about 1500 and 1000 BCE. It contains ten mandalas, 1,028 hymns and about 10,500 verses, praising gods such as Indra, Agni, Soma, Varuna and Ushas. For centuries it was not written down; instead it passed from teacher to student by memory, through remarkable methods such as the pada-patha, krama-patha and ghana-patha. Today UNESCO recognises both its manuscripts and the tradition of Vedic chanting as world heritage."
+description: "The Rigveda, India's oldest text (c. 1500-1000 BCE), has ten mandalas, 1,028 hymns and about 10,500 verses. It passed by memory for centuries."
+seoTitle: "Rigveda: Date, Ten Mandalas and Oral Tradition"
 tags: ["veda", "rigveda", "sanskrit", "vedic-period", "oral-tradition"]
 series: { id: vaidik-se-magadh, order: 5 }
 sources:

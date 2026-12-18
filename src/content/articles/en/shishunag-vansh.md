@@ -1,12 +1,15 @@
 ---
 title: "The Shishunaga Dynasty — The Conquest of Avanti and the Second Buddhist Council at Vaishali"
-seoTitle: "Shishunaga Dynasty of Magadha"
 era: prachin
 kab: { start: -413, end: -345, circa: true, label: "c. 413 – 345 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shishunaga", "Kalashoka (Kakavarna)", "Nagadasaka", "Mahanandin", "Mahapadma Nanda"]
 kahan: ["Rajagriha (Rajgir, Bihar)", "Vaishali (Bihar)", "Pataliputra (Patna, Bihar)", "Avanti (Ujjain, Madhya Pradesh)"]
 saar: "In about 413 BCE the minister Shishunaga removed the last Haryanka king and took the throne of Magadha, and he ended the Pradyota dynasty of Avanti and merged it into Magadha. The Second Buddhist Council was held at Vaishali in the time of his son Kalashoka. In about 345 BCE the Nanda dynasty ended this dynasty."
+description: "The Shishunaga dynasty of Magadha began about 413 BCE, absorbed Avanti, saw the Second Buddhist Council at Vaishali, and fell to the Nandas around 345 BCE."
+seoTitle: "Shishunaga Dynasty (413-345 BCE): Rulers and History"
 tags: ["magadha", "shishunaga", "dynasty", "buddhism", "bihar", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 28 }
 sources:

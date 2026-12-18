@@ -3,9 +3,12 @@ title: विष्णुवर्धन होयसल — तलकाड क
 era: madhyakaal
 kab: { start: 1108, end: 1152, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [विष्णुवर्धन (बिट्टिदेव), शांतला देवी, रामानुजाचार्य, वीर बल्लाल प्रथम, नरसिंह प्रथम, विक्रमादित्य षष्ठ, मारसिंगय्या]
 kahan: [बेलूर, "हलेबिडु (द्वारसमुद्र)", तलकाड, श्रवणबेलगोला, शिवगंगा, नोलंबवाड़ी, कांची]
 saar: बिट्टिदेव, जो आगे चलकर विष्णुवर्धन कहलाए, लगभग 1108 से 1152 तक होयसल राजा रहे और उन्होंने एक छोटे पहाड़ी राज्य को दक्षिण भारत की बड़ी शक्ति बनाने की नींव रखी। 1116 के आसपास तलकाड में चोल सेनापति को हराकर उन्होंने गंगवाड़ी का इलाक़ा वापस लिया और 'तलकाडुगोंड' की उपाधि पाई। परंपरा के अनुसार वे जैन से वैष्णव बने, जबकि उनकी पट्टमहादेवी शांतला देवी आजीवन जैन रहीं। 1117 में प्रतिष्ठित बेलूर का चेन्नकेशव मंदिर उनके शासन की सबसे बड़ी पहचान है।
+description: "विष्णुवर्धन होयसल (लगभग 1108-1152): तलकाड में चोलों पर जीत (लगभग 1116), 'तलकाडुगोंड' की उपाधि और 1117 के बेलूर चेन्नकेशव मंदिर की कथा।"
 tags: [hoysala, karnataka, belur, chola, jain, vaishnav, dakshin-bharat]
 series: { id: dakshin-ke-rajvansh, order: 11 }
 sources:
@@ -17,6 +20,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Shantala_Devi
   - title: "Chennakeshava Temple, Belur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur
+  - title: "Temples of Belur — Kamat's Potpourri"
+    url: https://kamat.com/kalranga/deccan/hoysala/belur.htm
+  - title: "Chennakesava Temple Belur — Hidden Routes"
+    url: https://hiddenroutes.in/temple/belur-chennakesava-temple
+  - title: "UNESCO World Heritage List: Sacred Ensembles of the Hoysalas (inscribed 2023)"
 image:
   src: /images/lekh/vishnuvardhan-hoysal.webp
   alt: "बेलूर के चेन्नकेशव मंदिर के प्रवेश पर काले पत्थर की मूर्ति: एक योद्धा हाथ में हथियार उठाए एक विशाल शेरनुमा पशु से भिड़ रहा है — होयसलों का राजचिह्न; पीछे नक्काशीदार मंदिर की दीवारें"

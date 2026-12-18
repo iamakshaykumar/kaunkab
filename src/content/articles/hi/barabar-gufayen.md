@@ -3,11 +3,15 @@ title: बराबर और नागार्जुनी गुफाएँ 
 era: prachin
 kab: { start: -261, end: -230, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अशोक, दशरथ मौर्य, मक्खलि गोसाल, अनंतवर्मन मौखरि, ई. एम. फ़ॉर्स्टर]
 kahan: [बराबर पहाड़ी, नागार्जुनी पहाड़ी, जहानाबाद, गया, बिहार]
 saar: बिहार के जहानाबाद ज़िले में बराबर और नागार्जुनी की पहाड़ियों में बनी सात गुफाएँ भारत की सबसे पुरानी बची हुई चट्टान काटकर बनाई गई गुफाएँ हैं। इनमें से तीन अशोक ने अपने शासन के 12वें और 19वें वर्ष में और तीन उनके पोते दशरथ ने आजीविक संप्रदाय के संन्यासियों को दान कीं। कठोर ग्रेनाइट में काटी गई इन गुफाओं की भीतरी दीवारें शीशे जैसी चमकती हैं, और लोमस ऋषि गुफा का द्वार आगे की भारतीय गुफा-स्थापत्य कला का आदर्श बना। ये गुफाएँ मौर्य राज्य की धार्मिक सहिष्णुता और एक लुप्त हो चुके संप्रदाय, आजीविकों, की भी गवाह हैं।
+seoTitle: "बराबर और नागार्जुनी गुफाएँ: अशोक, आजीविक, लोमस ऋषि गुफा"
+description: "बराबर और नागार्जुनी की गुफाएँ (बिहार): अशोक और दशरथ मौर्य द्वारा आजीविकों को दी गईं भारत की सबसे पुरानी चट्टान-कटी गुफाएँ, लोमस ऋषि द्वार और मौर्य पॉलिश।"
 tags: [maurya, ashok, gufa-sthapatya, ajivika, bihar, jehanabad]
-series: { id: maurya-samrajya-ki-kahani, order: 15 }
+series: { id: maurya-samrajya-ki-kahani, order: 17 }
 sources:
   - title: "Barabar Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Barabar_Caves
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Lomas_Rishi_Cave
   - title: "Ajivika — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ajivika
+  - title: "Barabar Caves & The Lost Ajivikas — Live History India"
+    url: https://www.livehistoryindia.com/story/amazing-india/barabar-caves-the-lost-ajivikas
 image:
   src: /images/lekh/barabar-gufayen.webp
   alt: "बराबर की लोमस ऋषि गुफा का ग्रेनाइट में तराशा मेहराबदार प्रवेश-द्वार: लकड़ी की बल्लियों जैसी आकृतियों वाली मेहराब, उसके भीतर जाली की पट्टी और स्तूपों की ओर बढ़ते हाथियों की पंक्ति, बीच में अँधेरा द्वार"

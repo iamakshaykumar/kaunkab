@@ -4,6 +4,8 @@ seoTitle: "Hindu Code Bill (1955–56)"
 era: adhunik
 kab: { start: 1955, end: 1956, label: "1955–56" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["B. R. Ambedkar", "Jawaharlal Nehru", "B. N. Rau", "Rajendra Prasad", "Syama Prasad Mookerjee", "Swami Karpatri"]
 kahan: ["New Delhi", "Parliament House"]
 saar: "The Hindu Code Bill was an effort to bring the personal laws of Hindus on marriage, divorce, succession, adoption and guardianship into a written and reformed form. Law Minister B. R. Ambedkar's comprehensive bill stalled in 1951 amid fierce opposition, and he resigned. After the first general election, the Nehru government split it into four separate laws and passed them in 1955–56, the most important being the Hindu Marriage Act 1955 and the Hindu Succession Act 1956."

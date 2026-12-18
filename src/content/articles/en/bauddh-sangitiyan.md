@@ -4,11 +4,14 @@ seoTitle: "Buddhist Councils: Rajagriha to Kashmir"
 era: prachin
 kab: { start: -480, end: 150, circa: true, label: "According to tradition: c. 5th century BCE – 2nd century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahakassapa (Mahakashyapa)", "Ananda", "Upali", "Kalashoka", "Ashoka", "Moggaliputta Tissa", "Kanishka", "Vasumitra"]
 kahan: ["Rajagriha (Rajgir, Bihar)", "Vaishali (Bihar)", "Pataliputra (Patna)", "Kashmir", "Aluvihara (Sri Lanka)"]
 saar: "The Buddha's teachings were passed on orally for centuries. To give them a fixed form, settle disputes and keep the Sangha united, large assemblies of monks — councils — were called. Tradition counts four major ancient councils: Rajagriha, Vaishali, Pataliputra and Kashmir. Their accounts come from later Buddhist texts, so their dates and some events are a matter of debate among scholars."
+description: "Buddhist councils were held to preserve the Buddha's words and settle Sangha disputes. Tradition counts four, from Rajagriha to Kashmir; read about them here."
 tags: ["buddhism", "council", "ashoka", "kanishka", "magadha", "bihar", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 11 }
+series: { id: maurya-samrajya-ki-kahani, order: 13 }
 sources:
   - title: "Buddhist councils — Wikipedia"
     url: https://en.wikipedia.org/wiki/Buddhist_councils

@@ -3,9 +3,12 @@ title: "Guru Ghasidas — The Satnam Panth of Chhattisgarh"
 era: madhyakaal
 kab: { start: 1756, end: 1850, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Ghasidas", "Guru Balakdas", "Bir Bhan", "Jagjivan Das"]
 kahan: ["Giraudpuri", "Baloda Bazar", "Chhattisgarh", "Bilaspur", "Narnaul"]
 saar: "Guru Ghasidas (born, according to tradition, on 18 December 1756) gave new shape to the Satnam Panth in Chhattisgarh around 1820–30. He held that 'Satnam', or Truth, alone is God, rejected idol worship and caste distinctions, and taught people to keep away from meat, liquor and tobacco. The jaitkham, a pillar with a white flag, became the symbol of his panth. Today his birth anniversary is celebrated on a large scale in Chhattisgarh, and a central university is named after him."
+description: "Guru Ghasidas (born 1756) and the Satnam Panth of Chhattisgarh: truth as God, rejection of caste and idol worship, the jaitkham symbol and his legacy."
 tags: ["guru-ghasidas", "satnami", "satnam-panth", "chhattisgarh", "anti-caste", "sant-tradition", "reform"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 1 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Satnampanth
   - title: "Guru Ghasidas Vishwavidyalaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Guru_Ghasidas_Vishwavidyalaya
+  - title: "Devotional Practices of the Satnamis — Sahapedia"
+    url: https://www.sahapedia.org/devotional-practices-of-the-satnamis
 image:
   src: /images/lekh/guru-ghasidas.webp
   alt: "An entrance pavilion with white pillars and an arch at Giraudpuri Dham in Chhattisgarh, with a brass bell hanging in the middle and a latticed gate and green trees behind it"

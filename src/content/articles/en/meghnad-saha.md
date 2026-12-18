@@ -3,9 +3,13 @@ title: "Meghnad Saha — The 'Ionisation Equation' That Reads the Temperature of
 era: adhunik
 kab: { start: 1893, end: 1956 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Meghnad Saha", "Prafulla Chandra Ray", "Satyendra Nath Bose", "Jagadish Chandra Bose", "Ralph Fowler", "Cecilia Payne"]
 kahan: ["Seoratali", "Dhaka", "Kolkata", "Allahabad", "London", "Berlin"]
 saar: "Born into a poor family near Dhaka, Meghnad Saha (1893–1956) gave the 'Saha ionisation equation' in 1920, which for the first time made it possible to understand the spectra of stars by linking them to their temperature. He was a professor at the universities of Allahabad and Calcutta, became a Fellow of the Royal Society in 1927, and laid the foundation of an institute of nuclear physics in Calcutta that now bears his name. He was also active in the Damodar Valley scheme, national calendar reform and, from 1952, as a member of the Lok Sabha."
+description: "Meghnad Saha (1893-1956) gave the ionisation equation in 1920, linking a star's spectrum to its temperature. His life, work and the Kolkata institute."
+seoTitle: "Meghnad Saha (1893-1956): Saha Ionisation Equation, Life"
 tags: ["vigyan", "bhautiki", "khagol-vigyan", "saha-equation", "kolkata", "vaigyanik"]
 series: { id: vigyan-kala-aur-khel, order: 14 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indian_national_calendar
   - title: "Saha Institute of Nuclear Physics — Wikipedia"
     url: https://en.wikipedia.org/wiki/Saha_Institute_of_Nuclear_Physics
+  - title: "Meghnad Saha — Physics Today"
+    url: https://physicstoday.aip.org/news/meghnad-saha
+  - title: "A. R. Choudhuri, How the Saha Ionization Equation Was Discovered — arXiv"
+    url: https://arxiv.org/abs/1810.10898
 image:
   src: /images/lekh/meghnad-saha.webp
   alt: "A black-and-white group photograph taken in front of the Harvard College Observatory in 1936, with Meghnad Saha seated in the centre of the front row"

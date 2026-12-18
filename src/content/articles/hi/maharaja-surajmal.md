@@ -3,11 +3,14 @@ title: महाराजा सूरजमल — भरतपुर और �
 era: madhyakaal
 kab: { start: 1755, end: 1763 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महाराजा सूरजमल, बदन सिंह, जवाहर सिंह, सफ़दरजंग, खांडेराव होल्कर, सदाशिवराव भाऊ, नजीबुद्दौला]
 kahan: [भरतपुर, डीग, कुम्हेर, आगरा, "गोवर्धन, मथुरा", हिंडन नदी]
 saar: बदन सिंह के पुत्र सूरजमल ने अठारहवीं सदी के मध्य में भरतपुर को उत्तर भारत की एक बड़ी शक्ति बनाया। उनका लोहागढ़ क़िला अजेय माना गया, 1761 में उन्होंने आगरा का क़िला जीता और पानीपत के बाद लौटते मराठा सैनिकों को शरण दी। 25 दिसंबर 1763 को हिंडन नदी के पास रुहेलों से संघर्ष में उनकी मृत्यु हुई।
+description: "सूरजमल ने अठारहवीं सदी के मध्य में भरतपुर को बड़ी शक्ति बनाया। लोहागढ़ क़िला, 1761 में आगरा की विजय और 25 दिसंबर 1763 को हिंडन के पास उनकी मृत्यु।"
 tags: [jat, bharatpur, rajasthan, mughal-patan, maratha, yuddh]
-series: { id: mughal-shikhar-aur-patan, order: 32 }
+series: { id: mughal-shikhar-aur-patan, order: 33 }
 sources:
   - title: "Suraj Mal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Suraj_Mal

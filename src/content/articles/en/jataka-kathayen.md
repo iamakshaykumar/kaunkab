@@ -4,6 +4,8 @@ seoTitle: "Jataka Tales: The Buddha's Previous Births"
 era: prachin
 kab: { start: -300, end: 500, circa: true, label: "c. 3rd century BCE to 5th century CE" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gautama Buddha (Bodhisattva)", "Aryashura", "E. B. Cowell", "Alexander Cunningham"]
 kahan: ["Bharhut", "Sanchi", "Ajanta", "Borobudur", "Sri Lanka"]
 saar: "The Jataka tales are stories of Gautama Buddha's previous lives, in which, as a 'Bodhisattva', he is born sometimes as a deer, sometimes as a monkey, a king or a merchant, and practises virtues such as compassion, generosity and truth. The Khuddaka Nikaya of the Pali Tipitaka contains 547 such tales. Around the 2nd–1st century BCE they were carved on the stones of Bharhut and Sanchi, and later painted on the walls of Ajanta."

@@ -3,11 +3,15 @@ title: "Gulbadan Begum — The Mughal Princess Who Wrote the Humayun-nama"
 era: madhyakaal
 kab: { start: 1523, end: 1603, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gulbadan Begum", "Babur", "Humayun", "Akbar", "Maham Begum", "Hamida Banu Begum", "Salima Sultan Begum"]
 kahan: ["Kabul", "Agra", "Fatehpur Sikri", "Mecca", "Aden"]
 saar: "Babur's daughter Gulbadan Begum was born in Kabul around 1523 and witnessed the age of the first three Mughal emperors — Babur, Humayun and Akbar — with her own eyes. At Akbar's request she wrote in Persian the 'Ahwal-i Humayun Badshah', that is, the Humayun-nama, regarded as the only surviving writing by a sixteenth-century Mughal royal woman. Between 1576 and 1582 she also made the Hajj with a party of royal women. She died in Agra in 1603."
+description: "Gulbadan Begum (c. 1523–1603), Babur's daughter, wrote the Humayun-nama at Akbar's request, the only surviving writing by a 16th-century Mughal royal woman."
+seoTitle: "Gulbadan Begum and the Humayun-nama"
 tags: ["mughal", "gulbadan-begum", "humayun", "babur", "women", "persian-literature"]
-series: { id: mughal-samrajya-ka-uday, order: 13 }
+series: { id: mughal-samrajya-ka-uday, order: 14 }
 sources:
   - title: "Gulbadan Begum — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gulbadan_Begum

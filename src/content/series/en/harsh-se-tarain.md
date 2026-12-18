@@ -4,7 +4,7 @@ description: "North India after Harshavardhana — Kashmir, the Palas, Pratihara
 order: 7
 ---
 
-The five and a half centuries from Harshavardhana's accession in 606 CE to the second battle of Tarain in 1192 are the subject of this series. In that time north India was divided among many dynasties, and its twenty-six parts move between Kannauj, Kashmir, Bengal, Malwa, Gujarat and the north-west.
+The five and a half centuries from Harshavardhana's accession in 606 CE to the second battle of Tarain in 1192 are the subject of this series. In that time north India was divided among many dynasties, and the series moves between Kannauj, Kashmir, Bengal, Malwa, Gujarat and the north-west.
 
 It starts with [Harshavardhana and Kannauj](/en/lekh/samrat-harshavardhan/), seen through Banabhatta's Harshacharita and the travels of the Chinese pilgrim [Xuanzang](/en/lekh/xuanzang-ki-bharat-yatra/). The Arab conquest of Sindh in 711–713 follows. Kashmir appears repeatedly: Lalitaditya in the eighth century, Avantivarman and his engineer Suyya, Queen Didda, and finally Kalhana, whose [Rajatarangini](/en/lekh/kalhan-rajatarangini/) of 1148–49 is the main source for much of this.
 

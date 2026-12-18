@@ -4,9 +4,12 @@ seoTitle: "Shah Jahan (r. 1628–1658): Mughal Emperor"
 era: madhyakaal
 kab: { start: 1628, end: 1658, month: 2, day: 14 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Jahan", "Jahangir", "Nur Jahan", "Mumtaz Mahal", "Dara Shikoh", "Aurangzeb", "Jahanara"]
 kahan: ["Lahore", "Agra", "Burhanpur", "Daulatabad", "Kandahar", "Balkh", "Shahjahanabad (Delhi)"]
 saar: "Shah Jahan, who ascended the throne at Agra on 14 February 1628, ruled for thirty years that are regarded as the peak of Mughal splendour; the Peacock Throne, the Taj Mahal and Shahjahanabad are products of this age. But the Deccan famine and the costly campaigns in Central Asia and Kandahar also fell in this period, and in 1658 his son Aurangzeb imprisoned him in Agra Fort."
+description: "Shah Jahan took the throne at Agra on 14 February 1628. His thirty years, with the Taj Mahal, mark Mughal splendour until Aurangzeb jailed him in 1658."
 tags: ["mughal-empire", "shah-jahan", "agra", "architecture", "war-of-succession"]
 series: { id: mughal-shikhar-aur-patan, order: 9 }
 sources:

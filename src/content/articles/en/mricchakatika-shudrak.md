@@ -3,9 +3,13 @@ title: "Shudraka's Mricchakatika — A Whole World in a Little Clay Cart"
 era: prachin
 kab: { start: 300, end: 500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shudraka", "Charudatta", "Vasantasena", "Shakara (Samsthanaka)", "Aryaka", "Sharvilaka", "Maitreya", "Bhasa"]
 kahan: ["Ujjayini", "Malwa"]
 saar: "The Mricchakatika (The Little Clay Cart) is a ten-act Sanskrit play famous under the name of King Shudraka, usually dated to between the third and fifth centuries CE. Alongside the love of Charudatta, a poor but honest Brahmin of Ujjayini, and the courtesan Vasantasena, it tells a story of thieves, gamblers, courtiers, soldiers and a political revolution. Because it shows the world of ordinary people instead of gods and kings, it is called the most 'realistic' play of Sanskrit literature. The 1984 Hindi film 'Utsav' is based on it."
+description: "The Mricchakatika, attributed to Shudraka, is a ten-act Sanskrit play dated between the 3rd and 5th centuries CE. It tells of Charudatta and Vasantasena in Ujjain."
+seoTitle: "Mricchakatika of Shudraka: Plot, Date, Characters"
 tags: ["sanskrit-literature", "drama", "shudraka", "ujjain", "ancient-literature", "theatre"]
 series: { id: prachin-gyan-aur-kala, order: 19 }
 sources:

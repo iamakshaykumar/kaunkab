@@ -4,9 +4,12 @@ seoTitle: "India-Pakistan War 1965 and Tashkent Declaration"
 era: adhunik
 kab: { start: 1965, end: 1966, month: 8, day: 5, label: "August–September 1965" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lal Bahadur Shastri", "Ayub Khan", "Alexei Kosygin", "General J. N. Chaudhuri", "General Musa Khan", "Abdul Hamid"]
 kahan: ["Rann of Kutch", "Haji Pir Pass", "Chhamb", "Akhnoor", "Lahore", "Khem Karan", "Asal Uttar", "Sialkot", "Chawinda", "Tashkent (Uzbekistan, then in the Soviet Union)"]
 saar: In August 1965 Pakistan sent infiltrators into Kashmir under 'Operation Gibraltar', after which a full-scale war broke out between the two countries. Fierce tank battles were fought on the Kashmir, Punjab and Sialkot fronts. A ceasefire followed on 23 September at the United Nations' appeal, and on 10 January 1966, under Soviet mediation, Shastri and Ayub Khan signed the Tashkent Declaration.
+description: "Pakistan's Operation Gibraltar in August 1965 led to full war with India. A ceasefire came on 23 September; the Tashkent Declaration followed in January 1966."
 tags: ["india-pakistan-war", "kashmir", "lal-bahadur-shastri", "tashkent", "operation-gibraltar", "independent-india"]
 series: { id: badalta-bharat, order: 6 }
 sources:

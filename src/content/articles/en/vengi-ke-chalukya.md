@@ -1,11 +1,15 @@
 ---
 title: "The Chalukyas of Vengi — Andhra's Dynasty and Nannaya's Telugu Mahabharata"
+seoTitle: "Eastern Chalukyas of Vengi: Rulers, Nannaya, Chola Merger"
 era: prachin
 kab: { start: 624, end: 1070, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kubja Vishnuvardhana", "Pulakeshin II", "Gunaga Vijayaditya III", "Chalukya Bhima I", "Vimaladitya", "Rajaraja Narendra", "Nannaya", "Kulottunga I"]
 kahan: ["Vengi", "Pishtapura (Pithapuram)", "Rajamahendravaram (Rajahmundry)", "Draksharama", "Godavari-Krishna delta"]
 saar: "The Eastern Chalukya, or Chalukya of Vengi, dynasty began around 624 CE, when Pulakeshin II of Badami made his brother Kubja Vishnuvardhana ruler of the coastal region of Andhra. For about four and a half centuries this dynasty ruled the Godavari-Krishna delta and kept a balance between the Rashtrakutas and the Cholas. In the time of Rajaraja Narendra the poet Nannaya began the Telugu rendering of the Mahabharata, regarded as the first great work of Telugu literature. In 1070 a prince of this dynasty, Kulottunga I, took the Chola throne and Vengi became part of the Chola empire."
+description: "The Chalukyas of Vengi (from c. 624 CE): Andhra's dynasty founded by Kubja Vishnuvardhana, Nannaya's Telugu Mahabharata, and the merger with the Cholas in 1070."
 tags: ["eastern-chalukya", "vengi", "andhra-pradesh", "telugu", "nannaya", "mahabharata", "rajaraja-narendra", "chola"]
 series: { id: dakshin-ke-rajvansh, order: 1 }
 sources:
@@ -17,6 +21,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Rajaraja_Narendra
   - title: "Draksharamam — Wikipedia"
     url: https://en.wikipedia.org/wiki/Draksharamam
+  - title: "Eastern Chalukyas of Vengi — Telangana360"
+    url: https://www.telangana360.com/2023/12/eastern-chalukyas-of-vengi.html
+  - title: "Eastern Chalukyas — Ratnakar Sadasyula (Substack)"
+    url: https://sadashree.substack.com/p/eastern-chalukyas
+  - title: "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)"
 image:
   src: /images/lekh/vengi-ke-chalukya.webp
   alt: "The northern wall of the Bhimeswara temple at Draksharama: masonry of large grey-brown stones, a white statue of a seated Nandi on the corner of the roof and the temple's tower visible behind"

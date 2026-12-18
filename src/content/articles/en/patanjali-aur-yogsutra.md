@@ -4,8 +4,11 @@ seoTitle: "Patanjali's Yoga Sutras"
 era: prachin
 kab: { start: 325, end: 425, circa: true, label: "Date of composition disputed — most scholars say about 325–425 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Patanjali", "Vyasa (the commentator)", "Vachaspati Mishra", "Al-Biruni", "Swami Vivekananda"]
 saar: "The 'Yoga Sutras', famous under the name of Patanjali, is a collection of about 195-196 short Sanskrit sutras that defines yoga as 'the stilling of the fluctuations of the mind' and sets out the path of Ashtanga yoga. Its date is disputed; many modern scholars place it at about the 4th-5th century CE."
+description: "Patanjali's Yoga Sutras, about 195 aphorisms, define yoga as stilling the mind's fluctuations and set out eight-limbed yoga. The date is disputed."
 tags: ["philosophy", "yoga", "sanskrit", "literature", "patanjali"]
 series: { id: prachin-gyan-aur-kala, order: 10 }
 sources:

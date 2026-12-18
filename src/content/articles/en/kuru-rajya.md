@@ -1,11 +1,15 @@
 ---
 title: "The Kuru Kingdom — Parikshit, Janamejaya and India's First Vedic State"
+seoTitle: "Kuru Kingdom: Vedic State, Parikshit, Janamejaya"
 era: prachin
 kab: { start: -1200, end: -500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Parikshit", "Janamejaya", "Indrota Daivapa Shaunaka", "Tura Kavasheya", "Michael Witzel", "B. B. Lal"]
 kahan: ["Kurukshetra", "Asandivat (Assandh, Haryana)", "Hastinapura", "Indraprastha", "Kaushambi"]
 saar: "Formed from the union of the Bharata and Puru peoples, the Kuru kingdom is regarded as the first political structure in north India that scholars call a 'state'. Kurukshetra was its centre, and in the Vedic texts King Parikshit and his son Janamejaya are its most famous rulers. In this period the Vedic hymns were collected and the system of srauta sacrifices was organised, shaping later Indian religious tradition. Later, the traditions of the Kurus became the basis of the story of the Mahabharata."
+description: "The Kuru kingdom, the first Vedic state, formed from the Bharata and Puru peoples: Parikshit, Janamejaya, the compilation of the Vedas and Hastinapura digs."
 tags: ["kuru", "vedic-period", "state", "haryana", "mahabharata"]
 series: { id: vaidik-se-magadh, order: 7 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Parikshit
   - title: "Janamejaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Janamejaya
+  - title: "Haryana: Ancient and Medieval — chapters on the Kurus and Hastinapura excavations (Internet Archive)"
+    url: https://archive.org/stream/in.ernet.dli.2015.532762/2015.532762.haryana-ancient_djvu.txt
 image:
   src: /images/lekh/kuru-rajya.webp
   alt: "Eight fragments of Painted Grey Ware displayed in the British Museum — black stripes, dots and geometric designs on light grey pottery; they were found at Hastinapura, Radhakund, Panipat and Tilpat"

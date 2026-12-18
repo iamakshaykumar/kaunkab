@@ -3,9 +3,13 @@ title: Prasanta Chandra Mahalanobis — The Scientist Who Drew the Nation's Pict
 era: adhunik
 kab: { start: 1893, end: 1972, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Prasanta Chandra Mahalanobis", "Rabindranath Tagore", "Jawaharlal Nehru", "Niels Bohr", "Nirmal Kumari Mahalanobis"]
 kahan: ["Kolkata", "Cambridge (England)", "Baranagar (Kolkata)", "New Delhi"]
 saar: "Born in Calcutta in 1893, Prasanta Chandra Mahalanobis is regarded as the father of statistics in India. His interest in data was awakened while studying physics at Cambridge, and in 1931 he laid the foundation of the Indian Statistical Institute (ISI) in Calcutta. His methods for large-scale sample surveys led to the launch of the National Sample Survey in 1950, and the Second Five-Year Plan was built on his model. His birthday, 29 June, is observed in India as 'Statistics Day'."
+description: "P. C. Mahalanobis (born 1893), father of Indian statistics, founded the ISI in 1931; his methods led to the 1950 National Sample Survey."
+seoTitle: "P. C. Mahalanobis: Life, ISI and Indian Statistics"
 tags: ["science", "mathematics", "statistics", "kolkata", "planning", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 15 }
 sources:

@@ -3,9 +3,13 @@ title: रानी झाँसी रेजिमेंट और कैप्
 era: adhunik
 kab: { start: 1943, end: 1945, month: 7, day: 12 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लक्ष्मी सहगल (स्वामीनाथन), सुभाष चंद्र बोस, जानकी थेवर, अम्मू स्वामीनाथन, प्रेम कुमार सहगल]
 kahan: [सिंगापुर, रंगून, बैंकॉक, मेम्यो, मलाया, कानपुर]
 saar: जुलाई 1943 में सुभाष चंद्र बोस ने सिंगापुर में आज़ाद हिंद फ़ौज की महिला रेजिमेंट बनाने की घोषणा की और 1857 की वीरांगना रानी लक्ष्मीबाई के नाम पर इसका नाम रानी झाँसी रेजिमेंट रखा। इसकी कमान मद्रास की डॉक्टर लक्ष्मी स्वामीनाथन — 'कैप्टन लक्ष्मी' — को मिली, और इसकी अधिकतर सैनिक मलाया के रबर बाग़ानों से आई किशोर भारतीय मूल की लड़कियाँ थीं। रेजिमेंट ने सैन्य प्रशिक्षण लिया और इंफाल अभियान के दौरान बर्मा में नर्सिंग और राहत का काम किया, पर सीधे युद्ध में नहीं उतरी। आज़ादी के बाद लक्ष्मी सहगल कानपुर में डॉक्टर, सामाजिक कार्यकर्ता और वामपंथी नेता के रूप में सक्रिय रहीं।
+description: "रानी झाँसी रेजिमेंट: जुलाई 1943 में सिंगापुर में बनी आज़ाद हिंद फ़ौज की महिला रेजिमेंट, कैप्टन लक्ष्मी की कमान और बर्मा के मोर्चे की कहानी।"
+seoTitle: "रानी झाँसी रेजिमेंट (1943): कैप्टन लक्ष्मी और INA"
 tags: [rani-jhansi-regiment, lakshmi-sahgal, ina, azad-hind, women-in-history, world-war-ii]
 series: { id: azadi-ki-raah, order: 47 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Provisional_Government_of_Free_India
   - title: "Indian National Army — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_National_Army
+  - title: "Warrior Women: The Rani of Jhansi Regiment — BiblioAsia, National Library Board Singapore"
+    url: https://biblioasia.nlb.gov.sg/vol-14/issue-1/apr-jun-2018/warrior-women-rani/
+  - title: "Lakshmi Sahgal Papers (1946-2010) — Archives of Contemporary India, Ashoka University"
+    url: https://archives.ashoka.edu.in/paper_details/70
 image:
   src: /images/lekh/rani-jhansi-regiment.webp
   alt: "1940 के दशक की श्वेत-श्याम तस्वीर का निकट दृश्य: मुस्कुराती हुई लक्ष्मी सहगल दाहिना हाथ माथे से लगाकर सैल्यूट कर रही हैं, उनके बाल पीछे बँधे हैं"

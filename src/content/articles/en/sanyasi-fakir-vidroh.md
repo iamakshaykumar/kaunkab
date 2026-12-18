@@ -4,9 +4,12 @@ seoTitle: "Sannyasi-Fakir Rebellion in Bengal"
 era: adhunik
 kab: { start: 1763, end: 1800, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Majnu Shah", "Musa Shah", "Chirag Ali Shah", "Bhawani Pathak", "Devi Chaudhurani", "Bankim Chandra Chattopadhyay"]
 kahan: ["North Bengal", "Rangpur", "Dinajpur", "Rajshahi", "Dhaka", "Mahasthangarh (Bogra)", "Mymensingh", "Bihar"]
 saar: "From the 1760s to about 1800, wandering Hindu sannyasis and Madariya Sufi fakirs repeatedly raided the factories, revenue offices and treasuries of the East India Company in Bengal and Bihar. The causes are believed to be the higher taxes after the Diwani was granted, the terrible famine of 1770 and the ban on begging pilgrimages. The fakir leader Majnu Shah was its most famous leader. Bankim Chandra's novel 'Anandamath' was inspired by this rebellion."
+description: "From the 1760s to about 1800, sannyasis and fakirs raided Company factories and treasuries in Bengal and Bihar after higher taxes and the 1770 famine."
 tags: ["bengal", "east-india-company", "british-rule", "rebellion", "sannyasi", "fakir"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 1 }
 sources:

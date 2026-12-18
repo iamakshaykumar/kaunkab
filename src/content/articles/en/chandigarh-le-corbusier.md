@@ -3,9 +3,12 @@ title: Chandigarh — Le Corbusier's Planned City
 era: adhunik
 kab: { start: 1950, end: 1966 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Le Corbusier", "Pierre Jeanneret", "Maxwell Fry", "Jane Drew", "Albert Mayer", "Matthew Nowicki", "Jawaharlal Nehru", "Rajendra Prasad", "Nek Chand"]
 kahan: ["Chandigarh", "Lahore", "Shimla", "Capitol Complex (Sector 1)", "Sukhna Lake"]
 saar: "When Partition sent Lahore to Pakistan, East Punjab needed a new capital. The American planner Albert Mayer and Matthew Nowicki drew up the first plan, but after Nowicki died in a plane crash in 1950 the job went to the French-Swiss architect Le Corbusier. President Rajendra Prasad formally inaugurated the city on 7 October 1953. In 1966 it became a union territory and the shared capital of Punjab and Haryana, and in 2016 its Capitol Complex was added to the UNESCO World Heritage List."
+description: "After Partition, East Punjab needed a capital. After the Mayer-Nowicki plan, Le Corbusier shaped Chandigarh, which was inaugurated on 7 October 1953."
 tags: ["chandigarh", "lecorbusier", "architecture", "nehru", "punjab", "haryana", "unesco"]
 series: { id: naye-bharat-ka-nirman, order: 13 }
 sources:

@@ -3,9 +3,12 @@ title: पहला आंग्ल-बर्मा युद्ध और य�
 era: adhunik
 kab: { start: 1824, end: 1826 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महा बंदुला, राजा बाग्यीदॉ, लॉर्ड एमहर्स्ट, आर्चिबाल्ड कैंपबेल]
 kahan: [असम, मणिपुर, अराकान, रंगून (यांगून), यांडाबू, कछार, चटगाँव]
 saar: उन्नीसवीं सदी की शुरुआत में बर्मा (म्यांमार) के कोनबौंग राजाओं ने अराकान, मणिपुर और असम तक अपना राज फैला लिया, जिससे बंगाल की सीमा पर ईस्ट इंडिया कंपनी से उनका टकराव हुआ। 5 मार्च 1824 को युद्ध छिड़ा, जिसमें बर्मी सेनापति महा बंदुला ने कड़ा मुक़ाबला किया, पर कंपनी की सेना ने समुद्र के रास्ते रंगून पर कब्ज़ा कर लिया। 24 फ़रवरी 1826 को यांडाबू की संधि में बर्मा ने असम, मणिपुर, अराकान और तनासरीम छोड़ दिए और दस लाख पाउंड हर्जाना देना स्वीकार किया। इस युद्ध से पूर्वोत्तर भारत अंग्रेज़ी शासन के दायरे में आया।
+description: "पहला आंग्ल-बर्मा युद्ध (1824–26): कारण, महा बंदुला का प्रतिरोध, रंगून पर क़ब्ज़ा और 24 फ़रवरी 1826 को हुई यांडाबू की संधि की शर्तें।"
 tags: [company-raj, burma, myanmar, assam, manipur, northeast-india]
 series: { id: company-raj, order: 33 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Treaty_of_Yandabo
   - title: "Maha Bandula — Wikipedia"
     url: https://en.wikipedia.org/wiki/Maha_Bandula
+  - title: "G. E. Harvey, History of Burma (1925) — Internet Archive"
+    url: https://archive.org/details/historyofburmafr00harv
+  - title: "A Narrative of the First Burmese War, 1824-26 — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.284842
 image:
   src: /images/lekh/pratham-anglo-burma-yuddh.webp
   alt: "19वीं सदी का उत्कीर्ण चित्र: 1825 की शांति-वार्ता में बाईं ओर पगड़ी और लंबे वस्त्र पहने बैठे बर्मी प्रतिनिधि और दाईं ओर वर्दी पहने अंग्रेज़ अधिकारी, एक अधिकारी काग़ज़ हाथ में लिए बात करता हुआ"

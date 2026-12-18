@@ -4,9 +4,12 @@ seoTitle: "Anushilan Samiti and the Alipore Bomb Case"
 era: adhunik
 kab: { start: 1902, end: 1909, label: "1902–1909" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pramathanath Mitra", "Satish Chandra Basu", "Aurobindo Ghose", "Barindra Kumar Ghosh", "Pulin Behari Das", "Bhupendranath Dutta", "Hemchandra Kanungo", "Ullaskar Dutta", "Kanailal Dutta", "Satyendranath Bose", "Chittaranjan Das"]
 kahan: ["Calcutta", "Dhaka", "Murarapukur garden house (Maniktala, Calcutta)", "Alipore"]
 saar: "Born in 1902 from the gymnasiums (akharas) of Calcutta, the Anushilan Samiti became Bengal's first major secret revolutionary organisation. In 1906 its associates launched the newspaper 'Jugantar' and made bombs at Maniktala. In the Alipore Bomb Case, which began with the arrests of May 1908, Aurobindo Ghose was acquitted, while Barindra Ghosh and Ullaskar Dutta were first sentenced to death and later to life imprisonment."
+description: "Founded in Calcutta in 1902, the Anushilan Samiti was Bengal's first big secret revolutionary group. Jugantar began in 1906; 1908 brought the Alipore case."
 tags: ["anushilan-samiti", "jugantar", "alipore-bomb-case", "revolutionaries", "freedom-struggle", "bengal", "aurobindo-ghose"]
 series: { id: krantikari-andolan, order: 4 }
 sources:

@@ -3,9 +3,12 @@ title: The Swaraj Party (1923)
 era: adhunik
 kab: { start: 1923, month: 1, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chittaranjan Das", "Motilal Nehru", "Vithalbhai Patel", "N. C. Kelkar", "M. R. Jayakar", "Mahatma Gandhi"]
 kahan: ["Gaya", "Delhi", "Calcutta (Bengal)", "Central Provinces"]
 saar: "After the suspension of the Non-Cooperation Movement, Chittaranjan Das and Motilal Nehru formed the Swaraj Party within the Congress on 1 January 1923. Its argument was that the government should be opposed from within by entering the legislative councils. It had good success in the 1923 elections, but because of limited powers and internal differences its influence gradually declined."
+description: "After Non-Cooperation was suspended, Das and Motilal Nehru formed the Swaraj Party inside Congress on 1 January 1923 to oppose the government from the councils."
 tags: ["swaraj-party", "congress", "chittaranjan-das", "motilal-nehru", "council-entry", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 10 }
 sources:

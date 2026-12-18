@@ -4,7 +4,52 @@ export const ORG_NAME = 'कौन कब';
 /** Brand names used in schema.org. The Organization node is identical on every page (same @id, same values). */
 export const ORG_ALT_NAMES = ['Kaun Kab', 'KaunKab'];
 export const REPO_URL = 'https://github.com/iamakshaykumar/kaunkab';
-export const PARENT_ORG = { '@type': 'Organization', name: 'AMGR Foundation' };
+export const PARENT_ORG = { '@type': 'Organization', '@id': 'https://kaunkab.com/#amgr-foundation', name: 'AMGR Foundation' };
+/** The site's YouTube channel (videos on article pages and /dekho/ come from it). */
+export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@shikshakiore-amgr';
+/** Brand name per language edition, for schema.org author/publisher names. */
+export const orgName = (lang: 'hi' | 'en' = 'hi'): string => (lang === 'en' ? 'Kaun Kab' : ORG_NAME);
+
+/** Named people and bodies who write and fact-check articles (frontmatter `author` / `reviewedBy` hold the `name`). */
+export const PEOPLE: Record<string, { name: string; nameHi: string; id: string; role: string; roleHi: string; sameAs: string[]; type?: 'Person' | 'Organization' }> = {
+  'Akshay Kumar': {
+    name: 'Akshay Kumar',
+    nameHi: 'अक्षय कुमार',
+    id: 'akshay-kumar',
+    role: 'Founder and editor',
+    roleHi: 'संस्थापक और संपादक',
+    sameAs: ['https://github.com/iamakshaykumar'],
+  },
+  'AMGR Foundation': {
+    name: 'AMGR Foundation',
+    nameHi: 'AMGR फ़ाउंडेशन',
+    id: 'amgr-foundation',
+    role: 'Fact-checking and review',
+    roleHi: 'तथ्य-जाँच और समीक्षा',
+    sameAs: [YOUTUBE_CHANNEL],
+    type: 'Organization',
+  },
+};
+/** Display name of a byline person in the page language (unknown names are shown as written). */
+export const personName = (name: string, lang: 'hi' | 'en'): string => (lang === 'hi' ? PEOPLE[name]?.nameHi ?? name : name);
+/** schema.org Person node for a byline name: a full node with @id/url/sameAs for known people, else just the name. */
+export function personNode(name: string, site: string) {
+  const p = PEOPLE[name];
+  if (!p) return { '@type': 'Person', name };
+  if (p.type === 'Organization') {
+    return { '@type': 'Organization', '@id': `${site}/#${p.id}`, name: p.name, url: `${site}/parichay/#sampadak`, sameAs: p.sameAs };
+  }
+  return {
+    '@type': 'Person',
+    '@id': `${site}/#${p.id}`,
+    name: p.name,
+    alternateName: p.nameHi,
+    url: `${site}/parichay/#sampadak`,
+    jobTitle: p.role,
+    worksFor: { '@id': `${site}/#organization` },
+    sameAs: p.sameAs,
+  };
+}
 export const LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
 
 const MAX = 160;
@@ -58,7 +103,8 @@ export function organization(site: string) {
     alternateName: ORG_ALT_NAMES,
     url: `${site}/`,
     logo: { '@type': 'ImageObject', url: `${site}/logo.png`, width: 512, height: 512 },
-    sameAs: [REPO_URL],
+    sameAs: [REPO_URL, YOUTUBE_CHANNEL],
+    founder: { '@id': `${site}/#akshay-kumar` },
     parentOrganization: PARENT_ORG,
   };
 }

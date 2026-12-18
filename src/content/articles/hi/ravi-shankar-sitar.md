@@ -3,10 +3,12 @@ title: पंडित रवि शंकर — सितार को दु�
 era: adhunik
 kab: { start: 1920, end: 2012, month: 4, day: 7, label: "7 अप्रैल 1920 – 11 दिसंबर 2012" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रवि शंकर, उदय शंकर, उस्ताद अलाउद्दीन ख़ाँ, अली अकबर ख़ाँ, अन्नपूर्णा देवी, यहूदी मेनुहिन, जॉर्ज हैरिसन, सत्यजित राय, अनुष्का शंकर]
 kahan: [वाराणसी, पेरिस, मैहर, दिल्ली, न्यूयॉर्क, लंदन, सैन डिएगो]
 saar: बनारस में जन्मे रवि शंकर ने बचपन भाई उदय शंकर की नृत्य मंडली के साथ यूरोप-अमेरिका घूमते हुए बिताया और फिर मैहर में उस्ताद अलाउद्दीन ख़ाँ से सात वर्ष कठोर तालीम ली। ऑल इंडिया रेडियो के संगीत निर्देशक और सत्यजित राय की 'अपु त्रयी' के संगीतकार के रूप में पहचान बनाने के बाद 1956 से उन्होंने पश्चिम में भारतीय शास्त्रीय संगीत को लोकप्रिय बनाया। यहूदी मेनुहिन और जॉर्ज हैरिसन के साथ जुड़ाव, मॉन्टेरे और वुडस्टॉक के मंच और 1971 का 'कॉन्सर्ट फ़ॉर बांग्लादेश' उनकी यात्रा के पड़ाव बने। 1999 में उन्हें भारत रत्न मिला और 11 दिसंबर 2012 को उनका निधन हुआ।
-description: "पंडित रवि शंकर की कहानी: मैहर की तालीम, अपु त्रयी का संगीत, मेनुहिन और जॉर्ज हैरिसन, वुडस्टॉक और सितार की विश्व यात्रा।"
+description: "पंडित रवि शंकर (1920–2012): मैहर में उस्ताद अलाउद्दीन ख़ाँ से तालीम, 'अपु त्रयी' का संगीत और मेनुहिन व हैरिसन के साथ सितार को दुनिया तक ले जाना।"
 tags: [ravi-shankar, sitar, sangeet, hindustani-shastriya-sangeet, maihar-gharana, bharat-ratna, jeevani]
 series: { id: vigyan-kala-aur-khel, order: 32 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/The_Concert_for_Bangladesh
   - title: "Uday Shankar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Uday_Shankar
+  - title: "Ravi Shankar, Raga Mala: The Autobiography of Ravi Shankar (1997) — Internet Archive"
+    url: https://archive.org/details/ragamalaautobiog00shank
 image:
   src: /images/lekh/ravi-shankar-sitar.webp
   alt: "2005 के एक संगीत समारोह का मंच: बीच में केसरिया कुर्ता पहने बैठे पंडित रवि शंकर, उनके पीछे सितार लिए एक संगतकार, बाईं ओर तबला और तानपुरा वादक, और दाईं ओर ज़मीन पर रखे सितार के पास बैठीं उनकी बेटी अनुष्का शंकर"

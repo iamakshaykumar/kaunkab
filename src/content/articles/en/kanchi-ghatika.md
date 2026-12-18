@@ -3,9 +3,13 @@ title: The Ghatika of Kanchi — City of Learning and the Story of Mayurasharma
 era: prachin
 kab: { start: 345, end: 470, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mayurasharma", "Virasharma", "Kakusthavarma", "Shantivarma", "Kubja", "Xuanzang"]
 kahan: ["Kanchipuram", "Talagunda (Shivamogga)", "Banavasi", "Shriparvata", "Karnataka"]
 saar: "In the 4th–5th century Kanchipuram, capital of the Pallavas, was a great centre of learning in South India, with an institution of higher education called the 'ghatika'. According to the Talagunda pillar inscription in Karnataka, a young Brahmin named Mayurasharma came here to study the Vedas, quarrelled with a Pallava horseman, and gave up scripture to take up the sword. This laid the foundation of the Kadamba dynasty. Later Pallava inscriptions show that the Kanchi ghatika remained so important for centuries that it even had a role in choosing a king."
+description: "Pallava Kanchipuram had a ghatika, an institution of higher learning. The Talagunda inscription says Mayurasharma left it for arms and founded the Kadambas."
+seoTitle: "Kanchi Ghatika: Ancient Learning and Mayurasharma"
 tags: ["kanchipuram", "pallava", "kadamba", "education", "inscriptions", "tamil-nadu", "karnataka"]
 series: { id: prachin-dakshin-bharat, order: 16 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "Pulse Polio and Polio-Free India (2014)"
 era: adhunik
 kab: { start: 2014, end: 2014, month: 3, day: 27, label: "27 March 2014" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr Harsh Vardhan", "Amitabh Bachchan", "Rukhsar Khatoon", "World Health Organization", "UNICEF", "Rotary International"]
 kahan: ["India", "Delhi", "Howrah (West Bengal)", "Uttar Pradesh", "Bihar"]
 saar: "At one time more than half of the world's polio cases occurred in India. In the Pulse Polio campaign that began in 1994–95, lakhs of vaccinators gave 'two drops' of vaccine to crores of children each time, from house to house and at stations and bus stands. The last case was found in Howrah on 13 January 2011, and on 27 March 2014 the World Health Organization certified the entire South-East Asia Region, including India, as polio-free."

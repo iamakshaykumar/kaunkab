@@ -4,6 +4,8 @@ seoTitle: "Assam Movement (1979–1985) and Assam Accord"
 era: adhunik
 kab: { start: 1979, end: 1985, label: "1979 – 15 August 1985" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Prafulla Kumar Mahanta", "Bhrigu Kumar Phukan", "Biraj Kumar Sarma", "All Assam Students Union", "All Assam Gana Sangram Parishad", "Rajiv Gandhi", "Indira Gandhi", "Khargeswar Talukdar"]
 kahan: ["Assam", "Guwahati", "Mangaldoi", "Nellie", "New Delhi"]
 saar: "In the Assam Movement, which ran from 1979 to 1985, the All Assam Students Union (AASU) and the All Assam Gana Sangram Parishad demanded the detection, removal from electoral rolls and deportation of alleged illegal foreigners. After six years of agitation, violence and political deadlock, the Assam Accord was signed on 15 August 1985 in the presence of Prime Minister Rajiv Gandhi, with 25 March 1971 taken as the main cut-off date for identifying foreigners."

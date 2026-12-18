@@ -3,9 +3,12 @@ title: Qutbuddin Bakhtiyar Kaki — The 'Qutb Sahib' of Mehrauli
 era: madhyakaal
 kab: { start: 1173, end: 1235, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Qutbuddin Bakhtiyar Kaki", "Moinuddin Chishti", "Iltutmish", "Fariduddin Ganjshakar", "Akbar Shah II"]
 kahan: ["Osh (Fergana Valley)", "Mehrauli", "Delhi", "Ajmer"]
 saar: "Qutbuddin Bakhtiyar Kaki was a saint of the Chishti order and the successor of Khwaja Moinuddin Chishti of Ajmer, who laid the foundation of this order in Delhi. Sultan Iltutmish held him in deep respect. In 1235 he fainted during a sama (Sufi music gathering) and died a few days later. His dargah in Mehrauli is among the oldest dargahs of Delhi and a centre of the Phool Walon Ki Sair."
+description: "Qutbuddin Bakhtiyar Kaki, successor of Khwaja Moinuddin Chishti, established the Chishti order in Delhi. He died in 1235 and his dargah stands at Mehrauli."
 tags: ["sufi", "chishti", "delhi", "mehrauli", "iltutmish", "dargah"]
 series: { id: bhakti-aur-sufi, order: 10 }
 sources:

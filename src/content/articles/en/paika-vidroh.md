@@ -1,12 +1,14 @@
 ---
 title: The Paika Rebellion — Odisha's Armed Struggle of 1817
-seoTitle: "Paika Rebellion (1817) of Odisha"
 era: adhunik
 kab: { start: 1817, month: 3, label: "March 1817" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bakshi Jagabandhu Vidyadhar", "Raja Mukunda Deva II", "Paika soldiers", "Kandhas of Ghumsur"]
 kahan: ["Khurda", "Banapur", "Puri", "Cuttack", "Ghumsur (Odisha)"]
 saar: After British occupation of Odisha in 1803, the Paikas, the traditional soldiers of the Khurda kingdom, lost their rent-free lands and their standing. In March 1817, under Bakshi Jagabandhu, the former commander of Khurda, they rose in revolt and drove Company officials out of Banapur, Khurda and Puri. The revolt was suppressed within a few months, but sporadic fighting went on for years; Jagabandhu surrendered in 1825.
+description: "After British rule began in Odisha in 1803, the Paiks of Khurda lost their rent-free lands. They rose in March 1817 under Bakshi Jagabandhu, who surrendered in 1825."
 tags: ["odisha", "british-rule", "east-india-company", "revolt", "peasant-movement"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 9 }
 sources:

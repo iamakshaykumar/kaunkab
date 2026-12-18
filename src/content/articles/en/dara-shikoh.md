@@ -3,9 +3,12 @@ title: "Dara Shikoh — The Scholar Prince (1615–1659)"
 era: madhyakaal
 kab: { start: 1615, end: 1659, month: 3, day: 20 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dara Shikoh", "Shah Jahan", "Aurangzeb", "Mian Mir", "Mulla Shah Badakhshi", "Nadira Banu", "Malik Jiwan"]
 kahan: ["Ajmer", "Agra", "Lahore", "Samugarh", "Deorai", "Delhi"]
 saar: "Dara Shikoh, the eldest son of Shah Jahan, was the declared heir to the Mughal throne and also a Sufi thinker and scholar. In 'Majma-ul-Bahrain' he compared Islam and Vedanta, and in 1657 he had the Upanishads translated into Persian as 'Sirr-i-Akbar'. After losing the war of succession to Aurangzeb, he was put to death in 1659."
+description: "Dara Shikoh (1615-1659), Shah Jahan's heir and a Sufi scholar, had the Upanishads translated into Persian and lost the war of succession to Aurangzeb."
 tags: ["mughal-empire", "dara-shikoh", "sufi", "upanishad", "war-of-succession", "aurangzeb"]
 series: { id: mughal-shikhar-aur-patan, order: 12 }
 sources:

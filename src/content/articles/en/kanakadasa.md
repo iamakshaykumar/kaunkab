@@ -3,6 +3,8 @@ title: "Kanakadasa — From Warrior to Haridasa Saint-Poet"
 era: madhyakaal
 kab: { start: 1509, end: 1609, circa: true, label: "c. 1509–1609 CE (traditional dates)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kanakadasa (Thimmappa Nayaka)", "Vyasatirtha", "Purandaradasa", "Vadiraja Tirtha", "Beerappa", "Bachchamma"]
 kahan: ["Bada (Bankapura, Haveri)", "Kaginele", "Udupi Sri Krishna Matha", "Vijayanagara", "Tirupati"]
 saar: "Kanakadasa (traditionally c. 1509–1609) was a Kannada saint-poet, philosopher and composer of the Vijayanagara period. Born into a Kuruba (shepherd) family, Thimmappa Nayaka was a warrior at Bankapura, but after being wounded in battle he took the path of devotion, became a disciple of Vyasatirtha and joined the Haridasa tradition. His kirtanas with the signature 'Kagineleya Adikeshava' and works such as 'Mohanatarangini', 'Nalacharitre' and 'Ramadhanya Charitre' are famous. The 'Kanakana Kindi' at Udupi recalls a story connected with him."

@@ -3,9 +3,13 @@ title: "Ziauddin Barani — The Tarikh-i-Firoz Shahi and the Historian of the Su
 era: madhyakaal
 kab: { start: 1285, end: 1357, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ziauddin Barani", "Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Alauddin Khalji", "Balban", "Amir Khusrau", "Nizamuddin Auliya", "Minhaj-us-Siraj"]
 kahan: ["Baran (Bulandshahr)", "Delhi", "Nizamuddin Dargah"]
 saar: "Ziauddin Barani (c. 1285–1357) is among the most important historians of the Delhi Sultanate. A court companion (nadim) of Muhammad bin Tughlaq for seventeen years, Barani completed the 'Tarikh-i-Firoz Shahi' in 1357, covering the history from Balban to the sixth year of Firoz Shah Tughlaq. Most of our information about Alauddin's market controls and Muhammad bin Tughlaq's experiments comes from him. But his writing is deeply shaped by his own religious and social ideology, so historians read it with care."
+seoTitle: "Ziauddin Barani: Tarikh-i-Firoz Shahi and the Sultanate"
+description: "Ziauddin Barani (c. 1285-1357) completed the Tarikh-i-Firoz Shahi in 1357, a history of the Delhi Sultanate from Balban to Firoz Shah Tughlaq."
 tags: ["delhi-sultanate", "barani", "historiography", "persian-literature", "tughlaq", "sources"]
 series: { id: dilli-saltanat-ki-kahani, order: 14 }
 sources:

@@ -1,12 +1,15 @@
 ---
 title: The Doctrine of Lapse — Dalhousie and the Annexation of Princely States (1848–1856)
-seoTitle: "Doctrine of Lapse: Dalhousie (1848–1856)"
 era: adhunik
 kab: { start: 1848, end: 1856 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Dalhousie", "Rani Lakshmibai", "Nana Sahib", "Wajid Ali Shah", "Raghuji Bhonsle III"]
 kahan: ["Satara", "Jhansi", "Nagpur", "Sambalpur", "Jaitpur", "Awadh (Lucknow)"]
 saar: "Governor-General Lord Dalhousie (1848–1856) strictly enforced the rule that if the ruler of a dependent state had no son of his own, an adopted heir would not be recognised and the state would pass into the Company's control. Through this 'Doctrine of Lapse' states such as Satara, Jhansi and Nagpur were taken, and in 1856 Awadh was also annexed on a charge of 'misgovernment'. The discontent this caused became a major cause of the Uprising of 1857."
+description: "What was the Doctrine of Lapse? Dalhousie (1848–56) refused adopted heirs and annexed Satara, Jhansi and Nagpur; Awadh followed in 1856, feeding 1857."
+seoTitle: "Doctrine of Lapse: Dalhousie and Annexations (1848–56)"
 tags: ["british-rule", "east-india-company", "princely-states", "revolt-of-1857", "administration"]
 series: { id: company-raj, order: 41 }
 sources:

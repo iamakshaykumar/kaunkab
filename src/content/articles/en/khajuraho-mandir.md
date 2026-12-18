@@ -4,9 +4,12 @@ seoTitle: "Khajuraho Temples of the Chandelas"
 era: madhyakaal
 kab: { start: 950, end: 1050, circa: true, label: "Main period of construction: c. 950–1050 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandela dynasty", "Yashovarman", "Dhanga", "Vidyadhara", "T. S. Burt"]
 kahan: ["Khajuraho (Chhatarpur district, Madhya Pradesh)", "Bundelkhand"]
 saar: "In the tenth and eleventh centuries, the Chandela kings of Bundelkhand built a magnificent group of Hindu and Jain temples at Khajuraho. Famous for their tall Nagara-style spires and fine sculpture, these temples have been a UNESCO World Heritage Site since 1986."
+description: "In the tenth-eleventh century the Chandelas built Hindu and Jain temples at Khajuraho, known for Nagara spires and sculpture; UNESCO World Heritage since 1986."
 tags: ["temple", "architecture", "chandela-dynasty", "madhya-pradesh", "jainism", "world-heritage"]
 series: { id: mandir-sthapatya, order: 9 }
 sources:

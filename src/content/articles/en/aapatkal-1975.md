@@ -3,9 +3,12 @@ title: "The Emergency (1975–1977)"
 era: adhunik
 kab: { start: 1975, end: 1977, month: 6, day: 25, label: "25 June 1975 – 21 March 1977" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Fakhruddin Ali Ahmed", "Raj Narain", "Jagmohanlal Sinha", "Jayaprakash Narayan", "Morarji Desai", "Sanjay Gandhi", "J. C. Shah"]
 kahan: ["New Delhi", "Allahabad (Prayagraj)", "Rae Bareli (Uttar Pradesh)"]
 saar: "On 25 June 1975, President Fakhruddin Ali Ahmed, on the advice of Prime Minister Indira Gandhi, declared a state of Emergency under Article 352 of the Constitution on grounds of 'internal disturbance'. For 21 months civil liberties were suspended and the press was censored. In the March 1977 election the Congress lost and, for the first time, a non-Congress government came to power at the Centre."
+description: "India's Emergency began on 25 June 1975 under Article 352, on Indira Gandhi's advice. Civil liberties stayed suspended for 21 months, until March 1977."
 tags: ["independent-india", "emergency", "indira-gandhi", "democracy", "constitution", "janata-party", "civil-rights"]
 series: { id: badalta-bharat, order: 18 }
 sources:

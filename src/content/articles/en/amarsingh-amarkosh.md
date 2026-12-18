@@ -3,9 +3,12 @@ title: "Amarasimha and the Amarakosha — The Sanskrit Thesaurus"
 era: prachin
 kab: { start: 500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amarasimha", "Vikramaditya", "Kshirasvamin", "Sarvananda", "Subhutichandra", "Bhanuji Dikshita"]
 kahan: ["Ujjayini", "Nepal", "Bengal", "Kerala", "Sri Lanka"]
 saar: "Amarasimha's 'Amarakosha', whose real name is 'Namalinganushasana', is the most famous thesaurus of Sanskrit. It is written in verse and divided into three kandas, so that it can be memorised easily. Along with the synonyms of each word it also gives the word's gender. Amarasimha's date is not certain, but more than forty commentaries were written on the work, and for centuries it was learnt by heart in the traditional schools of India."
+description: "Amarasimha's Amarakosha (Namalinganushasana) is Sanskrit's best-known thesaurus: three kandas in verse, gender given with each word, and over 40 commentaries."
 tags: ["sanskrit", "dictionary", "literature", "grammar", "gupta-period"]
 series: { id: prachin-gyan-aur-kala, order: 26 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://hi.wikipedia.org/wiki/अमरकोश
   - title: "Abhidhānappadīpikā — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abhidhānappadīpikā
+  - title: "The Namalinganusasana (Amarakosha) of Amarasimha with the commentary of Kshirasvamin, ed. K. G. Oka (Poona, 1913) — Internet Archive"
+    url: https://archive.org/stream/namalinganusasan00amariala/namalinganusasan00amariala_djvu.txt
 image:
   src: /images/lekh/amarsingh-amarkosh.webp
   alt: "A handwritten manuscript of the Amarakosha on two strips of yellowed paper: Sanskrit verses in large black letters in the middle, including month names such as Margashirsha, Pausha and Magha, with a Newar-language commentary in small letters above and below the lines"

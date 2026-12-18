@@ -3,9 +3,12 @@ title: गौतम बुद्ध — लुंबिनी से कुश�
 era: prachin
 kab: { start: -563, end: -483, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सिद्धार्थ गौतम, शुद्धोदन, माया देवी, महाप्रजापति गौतमी, यशोधरा, राहुल, आनंद, बिंबिसार, प्रसेनजित, अनाथपिंडिक]
 kahan: [लुंबिनी, कपिलवस्तु, बोधगया, सारनाथ, राजगृह, श्रावस्ती, वैशाली, कुशीनगर]
 saar: शाक्य गण के राजकुमार सिद्धार्थ गौतम का जन्म लुंबिनी (आज नेपाल) में हुआ। 29 वर्ष की आयु में घर छोड़कर उन्होंने वर्षों तक साधना की और 35 वर्ष की आयु में बोधगया में बोध प्राप्त कर 'बुद्ध' कहलाए। सारनाथ में पहले उपदेश के बाद उन्होंने लगभग 45 वर्षों तक गंगा घाटी में घूम-घूमकर मध्यम मार्ग का उपदेश दिया और 80 वर्ष की आयु में कुशीनगर में उनका महापरिनिर्वाण हुआ। उनकी सटीक तिथियों पर विद्वानों में मतभेद है — परंपरागत तिथि 563–483 ईसा पूर्व है, जबकि कई इतिहासकार लगभग 480–400 ईसा पूर्व मानते हैं।
+description: "गौतम बुद्ध का जीवन: लुंबिनी में जन्म, बोधगया में ज्ञान, सारनाथ का पहला उपदेश और कुशीनगर में महापरिनिर्वाण, तिथियों पर विद्वानों के मतभेद सहित।"
 tags: [buddh, bauddh-dharm, lumbini, bodhgaya, sarnath, kushinagar]
 series: { id: vaidik-se-magadh, order: 24 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Lumbini_pillar_inscription
   - title: "Kushinagar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kushinagar
+  - title: "Lumbini, the Birthplace of the Lord Buddha — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/666
+  - title: "Maha-parinibbana Sutta: Last Days of the Buddha (DN 16) — Access to Insight"
+    url: https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html
 image:
   src: /images/lekh/gautam-buddh.webp
   alt: "लुंबिनी के अशोक स्तंभ पर ब्राह्मी लिपि में खुदा लेख — भूरे बलुआ पत्थर पर अक्षरों की चार पंक्तियाँ, जो बुद्ध के जन्मस्थान पर सम्राट की यात्रा दर्ज करती हैं"

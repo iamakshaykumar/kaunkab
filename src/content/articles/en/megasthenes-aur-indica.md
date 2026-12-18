@@ -1,14 +1,17 @@
 ---
 title: "Megasthenes and 'Indica' — Mauryan India Through the Eyes of a Greek Ambassador"
-seoTitle: "Megasthenes and Indica: Mauryan India"
 era: prachin
 kab: { start: -303, end: -290, circa: true, label: "After about 303 BCE (exact date of the journey uncertain)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Megasthenes", "Chandragupta Maurya", "Seleucus I", "Arrian", "Strabo"]
 kahan: ["Pataliputra (Patna, Bihar)", "Arachosia (Kandahar region)"]
 saar: "The Greek ambassador Megasthenes came to the court of Chandragupta Maurya on behalf of Seleucus I and wrote a work on India called 'Indica'. The original is lost, but fragments survive in quotations by later writers such as Arrian, Strabo and Diodorus — among them the famous description of Pataliputra and the \"seven classes\" of Indian society."
+description: "The Greek envoy Megasthenes came to Chandragupta Maurya's court and wrote 'Indica'. The original is lost; Arrian and Strabo preserve fragments on Pataliputra."
+seoTitle: "Megasthenes and Indica: Greek Account of Mauryan India"
 tags: ["maurya", "chandragupta-maurya", "greek", "foreign-traveller", "pataliputra"]
-series: { id: maurya-samrajya-ki-kahani, order: 6 }
+series: { id: maurya-samrajya-ki-kahani, order: 7 }
 sources:
   - title: "Megasthenes — Wikipedia"
     url: https://en.wikipedia.org/wiki/Megasthenes

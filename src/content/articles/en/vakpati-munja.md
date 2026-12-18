@@ -3,9 +3,13 @@ title: Vakpati Munja — The Paramara King and His War with Tailapa II
 era: madhyakaal
 kab: { start: 972, end: 995, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vakpati Munja", "Siyaka II", "Tailapa II", "Rudraditya", "Bhillama II", "Sindhuraja", "Raja Bhoja", "Merutunga"]
 kahan: ["Malwa", "Dhara (Dhar)", "Ujjain", "Mandu", "Godavari river", "Manyakheta (Malkhed)"]
 saar: "Vakpati Munja was a king of the Paramara dynasty of Malwa who ruled from about 972 CE into the 990s. He fought the Kalachuris, Guhilas, Hunas and Chahamanas and strengthened Paramara power in central India. He was a great patron of poets and a poet himself. His long enmity with the Western Chalukya king Tailapa II ended with his defeat, captivity and death after a campaign across the Godavari."
+seoTitle: "Vakpati Munja: Paramara King, War with Tailapa II"
+description: "Vakpati Munja, Paramara king of Malwa (c. 972 CE to the 990s), fought the Kalachuris, Guhilas, Hunas and Chahamanas. Read of his war with Tailapa II."
 tags: ["paramara", "malwa", "chalukya", "madhya-pradesh", "dynasty", "war"]
 series: { id: harsh-se-tarain, order: 24 }
 sources:

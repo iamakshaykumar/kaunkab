@@ -3,9 +3,12 @@ title: मोतीलाल नेहरू — वकालत के शि�
 era: adhunik
 kab: { start: 1861, end: 1931 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मोतीलाल नेहरू, जवाहरलाल नेहरू, नंदलाल नेहरू, स्वरूप रानी, चित्तरंजन दास, महात्मा गांधी]
 kahan: [आगरा, खेतड़ी, कानपुर, इलाहाबाद, "आनंद भवन, इलाहाबाद", लखनऊ]
 saar: 1861 में जन्मे मोतीलाल नेहरू इलाहाबाद के सबसे सफल वकीलों में थे, जिन्होंने 1900 में आनंद भवन ख़रीदा। जलियाँवाला बाग़ के बाद वे आंदोलन में पूरी तरह उतरे, 1919 और 1928 में कांग्रेस के अध्यक्ष बने और असहयोग आंदोलन में वकालत छोड़कर जेल गए। चित्तरंजन दास के साथ उन्होंने स्वराज पार्टी बनाई, केंद्रीय विधानसभा में विपक्ष का नेतृत्व किया और 1928 की नेहरू रिपोर्ट तैयार करने वाली समिति की अध्यक्षता की। 6 फ़रवरी 1931 को लखनऊ में उनका निधन हुआ।
+description: "मोतीलाल नेहरू (1861–1931): इलाहाबाद के शीर्ष वकील से स्वराज पार्टी के संस्थापक तक, 1919 व 1928 के कांग्रेस अध्यक्ष और नेहरू रिपोर्ट के प्रमुख लेखक।"
 tags: [motilal-nehru, congress, swaraj-party, nehru-report, azadi-andolan, prayagraj]
 series: { id: aazadi-ke-nayak, order: 1 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Nehru_Report
   - title: "Swaraj Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swaraj_Party
+  - title: "All Parties Conference 1928: Report of the Committee to determine the principles of the constitution for India (Nehru Report) — Internet Archive"
+    url: https://archive.org/details/dli.ministry.27585
 image:
   src: /images/lekh/motilal-nehru.webp
   alt: "लगभग 1920 का श्वेत-श्याम चित्र: घनी, ऊपर मुड़ी मूँछों वाले मोतीलाल नेहरू धारीदार कोट, वास्कट और टाई पहने कुर्सी पर बैठे हैं"

@@ -3,11 +3,14 @@ title: मौर्य कला — दीदारगंज यक्षी, �
 era: prachin
 kab: { start: -300, end: -185, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अशोक, डी. बी. स्पूनर, जे. एन. समद्दार, ई. एच. सी. वॉल्श, जॉन इरविन]
 kahan: [पटना (पाटलिपुत्र), दीदारगंज, कुम्हरार, चुनार, रामपुरवा, संकिसा, लौरिया-नंदनगढ़, वैशाली]
 saar: मौर्य काल में भारतीय कला लकड़ी से पत्थर की ओर बढ़ी, और इसकी सबसे बड़ी पहचान बनी पत्थर पर शीशे जैसी चमक, जिसे 'मौर्य पॉलिश' कहा जाता है। अशोक के एक ही पत्थर से बने विशाल स्तंभ और उन पर बैठे सिंह, बैल और हाथी के शीर्ष इस राजकीय कला के श्रेष्ठ उदाहरण हैं। 1917 में पटना के पास गंगा किनारे मिली चँवर-धारिणी दीदारगंज यक्षी इसी चमक के कारण लंबे समय तक मौर्य कला मानी गई, हालाँकि अब कई विद्वान उसे बाद के समय की मानते हैं। यह लेख इन कृतियों, उनकी तकनीक और उनसे जुड़े मतभेदों की कहानी है।
+description: "दीदारगंज यक्षी (1917, पटना) और मौर्य कला: चमकदार पॉलिश वाले अशोक-स्तंभ, पशु-शीर्ष और यक्षी के काल को लेकर विद्वानों की बहस, पूरी जानकारी।"
 tags: [maurya, kala, murtikala, ashok-stambh, yakshi, patna, bihar]
-series: { id: maurya-samrajya-ki-kahani, order: 14 }
+series: { id: maurya-samrajya-ki-kahani, order: 16 }
 sources:
   - title: "Didarganj Yakshi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Didarganj_Yakshi
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Pillars_of_Ashoka
   - title: "Kumhrar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kumhrar
+  - title: "The Didarganj Figurine: A Yakshi or a Ganika? — JSTOR Daily"
+    url: https://daily.jstor.org/the-didarganj-figurine-a-yaksi-or-a-ganika
 image:
   src: /images/lekh/didarganj-yakshi-maurya-kala.webp
   alt: "बिहार संग्रहालय, पटना में रखी चमकदार भूरे बलुआ पत्थर की दीदारगंज यक्षी: गहनों और कमर-वस्त्र से सजी खड़ी स्त्री-मूर्ति, जिसके दाहिने हाथ में कंधे पर टिका चँवर है और बायाँ हाथ टूटा है"

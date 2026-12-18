@@ -3,9 +3,12 @@ title: The Gandhi–Irwin Pact (5 March 1931)
 era: adhunik
 kab: { start: 1931, month: 3, day: 5 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Lord Irwin", "Congress Working Committee", "Tej Bahadur Sapru", "M. R. Jayakar", "Bhagat Singh"]
 kahan: ["Viceroy's House (Delhi)", "Yerwada Jail", "Karachi", "London"]
 saar: "On 5 March 1931 Mahatma Gandhi and the Viceroy Lord Irwin signed the Delhi Pact, known as the Gandhi–Irwin Pact. Congress suspended the Civil Disobedience Movement and agreed to attend the Second Round Table Conference; in return the government agreed to release non-violent political prisoners, allow salt-making in coastal areas and withdraw repressive ordinances."
+description: "In the Gandhi–Irwin Pact (5 March 1931) Congress paused Civil Disobedience and joined the Round Table Conference; the government freed non-violent prisoners."
 tags: ["freedom-struggle", "gandhi", "congress", "satyagraha", "british-rule", "diplomacy"]
 series: { id: azadi-ki-raah, order: 18 }
 sources:

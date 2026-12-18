@@ -4,9 +4,12 @@ seoTitle: "Chaitanya Mahaprabhu (1486–1534): Sankirtan"
 era: madhyakaal
 kab: { start: 1486, end: 1534 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chaitanya Mahaprabhu (Vishvambhar Mishra, Nimai)", "Jagannath Mishra", "Shachidevi", "Nityananda", "Ishvara Puri", "Keshava Bharati", "Prataparudra", "Rupa Goswami", "Sanatana Goswami"]
 kahan: ["Navadvip (Bengal)", "Gaya", "Katwa", "Puri (Odisha)", "Vrindavan"]
 saar: "Born in Navadvip in 1486, Chaitanya Mahaprabhu made the collective singing of Krishna's name — sankirtan — the centre of devotion and laid the foundation of the Gaudiya Vaishnava tradition. After taking sannyasa he lived in Puri, where he died in 1534; his disciples made Vrindavan a major centre of Krishna devotion."
+description: "Chaitanya Mahaprabhu (1486-1534) made sankirtan of Krishna's name central to devotion and founded the Gaudiya Vaishnava tradition, from Navadvip to Puri."
 tags: ["bhakti", "vaishnava", "gaudiya-vaishnava", "bengal", "kirtan", "odisha"]
 series: { id: bhakti-aur-sufi, order: 35 }
 sources:

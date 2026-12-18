@@ -3,9 +3,12 @@ title: The Bhoodan Movement (1951)
 era: adhunik
 kab: { start: 1951, month: 4, day: 18 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Acharya Vinoba Bhave", "Vedire Ramachandra Reddy", "Jayaprakash Narayan"]
 kahan: ["Pochampally (Nalgonda, Telangana)", "Mangroth (Uttar Pradesh)", "Bihar", "Paunar (Wardha)"]
 saar: "On 18 April 1951, at the request of landless Dalit families in the village of Pochampally in Telangana, the landlord Vedire Ramachandra Reddy offered to donate 100 acres of land to Vinoba Bhave. The Bhoodan movement began here, in which Vinoba walked from village to village and asked big landowners to give land voluntarily for the landless."
+description: "On 18 April 1951, Vinoba Bhave received a gift of 100 acres at Pochampalli, starting the Bhoodan movement. Read about his padayatra and its results."
 tags: ["independent-india", "bhoodan", "vinoba-bhave", "gramdan", "sarvodaya", "land-reform"]
 series: { id: naye-bharat-ka-nirman, order: 17 }
 sources:

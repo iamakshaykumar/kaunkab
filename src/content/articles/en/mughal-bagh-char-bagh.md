@@ -3,11 +3,15 @@ title: "Mughal Gardens — The Story of the Charbagh from Babur's Aram Bagh to S
 era: madhyakaal
 kab: { start: 1526, end: 1642, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Babur", "Akbar", "Jahangir", "Nur Jahan", "Shah Jahan", "Asaf Khan", "Ali Mardan Khan"]
 kahan: ["Agra", "Kabul", "Delhi", "Srinagar", "Lahore", "Pinjore"]
 saar: "The charbagh — a garden divided into four parts and laid out with channels and walkways — is a Persian tradition that came to India with the Mughal emperor Babur. The Aram Bagh on the bank of the Yamuna at Agra is regarded as the oldest Mughal charbagh in India. Later the style reached its peak at Humayun's Tomb, the Taj Mahal, the Shalimar and Nishat gardens of Kashmir and the Shalimar Gardens of Lahore. Water, shady trees and geometric planning are the hallmarks of these gardens."
+description: "Mughal gardens and the charbagh layout: from Babur's Aram Bagh in Agra to Humayun's Tomb, the Taj Mahal and the Shalimar gardens of Kashmir and Lahore."
+seoTitle: "Mughal Gardens and the Charbagh: Babur to Shalimar"
 tags: ["mughal", "charbagh", "garden", "architecture", "babur", "jahangir", "shahjahan", "kashmir"]
-series: { id: mughal-samrajya-ka-uday, order: 14 }
+series: { id: mughal-samrajya-ka-uday, order: 15 }
 sources:
   - title: "Charbagh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Charbagh
@@ -21,6 +25,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Shalimar_Gardens,_Lahore
   - title: "Nishat Bagh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nishat_Bagh
+  - title: "The Babur-nama in English (Memoirs of Babur), trans. A. S. Beveridge — Internet Archive"
+    url: https://archive.org/details/baburnamainengli01babuuoft
+  - title: "Fort and Shalamar Gardens in Lahore — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/171
+  - title: "Humayun's Tomb, Delhi — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/232
 image:
   src: /images/lekh/mughal-bagh-char-bagh.webp
   alt: "Shalimar Bagh in Srinagar: a fountain in the central stone channel, water falling over a stepped cascade in front, green lawns, shrubs and tall chinar trees on both sides, and a pavilion with green roofs at the back"

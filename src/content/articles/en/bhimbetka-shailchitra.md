@@ -4,9 +4,12 @@ seoTitle: "Bhimbetka Rock Shelters: Prehistoric Paintings"
 era: prachin
 kab: { start: -10000, circa: true, label: "c. 10,000 BCE (oldest paintings, Mesolithic) to the historical period; human habitation is much older still" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishnu Shridhar Wakankar", "W. Kincaid"]
 kahan: ["Bhimbetka (Raisen district, Madhya Pradesh)", "Ratapani Wildlife Sanctuary", "Vindhya range"]
 saar: "The hundreds of rock shelters of Bhimbetka, spread across the Vindhya hills near Bhopal in Madhya Pradesh, hold paintings thousands of years old — hunting, dancing, animals and horse riders. In 1957 V. S. Wakankar recognised their prehistoric importance, and in 2003 the site became a UNESCO World Heritage Site."
+description: "The rock shelters of Bhimbetka near Bhopal hold ancient paintings of hunts, dances and animals. Wakankar identified them in 1957; UNESCO listed them in 2003."
 tags: ["rock-art", "prehistoric", "madhya-pradesh", "world-heritage", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 2 }
 sources:

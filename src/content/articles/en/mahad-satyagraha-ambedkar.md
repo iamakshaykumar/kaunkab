@@ -3,9 +3,12 @@ title: "The Mahad Satyagraha and Dr. Ambedkar (1927)"
 era: adhunik
 kab: { start: 1927, end: 1937, month: 3, day: 20 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Bhimrao Ambedkar", "Surendranath Tipnis", "Gangadhar Neelkanth Sahasrabuddhe", "Anant Vinayak Chitre"]
 kahan: ["Mahad (Raigad, Maharashtra)", "Chavdar Tank"]
 saar: "On 20 March 1927, Dr. Bhimrao Ambedkar drank water from the public Chavdar Tank at Mahad and claimed equal rights for the communities regarded as untouchable. On 25 December 1927 the Manusmriti was symbolically burned during the same movement."
+description: "On 20 March 1927 Dr. Ambedkar drank from Mahad's Chavdar Tank to claim equal rights for the so-called untouchables. The Manusmriti was burned that December."
 tags: ["social-reform", "ambedkar", "satyagraha", "dalit-movement"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 57 }
 sources:

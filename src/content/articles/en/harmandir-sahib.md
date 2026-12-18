@@ -3,9 +3,13 @@ title: "Sri Harmandir Sahib, Amritsar — The Story of Its Building, Destruction
 era: madhyakaal
 kab: { start: 1577, end: 1830 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Ram Das", "Guru Arjan Dev", "Baba Buddha", "Guru Hargobind", "Baba Deep Singh", "Ahmad Shah Abdali", "Jassa Singh Ahluwalia", "Maharaja Ranjit Singh"]
 kahan: ["Amritsar", "Ramdaspur (Amritsar)", "Akal Takht", "Lahore", "Punjab"]
 saar: "Sri Harmandir Sahib in Amritsar is the holiest site of Sikhism. Guru Ram Das had the pool dug here, and Guru Arjan Dev built a temple in its middle and installed the Adi Granth in 1604. In the eighteenth century it was desecrated and destroyed several times, the most serious being Ahmad Shah Abdali's blowing it up with gunpowder in 1762. The Sikh misls rebuilt it from 1764, and Maharaja Ranjit Singh had it covered in gold in the early nineteenth century, after which it came to be called the 'Golden Temple'."
+description: "Amritsar's Harmandir Sahib is the holiest Sikh shrine. The Adi Granth was installed in 1604; Abdali blew it up in 1762, and Ranjit Singh later gilded it."
+seoTitle: "Harmandir Sahib (Golden Temple): Building and History"
 tags: ["sikh", "harmandir-sahib", "golden-temple", "amritsar", "guru-arjan", "ranjit-singh", "punjab"]
 series: { id: sikh-itihas, order: 4 }
 sources:

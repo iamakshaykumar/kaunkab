@@ -3,11 +3,15 @@ title: Rani Karnavati — The 1535 Siege of Chittor and the Rakhi Story
 era: madhyakaal
 kab: { start: 1528, end: 1535, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Karnavati", "Rana Sanga", "Vikramaditya", "Udai Singh II", "Bahadur Shah (Gujarat)", "Humayun", "Rumi Khan"]
 kahan: ["Chittorgarh", "Bundi", "Ranthambore", "Mandsaur", "Mandu", "Gujarat"]
 saar: "Rani Karnavati was a Hada princess of Bundi and a queen of Rana Sanga of Mewar. After Sanga's death she ran Mewar as guardian of her young son Vikramaditya. In 1535 Sultan Bahadur Shah of Gujarat besieged and captured Chittor, and on 8 March 1535 Karnavati performed jauhar along with the women of the fort. The story of her sending a rakhi to Humayun is very popular, but historians point out that it is not mentioned in contemporary sources."
+description: "Rani Karnavati ran Mewar after Sanga and performed jauhar on 8 March 1535 as Bahadur Shah took Chittor. The Humayun rakhi tale is not in contemporary sources."
+seoTitle: "Rani Karnavati: Chittor Siege 1535 and the Rakhi Story"
 tags: ["mewar", "chittorgarh", "rajput", "women", "humayun", "rajasthan"]
-series: { id: mughal-samrajya-ka-uday, order: 16 }
+series: { id: mughal-samrajya-ka-uday, order: 17 }
 sources:
   - title: "Rani Karnavati — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rani_Karnavati

@@ -3,9 +3,12 @@ title: The Jagannath Temple of Puri and the Rath Yatra
 era: madhyakaal
 kab: { start: 1112, circa: true, label: "12th century (present temple)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Anantavarman Chodaganga", "Anangabhima Deva III", "Gajapati kings", "Chaitanya Mahaprabhu"]
 kahan: ["Puri (Odisha)", "Gundicha Temple"]
 saar: "The Jagannath Temple of Puri on the coast of Odisha, whose present form began to be built in the twelfth century under the Eastern Ganga king Anantavarman Chodaganga, is among the most famous pilgrimage sites in India. Its wooden idols, huge kitchen and the Rath Yatra held every year make it unique."
+description: "Puri's Jagannath Temple began rising in the 12th century under the Eastern Ganga king Anantavarman Chodaganga. Wooden deities and the Rath Yatra define it."
 tags: ["temple", "odisha", "architecture", "eastern-india", "festival", "vaishnava"]
 series: { id: mandir-sthapatya, order: 18 }
 sources:

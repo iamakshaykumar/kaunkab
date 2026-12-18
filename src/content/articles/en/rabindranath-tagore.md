@@ -4,9 +4,12 @@ seoTitle: "Rabindranath Tagore: Gitanjali and Nobel Prize"
 era: adhunik
 kab: { start: 1861, end: 1941, month: 5, day: 7 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rabindranath Tagore", "Debendranath Tagore", "W. B. Yeats", "William Rothenstein", "Mahatma Gandhi"]
 kahan: ["Jorasanko, Calcutta", "Santiniketan", "Sriniketan", "London", "Stockholm"]
 saar: "Poet, composer, playwright, painter and educator Rabindranath Tagore (1861–1941) became the first non-European to win the Nobel Prize in Literature, in 1913. The honour came mainly for the English translation of his Gitanjali (1912). In 1901 he started an experimental school at Santiniketan, which later became Visva-Bharati University. The national anthems of both India and Bangladesh are his compositions."
+description: "Rabindranath Tagore (1861-1941) was the first non-European to win the Literature Nobel (1913), for the English Gitanjali. He began Santiniketan school in 1901."
 tags: ["literature", "nobel-prize", "education", "bengal", "indian-renaissance"]
 series: { id: vigyan-kala-aur-khel, order: 2 }
 sources:

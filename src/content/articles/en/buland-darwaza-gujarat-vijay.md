@@ -3,11 +3,15 @@ title: Buland Darwaza — Akbar's Conquest of Gujarat and the Great Gate of Fate
 era: madhyakaal
 kab: { start: 1572, end: 1601, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Muzaffar Shah III", "Itimad Khan", "Mirza Aziz Koka (Khan-i-Azam)", "Muhammad Husain Mirza", "Shaikh Salim Chishti"]
 kahan: ["Fatehpur Sikri", "Ahmedabad", "Surat", "Cambay (Khambhat)", "Sarnal", "Agra"]
 saar: "In 1572–73 Akbar conquered the Sultanate of Gujarat, giving the Mughal empire access to sea ports and rich trade. His rapid ride from Agra to Ahmedabad in 1573 to crush a rebellion is a famous episode of Mughal history. In memory of this victory the Buland Darwaza was built as the southern gate of the Jama Masjid at Fatehpur Sikri, about 54 metres high from the ground. One of its inscriptions also mentions the Deccan victory of 1601, so scholars discuss when exactly it was built."
+description: "Akbar conquered Gujarat in 1572-73, and the Buland Darwaza at Fatehpur Sikri commemorates it. Read about the campaign and the great gate."
+seoTitle: "Buland Darwaza and Akbar's Conquest of Gujarat (1572-73)"
 tags: ["mughal", "akbar", "gujarat", "fatehpursikri", "architecture", "uttar-pradesh"]
-series: { id: mughal-samrajya-ka-uday, order: 24 }
+series: { id: mughal-samrajya-ka-uday, order: 25 }
 sources:
   - title: "Buland Darwaza — Wikipedia"
     url: https://en.wikipedia.org/wiki/Buland_Darwaza

@@ -3,9 +3,13 @@ title: "The Avanti Mahajanapada — Ujjayini, Chanda Pradyota and the Road to th
 era: prachin
 kab: { start: -600, end: -400, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chanda Pradyota", "Udayana", "Vasavadatta", "Jivaka", "Mahakatyayana (Mahakaccana)", "Shishunaga", "Ashoka"]
 kahan: ["Ujjayini", "Mahishmati", "Vidisha", "Kaushambi", "Pratishthana", "Rajagriha"]
 saar: "Avanti was a powerful Mahajanapada spread over today's Malwa region, with Ujjayini on the Shipra river as its main capital. Its king Chanda Pradyota, a contemporary of the Buddha, is famous for his fierce temper and for the stories linked with King Udayana of Vatsa. Ujjayini lay on the trade route linking north India with the Deccan. Around the fourth century BCE Shishunaga's Magadha conquered Avanti, and later, in the Mauryan period, it became the capital of the western province."
+description: "Avanti was a powerful Mahajanapada in Malwa with its capital at Ujjayini on the Shipra. Read about Chanda Pradyota, a contemporary of the Buddha."
+seoTitle: "Avanti Mahajanapada: Ujjayini and Chanda Pradyota"
 tags: ["mahajanapada", "avanti", "ujjain", "malwa", "chanda-pradyota", "madhya-pradesh", "trade-routes"]
 series: { id: vaidik-se-magadh, order: 17 }
 sources:

@@ -3,9 +3,12 @@ title: "T20 World Cup 2007 — When a Young India Won the First Title"
 era: adhunik
 kab: { start: 2007, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahendra Singh Dhoni", "Gautam Gambhir", "Yuvraj Singh", "Irfan Pathan", "R. P. Singh", "Joginder Sharma", "S. Sreesanth", "Misbah-ul-Haq", "Shoaib Malik"]
 kahan: ["Johannesburg (Wanderers Stadium)", "Durban (Kingsmead)", "Cape Town", "South Africa"]
 saar: "The first ICC World Twenty20 was held in South Africa in September 2007. New captain Mahendra Singh Dhoni's young Indian team won the title by beating Pakistan by 5 runs in the final at Johannesburg on 24 September. Yuvraj Singh's six sixes in an over and Sreesanth's catch off Joginder Sharma in the last over became the tournament's lasting images. The win lifted the popularity of T20 cricket in India to a new height."
+description: "India won the first T20 World Cup in 2007, beating Pakistan by 5 runs in the Johannesburg final under Dhoni. Yuvraj's six sixes were the highlight."
 tags: ["cricket", "sport", "dhoni", "pakistan", "south-africa", "2007"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 10 }
 sources:

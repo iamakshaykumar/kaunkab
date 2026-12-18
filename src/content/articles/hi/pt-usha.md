@@ -3,9 +3,12 @@ title: पी. टी. उषा — 'पय्योली एक्सप्�
 era: adhunik
 kab: { start: 1964, month: 6, day: 27, label: "जन्म 27 जून 1964" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [पी. टी. उषा, ओ. एम. नांबियार, नवाल अल मुतवक्किल, क्रिस्टियाना कोजोकारू, टिंटू लूका]
 kahan: [कूथाली, पय्योली, कन्नूर, लॉस एंजिलिस, जकार्ता, सियोल, किनालूर]
 saar: केरल के कोझिकोड ज़िले की पिलावुल्लाकांडी थेक्केपरम्बिल उषा भारतीय एथलेटिक्स का सबसे जाना-पहचाना नाम हैं। 1984 के लॉस एंजिलिस ओलंपिक की 400 मीटर बाधा दौड़ के फ़ाइनल में वे सेकंड के सौवें हिस्से से कांस्य पदक से चूक गईं, पर यह दौड़ भारतीय खेल इतिहास की सबसे यादगार घटनाओं में गिनी जाती है। 1985 की जकार्ता एशियाई चैंपियनशिप में पाँच स्वर्ण और 1986 के सियोल एशियाई खेलों में चार स्वर्ण जीतकर वे एशिया की सर्वश्रेष्ठ धाविकाओं में रहीं। 2000 में संन्यास के बाद उन्होंने उषा स्कूल ऑफ़ एथलेटिक्स बनाया, और 2022 में वे राज्यसभा सदस्य तथा भारतीय ओलंपिक संघ की पहली महिला अध्यक्ष बनीं।
+seoTitle: "पी. टी. उषा: पय्योली एक्सप्रेस और 1984 का ओलंपिक"
 description: "पी. टी. उषा की कहानी: पय्योली से लॉस एंजिलिस 1984 तक, 0.01 सेकंड से छूटा पदक, एशियाई खेलों के स्वर्ण और भारतीय ओलंपिक संघ की अध्यक्षता।"
 tags: [pt-usha, athletics, olympic, asian-games, kerala, mahila, khel, jeevani]
 series: { id: vigyan-kala-aur-khel, order: 44 }
@@ -16,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Athletics_at_the_1984_Summer_Olympics_%E2%80%93_Women%27s_400_metres_hurdles
   - title: "Usha School of Athletics — Wikipedia"
     url: https://en.wikipedia.org/wiki/Usha_School_of_Athletics
+  - title: "P. T. Usha — Olympedia"
+    url: https://www.olympedia.org/athletes/71368
+  - title: "400 metres Hurdles, Women, Los Angeles 1984 — Olympedia"
+    url: https://www.olympedia.org/results/63108
 image:
   src: /images/lekh/pt-usha.webp
   alt: "2020 के बीबीसी इंडियन स्पोर्ट्सवुमन ऑफ़ द ईयर समारोह के मंच पर सफ़ेद-सुनहरी कुर्ती पहने मुस्कुराती पी. टी. उषा, दो अतिथियों से लाइफ़टाइम अचीवमेंट सम्मान का फ़्रेम किया हुआ प्रमाणपत्र लेते हुए; पीछे रंगीन स्क्रीन पर कार्यक्रम का नाम"

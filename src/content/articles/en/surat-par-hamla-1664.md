@@ -3,9 +3,12 @@ title: "Shivaji's Raids on Surat — 1664 and 1670"
 era: madhyakaal
 kab: { start: 1664, end: 1670, month: 1 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shivaji", "Inayat Khan", "Virji Vora", "George Oxenden", "Shaista Khan", "Daud Khan", "Aurangzeb"]
 kahan: ["Surat", "Gujarat", "Vani-Dindori (Nashik)", "Rajgad", "Pune"]
 saar: "In the seventeenth century Surat was the richest port of the Mughal Empire, from which Hajj pilgrims sailed and where European companies had their factories. In January 1664 Shivaji suddenly descended on Surat and extracted wealth from the city for several days, while the Mughal governor Inayat Khan hid in the castle. In October 1670 he raided Surat a second time and on the way back defeated a Mughal army at Vani-Dindori. Historians see these raids as economic warfare against the Mughals, but also record that they caused heavy losses to the ordinary residents and merchants of Surat."
+description: "Shivaji's raids on Surat: the January 1664 sack of the Mughals' richest port and the second raid of October 1670, with the causes, events and consequences."
 tags: ["maratha", "shivaji", "surat", "mughal", "aurangzeb", "gujarat", "trade"]
 series: { id: maratha-shakti, order: 7 }
 sources:
@@ -15,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Shivaji
   - title: "History of Surat — Wikipedia"
     url: https://en.wikipedia.org/wiki/History_of_Surat
+  - title: "James Grant Duff, History of the Mahrattas, vol. 1, ch. 6 (1662-1667) — ibiblio"
+    url: https://www.ibiblio.org/britishraj/Duff1/chapter06.html
+  - title: "Jadunath Sarkar, Shivaji and His Times"
 image:
   src: /images/lekh/surat-par-hamla-1664.webp
   alt: "A Dutch oil painting of about 1670: a view of the harbour of Surat, with English and Dutch ships fighting on the water, the walled city in the distance and local people and cattle in the foreground"

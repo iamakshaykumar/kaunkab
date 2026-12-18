@@ -3,9 +3,13 @@ title: "The Battle of Swally and the English Factory at Surat — The First Engl
 era: madhyakaal
 kab: { start: 1612, month: 11, day: 29 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Captain Thomas Best", "Nuno da Cunha", "Jahangir", "Thomas Aldworth", "Nicholas Downton", "Sir Thomas Roe"]
 kahan: ["Suvali (Swally)", "Surat", "Tapti river", "Gujarat", "Bombay"]
 saar: "In November 1612, in the sea off Suvali (Swally) near Surat, two English ships under Captain Thomas Best defeated a large Portuguese fleet. This victory made the Mughal officials and Emperor Jahangir more favourable to the English, and in 1613 the first permanent factory of the English East India Company was established at Surat. Surat remained the company's main centre in western India until 1687, after which the headquarters moved to Bombay."
+description: "In November 1612 two English ships under Thomas Best beat a Portuguese fleet off Swally near Surat; in 1613 the English opened their first factory there."
+seoTitle: "Battle of Swally (1612) and the English Factory at Surat"
 tags: ["east-india-company", "surat", "portuguese", "navy", "gujarat", "company-raj", "battle"]
 series: { id: company-raj, order: 4 }
 sources:

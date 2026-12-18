@@ -4,10 +4,12 @@ seoTitle: "Ayodhya Dispute: Babri Demolition to Ram Temple"
 era: adhunik
 kab: { start: 1992, end: 2024, month: 12, day: 6, label: "6 December 1992 – 22 January 2024" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["L. K. Advani", "Kalyan Singh", "P. V. Narasimha Rao", "Justice M. S. Liberhan", "Ranjan Gogoi", "Narendra Modi"]
 kahan: ["Ayodhya (Uttar Pradesh)", "Faizabad", "Lucknow", "Dhannipur (Ayodhya district)", "New Delhi"]
 saar: "Many Hindus believe that the land in Ayodhya on which the 16th-century Babri Masjid stood is the birthplace of Lord Rama; it was the subject of a legal and political dispute for decades. On 6 December 1992 a crowd of kar sevaks demolished the mosque, after which riots broke out in the country. On 9 November 2019 a five-judge bench of the Supreme Court unanimously ordered that the disputed 2.77 acres be given to a trust for building a temple and that a separate 5 acres be given for a mosque. On 22 January 2024 the consecration (pran-pratishtha) of Ram Lalla took place in the new Ram temple."
-description: "The Ayodhya dispute: the Babri Masjid demolition of 6 December 1992, the Supreme Court verdict of 9 November 2019, and the consecration of 22 January 2024."
+description: "The Ayodhya dispute: Babri Masjid fell on 6 December 1992, the Supreme Court ruled on 9 November 2019, and the Ram temple was consecrated on 22 January 2024."
 tags: ["ayodhya", "babri-masjid", "ram-janmabhoomi", "supreme-court", "ram-temple", "independent-india"]
 series: { id: badalta-bharat, order: 31 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Satavahana Dynasty: First Deccan Empire"
 era: prachin
 kab: { start: -100, end: 225, circa: true, label: "c. 1st century BCE to early 3rd century CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Simuka", "Satakarni I", "Nayanika", "Gautamiputra Satakarni", "Gautami Balashri", "Vasishthiputra Pulumavi", "Yajna Sri Satakarni"]
 kahan: ["Pratishthana (Paithan)", "Nashik", "Naneghat", "Amaravati", "Karla"]
 saar: "The Satavahanas were the first major dynasty to build an empire in the Deccan (the plateau of southern India). Rulers such as Gautamiputra Satakarni defeated the Shakas, and trade, Buddhist cave monasteries and Prakrit literature flourished in this age."
+description: "The Satavahanas were the Deccan's first great empire. Gautamiputra Satakarni defeated the Shakas, and trade, Buddhist caves and Prakrit literature flourished."
 tags: ["empire", "south-india", "deccan", "satavahana"]
 series: { id: maurya-se-gupta, order: 6 }
 sources:

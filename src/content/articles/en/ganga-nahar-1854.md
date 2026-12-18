@@ -3,9 +3,13 @@ title: "The Ganges Canal, 1854 — Proby Cautley and the Irrigation of the Doab"
 era: adhunik
 kab: { start: 1842, end: 1854 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Proby Cautley", "James Thomason", "Lord Hardinge", "Lord Dalhousie", "Hugh Falconer"]
 kahan: ["Haridwar", "Roorkee", "Solani river", "Ganga-Yamuna Doab", "Aligarh", "Kanpur", "Etawah"]
 saar: "After the Agra famine of 1837–38, the British engineer Proby Cautley planned to draw water from the Ganga at Haridwar and carry it to the dry fields of the Ganga-Yamuna Doab. Digging began in April 1842 and the Ganges Canal was formally opened on 8 April 1854. The aqueduct over the Solani river near Roorkee was its greatest engineering achievement. A college was set up at Roorkee to train engineers for this canal; today it is IIT Roorkee."
+description: "The Ganges Canal, planned by Proby Cautley after the 1837–38 famine, opened on 8 April 1854 and irrigated the Doab. It led to Roorkee college, now IIT Roorkee."
+seoTitle: "Ganges Canal 1854: Proby Cautley and the Doab"
 tags: ["canal", "irrigation", "ganga", "roorkee", "haridwar", "uttar-pradesh", "uttarakhand", "engineering"]
 series: { id: company-raj, order: 39 }
 sources:

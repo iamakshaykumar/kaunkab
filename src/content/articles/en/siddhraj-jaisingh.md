@@ -4,9 +4,12 @@ seoTitle: "Siddharaja Jayasimha (r. 1092–1142) of Gujarat"
 era: madhyakaal
 kab: { start: 1092, end: 1142, circa: true, label: "Reign c. 1092–1142 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Siddharaja Jayasimha", "Karna", "Mayanalla Devi", "Hemachandra", "Khengar", "Kumarapala"]
 kahan: ["Anahilavada Patan (Gujarat)", "Siddhapur", "Dhara", "Saurashtra"]
 saar: "The Chaulukya (Solanki) king Siddharaja Jayasimha ruled Gujarat from about 1092 to 1142 CE. He conquered Dhara, the capital of the Paramaras of Malwa, defeated Khengar, the king of Saurashtra, and had grand structures built, such as the Sahasralinga Lake at Patan and the Rudra Mahalaya at Siddhapur. The Jain scholar Hemachandra composed the famous grammar 'Siddha-Hema-Shabdanushasana' in his name."
+description: "The Chaulukya king Siddharaja Jayasimha ruled Gujarat c. 1092-1142 CE, conquered Dhara, built the Sahasralinga Lake at Patan and inspired Hemachandra's grammar."
 tags: ["dynasty", "chaulukya", "solanki", "gujarat", "rajput", "jainism"]
 series: { id: harsh-se-tarain, order: 30 }
 sources:

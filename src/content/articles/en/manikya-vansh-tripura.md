@@ -3,9 +3,13 @@ title: "The Manikya Dynasty of Tripura — The Rajmala and Five Hundred Years of
 era: madhyakaal
 kab: { start: 1400, end: 1949, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maha Manikya", "Dharma Manikya I", "Ratna Manikya I", "Dhanya Manikya", "Vijaya Manikya II", "Bir Chandra Manikya", "Rabindranath Tagore", "Kanchan Prabha Devi"]
 kahan: ["Tripura", "Udaipur (Rangamati)", "Agartala", "Kailashahar", "Chittagong"]
 saar: "The Manikya dynasty ruled Tripura from about 1400 to 1949, making it one of the longest-lasting dynasties in India. The dynasty's court history, the 'Rajmala', was written in Bengali verse, and its first part was composed in the 15th century under Dharma Manikya I. In the sixteenth century the kingdom stretched from the Garo Hills to the Bay of Bengal; later it came under the influence of the Mughals and then the British. In 1949 Queen Kanchan Prabha Devi signed the agreement merging Tripura with India."
+description: "The Manikya dynasty ruled Tripura from about 1400 to 1949. Its kings, the Rajmala chronicle, ties with Mughals and British, and the 1949 merger with India."
+seoTitle: "Manikya Dynasty of Tripura: History, Rulers, Rajmala"
 tags: ["tripura", "manikya", "rajmala", "agartala", "northeast", "dynasty"]
 series: { id: kshetriya-shaktiyan, order: 14 }
 sources:
@@ -19,6 +23,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ratna_Manikya_I
   - title: "Ujjayanta Palace — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ujjayanta_Palace
+  - title: "Tripura — Banglapedia"
+    url: https://en.banglapedia.org/index.php/Tripura
+  - title: "Sri Rajmala, Vol. 1 (ed. Kaliprasanna Sen Vidyabhushan, 1929) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.303440
 image:
   src: /images/lekh/manikya-vansh-tripura.webp
   alt: "The white Ujjayanta Palace in Agartala with a dome at its centre; in front a long water channel reflecting the palace, with palm trees and gardens on both sides"

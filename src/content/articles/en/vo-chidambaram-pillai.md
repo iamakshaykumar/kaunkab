@@ -4,6 +4,8 @@ seoTitle: "V. O. Chidambaram Pillai and Swadeshi Shipping"
 era: adhunik
 kab: { start: 1906, end: 1912, month: 10, day: 16, label: "16 October 1906 (founding of the company); life 1872–1936" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["V. O. Chidambaram Pillai", "Subramania Siva", "Subramania Bharati", "Bipin Chandra Pal", "Vanchinathan"]
 kahan: ["Ottapidaram (Tirunelveli)", "Tuticorin (Thoothukudi)", "Colombo", "Tirunelveli", "Maniyachi", "Coimbatore jail", "Kannanur jail", "Madras"]
 saar: "Born on 5 September 1872 at Ottapidaram in Tamil Nadu, the lawyer V. O. Chidambaram Pillai founded the 'Swadeshi Steam Navigation Company' in October 1906 and challenged the British shipping company's monopoly between Tuticorin and Colombo. After the Coral Mill strike of 1908 he was tried for sedition and sentenced to two life terms, which were reduced on appeal. In jail he was made to pull an oil press. He is remembered as 'Kappalottiya Thamizhan' — the Tamil who sailed the ship."
@@ -17,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Swadeshi_Steam_Navigation_Company
   - title: "V.O. Chidambaranar Port Authority — Wikipedia"
     url: https://en.wikipedia.org/wiki/V.O._Chidambaranar_Port_Authority
+  - title: "V O Chidambaram Pillai's Swadeshi Dream: Full Steam Ahead — Live History India"
+    url: https://www.livehistoryindia.com/story/history-daily/vo-chidambaram-pillai
 image:
   src: /images/lekh/vo-chidambaram-pillai.webp
   alt: "An old black-and-white portrait of V. O. Chidambaram Pillai (1919): a striped turban, a thick moustache, a closed-collar coat and a stole over the shoulder"

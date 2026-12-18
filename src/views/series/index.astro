@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import ProgressCount from '../../components/ProgressCount.astro';
 import { getSeriesArticles, getSeriesList, slugOf } from '../../lib/content';
-import { findImage } from '../../lib/images';
+import { findImage, smallSrcset } from '../../lib/images';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
 
 const lang = langFromUrl(Astro.url);
@@ -24,7 +24,7 @@ const pageDesc = s("एक के बाद एक पढ़ने के लि
   <div class="container list">
     {list.map(({ s, id, img, items }) => (
       <a class="row" href={L(`/series/${id}/`)}>
-        <div class="media">{img && <img src={img} alt="" width="1200" height="675" loading="lazy" />}</div>
+        <div class="media">{img && <img src={img} srcset={smallSrcset(img, 1200)} sizes="(max-width: 700px) 100vw, 400px" alt="" width="1200" height="675" loading="lazy" />}</div>
         <div class="body">
           <p class="kicker">{s.data.order ? `${pick(lang)("शृंखला", "Series")} ${s.data.order} · ` : ""}{items.length} {pick(lang)("भाग", "parts")}</p>
           <h2>{s.data.title}</h2>

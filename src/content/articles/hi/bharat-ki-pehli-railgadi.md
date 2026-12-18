@@ -4,6 +4,8 @@ seoTitle: "भारत की पहली रेलगाड़ी कब च�
 era: adhunik
 kab: { start: 1853, month: 4, day: 16 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [लॉर्ड डलहौज़ी, ग्रेट इंडियन पेनिनसुला रेलवे]
 kahan: [बोरी बंदर (मुंबई), ठाणे]

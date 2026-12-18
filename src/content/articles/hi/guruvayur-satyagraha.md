@@ -3,9 +3,12 @@ title: गुरुवायूर सत्याग्रह (1931–32) — �
 era: adhunik
 kab: { start: 1931, end: 1932, month: 11, day: 1 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [के. केलप्पन, ए. के. गोपालन, पी. कृष्ण पिल्लई, मन्नत्तु पद्मनाभन, महात्मा गांधी, ज़मोरिन (सामूतिरी)]
 kahan: [गुरुवायूर, "पोन्नानी तालुका, मालाबार", कोझिकोड, त्रावणकोर]
 saar: 1931–32 में मालाबार के गुरुवायूर श्रीकृष्ण मंदिर में तथाकथित 'अवर्ण' और दलित हिंदुओं के प्रवेश के लिए सत्याग्रह हुआ, जिसका नेतृत्व 'केरल गांधी' के. केलप्पन ने किया। सितंबर 1932 में केलप्पन ने आमरण अनशन शुरू किया, जो गांधीजी के अनुरोध पर 2 अक्टूबर 1932 को समाप्त हुआ। इसके बाद पोन्नानी तालुका में हुए जनमत-संग्रह में बहुमत ने सभी जातियों के मंदिर प्रवेश का समर्थन किया। मंदिर के द्वार अंततः 1947 में मद्रास प्रांत के मंदिर प्रवेश क़ानून के बाद सबके लिए खुले।
+description: "गुरुवायूर सत्याग्रह (1931–32): के. केलप्पन के नेतृत्व में अवर्ण हिंदुओं के मंदिर-प्रवेश का आंदोलन, उपवास, जनमत-संग्रह और 1947 में मंदिर का सबके लिए खुलना।"
 tags: [guruvayur, temple-entry, kelappan, satyagraha, kerala, malabar, social-reform]
 series: { id: azadi-ki-raah, order: 34 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Temple_Entry_Proclamation
   - title: "A. K. Gopalan — Wikipedia"
     url: https://en.wikipedia.org/wiki/A._K._Gopalan
+  - title: "Mahatma Gandhi and the Guruvayur struggle — Onmanorama"
+    url: https://www.onmanorama.com/news/keralaspora/2026/05/17/guruvayur-temple-dalit-entry-mahatma-gandhi.html
 image:
   src: /images/lekh/guruvayur-satyagraha.webp
   alt: "गुरुवायूर श्रीकृष्ण मंदिर का बाहरी दृश्य: नारंगी-लाल चारदीवारी के पीछे लाल खपरैल वाली ढलवाँ छतें और उन पर सुनहरे कलश, ऊपर नीला आसमान और सामने सड़क पर चलता एक व्यक्ति"

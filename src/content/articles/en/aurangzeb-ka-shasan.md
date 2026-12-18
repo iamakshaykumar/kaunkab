@@ -3,9 +3,12 @@ title: "The Reign of Aurangzeb (1658–1707)"
 era: madhyakaal
 kab: { start: 1658, end: 1707 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aurangzeb", "Shah Jahan", "Dara Shikoh", "Prince Akbar", "Chhatrapati Sambhaji"]
 kahan: ["Dharmat", "Samugarh", "Agra", "Delhi", "Aurangabad", "Bijapur", "Golconda", "Khuldabad"]
 saar: "After defeating his brothers in a bloody war of succession, Aurangzeb became Mughal emperor in 1658 and ruled for about fifty years. Under him the empire reached its greatest extent, but the long Deccan wars, rebellions and controversial religious policies also weakened its foundations."
+description: "Aurangzeb ruled the Mughal Empire from 1658 to 1707. It reached its greatest extent, but the Deccan wars, rebellions and disputed policies deepened its crisis."
 tags: ["mughal-empire", "aurangzeb", "deccan", "maratha", "war-of-succession"]
 series: { id: mughal-shikhar-aur-patan, order: 19 }
 sources:

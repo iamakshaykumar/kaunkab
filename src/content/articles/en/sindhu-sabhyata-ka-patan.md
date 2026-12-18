@@ -3,9 +3,13 @@ title: "The Decline of the Harappan Civilisation — Theories, Evidence and Deba
 era: prachin
 kab: { start: -1900, end: -1300, circa: true, label: "c. 1900 BCE (decline of the cities begins) to c. 1300 BCE (end of the Late Harappan phase)" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mortimer Wheeler", "George Dales", "Kenneth Kennedy", "Liviu Giosan", "Gregory Possehl", "Jonathan Mark Kenoyer"]
 kahan: ["Mohenjo-daro", "Harappa", "Ghaggar-Hakra river", "Sindh, Pakistan", "Gujarat", "Ganga-Yamuna Doab", "Pirak"]
 saar: "After about 1900 BCE the great cities of the Harappan civilisation were gradually abandoned, the use of standard weights, seals and script declined, and people spread out east and south into small villages. At one time an 'Aryan invasion' was blamed, but later research showed this idea to be weak. Today most scholars hold a combination of causes responsible — a weakening monsoon, rivers shifting course and drying up, floods and a decline in trade. It was not a sudden destruction but a long shift from urban to rural life."
+description: "After about 1900 BCE Harappan cities were abandoned. The 'Aryan invasion' idea is weak; most scholars blame a weak monsoon, shifting rivers and lost trade."
+seoTitle: "Decline of the Indus Civilisation: Causes and Evidence"
 tags: ["indus-valley", "harappan", "decline", "climate-change", "archaeology", "ghaggar-hakra"]
 series: { id: sabhyata-ki-shuruaat, order: 22 }
 sources:

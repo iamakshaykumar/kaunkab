@@ -3,9 +3,13 @@ title: Akali Phula Singh — Jathedar of the Akal Takht and Nihang Commander
 era: adhunik
 kab: { start: 1761, end: 1823 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akali Phula Singh", "Ishar Singh", "Baba Naina Singh", "Maharaja Ranjit Singh", "Charles Metcalfe", "Muhammad Azim Khan", "Hari Singh Nalwa"]
 kahan: ["Shinh (Sangrur)", "Amritsar", "Akal Takht", "Kasur", "Multan", "Kashmir", "Nowshera (Khyber Pakhtunkhwa)", "Pir Sabak"]
 saar: "Akali Phula Singh (1761–1823) was a famous leader of the Nihang Sikhs, head of the Budha Dal and jathedar of the Akal Takht from about 1800 to 1823. He played a major role alongside Maharaja Ranjit Singh's army in campaigns such as Kasur, Multan and Kashmir. A very famous episode in Sikh tradition is that he summoned the Maharaja himself before the Akal Takht for punishment (tankhah) for breaking religious discipline. He was killed in the Battle of Nowshera on 14 March 1823."
+description: "Akali Phula Singh (1761 to 1823), Nihang leader and Akal Takht jathedar from about 1800, joined Ranjit Singh's Kasur, Multan and Kashmir campaigns."
+seoTitle: "Akali Phula Singh (1761–1823): Akal Takht Jathedar"
 tags: ["sikh", "nihang", "akal-takht", "ranjit-singh", "nowshera", "punjab"]
 series: { id: sikh-itihas, order: 19 }
 sources:

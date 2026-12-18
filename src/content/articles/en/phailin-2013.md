@@ -3,9 +3,12 @@ title: "Cyclone Phailin, 2013 — How Odisha Saved Lakhs of Lives"
 era: adhunik
 kab: { start: 2013, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Odisha State Disaster Management Authority (OSDMA)", "India Meteorological Department", "Government of Odisha", "National Disaster Response Force (NDRF)", "Volunteers of coastal villages"]
 kahan: ["Odisha", "Gopalpur (Ganjam district)", "Bay of Bengal", "Andhra Pradesh", "Chilika Lake"]
 saar: "In October 2013 the extremely severe Cyclone Phailin struck the coast near Gopalpur in Odisha on the night of 12 October. About 10,000 people had died in the 1999 super cyclone, but this time timely warnings and the evacuation of about a million people kept deaths to a few dozen. Odisha's disaster management body, cyclone shelters and village-by-village preparation formed the foundation of this success. Property and crops suffered heavy damage, but the 'Odisha model' became a worldwide example of disaster preparedness."
+description: "Cyclone Phailin hit Odisha near Gopalpur on 12 October 2013. Evacuating about a million people kept deaths to a few dozen, versus about 10,000 in 1999."
 tags: ["cyclone", "disaster", "odisha", "weather", "2013"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 24 }
 sources:

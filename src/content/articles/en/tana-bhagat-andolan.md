@@ -4,6 +4,8 @@ seoTitle: "Tana Bhagat Movement (1914) of the Oraons"
 era: adhunik
 kab: { start: 1914, month: 4, label: "From April 1914" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jatra Bhagat", "Turia Bhagat", "Litho Oraon", "Mangor Oraon", "Sibu Oraon", "Maya Oraon", "Mahatma Gandhi"]
 kahan: ["Chingri Nawatoli (Gumla)", "Ranchi district", "Chhotanagpur", "Palamau", "Hazaribagh", "Tea gardens of Jalpaiguri"]
 saar: "In April 1914 Jatra Bhagat, a young Oraon from the Gumla area of Chhotanagpur (today's Jharkhand), announced that the supreme god Dharmesh had sent him a message. He called on people to give up the worship of ghosts and spirits, sacrifices, liquor and meat, and to stop forced labour and rent payments for the zamindars. This religious reform soon became a 'no-rent' movement. The movement continued even after Jatra's arrest, and in the 1920s the Tana Bhagats became followers of Gandhi and took up khadi, the spinning wheel and the tricolour."

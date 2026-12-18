@@ -3,9 +3,12 @@ title: Bahlul Lodi — Founder of the Lodi Dynasty
 era: madhyakaal
 kab: { start: 1451, end: 1489, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bahlul Lodi", "Sultan Shah Lodi", "Alauddin Alam Shah", "Hamid Khan", "Husain Shah Sharqi", "Sikandar Lodi"]
 kahan: ["Sirhind", "Lahore", "Delhi", "Jaunpur", "Chirag Delhi"]
 saar: "Bahlul Lodi was an Afghan chief who rose from governor of Sirhind in Punjab to become Sultan of Delhi on 19 April 1451. He replaced Alam Shah, the last sultan of the Sayyid dynasty, and founded the Lodi dynasty, the last dynasty of the Delhi Sultanate. His biggest struggle was with the Sharqi Sultanate of Jaunpur, which he finally annexed to his kingdom. After his death in 1489 his son Sikandar Lodi took the throne."
+description: "Bahlul Lodi, the Afghan governor of Sirhind, became Sultan of Delhi on 19 April 1451. He founded the Lodi dynasty, the last dynasty of the Delhi Sultanate."
 tags: ["lodi", "delhisultanate", "afghan", "jaunpur", "delhi", "punjab"]
 series: { id: dilli-saltanat-ki-kahani, order: 27 }
 sources:

@@ -1,12 +1,15 @@
 ---
 title: Bharata's Natyashastra — The Ancient Treatise on Theatre, Dance and Rasa
-seoTitle: "Bharata's Natyashastra: Theatre, Dance, Rasa"
 era: prachin
 kab: { start: -200, end: 200, circa: true, label: "c. 200 BCE–200 CE (date disputed)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bharata Muni", "Abhinavagupta"]
 kahan: ["Ancient India"]
 saar: "The Natyashastra is the oldest surviving Sanskrit treatise on drama, dance, music and acting, which tradition links to Bharata Muni. Its compilation is generally placed between about 200 BCE and 200 CE. This very text gave the theory of 'rasa', which later became the foundation of Indian thinking on art."
+description: "The Natyashastra, ascribed to Bharata Muni, is the oldest surviving Sanskrit treatise on drama, dance and music. Dated c. 200 BCE–200 CE, it gave the theory of rasa."
+seoTitle: "Natyashastra of Bharata: Rasa Theory, Date, Contents"
 tags: ["literature", "sanskrit", "drama", "dance", "music", "rasa-theory"]
 series: { id: prachin-gyan-aur-kala, order: 7 }
 sources:

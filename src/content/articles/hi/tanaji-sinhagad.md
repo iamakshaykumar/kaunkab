@@ -3,9 +3,12 @@ title: तानाजी मालुसरे और सिंहगढ़ क
 era: madhyakaal
 kab: { start: 1670, month: 2, day: 4 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [तानाजी मालुसरे, छत्रपति शिवाजी महाराज, सूर्याजी मालुसरे, शेलार मामा, उदयभान राठौड़, मिर्ज़ा राजा जयसिंह]
 kahan: ["सिंहगढ़ (कोंढाणा, पुणे)", पुणे, पुरंदर, सह्याद्रि पर्वतमाला]
 saar: पुरंदर की संधि (1665) में मुग़लों को सौंपे गए कोंढाणा क़िले को वापस लेने के लिए शिवाजी के सूबेदार तानाजी मालुसरे ने 4 फ़रवरी 1670 की रात खड़ी चट्टान पर चढ़कर हमला किया। क़िला जीत लिया गया, पर तानाजी वीरगति को प्राप्त हुए। परंपरा के अनुसार शिवाजी ने कहा — "गड आला, पण सिंह गेला" — और क़िला सिंहगढ़ कहलाया।
+description: "तानाजी मालुसरे और सिंहगढ़ की लड़ाई (4 फ़रवरी 1670): शिवाजी के सूबेदार ने कोंढाणा किला जीता पर प्राण गँवाए; क़िला 'सिंहगढ़' कहलाया।"
 tags: [maratha, shivaji, mughal, kila, maharashtra, yuddh]
 series: { id: maratha-shakti, order: 10 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Tanaji_Malusare
   - title: "Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sinhagad
+  - title: "Battle of Sinhagad 1670: How Tanaji Took It for Shivaji — Echoes of Battle"
+    url: https://echoesofbattle.com/blog/battle-of-sinhagad
+  - title: "Jadunath Sarkar, Shivaji and His Times"
+  - title: "Krishnaji Anant Sabhasad, Sabhasad Bakhar (c. 1697)"
 image:
   src: /images/lekh/tanaji-sinhagad.webp
   alt: "सिंहगढ़ क़िले पर तानाजी मालुसरे की समाधि — धातु की छतरी के नीचे पगड़ी और घनी मूँछों वाली उनकी काली अर्धप्रतिमा, फूलों की मालाओं से सजी; पीछे क़िले की पत्थर की दीवार"

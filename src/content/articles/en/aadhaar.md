@@ -4,12 +4,15 @@ seoTitle: "Aadhaar: India's Digital Identity System"
 era: adhunik
 kab: { start: 2009, end: 2018, month: 1, day: 28, label: "2009–2018" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nandan Nilekani", "Manmohan Singh", "Sonia Gandhi", "Ranjana Sonawane", "Justice K. S. Puttaswamy", "Arun Jaitley", "Justice A. K. Sikri", "Justice D. Y. Chandrachud"]
 kahan: ["Tembhli (Nandurbar, Maharashtra)", "New Delhi", "Bengaluru", "Supreme Court of India"]
 saar: "In January 2009 the Unique Identification Authority of India (UIDAI) was set up under the Planning Commission, with Nandan Nilekani as its first chairman. On 29 September 2010 Ranjana Sonawane of Tembhli village in Maharashtra received the first Aadhaar number. This 12-digit number is based on fingerprints, iris scans and a photograph of the face. The Aadhaar Act was passed in 2016; in 2017 the Supreme Court recognised privacy as a fundamental right, and in 2018 it upheld Aadhaar with certain conditions."
 description: "The story of Aadhaar: UIDAI (2009), the first Aadhaar number (2010), the Aadhaar Act 2016 and the Supreme Court's privacy (2017) and Aadhaar (2018) verdicts."
 tags: ["aadhaar", "uidai", "digital-india", "right-to-privacy", "supreme-court", "nandan-nilekani", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 14 }
+youtube: eVvI2RIRioI
 sources:
   - title: "Aadhaar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Aadhaar

@@ -1,12 +1,15 @@
 ---
 title: Guru Arjan Dev — Compiler of the Adi Granth and the First Martyr Guru
-seoTitle: "Guru Arjan Dev: Compiler of the Adi Granth"
 era: madhyakaal
 kab: { start: 1581, end: 1606 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Arjan Dev", "Guru Ram Das", "Bhai Gurdas", "Baba Buddha", "Guru Hargobind", "Jahangir", "Prince Khusrau"]
 kahan: ["Goindwal", "Amritsar (Harmandir Sahib)", "Tarn Taran", "Lahore"]
 saar: "Guru Arjan Dev (Guru 1581–1606), the fifth Guru of the Sikhs, completed the building of the Harmandir Sahib in Amritsar and in 1604 compiled the Adi Granth and installed it there. In 1606 he died in custody at Lahore on the order of the Mughal emperor Jahangir; Sikh tradition regards him as the first martyr Guru."
+description: "Fifth Sikh Guru Arjan Dev completed Harmandir Sahib and compiled the Adi Granth in 1604. He died in Lahore in 1606 on Jahangir's orders, the first martyr Guru."
+seoTitle: "Guru Arjan Dev: Adi Granth and the First Martyr Guru"
 tags: ["sikh-history", "sikh-gurus", "adi-granth", "mughal-empire", "punjab"]
 series: { id: sikh-itihas, order: 5 }
 sources:

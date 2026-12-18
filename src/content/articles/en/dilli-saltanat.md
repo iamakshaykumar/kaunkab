@@ -3,6 +3,8 @@ title: "The Delhi Sultanate"
 era: madhyakaal
 kab: { start: 1206, end: 1526 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Qutb-ud-din Aibak", "Iltutmish", "Razia Sultan", "Balban", "Alauddin Khilji", "Muhammad bin Tughluq", "Firoz Shah Tughlaq", "Ibrahim Lodi"]
 kahan: ["Delhi", "Daulatabad", "Tughlaqabad", "Agra", "Panipat"]

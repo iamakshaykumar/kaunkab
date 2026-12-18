@@ -3,9 +3,12 @@ title: Subhas Chandra Bose — From the ICS to 'Netaji'
 era: adhunik
 kab: { start: 1897, end: 1945, month: 1, day: 23, label: "1897–1945" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Subhas Chandra Bose", "Janakinath Bose", "Prabhavati Devi", "Chittaranjan Das", "Sarat Chandra Bose", "Mahatma Gandhi", "Pattabhi Sitaramayya", "Emilie Schenkl"]
 kahan: ["Cuttack", "Calcutta", "Cambridge", "Mandalay", "Haripura", "Tripuri", "Kabul", "Berlin", "Singapore", "Taihoku (Taipei)"]
 saar: "Subhas Chandra Bose, born at Cuttack on 23 January 1897, rejected the ICS job in 1921 and took the path of the national movement. He became Congress president twice, formed the Forward Bloc after differences with Gandhi, and in January 1941 escaped house arrest and reached abroad. His death in 1945 was reported to be in a plane crash, which is still debated today."
+description: "Subhas Chandra Bose (b. Cuttack 1897) quit the ICS in 1921, twice led Congress, formed the Forward Bloc and escaped house arrest in 1941; his death is debated."
 tags: ["subhas-chandra-bose", "netaji", "freedom-struggle", "congress", "forward-bloc", "indian-national-army", "biography"]
 series: { id: azadi-ki-raah, order: 23 }
 sources:

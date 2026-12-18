@@ -3,10 +3,12 @@ title: वी. ओ. चिदंबरम पिल्लै और स्वद
 era: adhunik
 kab: { start: 1906, end: 1912, month: 10, day: 16, label: "16 अक्टूबर 1906 (कंपनी की स्थापना); जीवन 1872–1936" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [वी. ओ. चिदंबरम पिल्लै, सुब्रह्मण्य शिवा, सुब्रह्मण्य भारती, बिपिन चंद्र पाल, वांचिनाथन]
 kahan: ["ओट्टपिडारम (तिरुनेलवेली)", "तूतीकोरिन (थूथुकुडी)", कोलंबो, तिरुनेलवेली, मणियाच्ची, कोयंबटूर जेल, कण्णनूर जेल, मद्रास]
 saar: 5 सितंबर 1872 को तमिलनाडु के ओट्टपिडारम में जन्मे वकील वी. ओ. चिदंबरम पिल्लै ने अक्टूबर 1906 में 'स्वदेशी स्टीम नेविगेशन कंपनी' बनाकर तूतीकोरिन और कोलंबो के बीच ब्रिटिश जहाज़ कंपनी के एकाधिकार को चुनौती दी। 1908 में कोरल मिल हड़ताल के बाद उन पर राजद्रोह का मुक़दमा चला और दो आजीवन कारावास की सज़ा हुई, जो अपील में घटी। जेल में उनसे कोल्हू खिंचवाया गया। उन्हें 'कप्पलोट्टिय तमिऴन' — जहाज़ चलाने वाला तमिल — कहा जाता है।
-description: वी. ओ. चिदंबरम पिल्लै ने 1906 में स्वदेशी जहाज़ कंपनी बनाकर अंग्रेज़ी एकाधिकार को चुनौती दी; राजद्रोह में लंबी सज़ा पाई।
+description: "वी. ओ. चिदंबरम पिल्लै (1872-1936) ने 1906 में स्वदेशी स्टीम नेविगेशन कंपनी बनाकर तूतुकुड़ी-कोलंबो मार्ग पर अंग्रेज़ी कंपनी को चुनौती दी; 1908 में सज़ा हुई।"
 tags: [swatantrata-sangram, swadeshi-andolan, vo-chidambaram-pillai, tamil-nadu, tuticorin, garam-dal]
 series: { id: sudhar-aur-rashtriya-chetna, order: 49 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Swadeshi_Steam_Navigation_Company
   - title: "V.O. Chidambaranar Port Authority — Wikipedia"
     url: https://en.wikipedia.org/wiki/V.O._Chidambaranar_Port_Authority
+  - title: "V O Chidambaram Pillai's Swadeshi Dream: Full Steam Ahead — Live History India"
+    url: https://www.livehistoryindia.com/story/history-daily/vo-chidambaram-pillai
 image:
   src: /images/lekh/vo-chidambaram-pillai.webp
   alt: "वी. ओ. चिदंबरम पिल्लै का पुराना श्वेत-श्याम चित्र (1919) — सिर पर धारीदार पगड़ी, घनी मूँछें, बंद गले का कोट और कंधे पर दुपट्टा"

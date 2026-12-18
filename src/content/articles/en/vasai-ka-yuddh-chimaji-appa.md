@@ -1,11 +1,15 @@
 ---
 title: "Chimaji Appa and the Siege of Vasai — Freeing the North Konkan from the Portuguese"
+seoTitle: "Battle of Vasai 1739: Chimaji Appa vs the Portuguese"
 era: madhyakaal
 kab: { start: 1739, month: 5, day: 16 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chimaji Appa", "Peshwa Bajirao I", "Malharrao Holkar", "Ranoji Shinde", "Shankarbuwa Shinde", "Manaji Angre", "Caetano de Souza Pereira"]
 kahan: ["Vasai (Bassein)", "Thane", "Salsette", "Arnala", "Mahim", "Vajreshwari", "Goa"]
 saar: "From the sixteenth century Vasai (Bassein) was the largest centre of Portuguese power in the North Konkan. From 1737 Chimaji Appa, the younger brother of Peshwa Bajirao, isolated Vasai by capturing posts such as Thane, Salsette, Arnala and Mahim. In a hard siege that ran from February 1739 the Marathas breached the walls with mines, and on 16 May 1739 the Portuguese garrison surrendered on honourable terms. This victory brought the North Konkan coast under Maratha control."
+description: "Siege of Vasai (Feb-May 1739): Chimaji Appa mined the Portuguese fort, which surrendered on 16 May 1739, and the North Konkan passed to the Marathas."
 tags: ["maratha", "chimaji-appa", "vasai", "portuguese", "konkan", "maharashtra", "battle"]
 series: { id: maratha-shakti, order: 28 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Chimaji_Appa
   - title: "Vasai Fort — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vasai_Fort
+  - title: "Battle of Vasai — History Under Your Feet"
+    url: https://historyunderyourfeet.wordpress.com/2020/02/14/battle-of-vasai/
+  - title: "James Grant Duff, A History of the Mahrattas, vol. 1 (1826)"
 image:
   src: /images/lekh/vasai-ka-yuddh-chimaji-appa.webp
   alt: "The entrance of Vasai Fort: tall curved walls of dark stone and a round bastion, an arched gateway in the middle, bare tree branches in front and a small colourful shrine beside the wall"

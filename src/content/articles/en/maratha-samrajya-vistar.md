@@ -4,6 +4,8 @@ seoTitle: "Maratha Expansion under the Peshwas (1713–1761): Short Note"
 era: madhyakaal
 kab: { start: 1713, end: 1761 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Chhatrapati Shahu", "Peshwa Balaji Vishwanath", "Peshwa Baji Rao I", "Peshwa Balaji Baji Rao (Nanasaheb)", "Sadashivrao Bhau", "Peshwa Madhavrao I"]
 kahan: ["Pune (Shaniwar Wada)", "Bhopal", "Delhi", "Attock", "Panipat"]

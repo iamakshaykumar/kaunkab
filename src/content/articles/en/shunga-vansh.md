@@ -4,9 +4,12 @@ seoTitle: "Shunga Dynasty (c. 185–73 BCE): Pushyamitra"
 era: prachin
 kab: { start: -185, end: -73, circa: true, label: "c. 185 – 73 BCE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pushyamitra Shunga", "Brihadratha", "Agnimitra", "Vasumitra", "Bhagabhadra", "Heliodorus", "Devabhuti", "Vasudeva Kanva"]
 kahan: ["Pataliputra", "Vidisha (Besnagar)", "Bharhut (Satna district, Madhya Pradesh)", "Ayodhya"]
 saar: "In about 185 BCE the Mauryan commander Pushyamitra Shunga killed the last Mauryan king Brihadratha and founded the Shunga dynasty. During this dynasty's rule of about 112 years Vedic sacrifices were revived, Buddhist art flourished at sites such as Bharhut and Sanchi, and at Vidisha a Greek ambassador set up a Garuda pillar in honour of Vasudeva."
+description: "Around 185 BCE Pushyamitra Shunga killed the last Mauryan king Brihadratha and founded the Shunga dynasty; Buddhist art flourished at Bharhut and Sanchi."
 tags: ["shunga", "maurya", "magadha", "madhya-pradesh", "architecture", "inscription"]
 series: { id: maurya-se-gupta, order: 2 }
 sources:

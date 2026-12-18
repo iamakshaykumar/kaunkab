@@ -1,12 +1,15 @@
 ---
 title: "Muhammad of Ghor — The Story of the Ghurid Campaigns in India"
-seoTitle: "Muhammad of Ghor: Ghurid Invasions of India"
 era: madhyakaal
 kab: { start: 1175, end: 1206, label: "1175-1206 CE (Indian campaigns)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muizzuddin Muhammad of Ghor", "Ghiyasuddin Muhammad", "Mularaja II", "Prithviraj Chauhan", "Jaichand", "Qutb-ud-din Aibak", "Bakhtiyar Khalji"]
 kahan: ["Ghor (central Afghanistan)", "Ghazni", "Multan", "Kasahrada (near Abu)", "Lahore", "Tarain", "Chandawar", "Dhamyak (Jhelum, Pakistan)"]
 saar: "The Sultan of Ghor, Muizzuddin Muhammad (Muhammad of Ghor), began his campaigns in India in 1175 from Multan. After defeat in Gujarat in 1178 and at Tarain in 1191, he defeated Prithviraj Chauhan in 1192 and Jaichand at Chandawar in 1194. He was assassinated on 15 March 1206, and his slave generals laid the foundation of the Delhi Sultanate in India."
+description: "Muhammad of Ghor began Indian campaigns in 1175. Beaten at Tarain in 1191, he defeated Prithviraj Chauhan in 1192; his slave generals founded the Sultanate."
+seoTitle: "Muhammad Ghori: Tarain 1191-92, Campaigns, Death 1206"
 tags: ["ghurid", "invasion", "war", "rajput", "delhi-sultanate", "punjab", "afghanistan"]
 series: { id: harsh-se-tarain, order: 39 }
 sources:

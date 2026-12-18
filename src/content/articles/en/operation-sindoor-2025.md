@@ -3,6 +3,8 @@ title: "The Pahalgam Attack and Operation Sindoor (2025)"
 era: adhunik
 kab: { start: 2025, end: 2025, month: 4, day: 22, label: "22 April – 10 May 2025" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Shehbaz Sharif", "Vikram Misri", "Colonel Sofiya Qureshi", "Wing Commander Vyomika Singh", "General Asim Munir", "Donald Trump"]
 kahan: ["Pahalgam", "Baisaran Valley (Jammu and Kashmir)", "Bahawalpur", "Muridke", "Muzaffarabad", "Kotli", "Line of Control"]
 saar: "On 22 April 2025, terrorists killed 26 civilians, most of them tourists, in the Baisaran Valley near Pahalgam in Jammu and Kashmir. India held Pakistan-based terrorist organisations responsible, while Pakistan denied any role. On 7 May, under 'Operation Sindoor', India struck nine sites in Pakistan and Pakistan-administered Kashmir. After a military conflict lasting four days, a ceasefire between the two countries took effect from the evening of 10 May 2025."

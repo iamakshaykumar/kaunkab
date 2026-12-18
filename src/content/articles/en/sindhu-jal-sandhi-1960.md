@@ -3,9 +3,13 @@ title: "The Indus Waters Treaty (1960) — Dividing the Rivers Through World Ban
 era: adhunik
 kab: { start: 1960, month: 9, day: 19 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Ayub Khan", "W. A. B. Iliff", "David Lilienthal"]
 kahan: ["Karachi", "Indus River", "Sutlej", "Beas", "Ravi", "Jhelum", "Chenab", "Punjab"]
 saar: "After Partition, the water of the Indus river system became a major issue of dispute between India and Pakistan. After nearly a decade of talks, with the mediation of the World Bank, Nehru and Ayub Khan signed the Indus Waters Treaty in Karachi on 19 September 1960, under which the eastern rivers (Ravi, Beas, Sutlej) went to India and the western rivers (Indus, Jhelum, Chenab) mainly to Pakistan. The treaty survived several wars, but in April 2025 India placed it 'in abeyance', and legal and political disputes over this continue today."
+description: "Nehru and Ayub Khan signed the Indus Waters Treaty at Karachi on 19 September 1960 with World Bank help: eastern rivers to India, western to Pakistan."
+seoTitle: "Indus Waters Treaty 1960: Terms, Rivers, Disputes"
 tags: ["indus-waters-treaty", "pakistan", "world-bank", "rivers", "nehru", "diplomacy", "new-india"]
 series: { id: naye-bharat-ka-nirman, order: 31 }
 sources:

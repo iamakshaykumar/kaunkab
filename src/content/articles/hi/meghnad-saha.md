@@ -3,9 +3,12 @@ title: मेघनाद साहा — तारों का तापम�
 era: adhunik
 kab: { start: 1893, end: 1956 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मेघनाद साहा, प्रफुल्लचंद्र राय, सत्येंद्र नाथ बोस, जगदीशचंद्र बोस, राल्फ़ फ़ाउलर, सेसिलिया पेन]
 kahan: [शेओरातली, ढाका, कोलकाता, इलाहाबाद, लंदन, बर्लिन]
 saar: ढाका के पास एक ग़रीब परिवार में जन्मे मेघनाद साहा (1893–1956) ने 1920 में 'साहा आयनन समीकरण' दिया, जिससे पहली बार तारों के स्पेक्ट्रम को उनके तापमान से जोड़कर समझा जा सका। वे इलाहाबाद और कलकत्ता विश्वविद्यालयों में प्रोफ़ेसर रहे, 1927 में रॉयल सोसाइटी के फ़ेलो बने और कलकत्ता में परमाणु भौतिकी संस्थान की नींव रखी, जो आज उनके नाम से है। वे दामोदर घाटी योजना, राष्ट्रीय पंचांग सुधार और 1952 से लोकसभा सदस्य के रूप में भी सक्रिय रहे।
+description: "मेघनाद साहा (1893–1956) ने 1920 में आयनन समीकरण देकर तारों के स्पेक्ट्रम को उनके तापमान से जोड़ा; जानिए उनका जीवन, शोध और कलकत्ता का परमाणु संस्थान।"
 tags: [vigyan, bhautiki, khagol-vigyan, saha-equation, kolkata, vaigyanik]
 series: { id: vigyan-kala-aur-khel, order: 14 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indian_national_calendar
   - title: "Saha Institute of Nuclear Physics — Wikipedia"
     url: https://en.wikipedia.org/wiki/Saha_Institute_of_Nuclear_Physics
+  - title: "Meghnad Saha — Physics Today"
+    url: https://physicstoday.aip.org/news/meghnad-saha
+  - title: "A. R. Choudhuri, How the Saha Ionization Equation Was Discovered — arXiv"
+    url: https://arxiv.org/abs/1810.10898
 image:
   src: /images/lekh/meghnad-saha.webp
   alt: "1936 में हार्वर्ड कॉलेज वेधशाला के सामने लिया गया श्वेत-श्याम समूह चित्र, जिसमें आगे की पंक्ति के बीच में मेघनाद साहा बैठे हैं"

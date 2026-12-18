@@ -4,6 +4,8 @@ seoTitle: "Bank Nationalisation (1969) and Privy Purses"
 era: adhunik
 kab: { start: 1969, end: 1971, month: 7, day: 19, label: "19 July 1969 – 1971" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Morarji Desai", "Rustom Cavasjee Cooper", "Madhavrao Scindia"]
 kahan: ["New Delhi", "Bombay", "Calcutta", "India's villages and small towns"]
 saar: "On the night of 19 July 1969, Indira Gandhi's government issued an ordinance nationalising the country's 14 largest private commercial banks, each of which held deposits of more than 50 crore rupees. The stated aim was that bank money should not stay confined to big industrialists but should reach farmers, small traders and villages. In the same period a battle was fought to abolish the 'privy purses' paid to former rulers, which was completed in 1971 by the 26th Constitutional Amendment."
@@ -17,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/R._C._Cooper
   - title: "Privy purse in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Privy_purse_in_India
+  - title: "Chronology of Events 1968 to 1985 — RBI History"
+    url: https://rbi.org.in/history/Brief_Chro1968to1985.html
+  - title: "Rustom Cavasjee Cooper v. Union of India (10 February 1970) — Indian Kanoon"
+    url: https://indiankanoon.org/doc/513801/
 image:
   src: /images/lekh/bank-rashtriyakaran-1969.webp
   alt: "The head office of Allahabad Bank at B. B. D. Bagh, Kolkata: an old white building with blue windows, a yellow board reading 'Allahabad Bank Head Office', a domed red-and-white striped building behind and a yellow taxi in front; Allahabad Bank was one of the 14 banks nationalised in 1969"

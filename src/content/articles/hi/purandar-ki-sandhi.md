@@ -4,6 +4,8 @@ seoTitle: "पुरंदर की संधि (1665): शर्तें, 23
 era: madhyakaal
 kab: { start: 1665, month: 6, day: 11 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [छत्रपति शिवाजी महाराज, मिर्ज़ा राजा जयसिंह प्रथम, दिलेर ख़ान, औरंगज़ेब, मुरारबाजी देशपांडे, संभाजी]
 kahan: ["पुरंदर क़िला (पुणे ज़िला)", वज्रगढ़, कोंढाणा, कोंकण, बीजापुर, आगरा]
@@ -19,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Purandar_Fort
   - title: "Battle of Sinhagad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Sinhagad
+  - title: "Jadunath Sarkar, Shivaji and His Times — Internet Archive"
+    url: https://archive.org/details/shivajihistimes00sarkrich
+  - title: "James Grant Duff, A History of the Mahrattas, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/historyofmahratt01duff
 image:
   src: /images/lekh/purandar-ki-sandhi.webp
   alt: "नीले आसमान के नीचे हरियाली से ढकी पुरंदर की पहाड़ी — ऊपर खड़ी चट्टानों की पट्टी, जिस पर पुरंदर क़िला बना है"

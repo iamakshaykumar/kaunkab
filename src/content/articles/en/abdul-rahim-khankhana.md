@@ -4,12 +4,14 @@ seoTitle: "Abdul Rahim Khan-i-Khanan (1556–1627): Poet"
 era: madhyakaal
 kab: { start: 1556, end: 1627, label: "1556–1627 CE" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abdul Rahim Khan-i-Khanan", "Bairam Khan", "Akbar", "Jahangir", "Mah Banu", "Muzaffar Shah III", "Prince Daniyal", "Chand Bibi", "Tulsidas"]
 kahan: ["Lahore", "Patan", "Sarkhej (Ahmedabad)", "Sindh", "Ahmadnagar", "Burhanpur", "Agra", "Nizamuddin (Delhi)"]
 saar: "Abdul Rahim Khan-i-Khanan (1556–1627) was the son of Bairam Khan, Akbar's guardian. Raised at Akbar's court after his father's murder, Rahim received the title 'Khan-i-Khanan', or commander-in-chief, after the conquest of Gujarat in 1584 and led Mughal campaigns in Sindh and the Deccan. A master of Turkish, Persian, Sanskrit and Hindi, he translated the Baburnama into Persian, but today he is remembered above all for his simple, wise couplets, the 'Rahim ke Dohe'."
 description: "Bairam Khan's son, Akbar's general and poet Abdul Rahim Khan-i-Khanan — Gujarat, Sindh and Deccan campaigns, the Baburnama translation, his dohas and his Delhi tomb."
 tags: ["rahim", "abdul-rahim-khan-i-khanan", "mughal-era", "akbar", "hindi-literature", "dohe", "navratnas"]
-series: { id: mughal-samrajya-ka-uday, order: 23 }
+series: { id: mughal-samrajya-ka-uday, order: 24 }
 sources:
   - title: "Abdul Rahim Khan-i-Khanan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan

@@ -4,11 +4,14 @@ seoTitle: "Shravanabelagola and Gommateshwara"
 era: prachin
 kab: { start: -298, end: 983, circa: true, label: "Tradition: c. 298 BCE; Gommateshwara statue: c. 981–983 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta Maurya", "Bhadrabahu", "Chavundaraya", "Bahubali"]
 kahan: ["Shravanabelagola (Hassan, Karnataka)", "Chandragiri hill", "Vindhyagiri (Indragiri) hill", "Pataliputra"]
 saar: "Shravanabelagola in Karnataka is one of the holiest sites of Jainism. According to Digambara Jain tradition, Chandragupta, the founder of the Maurya empire, gave up his kingdom, came here with the acharya Bhadrabahu and gave up his body by sallekhana, but the oldest written evidence for this dates to about 600 CE. By contrast, the building of the 57-foot-high monolithic statue of Bahubali (Gommateshwara) on Vindhyagiri is attested by 10th-century inscriptions."
+description: "Shravanabelagola in Karnataka is a holy Jain site. Digambara tradition ties Chandragupta Maurya to Bhadrabahu here, but the oldest written proof is c. 600 CE."
 tags: ["jainism", "maurya", "chandragupta-maurya", "karnataka", "south-india", "inscription", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 5 }
+series: { id: maurya-samrajya-ki-kahani, order: 6 }
 sources:
   - title: "Shravanabelagola — Wikipedia"
     url: https://en.wikipedia.org/wiki/Shravanabelagola

@@ -3,9 +3,13 @@ title: The Struggle for Kandahar — A Century-Long Tug of War Between the Mugha
 era: madhyakaal
 kab: { start: 1522, end: 1653 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Babur", "Humayun", "Shah Tahmasp", "Akbar", "Shah Abbas I", "Jahangir", "Shah Jahan", "Ali Mardan Khan", "Shah Abbas II", "Aurangzeb", "Dara Shikoh", "Sadullah Khan"]
 kahan: ["Kandahar", "Kabul", "Isfahan (Iran)", "Hindu Kush", "Lahore", "Balkh"]
 saar: "Kandahar, in present-day Afghanistan, was an important fortified city on the trade route linking India, Iran and Central Asia. In the sixteenth and seventeenth centuries the Mughals and the Safavid rulers of Iran clashed repeatedly to control it, and the city changed hands several times. In 1638 it came to the Mughals, but in 1649 Shah Abbas II seized it. Three great Mughal sieges (1649, 1652, 1653) led by Aurangzeb and Dara Shikoh failed, and Kandahar slipped out of Mughal hands for good."
+description: "In the sixteenth-seventeenth centuries Mughals and Safavids fought over Kandahar. It came to the Mughals in 1638, fell in 1649, and three later sieges failed."
+seoTitle: "Kandahar: Mughal vs Safavid Struggle (1638-1653)"
 tags: ["mughal", "safavid", "kandahar", "shahjahan", "aurangzeb", "war"]
 series: { id: mughal-shikhar-aur-patan, order: 1 }
 sources:

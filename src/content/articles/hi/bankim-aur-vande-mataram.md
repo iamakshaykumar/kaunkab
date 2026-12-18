@@ -3,9 +3,12 @@ title: बंकिमचंद्र, आनंदमठ और 'वंदे �
 era: adhunik
 kab: { start: 1882, end: 1950 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बंकिमचंद्र चट्टोपाध्याय, रवींद्रनाथ टैगोर, अरविंद घोष, राजेंद्र प्रसाद]
 kahan: ["कांठालपाड़ा (नैहाटी, पश्चिम बंगाल)", कलकत्ता (कोलकाता), बंगाल]
 saar: बंगाली उपन्यासकार बंकिमचंद्र चट्टोपाध्याय ने 1870 के दशक में 'वंदे मातरम्' गीत लिखा और 1882 के अपने उपन्यास 'आनंदमठ' में उसे शामिल किया। स्वदेशी आंदोलन में यह गीत आज़ादी का नारा बन गया, और 24 जनवरी 1950 को संविधान सभा ने इसके पहले दो पदों को राष्ट्रगान 'जन गण मन' के बराबर सम्मान दिया।
+description: "बंकिमचंद्र चट्टोपाध्याय ने 'वंदे मातरम्' लिखा और 1882 में 'आनंदमठ' में छापा; यह स्वदेशी का नारा बना और 24 जनवरी 1950 को राष्ट्रगान के बराबर सम्मान मिला।"
 tags: [vande-mataram, bangla-sahitya, bangal-punarjagaran, rashtravad, swatantrata-sangram, bangal]
 series: { id: sudhar-aur-rashtriya-chetna, order: 11 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Vande_Mataram
   - title: "Anandamath — Wikipedia"
     url: https://en.wikipedia.org/wiki/Anandamath
+  - title: "Constituent Assembly Debates, 24 January 1950 (statement on the National Anthem) — Indian Kanoon"
+    url: https://indiankanoon.org/doc/1810361/
 image:
   src: /images/lekh/bankim-aur-vande-mataram.webp
   alt: "बंकिमचंद्र चट्टोपाध्याय का पुराना श्वेत-श्याम छायाचित्र — धारीदार गोल पगड़ी और गहरे रंग का चोगा पहने, सीधे सामने देखते हुए"

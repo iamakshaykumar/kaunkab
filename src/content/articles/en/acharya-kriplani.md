@@ -3,9 +3,13 @@ title: Acharya J. B. Kripalani — Gandhi's Companion and Power's Most Outspoken
 era: adhunik
 kab: { start: 1888, end: 1982, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jivatram Bhagwandas Kripalani", "Mahatma Gandhi", "Sucheta Kripalani", "Jawaharlal Nehru", "Purushottam Das Tandon", "Indira Gandhi"]
 kahan: ["Hyderabad (Sindh)", "Muzaffarpur", "Ahmedabad", "Meerut", "Delhi"]
 saar: "Jivatram Bhagwandas Kripalani, born in 1888 in Hyderabad, Sindh, joined Gandhi at the time of the Champaran Satyagraha in 1917 and came to be called 'Acharya' while principal of the Gujarat Vidyapith. He was general secretary of the Congress for a long time and its president at the time of independence. After leaving the presidency in 1947 and the Congress in 1951 he became a major voice of the opposition; in 1963 it was he who moved the first no-confidence motion in the Lok Sabha. He went to jail during the Emergency too, and died in 1982."
+description: "J. B. Kripalani (1888 to 1982) joined Gandhi at Champaran, was long Congress general secretary, its president in 1947, and later a sharp critic of power."
+seoTitle: "J. B. Kripalani (1888–1982): Life and Career"
 tags: ["congress", "gandhi", "freedom-struggle", "parliament", "opposition", "sindh"]
 series: { id: aazadi-ke-nayak, order: 19 }
 sources:

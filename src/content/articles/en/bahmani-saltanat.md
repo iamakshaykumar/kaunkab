@@ -4,9 +4,12 @@ seoTitle: "Bahmani Sultanate (1347–1527) of the Deccan"
 era: madhyakaal
 kab: { start: 1347, end: 1527, month: 8, day: 3 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alauddin Hasan Bahman Shah", "Firuz Shah Bahmani", "Ahmad Shah Wali", "Mahmud Gawan", "Afanasy Nikitin"]
 kahan: ["Gulbarga (Kalaburagi)", "Bidar", "Daulatabad", "Deccan"]
 saar: "The Bahmani Sultanate was born in 1347 from a revolt of the Deccan nobles against the Delhi Sultan Muhammad bin Tughluq. Lasting about 180 years from Gulbarga and later Bidar, the sultanate saw its peak under the wazir Mahmud Gawan and finally broke up into five Deccan sultanates."
+description: "The Bahmani Sultanate arose in 1347 from a revolt of Deccan nobles. Ruling from Gulbarga and Bidar for about 180 years, it peaked under the wazir Mahmud Gawan."
 tags: ["bahmani-sultanate", "deccan", "sultanate", "mahmud-gawan", "karnataka"]
 series: { id: dakshin-ke-rajvansh, order: 22 }
 sources:

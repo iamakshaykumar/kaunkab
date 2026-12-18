@@ -3,9 +3,12 @@ title: The Cripps Mission (1942)
 era: adhunik
 kab: { start: 1942, month: 3, day: 22 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sir Stafford Cripps", "Mahatma Gandhi", "Jawaharlal Nehru", "Maulana Abul Kalam Azad", "C. Rajagopalachari", "Muhammad Ali Jinnah", "Winston Churchill", "Lord Linlithgow"]
 kahan: ["Delhi", "London"]
 saar: "In March 1942, when the Japanese army had reached the borders of India, the British government sent Sir Stafford Cripps, a member of the War Cabinet, to win the cooperation of Indian leaders. His proposals promised dominion status and a Constituent Assembly after the war, but no immediate transfer of power. Both the Congress and the Muslim League rejected them, and the mission failed in April 1942."
+description: "In March 1942, with Japan at India's border, Stafford Cripps offered post-war dominion status and a constituent assembly, but Congress rejected the proposals."
 tags: ["cripps-mission", "freedom-struggle", "second-world-war", "congress", "muslim-league"]
 series: { id: azadi-ki-raah, order: 41 }
 sources:

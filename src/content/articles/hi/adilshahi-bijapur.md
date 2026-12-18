@@ -3,9 +3,12 @@ title: बीजापुर की आदिलशाही — यूसुफ
 era: madhyakaal
 kab: { start: 1490, end: 1627 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [यूसुफ़ आदिल शाह, इस्माइल आदिल शाह, इब्राहिम आदिल शाह प्रथम, अली आदिल शाह प्रथम, चाँद बीबी, इब्राहिम आदिल शाह द्वितीय, फ़रिश्ता, कृष्णदेवराय]
 kahan: [बीजापुर, गोवा, रायचूर, तालीकोटा, नौरसपुर, इब्राहिम रौज़ा]
 saar: बहमनी सल्तनत के सूबेदार यूसुफ़ आदिल शाह ने लगभग 1490 में बीजापुर में स्वतंत्र आदिलशाही सल्तनत की नींव रखी। इस वंश ने विजयनगर और पुर्तगालियों से संघर्ष किया, 1565 में तालीकोटा के युद्ध में भाग लिया और शिया तथा सुन्नी नीतियों के बीच कई बार बदलाव देखे। इब्राहिम आदिल शाह द्वितीय (1580–1627) के समय बीजापुर संगीत, दक्कनी भाषा, चित्रकला और स्थापत्य का बड़ा केंद्र बना। 1686 में औरंगज़ेब की विजय के साथ यह सल्तनत समाप्त हुई।
+description: "बीजापुर की आदिलशाही (लगभग 1490–1686): यूसुफ़ आदिल शाह से इब्राहिम द्वितीय तक, तालिकोटा, दक्कनी संस्कृति, इब्राहिम रौज़ा और औरंगज़ेब के हाथों अंत।"
 tags: [adil-shahi, bijapur, deccan-sultanates, ibrahim-adil-shah-ii, talikota, karnataka, bahmani, dakhni]
 series: { id: dakshin-ke-rajvansh, order: 27 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ali_Adil_Shah_I
   - title: "Ibrahim Adil Shah II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ibrahim_Adil_Shah_II
+  - title: "Ibrahim Rauza, Vijayapura — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/karnataka/vijayapura/ibrahim-rauza
+  - title: "Vijayapura Fort — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/karnataka/vijayapura/vijayapura-fort
 image:
   src: /images/lekh/adilshahi-bijapur.webp
   alt: "बीजापुर का इब्राहिम रौज़ा: लाल बजरी वाले रास्ते के दोनों ओर गोल कटी हरी झाड़ियाँ, सामने दो ऊँची मीनारों वाला प्रवेश-द्वार, और उसके बाईं ओर बड़े गुंबद वाला मक़बरा तथा दाईं ओर छोटे गुंबद वाली मस्जिद"

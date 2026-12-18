@@ -4,7 +4,7 @@ description: "Tagore, Jagadish Chandra Bose, Ramanujan, C. V. Raman, Dhyan Chand
 order: 26
 ---
 
-This series is a gallery of individual achievement in music, literature, science, cinema and sport, arranged roughly by date from the Carnatic music trinity of the late eighteenth and early nineteenth centuries to Kalpana Chawla, who died in the Columbia accident in 2003. Its twenty-three parts are biographies, each tied to a specific work, discovery or event.
+This series is a gallery of individual achievement in music, literature, science, cinema and sport, arranged roughly by date from the Carnatic music trinity of the late eighteenth and early nineteenth centuries to Kalpana Chawla, who died in the Columbia accident in 2003. Its parts are biographies, each tied to a specific work, discovery or event.
 
 The first group belongs to the colonial period. Tyagaraja, Muthuswami Dikshitar and Syama Sastri shaped Carnatic music; [Rabindranath Tagore](/en/lekh/rabindranath-tagore/) won the Nobel Prize for literature; Jagadish Chandra Bose worked on radio waves and plant physiology; Raja Ravi Varma's oleograph press made his paintings widely available. [Srinivasa Ramanujan](/en/lekh/srinivasa-ramanujan/) went from Kumbakonam to Cambridge, Jamsetji Tata laid the ground for Indian heavy industry, and Subramania Bharati, Visvesvaraya, Dadasaheb Phalke and Premchand follow in poetry, engineering, film and fiction.
 

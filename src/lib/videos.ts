@@ -19,6 +19,8 @@ interface RawVideo {
   title: string;
   duration: number;
   article?: string;
+  /** YouTube upload date, YYYY-MM-DD (filled by sync-videos.mjs) */
+  uploaded?: string;
 }
 const data = raw as Record<Reel, { playlist: string; videos: RawVideo[] }>;
 
@@ -37,8 +39,12 @@ export interface Video {
 }
 
 /** an article's video, if one has been made: YouTube id and length in seconds */
-const bySlug = new Map<string, { id: string; sec: number }>();
-for (const r of REELS) for (const v of data[r]?.videos ?? []) if (v.article && !bySlug.has(v.article)) bySlug.set(v.article, { id: v.id, sec: v.duration });
+const bySlug = new Map<string, { id: string; sec: number; uploaded?: string }>();
+for (const r of REELS) for (const v of data[r]?.videos ?? []) if (v.article && !bySlug.has(v.article)) bySlug.set(v.article, { id: v.id, sec: v.duration, uploaded: v.uploaded });
+const byId = new Map<string, RawVideo>();
+for (const r of REELS) for (const v of data[r]?.videos ?? []) byId.set(v.id, v);
+/** upload date of a channel video (YYYY-MM-DD), when known */
+export const videoUploaded = (id: string): string | undefined => byId.get(id)?.uploaded;
 export const findVideo = (slug: string) => bySlug.get(slug);
 export const totalVideoSeconds = () => [...bySlug.values()].reduce((n, v) => n + v.sec, 0);
 

@@ -3,9 +3,13 @@ title: "The Wodeyar Dynasty of Mysore — From Raja Wodeyar to Chikka Devaraja"
 era: madhyakaal
 kab: { start: 1578, end: 1704 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yaduraya", "Raja Wodeyar I", "Kanthirava Narasaraja I", "Chikka Devaraja Wodeyar", "Aurangzeb", "Ekoji"]
 kahan: ["Mysore", "Srirangapatna", "Melukote", "Bengaluru", "Vijayanagara", "Nanjangud"]
 saar: "The Wodeyars of Mysore were at first minor vassals of the Vijayanagara Empire, but after that empire weakened in 1565 they gradually became an independent power. Raja Wodeyar I (1578–1617) made Srirangapatna his capital and, according to tradition, began the Mysore Dasara in 1610. Kanthirava Narasaraja I repelled an attack from Bijapur and issued his own coins, while Chikka Devaraja Wodeyar (1673–1704) greatly expanded the kingdom, built an administration of eighteen departments and brought Bengaluru into Mysore."
+description: "After Vijayanagara weakened in 1565, Mysore's Wodeyars became independent. Raja Wodeyar I made Srirangapatna the capital; Chikka Devaraja added Bengaluru."
+seoTitle: "Wodeyar Dynasty of Mysore: Raja Wodeyar to Chikka Devaraja"
 tags: ["mysore", "wodeyar", "karnataka", "srirangapatna", "vijayanagara", "dasara"]
 series: { id: kshetriya-shaktiyan, order: 34 }
 sources:

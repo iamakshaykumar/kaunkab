@@ -4,6 +4,8 @@ seoTitle: "Operation Meghdoot (1984): Siachen Glacier"
 era: adhunik
 kab: { start: 1984, month: 4, day: 13, label: "13 April 1984" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lt Gen P. N. Hoon", "Brigadier Vijay Channa", "Kumaon Regiment", "Ladakh Scouts", "Indian Air Force", "Naib Subedar Bana Singh", "Indira Gandhi"]
 kahan: ["Siachen Glacier", "Saltoro Ridge", "Sia La", "Bilafond La", "Gyong La", "Point NJ9842", "Ladakh"]
 saar: "On 13 April 1984 the Indian Army and Air Force launched 'Operation Meghdoot' and took control of the Siachen Glacier and the key passes of the Saltoro Ridge — Sia La and Bilafond La — and soon afterwards Gyong La as well. This happened a few days ahead of a similar Pakistani plan. Since then Indian soldiers have been posted on the world's highest battlefield, where the weather has taken more lives than enemy bullets."
@@ -17,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Siachen_Glacier
   - title: "Siachen conflict — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siachen_conflict
+  - title: "The Siachen Story: The Inadvertent Role of Two German Explorers in Starting the Race to the World's Highest Battlefield — ORF"
+    url: https://www.orfonline.org/research/the-siachen-story-the-inadvertent-role-of-two-german-explorers-in-starting-the-race-to-the-world-s-highest-battlefield
+  - title: "Comprehending NJ 9842 and the Region Beyond — MP-IDSA, Strategic Analysis"
+    url: https://idsa.in/publisher/strategic-analysis/comprehending-nj-9842-and-the-region-beyond
 image:
   src: /images/lekh/operation-meghdoot-1984.webp
   alt: "Photograph of the Siachen Glacier area taken from the International Space Station: broad glaciers flowing in bands between snow-covered ridges"

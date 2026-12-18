@@ -4,6 +4,8 @@ seoTitle: "Mountbatten Plan and Independence Act (1947)"
 era: adhunik
 kab: { start: 1947, end: 1947, month: 6, day: 3, label: "3 June – 17 August 1947" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Mountbatten", "Clement Attlee", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Muhammad Ali Jinnah", "Baldev Singh", "V. P. Menon", "Cyril Radcliffe"]
 kahan: ["New Delhi", "London", "Punjab", "Bengal", "North-West Frontier Province", "Sylhet (Assam)"]
 saar: "On 3 June 1947 Viceroy Lord Mountbatten announced the plan to divide British India into two dominions — India and Pakistan. On its basis the British Parliament passed the Indian Independence Act, which received royal assent on 18 July 1947, and power was transferred on 15 August 1947. The new border of Punjab and Bengal was drawn by Cyril Radcliffe, and it was announced on 17 August."

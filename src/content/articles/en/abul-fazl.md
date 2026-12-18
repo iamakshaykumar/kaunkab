@@ -4,11 +4,14 @@ seoTitle: "Abul Fazl: Author of the Akbarnama"
 era: madhyakaal
 kab: { start: 1551, end: 1602 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abul Fazl", "Shaikh Mubarak", "Faizi", "Akbar", "Prince Salim (Jahangir)", "Vir Singh Deo Bundela", "Abd al-Qadir Badauni"]
 kahan: ["Agra", "Fatehpur Sikri", "Deccan", "Narwar", "Antri (Madhya Pradesh)"]
 saar: "Abul Fazl, Akbar's court historian and adviser, wrote the 'Akbarnama' and its third volume the 'Ain-i-Akbari', the most detailed contemporary account of Mughal administration. In 1602, while returning from the Deccan, he was murdered at the instigation of Prince Salim."
+description: "Abul Fazl, Akbar's court historian, wrote the Akbarnama and the Ain-i-Akbari, the fullest Mughal record. He was murdered in 1602 at Prince Salim's instigation."
 tags: ["mughal-empire", "akbar", "historiography", "persian-literature", "navratna", "abul-fazl"]
-series: { id: mughal-samrajya-ka-uday, order: 22 }
+series: { id: mughal-samrajya-ka-uday, order: 23 }
 sources:
   - title: "Abu'l-Fazl ibn Mubarak — Wikipedia"
     url: https://en.wikipedia.org/wiki/Abu%27l-Fazl_ibn_Mubarak

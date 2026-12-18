@@ -4,6 +4,8 @@ seoTitle: "Nari Shakti Vandan Adhiniyam (2023)"
 era: adhunik
 kab: { start: 2023, end: 2023, month: 5, day: 28, label: "28 May – 28 September 2023" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Droupadi Murmu", "Om Birla", "Arjun Ram Meghwal", "Bimal Patel", "H. D. Deve Gowda"]
 kahan: ["New Delhi", "New Parliament Building", "Central Vista", "Lok Sabha", "Rajya Sabha"]
 saar: "On 28 May 2023 Prime Minister Narendra Modi inaugurated the new Parliament building in New Delhi. In September 2023 the first bill introduced in this building became the Constitution (106th Amendment) — the 'Nari Shakti Vandan Adhiniyam' — which reserves one-third of seats for women in the Lok Sabha, the state legislative assemblies and the Delhi assembly. The Lok Sabha passed it 454–2 and the Rajya Sabha 214–0, and it received the President's assent on 28 September 2023. The reservation is to take effect after the next census and delimitation."

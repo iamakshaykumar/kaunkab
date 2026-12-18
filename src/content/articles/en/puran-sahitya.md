@@ -3,9 +3,13 @@ title: "The Puranas — The Eighteen Mahapuranas and Their Five Subjects"
 era: prachin
 kab: { start: 300, end: 1000, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vedavyasa", "Lomaharshana", "Ugrashravas", "Horace Hayman Wilson", "F. E. Pargiter"]
 kahan: ["Naimisharanya", "North India", "Nepal", "Bengal"]
 saar: "The Puranas are vast Sanskrit works which, along with stories of creation, gods, sages and royal dynasties, contain information on pilgrimage places, vows, astronomy and even philosophy. Tradition counts eighteen Mahapuranas and eighteen Upapuranas and credits their composition to Vedavyasa, while scholars hold that they were formed by many authors over several centuries and kept changing. Traditionally a Purana was said to have five characteristics — sarga, pratisarga, vamsha, manvantara and vamshanucharita. For historians, their dynastic lists are an important source for understanding the chronology of ancient India, though one that must be read with care."
+description: "The Puranas: eighteen Mahapuranas and eighteen Upapuranas, the five traditional subjects (pancalakshana), scholars' views on dating and their historical value."
+seoTitle: "Puranas: 18 Mahapuranas and Their Five Subjects"
 tags: ["puranas", "sanskrit", "literature", "religion", "gupta-period"]
 series: { id: prachin-gyan-aur-kala, order: 20 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Mahapurana_(Hinduism)
   - title: "Purana — Hindi Wikipedia"
     url: https://hi.wikipedia.org/wiki/पुराण
+  - title: "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (1913) — Internet Archive"
+    url: https://archive.org/details/pts_puranatextofdyna_3720-1089
+  - title: "H. H. Wilson (trans.), The Vishnu Purana, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/TheVishnuPuranaVolI
 image:
   src: /images/lekh/puran-sahitya.webp
   alt: "A handwritten manuscript of the Uttara Khanda of the Padma Purana on two long strips of old yellowish-brown paper, with dense Sanskrit lines in black ink, a space left blank in the middle of the text, and round holes for threading a string"

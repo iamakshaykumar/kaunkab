@@ -3,6 +3,8 @@ title: "The Charter Acts of 1813 and 1833"
 era: adhunik
 kab: { start: 1813, end: 1833, label: "1813 and 1833" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord William Bentinck", "T. B. Macaulay", "Charles Grant", "William Wilberforce", "Lord Minto", "Lord Hastings"]
 kahan: ["London", "Calcutta", "Madras", "Bombay", "China"]
 saar: "The East India Company's charter was renewed by the British Parliament every twenty years. The Charter Act of 1813 ended the Company's monopoly of trade with India (except tea and the China trade), allowed Christian missionaries to come to India and provided one lakh rupees a year for education. The 1833 Act stopped the Company's trade entirely, made it a purely administrative body and turned the Governor-General of Bengal into the 'Governor-General of India'."

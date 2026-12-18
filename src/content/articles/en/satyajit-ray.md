@@ -4,6 +4,8 @@ seoTitle: "Satyajit Ray (1921–1992): Pather Panchali"
 era: adhunik
 kab: { start: 1921, end: 1992, month: 5, day: 2, label: "2 May 1921 – 23 April 1992" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satyajit Ray", "Sukumar Ray", "Upendrakishore Ray Chowdhury", "Bibhutibhushan Bandyopadhyay", "Ravi Shankar", "Subrata Mitra", "Audrey Hepburn"]
 kahan: ["Calcutta", "Santiniketan", "London", "Cannes", "Los Angeles"]
 saar: "Born in Calcutta on 2 May 1921, Satyajit Ray is counted among India's most celebrated filmmakers. His first film, 'Pather Panchali', released in 1955, won an award at the 1956 Cannes Film Festival and put Indian cinema on the world map. He made 36 films, composed music, and created characters such as Feluda and Professor Shonku. In 1992 he received an honorary Oscar and the Bharat Ratna, and he died on 23 April that year."

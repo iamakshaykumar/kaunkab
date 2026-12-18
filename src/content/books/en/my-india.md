@@ -4,6 +4,7 @@ originalTitle: "My India"
 author: "Jim Corbett"
 authorEn: "Jim Corbett"
 year: 1952
+published: 2026-11-30
 note: "This is not a word-for-word copy of the original book. Kaun Kab has retold the story of every chapter in its own words; short quotations are from the original book. All pictures are from Wikimedia Commons under free licences."
 order: 1
 saar: "The memories of Jim Corbett, hunter of man-eating tigers: stories of the poor, honest and brave people of the Kumaon hills and of Mokameh Ghat on the Ganges, among whom he spent seventy years."

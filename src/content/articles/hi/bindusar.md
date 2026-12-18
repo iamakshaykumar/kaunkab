@@ -3,11 +3,14 @@ title: बिंदुसार — चंद्रगुप्त और अश
 era: prachin
 kab: { start: -297, end: -273, circa: true, label: "शासन लगभग 297 – 273 ई.पू." }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बिंदुसार, चंद्रगुप्त मौर्य, चाणक्य, अशोक, सुसीम, डाइमेकस, एंटिओकस प्रथम]
 kahan: [पाटलिपुत्र, तक्षशिला, मगध]
 saar: चंद्रगुप्त मौर्य के पुत्र और अशोक के पिता बिंदुसार ने लगभग 297 से 273 ई.पू. तक मौर्य साम्राज्य पर शासन किया। यूनानी लेखक उन्हें 'अमित्रोकेटीज़' कहते थे। सेल्यूकस वंश के दूत डाइमेकस उनके दरबार में रहे, और बौद्ध ग्रंथ उनके दरबार में एक आजीवक भविष्यवक्ता का ज़िक्र करते हैं।
+description: "बिंदुसार, चंद्रगुप्त के पुत्र और अशोक के पिता, ने लगभग 297 से 273 ई.पू. तक राज किया। यूनानी उन्हें अमित्रोकेटीज़ कहते थे; दूत डाइमेकस उनके दरबार में रहा।"
 tags: [maurya, magadh, samrajya, bihar, yunani-sampark, prachin-bharat]
-series: { id: maurya-samrajya-ki-kahani, order: 8 }
+series: { id: maurya-samrajya-ki-kahani, order: 9 }
 sources:
   - title: "Bindusara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bindusara

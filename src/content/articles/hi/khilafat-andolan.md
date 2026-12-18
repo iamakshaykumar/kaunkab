@@ -4,6 +4,8 @@ seoTitle: "ख़िलाफ़त आंदोलन कब हुआ? (Khilaf
 era: adhunik
 kab: { start: 1919, end: 1924 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [मौलाना मोहम्मद अली, मौलाना शौकत अली, महात्मा गांधी, मौलाना अबुल कलाम आज़ाद, हकीम अजमल ख़ान, डॉ. एम. ए. अंसारी, हसरत मोहानी]
 kahan: [दिल्ली, लखनऊ, कराची, कलकत्ता, बंबई]

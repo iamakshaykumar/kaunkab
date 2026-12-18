@@ -3,9 +3,12 @@ title: Maharaja Chhatrasal Bundela (1649–1731)
 era: madhyakaal
 kab: { start: 1649, end: 1731, month: 5, day: 4 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhatrasal", "Champat Rai", "Sarandha", "Aurangzeb", "Muhammad Khan Bangash", "Peshwa Baji Rao I", "Poet Bhushan"]
 kahan: ["Bundelkhand", "Panna", "Jaitpur", "Dhubela (Chhatarpur)", "Orchha"]
 saar: The Bundela Rajput Chhatrasal began a revolt against the Mughals in 1671 with a handful of companions, and gradually made Panna his capital and built an independent kingdom in Bundelkhand. In old age, in 1729, with the help of Peshwa Baji Rao I he defeated the attack of Muhammad Khan Bangash.
+description: "Chhatrasal Bundela (1649-1731) rebelled against the Mughals in 1671, built an independent state from Panna, and with Baji Rao's help defeated Bangash in 1729."
 tags: ["bundelkhand", "bundela", "rajput", "mughal-empire", "maratha", "bajirao"]
 series: { id: kshetriya-shaktiyan, order: 38 }
 sources:

@@ -3,9 +3,13 @@ title: "Raghuji Bhonsle of Nagpur — Maratha Expansion to the East and the 'Bar
 era: madhyakaal
 kab: { start: 1695, end: 1755, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raghuji Bhonsle", "Chhatrapati Shahu", "Bhaskar Ram Kolhatkar", "Alivardi Khan", "Peshwa Balaji Bajirao", "Mir Habib", "Janoji Bhonsle"]
 kahan: ["Nagpur", "Berar", "Deogarh", "Bengal", "Odisha", "Cuttack", "Katwa", "Trichinopoly"]
 saar: "Raghuji Bhonsle (about 1695–1755) was a Maratha commander whom Chhatrapati Shahu made 'Senasahibsubah', giving him the right to campaign in the east. He established his dominance over the Gond kingdom of Deogarh, made Nagpur his centre, and is regarded as the founder of the Bhonsle kingdom of Nagpur. From 1742 to 1751 his armies repeatedly attacked Bengal, raids remembered in Bengal as the 'Bargi' raids. Under the treaty of 1751 Odisha came under Maratha control and Bengal agreed to pay an annual chauth."
+description: "Raghuji Bhonsle (c. 1695-1755), founder of the Bhonsle kingdom of Nagpur, led armies against Bengal from 1742 to 1751, remembered there as the Bargi raids."
+seoTitle: "Raghuji Bhonsle of Nagpur: Bargi Raids on Bengal"
 tags: ["maratha", "nagpur", "bhonsle", "bengal", "odisha", "bargi", "alivardi-khan"]
 series: { id: maratha-shakti, order: 19 }
 sources:

@@ -3,9 +3,13 @@ title: Deva Raya II — The Mightiest King of Vijayanagara's Sangama Dynasty
 era: madhyakaal
 kab: { start: 1423, end: 1446 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Deva Raya II", "Vira Vijaya Bukka Raya", "Lakkanna Dandanayaka", "Abdur Razzaq", "Niccolo de' Conti", "Srinatha", "Kumaravyasa", "Chamarasa", "Ala-ud-Din Ahmad Shah II"]
 kahan: ["Vijayanagara (Hampi)", "Mudgal", "Raichur", "Kondavidu", "Quilon", "Calicut", "Sri Lanka"]
 saar: "Deva Raya II ruled Vijayanagara from about 1423 to 1446 and is regarded as the most successful ruler of the Sangama dynasty. He fought long wars with the Bahmani sultans and the Gajapatis of Odisha, recruited skilled Muslim cavalry and archers into his army, and his general Lakkanna collected tribute from Sri Lanka. The Persian envoy Abdur Razzaq saw his capital in 1443 and called it incomparable. He was himself an author, and many Kannada, Telugu and Sanskrit poets were at his court."
+description: "Deva Raya II ruled Vijayanagara c. 1423-1446 and is seen as the best Sangama king. Wars with the Bahmanis and Gajapatis, army reform and Lakkanna."
+seoTitle: "Deva Raya II of Vijayanagara (c. 1423-1446)"
 tags: ["vijayanagara", "sangama", "hampi", "karnataka", "bahmani", "south-india"]
 series: { id: dakshin-ke-rajvansh, order: 25 }
 sources:

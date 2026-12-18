@@ -4,6 +4,8 @@ seoTitle: "D. Gukesh: Youngest World Chess Champion (2024)"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 12, day: 12, label: "12 December 2024" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["D. Gukesh", "Ding Liren", "Viswanathan Anand", "Vishnu Prasanna", "Paddy Upton"]
 kahan: ["Singapore", "Sentosa Island (Singapore)", "Chennai", "Toronto"]
 saar: "On 12 December 2024 in Singapore, 18-year-old D. Gukesh of Chennai defeated China's Ding Liren 7½–6½ to win the World Chess Championship. He became the youngest undisputed world champion in history and the second Indian after Viswanathan Anand to win the title. In the decisive 14th game, Gukesh sealed victory after a mistake by Ding."

@@ -3,9 +3,12 @@ title: Minhaj-us-Siraj — The Historian of the Tabaqat-i-Nasiri
 era: madhyakaal
 kab: { start: 1193, end: 1266, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Minhaj-us-Siraj Juzjani", "Nasiruddin Qabacha", "Iltutmish", "Raziya Sultan", "Nasiruddin Mahmud", "Balban", "Bakhtiyar Khalji", "Tughan Khan"]
 kahan: ["Ghor", "Uchch", "Delhi", "Lakhnauti", "Khurasan"]
 saar: "Minhaj-us-Siraj Juzjani was a thirteenth-century Persian historian, born around 1193 in the Ghor region. He came to India in 1227, first serving at Qabacha's court in Uchch and then holding posts in Delhi such as qazi, khatib and head of madrasas. In 1260 he completed the 'Tabaqat-i-Nasiri' in the name of Sultan Nasiruddin Mahmud, regarded as the most important written source for the early Delhi Sultanate. It records the Ghurids, the Delhi sultans, the Khalji chiefs of Bengal and the Mongol invasions."
+description: "Minhaj-us-Siraj completed the Tabaqat-i-Nasiri in 1260, the key source for the early Delhi Sultanate. It records the Ghurids, the sultans and the Mongol invasion."
 tags: ["historian", "delhi-sultanate", "persian", "ghurid", "mamluk", "texts"]
 series: { id: dilli-saltanat-ki-kahani, order: 5 }
 sources:

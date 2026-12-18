@@ -3,9 +3,12 @@ title: The Nanda Dynasty — Magadha's First Great Empire
 era: prachin
 kab: { start: -345, end: -322, circa: true, label: "c. 345 – 322 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahapadma Nanda", "Dhana Nanda", "Chandragupta Maurya", "Chanakya", "Alexander"]
 kahan: ["Pataliputra", "Magadha", "Kalinga", "Beas river (Punjab)"]
 saar: Around 345 BCE, Mahapadma Nanda laid the foundation of the Nanda dynasty on the throne of Magadha. The Nandas built the first large empire in the Ganges plain, whose huge army and immense wealth were discussed even by Greek writers. Around 322 BCE, Chandragupta Maurya removed the last Nanda king, Dhana Nanda, and founded the Maurya dynasty.
+description: "Around 345 BCE Mahapadma Nanda founded the Nanda dynasty in Magadha, the Ganges plain's first great empire. About 322 BCE Chandragupta Maurya deposed Dhana Nanda."
 tags: ["nanda", "magadha", "maurya", "mahajanapada", "bihar"]
 series: { id: vaidik-se-magadh, order: 34 }
 sources:

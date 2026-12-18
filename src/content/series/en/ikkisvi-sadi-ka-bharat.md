@@ -4,7 +4,7 @@ description: "From earthquake and tsunami to Chandrayaan, digital payments, new 
 order: 25
 ---
 
-The first quarter of the twenty-first century, from the Kutch earthquake of January 2001 to India's first Women's Cricket World Cup title in November 2025, is covered in thirty-seven parts. The parts are arranged by date, but several threads run through them side by side.
+The first quarter of the twenty-first century, from the Kutch earthquake of January 2001 to India's first Women's Cricket World Cup title in November 2025, is the subject of this series. The parts are arranged by date, but several threads run through them side by side.
 
 Infrastructure and technology begin with the Golden Quadrilateral and the Delhi Metro and continue through Aadhaar and [UPI](/en/lekh/upi-digital-bhugtan/), which changed how payments are made. Disasters include the Kutch earthquake, the [2004 Indian Ocean tsunami](/en/lekh/tsunami-2004/) and the COVID-19 pandemic.
 

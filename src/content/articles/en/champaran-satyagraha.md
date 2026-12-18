@@ -3,9 +3,12 @@ title: Champaran Satyagraha (1917)
 era: adhunik
 kab: { start: 1917, end: 1918, month: 4, day: 15 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Rajkumar Shukla", "Rajendra Prasad", "Brajkishore Prasad", "J. B. Kripalani", "Mahadev Desai", "Anugrah Narayan Sinha"]
 kahan: ["Champaran (Bihar)", "Motihari", "Bettiah"]
 saar: In 1917, Mahatma Gandhi launched his first satyagraha in India in support of the peasants of Champaran district in Bihar, who were forced to grow indigo. As a result, the exploitative tinkathia system was abolished.
+description: "In 1917 Gandhi led his first satyagraha in India at Champaran, Bihar, for indigo farmers; it ended the tinkathia system. Read the causes and results."
 tags: ["freedom-struggle", "gandhi", "satyagraha", "peasant-movement"]
 series: { id: azadi-ki-raah, order: 2 }
 sources:

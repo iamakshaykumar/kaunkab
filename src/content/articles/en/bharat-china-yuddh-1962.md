@@ -3,9 +3,12 @@ title: "The Sino-Indian War (1962)"
 era: adhunik
 kab: { start: 1962, month: 10, day: 20, label: "20 October – 21 November 1962" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Zhou Enlai", "Mao Zedong", "V. K. Krishna Menon", "Lieutenant General B. M. Kaul", "Major Shaitan Singh", "Dalai Lama", "Lieutenant General Henderson Brooks", "Brigadier Premindra Singh Bhagat"]
 kahan: ["Aksai Chin", "Ladakh", "NEFA (now Arunachal Pradesh)", "Namka Chu", "Tawang", "Sela", "Bomdila", "Walong", "Rezang La", "Pangong Lake"]
 saar: "On 20 October 1962 China attacked simultaneously on the NEFA front in the east and the Ladakh front in the west. In this war of about one month, fought against the background of the border dispute, the Dalai Lama's asylum in India in 1959 and India's 'Forward Policy', India suffered a heavy defeat. The fighting stopped with China's unilateral ceasefire on 21 November."
+description: "China attacked on the NEFA and Ladakh fronts together on 20 October 1962. Read the background, events and consequences of this month-long war for India."
 tags: ["sino-indian-war", "border-dispute", "mcmahon-line", "aksai-chin", "nehru", "henderson-brooks-report", "independent-india"]
 series: { id: badalta-bharat, order: 3 }
 sources:

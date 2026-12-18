@@ -3,9 +3,13 @@ title: "Kasturba Gandhi — 'Ba', Who Lived the Struggle from Home to Prison"
 era: adhunik
 kab: { start: 1869, end: 1944 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kasturba Gandhi", "Mahatma Gandhi", "Harilal Gandhi", "Manilal Gandhi", "Ramdas Gandhi", "Devdas Gandhi", "Kanu Gandhi"]
 kahan: ["Porbandar", "Rajkot", "Phoenix Settlement, Durban", "Champaran", "Sabarmati Ashram", "Aga Khan Palace, Pune"]
 saar: "Born in Porbandar in 1869, Kasturba was married as an adolescent to Mohandas Gandhi and later became 'Ba' of the ashrams. In South Africa in 1913 she went to jail and served a sentence of hard labour in protest against a ruling that invalidated Indian marriages. Back in India she worked among women in Champaran on hygiene and education, was arrested in the Rajkot satyagraha, and died on 22 February 1944 at the Aga Khan Palace, Pune, while a prisoner during the Quit India Movement."
+description: "Kasturba Gandhi (b. 1869) went to jail in South Africa in 1913 and joined India's freedom struggle. She died on 22 February 1944 in detention, at Pune."
+seoTitle: "Kasturba Gandhi: Life, Jail and Freedom Struggle"
 tags: ["kasturba-gandhi", "gandhi", "satyagraha", "women", "freedom-movement", "quit-india", "south-africa"]
 series: { id: aazadi-ke-nayak, order: 4 }
 sources:

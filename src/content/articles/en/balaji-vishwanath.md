@@ -4,9 +4,12 @@ seoTitle: "Peshwa Balaji Vishwanath (1713–1720)"
 era: madhyakaal
 kab: { start: 1713, end: 1720, month: 11, day: 16 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Balaji Vishwanath", "Chhatrapati Shahu", "Tarabai", "Kanhoji Angre", "Syed Hussain Ali Khan", "Farrukhsiyar", "Baji Rao I"]
 kahan: ["Shrivardhan (Konkan)", "Satara", "Pune", "Delhi", "Saswad"]
 saar: "Balaji Vishwanath, who came from Shrivardhan in the Konkan, was appointed Peshwa by Chhatrapati Shahu on 16 November 1713. He steadied a Maratha state caught in civil war, won Kanhoji Angre over to Shahu's side, and in 1719 went to Delhi and obtained from the Mughal court the grants (sanads) of chauth, sardeshmukhi and swarajya. He died at Saswad on 12 April 1720."
+description: "Shahu made Balaji Vishwanath Peshwa on 16 November 1713. He steadied a Maratha state torn by civil war and won chauth and sardeshmukhi from Delhi in 1719."
 tags: ["maratha", "peshwa", "mughal-empire", "chhatrapati-shahu", "deccan"]
 series: { id: maratha-shakti, order: 24 }
 sources:

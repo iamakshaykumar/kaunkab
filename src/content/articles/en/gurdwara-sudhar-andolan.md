@@ -3,9 +3,13 @@ title: "The Gurdwara Reform (Akali) Movement — Nankana Sahib, Guru ka Bagh and
 era: adhunik
 kab: { start: 1920, end: 1925 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhai Lachhman Singh Dharowali", "Mahant Narain Das", "Baba Kharak Singh", "C. F. Andrews", "Maharaja Ripudaman Singh", "Mahatma Gandhi", "Master Tara Singh"]
 kahan: ["Nankana Sahib", "Amritsar", "Guru ka Bagh (Ghukkewali)", "Jaito (Nabha State)", "Lahore"]
 saar: "The Gurdwara Reform or Akali movement of 1920 to 1925 was a campaign to free Sikh gurdwaras from the control of mahants who ran them like private property and enjoyed the protection of the British government. In 1920 the Shiromani Gurdwara Parbandhak Committee (SGPC) and the Akali Dal were formed. The Nankana Sahib massacre of 1921, the Keys Morcha, the Guru ka Bagh Morcha of 1922 and the Jaito Morcha of 1923–25 were its main milestones. After the sacrifices of non-violent jathas, the Sikh Gurdwaras Act of 1925 gave the SGPC the management of the historic gurdwaras."
+description: "The Akali movement (1920–25) freed gurdwaras from mahants via Nankana Sahib, Guru ka Bagh and Jaito. The Gurdwaras Act of 1925 gave management to the SGPC."
+seoTitle: "Gurdwara Reform (Akali) Movement 1920–25"
 tags: ["sikh", "akali-movement", "sgpc", "gurdwara", "non-violence", "freedom-struggle", "punjab"]
 series: { id: sikh-itihas, order: 28 }
 sources:

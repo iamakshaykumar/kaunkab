@@ -3,9 +3,12 @@ title: "The Bengal Famine (1943)"
 era: adhunik
 kab: { start: 1943, end: 1944, label: "1943–1944" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Winston Churchill", "Lord Wavell", "Amartya Sen", "Ian Stephens", "Madhusree Mukerjee"]
 kahan: ["Bengal", "Calcutta", "Midnapore", "Odisha"]
 saar: "A terrible famine struck Bengal in 1943 during the Second World War, in which an estimated 800,000 to 3.8 million people died of hunger and disease. The loss of Burma, a cyclone, wartime inflation, the 'denial policy' and the failure of government policies are considered its main causes, though historians and economists still debate its root causes."
+description: "The Bengal Famine of 1943 killed an estimated 800,000 to 3.8 million people. Wartime policy, a cyclone and the loss of Burma are among causes still debated."
 tags: ["famine", "bengal", "world-war-ii", "british-rule", "amartya-sen", "economy"]
 series: { id: azadi-ki-raah, order: 45 }
 sources:

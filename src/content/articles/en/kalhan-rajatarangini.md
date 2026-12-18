@@ -4,9 +4,12 @@ seoTitle: "Kalhana's Rajatarangini (1148–49 CE)"
 era: madhyakaal
 kab: { start: 1148, end: 1149, label: "1148–1149 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kalhana", "Champaka", "King Jayasimha", "King Harsha (Kashmir)", "Jonaraja", "Shrivara", "M. A. Stein"]
 kahan: ["Kashmir", "Parihasapura"]
 saar: "In 1148–49 CE the Kashmiri poet Kalhana wrote the 'Rajatarangini' (River of Kings) in Sanskrit — a chronological history of the kings of Kashmir in eight tarangas. The early parts are full of legends, but the later parts are so reliable that it is called India's first systematic historical work."
+description: "Kalhana wrote the Sanskrit Rajatarangini in 1148-49 CE, a history of Kashmir's kings in eight cantos, whose later parts are considered reliable."
 tags: ["kashmir", "literature", "historiography", "sanskrit", "rajatarangini"]
 series: { id: harsh-se-tarain, order: 31 }
 sources:

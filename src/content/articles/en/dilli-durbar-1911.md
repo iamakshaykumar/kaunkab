@@ -3,9 +3,12 @@ title: "The Delhi Durbar of 1911 and the New Capital"
 era: adhunik
 kab: { start: 1911, end: 1931, month: 12, day: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["King George V", "Queen Mary", "Lord Hardinge", "Edwin Lutyens", "Herbert Baker", "Lord Irwin"]
 kahan: ["Coronation Park (Delhi)", "Calcutta", "Raisina Hill (New Delhi)"]
 saar: "At the imperial durbar held in Delhi on 12 December 1911, the British monarch George V was personally present. At this durbar the annulment of the Partition of Bengal and the shifting of India's capital from Calcutta to Delhi were announced. New Delhi, built to the plan of Lutyens and Baker, was formally inaugurated in February 1931."
+description: "At the Delhi Durbar of 12 December 1911, George V announced the end of Bengal's partition and moving the capital to Delhi. New Delhi opened in 1931."
 tags: ["british-rule", "delhi", "capital", "bengal", "new-delhi", "freedom-struggle"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 54 }
 sources:

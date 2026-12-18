@@ -3,9 +3,13 @@ title: पोट्टि श्रीरामुलु और आंध्र 
 era: adhunik
 kab: { start: 1952, end: 1953 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [पोट्टि श्रीरामुलु, जवाहरलाल नेहरू, टंगुटूरि प्रकाशम, बुलुसु सांबमूर्ति, पट्टाभि सीतारमैया, महात्मा गांधी]
 kahan: [मद्रास, कुर्नूल, नेल्लोर, विजयवाड़ा, अनकापल्ली, रायलसीमा, तटीय आंध्र]
 saar: गांधीवादी कार्यकर्ता पोट्टि श्रीरामुलु ने 19 अक्टूबर 1952 को मद्रास में अलग तेलुगुभाषी आंध्र राज्य की माँग पर आमरण अनशन शुरू किया और लगभग 58 दिन बाद दिसंबर 1952 में उनका देहांत हो गया। उनकी मृत्यु के बाद हुए उग्र आंदोलन के चलते नेहरू ने 19 दिसंबर 1952 को आंध्र राज्य बनाने की घोषणा की। 1 अक्टूबर 1953 को कुर्नूल राजधानी के साथ आंध्र राज्य बना, जिसे भाषा के आधार पर बना स्वतंत्र भारत का पहला राज्य माना जाता है।
+description: "पोट्टि श्रीरामुलु का 58 दिन का आमरण अनशन (19 अक्टूबर–15 दिसंबर 1952) और 1 अक्टूबर 1953 को आंध्र राज्य का गठन, जो भाषा पर बना पहला राज्य था।"
+seoTitle: "पोट्टि श्रीरामुलु और आंध्र राज्य (1952–53): अनशन और परिणाम"
 tags: [andhra, potti-sriramulu, bhasha, rajya, anshan, naya-bharat]
 series: { id: naye-bharat-ka-nirman, order: 20 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Andhra_movement
   - title: "Sribagh Pact — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sribagh_Pact
+  - title: "Jairam Ramesh: What the history of India's states can teach us about dividing Uttar Pradesh — Scroll.in"
+    url: https://scroll.in/article/909436/jairam-ramesh-a-potted-history-of-reorganising-indias-states-and-why-uttar-pradesh-should-be-next
 image:
   src: /images/lekh/potti-sriramulu-andhra.webp
   alt: "लगभग 1930 के दशक का पोट्टि श्रीरामुलु का श्वेत-श्याम चित्र: छोटे बालों वाले दुबले-पतले व्यक्ति का चेहरा, कंधों पर शॉल लपेटे, सीधे सामने देखते हुए"

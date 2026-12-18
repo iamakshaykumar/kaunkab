@@ -4,9 +4,12 @@ seoTitle: "Founding of the Indian National Congress (1885)"
 era: adhunik
 kab: { start: 1885, month: 12, day: 28 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["A. O. Hume", "Womesh Chunder Bonnerjee", "Dadabhai Naoroji", "Pherozeshah Mehta", "Lord Dufferin"]
 kahan: ["Bombay (Mumbai)", "Gokuldas Tejpal Sanskrit College"]
 saar: On 28 December 1885, 72 delegates laid the foundation of the Indian National Congress at the Gokuldas Tejpal Sanskrit College in Bombay. Womesh Chunder Bonnerjee became its first president, and this organisation later became the biggest platform of India's freedom movement.
+description: "On 28 December 1885, 72 delegates founded the Indian National Congress in Bombay, with W. C. Bonnerjee as first president. Why it began and its early years."
 tags: ["national-movement", "british-rule", "congress", "mumbai"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 14 }
 sources:

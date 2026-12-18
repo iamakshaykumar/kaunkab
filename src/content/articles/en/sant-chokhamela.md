@@ -3,9 +3,12 @@ title: "Sant Chokhamela — The Varkari Saint of Mangalvedha"
 era: madhyakaal
 kab: { start: 1300, end: 1338, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Chokhamela", "Soyarabai", "Karmamela", "Nirmala", "Banka", "Sant Namdev", "B. R. Ambedkar"]
 kahan: ["Mangalvedha", "Pandharpur", "Mehuna Raja, Buldhana", "Maharashtra"]
 saar: "Chokhamela was a fourteenth-century Varkari saint of Maharashtra, born into the Mahar caste, which society then treated as 'untouchable'. Inspired by Sant Namdev he became a devotee of Vitthal, but he was not allowed inside the Pandharpur temple. His abhangas carry both devotion and the pain of — and questions about — caste discrimination. He died when a wall collapsed at Mangalvedha, and his samadhi stands in front of the gate of the Vitthal temple at Pandharpur."
+description: "Chokhamela, a fourteenth-century Varkari saint born a Mahar, was a devotee of Vitthal. His abhangas voice both devotion and the pain of caste discrimination."
 tags: ["bhakti", "varkari", "maharashtra", "pandharpur", "vitthal", "abhang", "dalit-history"]
 series: { id: bhakti-aur-sufi, order: 20 }
 sources:

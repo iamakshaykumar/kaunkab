@@ -3,9 +3,13 @@ title: "The Bhil Uprisings of Khandesh — Resistance in the Satpura Hills"
 era: adhunik
 kab: { start: 1818, end: 1831, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["The Bhil community", "Chil Naik", "Hiria", "Sewaram", "Kania Naik", "James Outram"]
 kahan: ["Khandesh", "Satpura Range", "Northern hills of the Sahyadri", "Dhule", "Nandurbar"]
 saar: "After the Peshwa's defeat in 1818, Khandesh came under the East India Company, and the Bhils living in the Satpura and nearby hills began armed opposition to the new rule. Under leaders such as Chil Naik, Hiria and Sewaram, guerrilla fighting broke out again and again from 1818 to 1831. The Company first used military repression, then from 1825 tried to draw the Bhils into its own framework through James Outram's 'Bhil Corps' and policies such as land grants. These uprisings are counted among India's earliest tribal resistance movements."
+description: "After the Peshwa fell in 1818, the Bhils of Khandesh fought Company rule in guerrilla wars till 1831, led by Chil Naik, Hiriya and Sevaram."
+seoTitle: "Bhil Uprisings of Khandesh (1818-1831): Leaders, Causes"
 tags: ["bhil", "adivasi", "khandesh", "maharashtra", "revolt", "company-raj"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 12 }
 sources:

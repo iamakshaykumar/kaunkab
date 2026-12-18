@@ -3,11 +3,15 @@ title: Uttarapatha — The Great Northern Trade Route of Ancient India
 era: prachin
 kab: { start: -322, end: -185, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta Maurya", "Ashoka", "Megasthenes", "Strabo", "Sher Shah Suri", "Rudyard Kipling"]
 kahan: ["Pataliputra", "Taxila", "Tamralipti", "Balkh", "Varanasi", "Kabul"]
 saar: "Uttarapatha, 'the northern road', was the ancient route that began at Tamralipti near the mouth of the Ganga and ran through the Gangetic plain, Punjab and Taxila to Balkh. Greek writers mention a 'royal road' of the Mauryan period running from Pataliputra to the north-west, with pillars marking distances. Ashoka's inscriptions say he had trees planted and wells dug along the roads. This same route later became known as Sher Shah Suri's 'Sadak-e-Azam' and the British 'Grand Trunk Road'."
+seoTitle: "Uttarapatha: Ancient India's Northern Route"
+description: "The Uttarapatha ran from Tamralipti through the Ganga plain, Punjab and Taxila to Balkh. Greek writers noted its Mauryan royal highway."
 tags: ["uttarapath", "maurya", "trade", "ashoka", "grand-trunk-road", "roads"]
-series: { id: maurya-samrajya-ki-kahani, order: 13 }
+series: { id: maurya-samrajya-ki-kahani, order: 15 }
 sources:
   - title: "Uttarapatha — Wikipedia"
     url: https://en.wikipedia.org/wiki/Uttarapatha

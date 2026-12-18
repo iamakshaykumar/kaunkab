@@ -4,9 +4,12 @@ seoTitle: "Al-Biruni and the Kitab ul-Hind (c. 1030)"
 era: madhyakaal
 kab: { start: 1030, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Al-Biruni", "Mahmud of Ghazni", "Mas'ud of Ghazni"]
 kahan: ["Khwarazm (today's Uzbekistan)", "Ghazni", "Punjab", "Nandana"]
 saar: "Al-Biruni, a scholar born in Khwarazm, came to India with the court of Mahmud of Ghazni, learned Sanskrit and completed the 'Kitab ul-Hind' in Arabic around 1030 CE. Written on Indian religion, philosophy, astronomy, society and customs, this work is a unique source for understanding medieval India."
+description: "Al-Biruni came to India with Mahmud of Ghazni, learned Sanskrit and finished the Kitab ul-Hind around 1030 CE, a major account of Indian religion and science."
 tags: ["travel-accounts", "al-biruni", "ghaznavid", "science", "sanskrit"]
 series: { id: harsh-se-tarain, order: 28 }
 sources:

@@ -1,11 +1,15 @@
 ---
 title: ताराबाई शिंदे — 'स्त्री पुरुष तुलना' (1882) और स्त्री-स्वर का विद्रोह
+seoTitle: "ताराबाई शिंदे: 'स्त्री पुरुष तुलना' (1882) का सार और असर"
 era: adhunik
 kab: { start: 1850, end: 1910, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [ताराबाई शिंदे, बापूजी हरि शिंदे, ज्योतिराव फुले, सावित्रीबाई फुले, विजयलक्ष्मी]
 kahan: [बुलढाणा, बरार, पुणे, सूरत]
 saar: बरार के बुलढाणा में जन्मी ताराबाई शिंदे (लगभग 1850–1910) ने 1882 में मराठी में 'स्त्री पुरुष तुलना' नाम की पुस्तिका लिखी, जिसे अक्सर आधुनिक भारत का पहला नारीवादी पाठ कहा जाता है। यह सूरत की एक युवा विधवा विजयलक्ष्मी को मिली सज़ा और उस पर छपे एक अख़बारी लेख की प्रतिक्रिया में लिखी गई थी। इसमें ताराबाई ने पितृसत्ता, जाति, धर्मग्रंथों और पुरुषों के दोहरे मानदंडों पर तीखे सवाल उठाए। समाज ने इसका विरोध किया, ज्योतिराव फुले ने इसकी सराहना की, और लगभग सौ साल बाद 1975 में इसका पुनर्प्रकाशन हुआ।
+description: "ताराबाई शिंदे की 'स्त्री पुरुष तुलना' (1882): मराठी पुस्तिका जिसने पितृसत्ता और पुरुषों के दोहरे मानदंडों को चुनौती दी; 1885 में फुले ने उसका बचाव किया।"
 tags: [tarabai-shinde, stri-purush-tulana, narivad, mahila, satyashodhak-samaj, marathi-sahitya, sudhar]
 series: { id: sudhar-aur-rashtriya-chetna, order: 31 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Stri_Purush_Tulana
   - title: "Satyashodhak Samaj — Wikipedia"
     url: https://en.wikipedia.org/wiki/Satyashodhak_Samaj
+  - title: "Tarabai Shinde: The life of a pioneer in feminism — Google Arts & Culture (Zubaan)"
+    url: https://artsandculture.google.com/story/tarabai-shinde-zubaan/VwWxmlfRaYmiLw?hl=en
+  - title: "Rosalind O'Hanlon, A Comparison between Women and Men: Tarabai Shinde and the Critique of Gender Relations in Colonial India (Oxford University Press, 1994)"
 image:
   src: /images/lekh/tarabai-shinde.webp
   alt: "कुर्सी पर बैठे, बड़ी पगड़ी पहने और कंधे पर दुपट्टा डाले ज्योतिराव फुले का पुराना श्वेत-श्याम छायाचित्र; पास की मेज़ पर काग़ज़ और किताबें रखी हैं"

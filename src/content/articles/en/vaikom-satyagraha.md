@@ -3,9 +3,12 @@ title: The Vaikom Satyagraha (1924–25)
 era: adhunik
 kab: { start: 1924, end: 1925, month: 3, day: 30 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["T. K. Madhavan", "K. P. Kesava Menon", "K. Kelappan", "George Joseph", "E. V. Ramasamy 'Periyar'", "Mannathu Padmanabhan", "Mahatma Gandhi", "Sree Narayana Guru", "Regent Sethu Lakshmi Bayi"]
 kahan: ["Vaikom (Kottayam district, Kerala)", "Travancore State", "Trivandrum (Thiruvananthapuram)"]
 saar: "Against the ban on the so-called 'avarna' people walking on the roads around the Vaikom Mahadeva temple in the princely state of Travancore, a non-violent satyagraha lasted for about twenty months from 30 March 1924. Through the agreement of November 1925, three roads were opened to all, and this movement prepared the ground for the Temple Entry Proclamation of 1936."
+description: "The Vaikom Satyagraha began on 30 March 1924 and ran about twenty months against the ban on 'avarna' castes using temple roads; three roads opened in 1925."
 tags: ["satyagraha", "anti-untouchability", "social-reform", "kerala", "travancore", "periyar", "gandhi"]
 series: { id: azadi-ki-raah, order: 11 }
 sources:

@@ -3,9 +3,12 @@ title: "The Anglo-Maratha Wars (1775–1818)"
 era: adhunik
 kab: { start: 1775, end: 1818 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raghunathrao", "Nana Phadnavis", "Mahadji Shinde", "Peshwa Baji Rao II", "Yashwantrao Holkar", "Arthur Wellesley", "Lord Hastings"]
 kahan: ["Pune", "Wadgaon", "Salbai", "Bassein (Vasai)", "Assaye", "Khadki", "Koregaon", "Bithur"]
 saar: "Three wars were fought in the late eighteenth century between the Maratha Confederacy, India's greatest indigenous power, and the East India Company. The first war ended in a draw, but after the second and third wars the Peshwa's rule ended in 1818 and the Company became India's supreme power."
+description: "Three wars between the Maratha Confederacy and the East India Company ran from 1775 to 1818. The Peshwa's rule ended in 1818 and the Company became supreme."
 tags: ["maratha", "peshwa", "british-rule", "east-india-company", "war", "maharashtra"]
 series: { id: maratha-shakti, order: 35 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "Who Coined 'Simon Go Back'? Simon Commission Protest (1928)"
 era: adhunik
 kab: { start: 1928, end: 1930, month: 2, day: 3 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["John Simon", "Clement Attlee", "Lord Birkenhead", "Yusuf Meherally", "Lala Lajpat Rai", "Jawaharlal Nehru", "Govind Ballabh Pant", "Motilal Nehru"]
 kahan: ["Bombay", "Lahore", "Lucknow", "Madras", "Calcutta"]

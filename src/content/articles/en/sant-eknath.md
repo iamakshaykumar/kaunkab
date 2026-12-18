@@ -4,9 +4,12 @@ seoTitle: "Sant Eknath (c. 1533–1599) of Paithan"
 era: madhyakaal
 kab: { start: 1533, end: 1599, circa: true, label: "c. 1533–1599 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Eknath", "Janardan Swami", "Bhanudas", "Sant Dnyaneshwar"]
 kahan: ["Paithan (Maharashtra)", "Godavari river", "Devagiri (Daulatabad)", "Varanasi", "Pandharpur"]
 saar: "Eknath, a sixteenth-century Marathi saint, lived at Paithan, composed the 'Eknathi Bhagavat' on the eleventh book of the Bhagavata Purana, prepared a corrected text of the Dnyaneshwari, and carried devotion to ordinary people through about 300 folk songs called bharuds. In the Warkari tradition he is regarded as the link between Dnyaneshwar-Namdev and Tukaram."
+description: "Sant Eknath, a sixteenth-century saint of Paithan, wrote the Eknathi Bhagavat, prepared a corrected Dnyaneshwari and wrote about 300 bharud folk songs."
 tags: ["bhakti", "sant-poet", "marathi-literature", "varkari", "maharashtra"]
 series: { id: bhakti-aur-sufi, order: 42 }
 sources:

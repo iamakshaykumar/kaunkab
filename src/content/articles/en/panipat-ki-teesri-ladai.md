@@ -3,9 +3,12 @@ title: The Third Battle of Panipat (1761)
 era: adhunik
 kab: { start: 1761, month: 1, day: 14 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sadashivrao Bhau", "Vishwasrao", "Ibrahim Khan Gardi", "Malharrao Holkar", "Mahadji Shinde", "Ahmad Shah Abdali", "Najib-ud-Daula", "Shuja-ud-Daula"]
 kahan: ["Panipat (Haryana)", "Kunjpura", "Delhi", "Pune"]
 saar: "On 14 January 1761 a fierce battle was fought on the field of Panipat between the Maratha army and the Afghan-Rohilla army of Ahmad Shah Abdali (Durrani). In this battle, which followed a siege of about two months, the Marathas suffered a heavy defeat and their expansion in North India was halted for some years."
+description: "On 14 January 1761 the Marathas fought Ahmad Shah Abdali's army at Panipat. After a two-month siege they were crushed and their northern expansion stalled."
 tags: ["war", "maratha", "panipat", "abdali", "north-india"]
 series: { id: maratha-shakti, order: 30 }
 sources:

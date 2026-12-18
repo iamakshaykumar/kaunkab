@@ -3,9 +3,12 @@ title: "The Economic Crisis of 1991 and Liberalisation"
 era: adhunik
 kab: { start: 1991, month: 7, day: 24 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["P. V. Narasimha Rao", "Manmohan Singh", "Chandra Shekhar", "M. Narasimham"]
 kahan: ["New Delhi", "Mumbai", "London"]
 saar: "In 1991 India's foreign exchange reserves fell so low that they barely covered a few weeks of imports. To get out of the crisis, gold was pledged and a loan was taken from the IMF. Then, in July 1991, Prime Minister P. V. Narasimha Rao and Finance Minister Manmohan Singh began ending the 'Licence Raj' and opening up the economy through a devaluation of the rupee, a new industrial policy and the budget of 24 July."
+description: "India's 1991 payments crisis forced it to pledge gold and borrow from the IMF. In July 1991 Narasimha Rao and Manmohan Singh began liberalisation."
 tags: ["independent-india", "economy", "liberalisation", "license-raj", "manmohan-singh", "narasimha-rao", "imf"]
 series: { id: badalta-bharat, order: 30 }
 sources:

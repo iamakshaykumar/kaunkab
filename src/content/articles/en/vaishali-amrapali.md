@@ -3,9 +3,12 @@ title: Amrapali of Vaishali — From Courtesan to Buddhist Nun
 era: prachin
 kab: { start: -500, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amrapali", "Gautama Buddha", "The Licchavis", "Bimbisara", "Vimala Kondanna"]
 kahan: ["Vaishali", "Amrapali's grove", "Kolhua", "Kushinagar"]
 saar: "Amrapali (Ambapali in Pali) was the famous nagarvadhu, or city courtesan, of Vaishali, the republic of the Licchavis, in the sixth-fifth century BCE. According to Buddhist texts the Buddha stayed in her mango grove on his last journey; Amrapali invited him to a meal before the Licchavi nobles could, and later gave her grove to the sangha. She went on to become a nun, and her poem on old age in the Therigatha is still read today. Many details of her life come from later traditions and modern novels, so it is important to separate history from legend."
+description: "Amrapali was a celebrated courtesan of Vaishali in the 5th-6th century BCE. Buddhist texts say the Buddha stayed in her mango grove, and she later became a nun."
 tags: ["amrapali", "vaishali", "buddha", "licchavi", "therigatha", "bihar"]
 series: { id: vaidik-se-magadh, order: 32 }
 sources:

@@ -1,8 +1,11 @@
 ---
 title: कर्नाटक संगीत की त्रिमूर्ति — त्यागराज, मुत्तुस्वामी दीक्षितर और श्यामा शास्त्री
+seoTitle: "कर्नाटक संगीत की त्रिमूर्ति: त्यागराज, दीक्षितर, शास्त्री"
 era: adhunik
 kab: { start: 1762, end: 1847, label: "1762 – 1847" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [त्यागराज, मुत्तुस्वामी दीक्षितर, श्यामा शास्त्री, सोंटि वेंकटरमणय्या, चिदंबरनाथ योगी, राजा सरफ़ोजी द्वितीय]
 kahan: [तिरुवारूर, तिरुवैयारु, "तंजावुर (तंजौर)", एट्टयपुरम, तिरुत्तणि, वाराणसी, "कावेरी नदी"]
 saar: अठारहवीं सदी के उत्तरार्ध और उन्नीसवीं सदी के आरंभ में तमिलनाडु के तंजावुर क्षेत्र में तीन महान संगीतकार हुए — श्यामा शास्त्री, त्यागराज और मुत्तुस्वामी दीक्षितर। तीनों का जन्म तिरुवारूर में हुआ था। इन्होंने हज़ारों कृतियों के ज़रिए कर्नाटक शास्त्रीय संगीत को वह रूप दिया जो आज भी मंचों पर गाया जाता है, इसलिए इन्हें 'कर्नाटक संगीत की त्रिमूर्ति' कहा जाता है।
@@ -18,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Muthuswami_Dikshitar
   - title: "Syama Sastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/Syama_Sastri
+  - title: "Music: Karnatak — Encyclopedia.com"
+    url: https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/music-karnatak
+  - title: "Tanjavur and the Performing Arts: Interview with Rama Kausalya — Sahapedia"
+    url: https://www.sahapedia.org/tanjavur-and-the-performing-arts-interview-rama-kausalya
 image:
   src: /images/lekh/karnatak-sangeet-trimurti.webp
   alt: "भारतीय डाक के तीन टिकट — बाएँ तानपुरा लिए श्यामा शास्त्री (1985), बीच में त्यागराज (1961) और दाएँ वीणा बजाते मुत्तुस्वामी दीक्षितर (1976)"

@@ -4,6 +4,8 @@ seoTitle: "2001 Parliament Attack and Operation Parakram"
 era: adhunik
 kab: { start: 2001, end: 2002, month: 12, day: 13, label: "13 December 2001 (attack); December 2001 – October 2002 (military standoff)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Constable Kamlesh Kumari", "Atal Bihari Vajpayee", "Lal Krishna Advani", "Pervez Musharraf", "Afzal Guru", "S. A. R. Geelani"]
 kahan: ["Parliament House, New Delhi", "Line of Control", "India-Pakistan border", "Kaluchak (Jammu)"]
 saar: "On 13 December 2001 five armed terrorists attacked the Parliament House complex in New Delhi. Security personnel killed all the attackers inside the complex, but nine people, most of them security personnel, lost their lives. India held the Pakistan-based groups Jaish-e-Mohammed and Lashkar-e-Taiba responsible and deployed lakhs of soldiers on the border under 'Operation Parakram'. The standoff, which lasted about ten months, ended in October 2002 with the announcement of troop withdrawals."

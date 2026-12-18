@@ -3,10 +3,13 @@ title: Abhinav Bindra — India's First Individual Olympic Gold (2008)
 era: adhunik
 kab: { start: 2008, end: 2008, month: 8, day: 11, label: "11 August 2008" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abhinav Bindra", "Zhu Qinan", "Henri Häkkinen", "Gaby Bühlmann", "Rajyavardhan Singh Rathore", "K. D. Jadhav", "Neeraj Chopra"]
 kahan: ["Beijing", "Dehradun", "Chandigarh", "Zagreb", "Athens", "Rio de Janeiro"]
 saar: "On 11 August 2008, at the Beijing Olympics, Abhinav Bindra won the gold medal in the 10 m air rifle event with 700.5 points. It was India's first individual gold in Olympic history; before this, all of India's golds had been won by the hockey team. With his last shot of the final he hit a 10.8 and finished ahead of China's Zhu Qinan and Finland's Henri Häkkinen. This victory changed attitudes in India towards shooting and individual sports."
-description: "The 10 m air rifle gold at Beijing 2008 — Abhinav Bindra's long preparation, the 10.8 of his final shot, and its impact on Indian sport."
+seoTitle: "Abhinav Bindra: India's First Individual Olympic Gold"
+description: "On 11 August 2008 Abhinav Bindra won the 10 m air rifle gold at Beijing with 700.5 points, India's first individual Olympic gold medal."
 tags: ["abhinav-bindra", "olympics", "beijing-2008", "shooting", "air-rifle", "sport", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 13 }
 sources:

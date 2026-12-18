@@ -3,9 +3,13 @@ title: "Marco Polo in India — The Pandya Kingdom and the Land of Queen Rudrama
 era: madhyakaal
 kab: { start: 1292, end: 1293, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Marco Polo", "Kublai Khan", "Princess Kökechin", "Sundara Pandya (Sonder Bandi)", "Rudrama Devi", "Rustichello da Pisa"]
 kahan: ["Ma'bar (Coromandel Coast)", "Mutfili (Motupalli)", "Coilum (Kollam)", "Kayal", "Mylapore", "Gulf of Mannar"]
 saar: "Returning from China in the early 1290s, the Venetian merchant Marco Polo passed along the southern coasts of India. He wrote about the pearls, horse trade and kings of 'Ma'bar', the Pandya kingdom, and mentioned a queen of a kingdom called 'Mutfili', whom historians link to the Kakatiya queen Rudrama Devi. His account was written in a Genoese prison in 1298–99 and played a large part in shaping the image of India in medieval Europe."
+description: "Marco Polo passed India's southern coast in the early 1290s. He described the Pandya kingdom of Ma'bar, its pearl and horse trade, and a queen tied to Rudrama Devi."
+seoTitle: "Marco Polo in India: Pandya Kingdom and Rudrama Devi"
 tags: ["marco-polo", "pandya", "kakatiya", "rudrama-devi", "travellers", "pearls", "trade", "tamil-nadu", "andhra-pradesh", "kerala"]
 series: { id: dakshin-ke-rajvansh, order: 17 }
 sources:

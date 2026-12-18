@@ -4,6 +4,8 @@ seoTitle: "'साइमन गो बैक' नारा किसने द�
 era: adhunik
 kab: { start: 1928, end: 1930, month: 2, day: 3 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: [जॉन साइमन, क्लेमेंट एटली, लॉर्ड बर्कनहेड, यूसुफ़ मेहरअली, लाला लाजपत राय, जवाहरलाल नेहरू, गोविंद बल्लभ पंत, मोतीलाल नेहरू]
 kahan: [बंबई, लाहौर, लखनऊ, मद्रास, कलकत्ता]

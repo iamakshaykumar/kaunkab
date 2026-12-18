@@ -3,11 +3,14 @@ title: अवध के नवाब — सआदत ख़ान से लख
 era: madhyakaal
 kab: { start: 1722, end: 1856 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सआदत ख़ान बुरहान-उल-मुल्क, सफ़दरजंग, शुजाउद्दौला, आसफ़उद्दौला, बहू बेगम, वाजिद अली शाह]
 kahan: [अवध, फ़ैज़ाबाद, लखनऊ, दिल्ली, करनाल, बक्सर]
 saar: 1722 में ईरान के निशापुर से आए सआदत ख़ान अवध के सूबेदार बने और धीरे-धीरे यह सूबा एक वंशानुगत नवाबी में बदल गया। सफ़दरजंग और शुजाउद्दौला मुग़ल राजनीति के बड़े खिलाड़ी रहे, जबकि आसफ़उद्दौला ने राजधानी लखनऊ लाकर उसे संस्कृति का केंद्र बनाया। 1856 में अंग्रेज़ों ने अवध का विलय कर लिया।
+description: "1722 में सआदत ख़ान अवध के सूबेदार बने और सूबा वंशानुगत नवाबी बन गया। जानिए 1856 में अंग्रेज़ों द्वारा विलय तक नवाबों के शासन और लखनऊ की तहज़ीब की कहानी।"
 tags: [avadh, lucknow, uttar-pradesh, mughal-patan, nawab, east-india-company]
-series: { id: mughal-shikhar-aur-patan, order: 27 }
+series: { id: mughal-shikhar-aur-patan, order: 28 }
 sources:
   - title: "Nawab of Awadh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Nawab_of_Awadh

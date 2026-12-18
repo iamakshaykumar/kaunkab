@@ -3,9 +3,13 @@ title: "Gupta Gold Coins (Dinaras) — The Archer, Lion-Slayer and Ashvamedha Ty
 era: prachin
 kab: { start: 320, end: 550, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandragupta I", "Kumaradevi", "Samudragupta", "Chandragupta II", "Kumaragupta I", "Skandagupta", "A. S. Altekar"]
 kahan: ["Bayana", "Pataliputra", "Mathura", "National Museum (New Delhi)"]
 saar: "The gold coins issued by the Gupta kings were called 'dinara' in inscriptions — a word that came from the Roman 'denarius'. Starting from the Kushan tradition, Gupta coins soon became a wholly Indian art: on them the king appears holding a bow, hunting a lion, playing the veena or with the Ashvamedha horse, and on the reverse goddesses such as Lakshmi or Durga. The hoard of about 1,821 coins found at Bayana in Rajasthan in 1946 transformed the understanding of these coins. These coins are a living record of the Gupta kings' propaganda, religion and art."
+description: "Gupta gold coins were called dinaras. The archer, lion-slayer and ashvamedha types, and the Bayana hoard found in 1946, show Gupta propaganda, religion and art."
+seoTitle: "Gupta Gold Coins (Dinaras): Types and Bayana Hoard"
 tags: ["gupta", "coins", "numismatics", "art", "bayana", "ancient-india"]
 series: { id: maurya-se-gupta, order: 21 }
 sources:

@@ -1,11 +1,15 @@
 ---
 title: "The Hindu Shahis of Kabul and Udabhandapura — The Story of Jayapala and Anandapala"
+seoTitle: "Hindu Shahis: Jayapala, Anandapala and Mahmud of Ghazni"
 era: madhyakaal
 kab: { start: 822, end: 1026, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kallar", "Bhimadeva", "Jayapala", "Anandapala", "Trilochanapala", "Bhimapala", "Sabuktigin", "Mahmud of Ghazni", "Al-Biruni", "Kalhana"]
 kahan: ["Kabul", "Udabhandapura (Hund, Pakistan)", "Peshawar", "Lamghan", "Nandana", "Lahore", "Gandhara"]
 saar: "The Hindu Shahi dynasty ruled the lands of Kabul, Gandhara and Punjab from about 822 to 1026; its capitals were first Kabul and then Udabhandapura (today's Hund) on the bank of the Indus. With the rise of Ghazni, Jayapala (c. 964–1001) had to fight repeated wars with Sabuktigin and then Mahmud of Ghazni, and he died after the defeat at Peshawar in 1001. His son Anandapala and his descendants kept up the struggle for about twenty-five more years, but by 1026 the kingdom had been absorbed into the Ghaznavid empire."
+description: "The Hindu Shahi dynasty (c. 822-1026): rulers of Kabul and Udabhandapura, Jayapala and Anandapala, wars with Mahmud of Ghazni and defeat at Peshawar in 1001."
 tags: ["hindu-shahi", "jayapala", "anandapala", "gandhara", "mahmud-of-ghazni", "punjab"]
 series: { id: harsh-se-tarain, order: 15 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Jayapala
   - title: "Hund, Khyber Pakhtunkhwa (Udabhandapura) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Udabhandapura
+  - title: "Yogendra Mishra, The Hindu Sahis of Afghanistan and the Punjab (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.99741
 image:
   src: /images/lekh/hindu-shahi-vansh.webp
   alt: "The ruins of the Amb temples in the Salt Range (Soon Sakesar valley), Punjab, Pakistan: a tall brick-and-stone shikhara temple against a backdrop of mountains, with a smaller temple behind; they are associated with the Hindu Shahi period"

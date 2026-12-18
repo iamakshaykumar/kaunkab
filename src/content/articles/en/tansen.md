@@ -3,11 +3,14 @@ title: Tansen — The Music Emperor of Akbar's Court
 era: madhyakaal
 kab: { start: 1500, end: 1589, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tansen", "Akbar", "Swami Haridas", "Muhammad Ghaus", "Raja Man Singh Tomar", "Raja Ramchandra (Rewa)", "Abu'l-Fazl"]
 kahan: ["Gwalior", "Rewa (Bandhavgarh)", "Agra", "Fatehpur Sikri", "Vrindavan"]
 saar: "Born in Gwalior, Tansen is among the most famous names in dhrupad singing. From the court of Raja Ramchandra of Rewa he came to Akbar's court in 1562, where he received the title 'Miyan' and was counted among the Navratnas (nine jewels). Ragas such as Miyan ki Todi and Miyan ki Malhar are linked to him. He died in 1589 and his tomb is in the complex of Muhammad Ghaus's mausoleum in Gwalior."
+description: "Tansen, born in Gwalior, was a great dhrupad singer. He joined Akbar's court from Rewa in 1562, was titled 'Miyan' and counted among the Navratnas."
 tags: ["music", "mughal", "akbar", "dhrupad", "gwalior", "madhya-pradesh"]
-series: { id: mughal-samrajya-ka-uday, order: 12 }
+series: { id: mughal-samrajya-ka-uday, order: 13 }
 sources:
   - title: "Tansen — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tansen

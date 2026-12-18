@@ -3,9 +3,12 @@ title: The Tomb of Itimad-ud-Daula — Agra's 'Baby Taj'
 era: madhyakaal
 kab: { start: 1622, end: 1628, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mirza Ghiyas Beg (Itimad-ud-Daula)", "Nur Jahan", "Jahangir", "Asmat Begum", "Shah Jahan"]
 kahan: ["Agra", "Yamuna river", "Tehran (Iran)", "Kandahar (Afghanistan)"]
 saar: "Built on the eastern bank of the Yamuna in Agra, the tomb of Itimad-ud-Daula was raised by Nur Jahan between 1622 and 1628 in memory of her father, Mirza Ghiyas Beg. It is regarded as the first major Mughal building entirely faced in white marble and the first to use stone inlay (pietra dura) on such a large scale. Because of its small size and delicate decoration it is called the 'Baby Taj' or the 'Jewel Box'. Many historians see it as the link between the red-sandstone style of Akbar's time and the Taj Mahal."
+description: "Nur Jahan built Itimad-ud-Daula's tomb in Agra (1622–28) for her father Mirza Ghiyas Beg. Its marble and pietra dura inlay earned it the name Baby Taj."
 tags: ["mughal", "agra", "jahangir", "nurjahan", "architecture", "uttar-pradesh"]
 series: { id: mughal-shikhar-aur-patan, order: 13 }
 sources:

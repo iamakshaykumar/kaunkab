@@ -3,9 +3,13 @@ title: "The Mesolithic Age — Bagor, Adamgarh, Sarai Nahar Rai and Tiny Stone T
 era: prachin
 kab: { start: -10000, end: -2000, circa: true, label: "From about 10,000 BCE to about 2000 BCE (ending at different times in different regions)" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["V. N. Misra", "G. R. Sharma", "R. V. Joshi", "H. D. Sankalia"]
 kahan: ["Bagor, Bhilwara", "Adamgarh, Narmadapuram", "Sarai Nahar Rai, Pratapgarh", "Mahadaha", "Damdama", "Langhnaj", "Bhimbetka"]
 saar: "After the end of the Ice Age, India entered the Mesolithic Age, marked by microliths — stone tools as small as a fingertip that were set into wood or bone to make arrows and sickles. Bagor in Rajasthan is the largest known site of this age, where early signs of sheep and goat herding were found. The rock shelters of Adamgarh in Madhya Pradesh and the graves of Sarai Nahar Rai, Mahadaha and Damdama in Uttar Pradesh show how hunter-gatherers lived, ate and buried their dead."
+description: "The Mesolithic followed the Ice Age and is marked by microliths. Bagor in Rajasthan is the largest site; Adamgarh and Sarai Nahar Rai are other key sites."
+seoTitle: "Mesolithic Age in India: Bagor, Adamgarh, Microliths"
 tags: ["prehistory", "mesolithic", "microliths", "stone-age", "rajasthan", "uttarpradesh", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 3 }
 sources:

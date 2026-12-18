@@ -4,9 +4,12 @@ seoTitle: "B. R. Ambedkar (1891–1956): Constitution Maker"
 era: adhunik
 kab: { start: 1891, end: 1956, month: 4, day: 14, label: "1891–1956" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhimrao Ramji Ambedkar", "Ramji Sakpal", "Sayajirao Gaekwad", "Shahu Maharaj", "Ramabai Ambedkar", "Mahatma Gandhi", "Jawaharlal Nehru"]
 kahan: ["Mhow", "Bombay", "New York", "London", "Mahad", "Pune", "Nagpur", "Delhi"]
 saar: "Born on 14 April 1891 in Mhow into a Mahar family, Bhimrao Ambedkar endured the humiliation of untouchability and earned doctorates in economics from Columbia and London. After the Mahad Satyagraha, the Poona Pact and a long struggle for Dalit rights, he became chairman of the Constitution's Drafting Committee and the country's first law minister. On 14 October 1956 he embraced Buddhism at Nagpur along with hundreds of thousands of followers."
+description: "B. R. Ambedkar (1891-1956) faced untouchability yet earned doctorates at Columbia and London, fought for Dalit rights and chaired the Drafting Committee."
 tags: ["bhimrao-ambedkar", "dalit-movement", "constitution", "social-reform", "buddhism", "biography"]
 series: { id: aazadi-ke-nayak, order: 13 }
 sources:

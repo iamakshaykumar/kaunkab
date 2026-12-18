@@ -3,9 +3,12 @@ title: "Zeb-un-Nissa — Aurangzeb's Poet Daughter 'Makhfi'"
 era: madhyakaal
 kab: { start: 1638, end: 1702 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Zeb-un-Nissa", "Aurangzeb", "Dilras Banu Begum", "Jahanara Begum", "Sulaiman Shikoh", "Prince Muhammad Akbar"]
 kahan: ["Daulatabad", "Delhi", "Salimgarh Fort", "Sikandra", "Lahore"]
 saar: "Zeb-un-Nissa was the eldest child of the Mughal emperor Aurangzeb and Dilras Banu Begum. A princess who learned the Quran by heart in childhood, she was versed in Persian, Arabic, philosophy and astronomy and wrote poetry under the pen name 'Makhfi' (the hidden one). She built a large library and patronised scholars. For roughly the last twenty years of her life she was confined in Delhi's Salimgarh Fort, and she died in 1702."
+description: "Zeb-un-Nissa, Aurangzeb's eldest child, memorised the Quran as a girl and wrote Persian poetry under the pen name 'Makhfi'. Read her life story."
 tags: ["mughal", "zebunnisa", "aurangzeb", "poetry", "persian", "women", "makhfi", "delhi"]
 series: { id: mughal-shikhar-aur-patan, order: 15 }
 sources:

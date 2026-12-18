@@ -3,9 +3,12 @@ title: कार्ला चैत्य — दक्कन का महा�
 era: prachin
 kab: { start: 50, end: 120, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [भूतपाल (वैजयंती का सेट्ठि), नहपान, उषवदात, वासिष्ठीपुत्र पुळुमावि, यवन दानदाता, जेम्स फ़र्ग्यूसन]
 kahan: [कार्ला (कार्ले), लोणावला, "पुणे ज़िला, महाराष्ट्र", "वैजयंती (बनवासी)", भाजा, नासिक]
 saar: पुणे ज़िले में लोणावला के पास कार्ला की पहाड़ी में चट्टान काटकर बनाया गया 'महा-चैत्य' प्राचीन भारत का सबसे बड़ा और सबसे अच्छी तरह बचा हुआ बौद्ध चैत्य-मंडप माना जाता है। अभिलेखों की लिपि के आधार पर इसे लगभग पहली सदी ईसवी का माना जाता है, हालाँकि तिथि पर विद्वानों में मतभेद है। इसके खंभों पर व्यापारियों, यवनों और राजाओं के दान-लेख खुदे हैं, और इसकी छत में लकड़ी की मूल पसलियाँ आज भी लगी हैं। यह व्यापार, धर्म और कला के मेल का अनोखा उदाहरण है।
+description: "कार्ला का महा-चैत्य (पुणे, पहली सदी ई.): प्राचीन भारत का सबसे विशाल और सुरक्षित बौद्ध चैत्य-गृह, लकड़ी की मेहराबें, दान-अभिलेख और काल पर मतभेद।"
 tags: [bauddh, gufa, chaitya, sthapatya, satavahan, maharashtra]
 series: { id: prachin-gyan-aur-kala, order: 12 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Chaitya
   - title: "Ekvira — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ekvira
+  - title: "Karla Caves — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/maharashtra/pune/karla-caves
 image:
   src: /images/lekh/karla-chaitya.webp
   alt: "कार्ला के महा-चैत्य के भीतर का चौड़ा पैनोरमा दृश्य: दोनों ओर अष्टकोणीय खंभों की कतारें, जिनके शीर्ष पर मूर्तियाँ बनी हैं, ऊपर मेहराबदार छत में लकड़ी की पसलियाँ और सामने प्रवेश-द्वार से आती रोशनी"

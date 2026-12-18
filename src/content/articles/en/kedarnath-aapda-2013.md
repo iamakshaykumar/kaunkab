@@ -3,10 +3,13 @@ title: The Kedarnath Disaster (June 2013) — When the Mandakini Changed Course
 era: adhunik
 kab: { start: 2013, end: 2013, month: 6, day: 16, label: "16–17 June 2013" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vijay Bahuguna", "Colonel Ajay Kothiyal", "Ravi Chopra", "Narendra Modi"]
 kahan: ["Kedarnath", "Rambara", "Gaurikund", "Chorabari Tal", "Mandakini River", "Rudraprayag", "Guptkashi"]
 saar: "On 16 and 17 June 2013, torrential rain from an unusually early monsoon in Uttarakhand and the bursting of Chorabari Tal above Kedarnath caused a terrible flood in the Mandakini valley. A large part of Kedarnath town, Rambara and Gaurikund was swept away; official figures treated about 6,000 people as dead or missing, most of them pilgrims. The Army, Air Force, ITBP and NDRF evacuated more than a lakh people. The temple survived, and the disaster became a major example in the debate over unplanned construction and climate risk in the Himalaya."
-description: "The Kedarnath flood of 16–17 June 2013 — Chorabari Tal bursts, thousands die, a huge rescue effort follows, the Bhim Shila, and the story of reconstruction."
+seoTitle: "Kedarnath Disaster 2013: Causes, Chorabari Tal, Rescue"
+description: "On 16-17 June 2013 heavy rain and the bursting of Chorabari Tal flooded the Mandakini valley, devastating Kedarnath, Rambara and Gaurikund."
 tags: ["kedarnath", "uttarakhand", "flood", "disaster", "himalaya", "environment", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 22 }
 sources:

@@ -3,9 +3,13 @@ title: "Sabha, Samiti and Vidatha — The Assemblies and Kingship of the Vedic A
 era: prachin
 kab: { start: -1500, end: -600, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajan", "Purohita", "Senani", "Gramani", "Pravahana Jaivali", "Shvetaketu"]
 kahan: ["Sapta-Sindhu", "Kuru-Panchala", "Ganga-Yamuna Doab"]
 saar: "In the Vedic age the king was not the sole ruler; his power was bound by assemblies such as the sabha, the samiti and the vidatha. The Rigveda and the Atharvaveda mention these assemblies again and again, but historians disagree about their exact make-up and powers. In the later Vedic period, as the king grew powerful through great sacrifices and tribute, these assemblies gradually weakened. Today their memory survives in names such as Lok Sabha, Rajya Sabha and panchayat samiti."
+seoTitle: "Sabha, Samiti, Vidatha: Vedic Assemblies and Kings"
+description: "In the Vedic age the sabha, samiti and vidatha bound the king's power. See what the Rigveda and Atharvaveda say and where historians disagree."
 tags: ["vedic-period", "polity", "sabha", "samiti", "democracy"]
 series: { id: vaidik-se-magadh, order: 6 }
 sources:

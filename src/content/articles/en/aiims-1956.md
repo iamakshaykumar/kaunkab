@@ -3,9 +3,13 @@ title: AIIMS (1956) — Rajkumari Amrit Kaur's "Cherished Dream"
 era: adhunik
 kab: { start: 1956 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajkumari Amrit Kaur", "Jawaharlal Nehru", "Bidhan Chandra Roy", "B. B. Dikshit", "Sir Joseph Bhore"]
 kahan: ["New Delhi", "Ansari Nagar", "Kolkata", "Shimla"]
 saar: "The Bhore Committee of 1946 had recommended, for a free India, a national medical institute that would train a new generation of doctors and teachers. India's first health minister, Rajkumari Amrit Kaur, introduced the AIIMS Bill in the Lok Sabha on 18 February 1956, calling it one of her \"cherished dreams\", and it became law in May 1956. Parliament debated it fiercely, raising questions about the neglect of indigenous systems of medicine and of the villages. Today AIIMS Delhi is the country's most prestigious medical institute, and new AIIMS have been built across the country on its model."
+description: "AIIMS was created by an Act of 1956 after Rajkumari Amrit Kaur introduced the bill, following the 1946 Bhore Committee's call for a national medical institute."
+seoTitle: "AIIMS (1956): History and Rajkumari Amrit Kaur"
 tags: ["health", "medicine", "education", "new-india", "delhi", "modern"]
 series: { id: naye-bharat-ka-nirman, order: 27 }
 sources:

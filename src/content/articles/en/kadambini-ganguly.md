@@ -3,9 +3,13 @@ title: "Kadambini Ganguly — First Woman Graduate, Doctor and Congress Delegate
 era: adhunik
 kab: { start: 1861, end: 1923 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kadambini Ganguly", "Dwarkanath Ganguly", "Chandramukhi Basu", "Braja Kishore Basu", "Swarnakumari Devi"]
 kahan: ["Bhagalpur", "Calcutta", "Bethune College", "Calcutta Medical College", "Edinburgh", "Bombay"]
 saar: "Kadambini Ganguly (1861–1923) was, together with Chandramukhi Basu, one of the first two women to graduate from the University of Calcutta. She took her medical degree from Calcutta Medical College in 1886 and later earned higher medical qualifications in Edinburgh. In 1889 she was among the first women delegates to a Congress session, and in 1890 she became the first woman to speak from the Congress platform. Despite insults and opposition from orthodox society, she worked as a doctor all her life."
+description: "Kadambini Ganguly (1861-1923) was one of Calcutta University's first women graduates, became a doctor in 1886, and in 1890 first addressed a Congress session."
+seoTitle: "Kadambini Ganguly: First Woman Graduate and Doctor"
 tags: ["kadambini-ganguly", "womens-education", "medicine", "bengal", "brahmo-samaj", "congress", "reform"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 39 }
 sources:

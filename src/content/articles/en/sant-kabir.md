@@ -3,9 +3,12 @@ title: "Sant Kabir — The Sakhis of the Weaver of Kashi"
 era: madhyakaal
 kab: { start: 1440, end: 1518, circa: true, label: "c. 15th–16th century" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kabir", "Ramananda", "Niru", "Nima"]
 kahan: ["Varanasi (Kashi)", "Lahartara", "Maghar"]
 saar: "Kabir, brought up in a weaver family in Kashi around the fifteenth century, composed sakhis and verses in simple everyday language that questioned hypocrisy and caste distinctions and showed true love as the way to reach God. His utterances are collected in the Bijak, the Kabir Granthavali and the Guru Granth Sahib."
+description: "Kabir, raised in a Kashi weaver family around the fifteenth century, wrote sakhis questioning hypocrisy and caste, found in the Bijak and the Guru Granth Sahib."
 tags: ["bhakti", "sant-poet", "literature", "varanasi", "nirguna-bhakti"]
 series: { id: bhakti-aur-sufi, order: 27 }
 sources:

@@ -1,14 +1,16 @@
 ---
 title: "Mahmud Begada — The Most Famous Sultan of the Gujarat Sultanate"
-seoTitle: "Mahmud Begada (1459–1511): Why \"Begada\"? Life and Conquests"
 era: madhyakaal
 kab: { start: 1459, end: 1511, label: "1459–1511 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Mahmud Shah I (Mahmud Begada)", "Ra Mandlik III", "Rawal Jaisingh", "Malik Ayaz", "Francisco de Almeida", "Muzaffar Shah II"]
 kahan: ["Ahmedabad", "Junagadh (Girnar)", "Dwarka", "Champaner", "Pavagadh", "Diu", "Sarkhej (Gujarat)"]
 saar: "Mahmud Begada (Mahmud Shah I) was Sultan of Gujarat from 1459 to 1511, having come to the throne at about 13 years of age. He conquered forts such as Junagadh and Pavagadh, made Champaner his new capital, and allied with the Mamluks of Egypt against the Portuguese, an alliance that was defeated in the naval battle of Diu in 1509."
-description: "Mahmud Begada ruled Gujarat from 1459 to 1511. He took Junagadh and Pavagadh, built Champaner and fought the Portuguese at Diu (1509). Why \"Begada\"?"
+description: "Mahmud Begada ruled Gujarat from 1459 to 1511. Read why he was called Begada, how he took Junagadh and Pavagadh, built Champaner and fought at Diu in 1509."
+seoTitle: "Mahmud Begada (1459–1511): Gujarat Sultan, History"
 wikidata: Q2768005
 tags: ["gujarat-sultanate", "gujarat", "champaner", "world-heritage", "portuguese", "navy"]
 series: { id: kshetriya-shaktiyan, order: 16 }

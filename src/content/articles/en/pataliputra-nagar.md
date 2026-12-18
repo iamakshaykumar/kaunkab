@@ -4,11 +4,14 @@ seoTitle: "Pataliputra: Ancient Capital of Magadha"
 era: prachin
 kab: { start: -490, circa: true, label: "About the 5th century BCE (from Ajatashatru's fort; traditional date, many scholars place it somewhat later)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ajatashatru", "Udayin (Udayabhadra)", "Megasthenes", "Ashoka", "Laurence Waddell", "D. B. Spooner"]
 kahan: ["Pataliputra (Patna, Bihar)", "Kumhrar", "Bulandibagh"]
 saar: "Starting as a small fort called 'Pataligrama' near the confluence of the Ganga and Son rivers, Pataliputra later became the capital of the Magadha, Nanda, Maurya and Gupta kings. The Greek ambassador Megasthenes described it as the largest city of India, and the Mauryan-era '80-pillared hall' found at Kumhrar in Patna bears witness to its grandeur."
+description: "Pataliputra, at the Ganga-Son confluence, was capital of the Magadha, Nanda, Maurya and Gupta rulers. Kumhrar's 80-pillared hall shows its grandeur."
 tags: ["pataliputra", "magadha", "maurya", "patna", "bihar", "city", "archaeology", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 7 }
+series: { id: maurya-samrajya-ki-kahani, order: 8 }
 sources:
   - title: "Pataliputra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pataliputra

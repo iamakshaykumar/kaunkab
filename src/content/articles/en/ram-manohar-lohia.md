@@ -3,9 +3,13 @@ title: "Ram Manohar Lohia — Socialist Thinker, Freedom Fighter and Architect o
 era: adhunik
 kab: { start: 1910, end: 1967 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ram Manohar Lohia", "Jayaprakash Narayan", "Usha Mehta", "Julião Menezes", "Mahatma Gandhi", "Jawaharlal Nehru"]
 kahan: ["Akbarpur (Ambedkar Nagar)", "Berlin", "Bombay", "Lahore Fort", "Margao, Goa", "Farrukhabad", "Kannauj"]
 saar: "Ram Manohar Lohia (1910–1967) was a socialist leader born in Akbarpur in Uttar Pradesh, who earned a doctorate in economics in Berlin and took part in founding the Congress Socialist Party in 1934. In the Quit India Movement he worked underground with the secret Congress Radio and was imprisoned in the Lahore Fort; his meeting at Margao on 18 June 1946 gave new energy to the Goa liberation movement. After independence he was known for his sharp ideas on caste, language, gender equality and economic inequality, and for the strategy of 'non-Congressism', which broke the Congress monopoly in several states in 1967."
+description: "Ram Manohar Lohia (1910-1967), socialist leader, helped found the Congress Socialist Party in 1934. His 1946 Margao meeting energised Goa's liberation movement."
+seoTitle: "Ram Manohar Lohia (1910-1967): Life and Non-Congressism"
 tags: ["freedom-struggle", "socialism", "lohia", "quit-india", "goa-liberation", "politics"]
 series: { id: aazadi-ke-nayak, order: 26 }
 sources:

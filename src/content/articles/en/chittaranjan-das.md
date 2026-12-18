@@ -3,9 +3,13 @@ title: "Chittaranjan Das 'Deshbandhu' — The Courtroom, Poetry and the Politics
 era: adhunik
 kab: { start: 1870, end: 1925 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chittaranjan Das", "Basanti Devi", "Aurobindo Ghose", "Motilal Nehru", "Subhas Chandra Bose", "Mahatma Gandhi"]
 kahan: ["Calcutta", "London", "Alipore, Calcutta", "Gaya", "Darjeeling"]
 saar: "Born in Calcutta in 1870, Chittaranjan Das won fame by successfully defending Aurobindo Ghose in the Alipore Bomb Case of 1908–09. During the Non-Cooperation Movement he gave up his enormous legal practice, went to jail, and in 1922 became president of the Gaya Congress. Over the question of council entry he founded the Swaraj Party with Motilal Nehru in 1923, sought Hindu–Muslim cooperation through the Bengal Pact, and became the first mayor of Calcutta. He died in Darjeeling on 16 June 1925."
+seoTitle: "Chittaranjan Das Deshbandhu: Swaraj Party and Bengal Pact"
+description: "Chittaranjan Das 'Deshbandhu' (1870-1925): Aurobindo's defence at Alipore, the Gaya presidency, the Swaraj Party, the Bengal Pact and Calcutta's first mayor."
 tags: ["chittaranjan-das", "deshbandhu", "swaraj-party", "bengal", "kolkata", "freedom-movement", "subhas-bose"]
 series: { id: aazadi-ke-nayak, order: 5 }
 sources:
@@ -15,6 +19,12 @@ sources:
     url: https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%82%E0%A4%9C%E0%A4%A8_%E0%A4%A6%E0%A4%BE%E0%A4%B8
   - title: "Swaraj Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swaraj_Party
+  - title: "Das, Chitta Ranjan — Banglapedia"
+    url: https://en.banglapedia.org/index.php/Das,_Chitta_Ranjan
+  - title: "Bengal Pact, 1923 — Banglapedia"
+    url: https://en.banglapedia.org/index.php?title=Bengal_Pact%2C_1923
+  - title: "Chittaranjan Das — Victoria Memorial Hall, Museums of India"
+    url: https://museumsofindia.gov.in/repository/record/vmh_kol-R3209-19961
 image:
   src: /images/lekh/chittaranjan-das.webp
   alt: "A black-and-white photograph from 1925: Mahatma Gandhi, Chittaranjan Das and their companions walking along a hill road beside a railway track in Darjeeling; behind them are a woman in a hat and a rickshaw"

@@ -1,11 +1,15 @@
 ---
 title: "Turkan-i-Chahalgani — The 'Forty' Turkic Nobles and the Game of Power"
+seoTitle: "Turkan-i-Chahalgani: The Forty Nobles of Iltutmish"
 era: madhyakaal
 kab: { start: 1211, end: 1287, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Iltutmish", "Ruknuddin Firoz", "Razia Sultan", "Muizuddin Bahram", "Nasiruddin Mahmud", "Balban", "Ziauddin Barani"]
 kahan: ["Delhi", "Badaun", "Bathinda", "Awadh"]
 saar: "The Turkan-i-Chahalgani, or 'the Forty', was the group of Iltutmish's Turkic slave-nobles who for about thirty years after his death (1236) made and unmade the throne of Delhi at will. Sultans such as Ruknuddin, Razia, Bahram and Masud were removed from the throne amid the struggles of these nobles. Balban, who came from this very group, broke the power of 'the Forty' after becoming Sultan. Our information on the group comes mainly from Ziauddin Barani, and some historians believe the word 'Forty' was more a symbol than an exact number."
+description: "Turkan-i-Chahalgani, Iltutmish's 'Forty' Turkic nobles who made and unmade Delhi's sultans after 1236, and how Balban broke their power."
 tags: ["delhi-sultanate", "chahalgani", "iltutmish", "balban", "razia-sultan", "nobility"]
 series: { id: dilli-saltanat-ki-kahani, order: 10 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban
   - title: "Ziauddin Barani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ziauddin_Barani
+  - title: "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)"
+  - title: "Ziauddin Barani, Tarikh-i-Firuz Shahi (c. 1357)"
 image:
   src: /images/lekh/turkan-e-chahalgani.webp
   alt: "The tomb of Iltutmish in the Qutb complex, Delhi: a roofless square stone building with a carved red sandstone entrance under a pointed arch in the middle; ruined stones and a few visitors in front"

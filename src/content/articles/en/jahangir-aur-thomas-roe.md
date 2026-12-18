@@ -3,9 +3,12 @@ title: Sir Thomas Roe at Jahangir's Court (1615–1619)
 era: madhyakaal
 kab: { start: 1615, end: 1619 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jahangir", "Sir Thomas Roe", "Prince Khurram (Shah Jahan)", "Asaf Khan", "James I"]
 kahan: ["Surat", "Ajmer", "Mandu", "Ahmedabad", "Agra"]
 saar: "In 1615 Sir Thomas Roe, ambassador of King James I of England, reached Surat and in January 1616 met the Mughal emperor Jahangir at Ajmer. After about three years of effort no formal treaty was signed, but English trade at Surat gained protection — an early step in the East India Company's journey in India."
+description: "Sir Thomas Roe, James I's envoy, met Jahangir at Ajmer in January 1616. No treaty came in three years, but English trade at Surat gained protection."
 tags: ["mughal-empire", "east-india-company", "trade", "foreign-travellers", "surat"]
 series: { id: mughal-shikhar-aur-patan, order: 3 }
 sources:

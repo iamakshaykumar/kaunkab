@@ -1,12 +1,15 @@
 ---
 title: Achaemenid (Persian) Rule — The Provinces of Gandhara and Hindush
-seoTitle: "Achaemenid Rule in India: Gandhara and Hindush"
 era: prachin
 kab: { start: -518, end: -330, circa: true, label: "c. 518 – 330 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Cyrus the Great", "Darius I", "Xerxes I", "Scylax of Caryanda", "Herodotus"]
 kahan: ["Gandhara", "Hindush (Indus Valley)", "Behistun (Iran)", "Naqsh-e Rustam (Iran)", "Persepolis (Iran)", "Taxila"]
 saar: "In the latter half of the sixth century BCE the Achaemenid Empire of Iran took control of the north-west of the Indian subcontinent. In the inscriptions of Darius I, Gandhara and Hindush (the Indus region) are counted among his provinces. This contact of about two centuries brought the Aramaic script, administrative methods and new ideas to the region, whose mark can be seen in the Kharoshthi script."
+description: "In the late 6th century BCE the Achaemenid Persians took north-western India; Darius's inscriptions list Gandhara and Hindush as provinces."
+seoTitle: "Achaemenid Rule in India: Gandhara and Hindush"
 tags: ["achaemenid", "iran", "gandhara", "sindh", "inscription", "foreign-invasion", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 29 }
 sources:

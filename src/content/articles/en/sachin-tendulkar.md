@@ -1,12 +1,15 @@
 ---
 title: "Sachin Tendulkar — A 24-Year Journey and a Hundred International Centuries"
+seoTitle: "Sachin Tendulkar: 100 Centuries, 2011 Cup, Bharat Ratna"
 era: adhunik
 kab: { start: 1973, month: 4, day: 24, label: "Born 24 April 1973" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sachin Tendulkar", "Ramesh Tendulkar", "Ramakant Achrekar", "Vinod Kambli", "Mahendra Singh Dhoni"]
 kahan: ["Mumbai", "Karachi", "Manchester", "Sharjah", "Gwalior", "Mirpur"]
 saar: "Born in Mumbai, Sachin Tendulkar made his Test debut in Karachi in 1989 at just 16 and remained the pivot of Indian batting for the next 24 years. He is the highest run-scorer in international cricket (34,357) and the only batsman to have scored a hundred international centuries; in 2010 he also hit the first double century in ODI history. After playing in six World Cups, in 2011 he became part of a World Cup-winning team. On retiring after his 200th Test in November 2013, he became the first sportsperson to receive the Bharat Ratna."
-description: "The story of Sachin Tendulkar: from Shivaji Park to Karachi 1989, Desert Storm, the first ODI double century, the 2011 World Cup, the 100th century and the Bharat Ratna."
+description: "Sachin Tendulkar's story: Karachi debut at 16 in 1989, the first ODI double century, the 2011 World Cup, his 100th international hundred and the Bharat Ratna."
 tags: ["sachin-tendulkar", "cricket", "mumbai", "world-cup-2011", "bharat-ratna", "sport", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 46 }
 sources:
@@ -16,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar
   - title: "2011 Cricket World Cup final — Wikipedia"
     url: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final
+  - title: "Sachin Tendulkar wins Bharat Ratna on 4 February 2014 — Republic World"
+    url: https://www.republicworld.com/sports/cricket/sachin-tendulkar-wins-highest-indian-civilian-award-bharat-ratna-on-feb-4-2014-watch
+  - title: "Sachin Tendulkar with Boria Majumdar, Playing It My Way: My Autobiography (Hodder & Stoughton, 2014)"
 image:
   src: /images/lekh/sachin-tendulkar.webp
   alt: "An ODI match at the Sydney Cricket Ground in February 2012: Sachin Tendulkar in India's blue shirt, helmet and pads stands at the crease beside yellow stumps, with an Australian fielder in green nearby and a stand full of spectators behind"

@@ -3,11 +3,14 @@ title: "Bairam Khan — Akbar's Regent and Khan-i-Khanan"
 era: madhyakaal
 kab: { start: 1556, end: 1561, label: "1556–1560 (period as regent)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bairam Khan", "Akbar", "Humayun", "Hemu", "Tardi Beg", "Maham Anga", "Abdul Rahim Khan-i-Khanan", "Salima Sultan Begum"]
 kahan: ["Kalanaur", "Panipat", "Delhi", "Agra", "Patan (Gujarat)"]
 saar: "Humayun's trusted general Bairam Khan became regent (wakil) of the thirteen-year-old Akbar in 1556. Under his leadership the Mughals defeated Hemu in the Second Battle of Panipat and re-established their power in North India. In 1560 Akbar removed him from office, and in 1561, on the way to Hajj, he was murdered at Patan."
+description: "Bairam Khan became regent of the thirteen-year-old Akbar in 1556 and beat Hemu at Second Panipat. Akbar removed him in 1560; he was killed in 1561."
 tags: ["mughal-empire", "akbar", "panipat", "bairam-khan", "regent"]
-series: { id: mughal-samrajya-ka-uday, order: 9 }
+series: { id: mughal-samrajya-ka-uday, order: 10 }
 sources:
   - title: "Bairam Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bairam_Khan

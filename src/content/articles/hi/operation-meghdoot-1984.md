@@ -3,6 +3,8 @@ title: ऑपरेशन मेघदूत (1984) — सियाचिन �
 era: adhunik
 kab: { start: 1984, month: 4, day: 13, label: "13 अप्रैल 1984" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लेफ़्टिनेंट जनरल पी. एन. हून, ब्रिगेडियर विजय चन्ना, कुमाऊँ रेजिमेंट, लद्दाख स्काउट्स, भारतीय वायुसेना, नायब सूबेदार बाना सिंह, इंदिरा गांधी]
 kahan: [सियाचिन ग्लेशियर, साल्टोरो रिज, सिया ला, बिलाफ़ोंड ला, ग्योंग ला, "NJ9842 बिंदु", लद्दाख]
 saar: 13 अप्रैल 1984 को भारतीय सेना और वायुसेना ने 'ऑपरेशन मेघदूत' शुरू कर सियाचिन ग्लेशियर और साल्टोरो रिज के प्रमुख दर्रों — सिया ला और बिलाफ़ोंड ला — पर नियंत्रण कर लिया, और कुछ ही समय बाद ग्योंग ला पर भी। यह पाकिस्तान की ऐसी ही योजना से कुछ दिन पहले हुआ। तब से भारतीय सैनिक दुनिया के सबसे ऊँचे युद्धक्षेत्र पर तैनात हैं, जहाँ दुश्मन की गोली से ज़्यादा जानें मौसम ने ली हैं।
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Siachen_Glacier
   - title: "Siachen conflict — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siachen_conflict
+  - title: "The Siachen Story: The Inadvertent Role of Two German Explorers in Starting the Race to the World's Highest Battlefield — ORF"
+    url: https://www.orfonline.org/research/the-siachen-story-the-inadvertent-role-of-two-german-explorers-in-starting-the-race-to-the-world-s-highest-battlefield
+  - title: "Comprehending NJ 9842 and the Region Beyond — MP-IDSA, Strategic Analysis"
+    url: https://idsa.in/publisher/strategic-analysis/comprehending-nj-9842-and-the-region-beyond
 image:
   src: /images/lekh/operation-meghdoot-1984.webp
   alt: "अंतरराष्ट्रीय अंतरिक्ष स्टेशन से ली गई सियाचिन ग्लेशियर क्षेत्र की तस्वीर — बर्फ़ से ढकी पहाड़ियों के बीच धारियों में बहती चौड़ी हिमनदियाँ"

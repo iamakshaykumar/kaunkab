@@ -4,9 +4,12 @@ seoTitle: "Alexander and Porus: Battle of Hydaspes (326 BCE)"
 era: prachin
 kab: { start: -326 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alexander", "Porus (Puru)", "Ambhi"]
 kahan: ["Jhelum River (Hydaspes)", "Taxila", "Beas River (Hyphasis)"]
 saar: "In 326 BCE a fierce battle was fought on the banks of the Jhelum River between Alexander of Macedon and Porus, the king of Punjab. Porus lost, but impressed by his bravery, Alexander returned his kingdom to him. Some time later, at the Beas River, Alexander's tired army refused to march further."
+description: "In 326 BCE Alexander fought Porus, king of Punjab, on the Jhelum. Porus lost but kept his kingdom; at the Beas Alexander's tired army refused to march on."
 tags: ["war", "greek-invasion", "punjab", "alexander"]
 series: { id: maurya-samrajya-ki-kahani, order: 1 }
 sources:

@@ -3,9 +3,12 @@ title: "Mangal Pandey — That Afternoon at Barrackpore"
 era: adhunik
 kab: { start: 1857, month: 3, day: 29, label: "29 March 1857 (hanged: 8 April 1857)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mangal Pandey", "Lieutenant Baugh", "Sergeant-Major Hewson", "Jemadar Ishwari Prasad", "Shaikh Paltu", "Major-General John Hearsey"]
 kahan: ["Barrackpore (Bengal)", "Nagwa (Ballia, Uttar Pradesh)", "Calcutta"]
 saar: "On 29 March 1857, at the Barrackpore cantonment, Mangal Pandey, a sepoy of the 34th Bengal Native Infantry, attacked British officers while calling on his comrades to revolt. After a court-martial he was hanged on 8 April 1857. The great revolt that flared up from Meerut a few weeks later made him immortal as the first martyr of 1857."
+description: "On 29 March 1857 at Barrackpore, sepoy Mangal Pandey attacked British officers. He was hanged on 8 April 1857 and is remembered as the first martyr of 1857."
 tags: ["revolt-1857", "freedom-struggle", "british-rule", "east-india-company", "bengal"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 20 }
 sources:

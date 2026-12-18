@@ -4,7 +4,7 @@ description: "Kittur, the Santhal Hul, the Uprising of 1857, the Indigo Revolt a
 order: 18
 ---
 
-Armed and popular resistance to British rule began long before 1857 and continued long after it. This series collects twenty-six episodes, from the Sannyasi-Fakir rebellion in Bengal, which began in 1763, to the Tana Bhagat movement among the Oraons of Chhotanagpur from 1914.
+Armed and popular resistance to British rule began long before 1857 and continued long after it. This series collects these episodes, from the Sannyasi-Fakir rebellion in Bengal, which began in 1763, to the Tana Bhagat movement among the Oraons of Chhotanagpur from 1914.
 
 The early parts show how varied the resistance was. Tilka Manjhi in the Rajmahal hills, Veerapandiya Kattabomman and the Polygar wars in Tamil country, the [Paika rebellion](/en/lekh/paika-vidroh/) of 1817 in Odisha, the Faraizi and Wahabi movements in Bengal, Rani Chennamma of Kittur in 1824, U Tirot Sing in the Khasi hills and the Kol rebellion each arose from local grievances over land, revenue, religion or succession. The [Santhal Hul](/en/lekh/santhal-hul/) of 1855–56 was the largest of these before 1857.
 

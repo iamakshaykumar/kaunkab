@@ -4,9 +4,12 @@ seoTitle: "Belur and Halebidu: Hoysala Temples"
 era: madhyakaal
 kab: { start: 1117, circa: true, label: "From 1117 CE (start of the Belur temple)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishnuvardhana", "Shantala Devi", "Ketamalla", "Dasoja", "Chavana", "Ramanujacharya"]
 kahan: ["Belur (Hassan District, Karnataka)", "Halebidu (Dwarasamudra)", "Somanathapura", "Yagachi River"]
 saar: "In 1117 CE the Hoysala king Vishnuvardhana began building the Chennakeshava temple at Belur, and a few years later the Hoysaleswara temple began to rise in his capital Dwarasamudra (Halebidu). With their star-shaped plans and extremely fine carving on soapstone, these temples became UNESCO World Heritage Sites in 2023 together with the Keshava temple at Somanathapura."
+description: "The Chennakeshava temple at Belur (1117) and the Hoysaleswara temple at Halebidu: Hoysala architecture, star-shaped plans, fine carving, UNESCO status in 2023."
 tags: ["temple", "architecture", "karnataka", "hoysala-dynasty", "south-india", "world-heritage"]
 series: { id: dakshin-ke-rajvansh, order: 13 }
 sources:
@@ -18,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Hoysaleswara_Temple
   - title: "Hoysala Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hoysala_Empire
+  - title: "Sacred Ensembles of the Hoysalas — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/1670/
 image:
   src: /images/lekh/hoysala-belur-halebidu.webp
   alt: "The Hoysaleswara temple at Halebidu — a flat-roofed carved stone temple among coconut trees and a garden, with the Nandi pavilion on the left"

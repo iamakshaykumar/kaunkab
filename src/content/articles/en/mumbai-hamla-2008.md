@@ -3,6 +3,8 @@ title: "26/11 Mumbai Terror Attack (2008)"
 era: adhunik
 kab: { start: 2008, end: 2008, month: 11, day: 26, label: "26–29 November 2008" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ajmal Kasab", "Hemant Karkare", "Ashok Kamte", "Vijay Salaskar", "Tukaram Omble", "Major Sandeep Unnikrishnan", "Havildar Gajender Singh Bisht", "Vishnu Dattaram Zende", "David Headley", "Tahawwur Rana"]
 kahan: ["Chhatrapati Shivaji Maharaj Terminus (Mumbai)", "Taj Mahal Palace Hotel", "Oberoi Trident Hotel", "Leopold Cafe", "Nariman House", "Cama Hospital", "Colaba", "Karachi"]
 saar: "On the night of 26 November 2008, ten armed terrorists of the Pakistan-based terrorist organisation Lashkar-e-Taiba reached Mumbai by sea and attacked several places, including a railway station, two large hotels, a cafe, a hospital and a Jewish centre. In this siege, which lasted about 60 hours, 166 innocent people and security personnel were killed. Nine terrorists were killed, and Ajmal Kasab, the only one captured alive, was hanged in 2012."

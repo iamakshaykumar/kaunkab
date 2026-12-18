@@ -3,9 +3,13 @@ title: "The Cornwallis Code (1793) — Civil Service, Courts and Police"
 era: adhunik
 kab: { start: 1793 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Cornwallis", "Warren Hastings", "East India Company", "Zamindars", "Daroga"]
 kahan: ["Bengal", "Bihar", "Calcutta", "Dhaka", "Murshidabad", "Patna"]
 saar: "On 1 May 1793 Governor-General Lord Cornwallis brought into force a collection of 48 regulations known as the Cornwallis Code. Along with the Permanent Settlement, it set up district courts, appeal courts, a police system of thanas and darogas, and a well-paid, honest civil service. It separated the work of the collector who gathered revenue from that of the judge who dispensed justice, and gave people the right to sue government officers. But it was also criticised for keeping Indians out of high posts and for an expensive, slow system of justice."
+description: "On 1 May 1793 Lord Cornwallis enforced a code of 48 regulations covering the Permanent Settlement, district courts, police and a salaried civil service."
+seoTitle: "Cornwallis Code (1793): Civil Service, Courts, Police"
 tags: ["company-raj", "cornwallis", "civil-service", "judiciary", "police", "bengal"]
 series: { id: company-raj, order: 24 }
 sources:

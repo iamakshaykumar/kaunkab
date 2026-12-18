@@ -4,9 +4,12 @@ seoTitle: "Sarojini Naidu (1879–1949): Nightingale of India"
 era: adhunik
 kab: { start: 1879, end: 1949, month: 2, day: 13, label: "1879–1949" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sarojini Naidu", "Aghorenath Chattopadhyay", "Govindarajulu Naidu", "Mahatma Gandhi", "Gopal Krishna Gokhale", "Padmaja Naidu"]
 kahan: ["Hyderabad", "London", "Cambridge", "Kanpur", "Dandi", "Dharasana", "Lucknow"]
 saar: "Born in Hyderabad on 13 February 1879, Sarojini Naidu was a well-known poet in English, called the 'Nightingale of India'. Joining the freedom struggle with Gandhiji, she became the first Indian woman to preside over the Congress in 1925, and on 15 August 1947 became Governor of the United Provinces (Uttar Pradesh), the country's first woman Governor."
+description: "Sarojini Naidu (1879-1949), the 'Nightingale of India', became Congress president in 1925 and India's first woman Governor (United Provinces) on 15 August 1947."
 tags: ["sarojini-naidu", "freedom-struggle", "congress", "women", "literature", "biography"]
 series: { id: aazadi-ke-nayak, order: 8 }
 sources:

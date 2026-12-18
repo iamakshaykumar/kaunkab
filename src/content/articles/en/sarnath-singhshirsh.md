@@ -4,11 +4,14 @@ seoTitle: "Lion Capital of Sarnath: National Emblem"
 era: prachin
 kab: { start: -250, circa: true, label: "c. 250 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Emperor Ashoka", "F. O. Oertel", "Jawaharlal Nehru"]
 kahan: ["Sarnath (Varanasi, Uttar Pradesh)", "Sarnath Archaeological Museum"]
 saar: "Around 250 BCE the Mauryan emperor Ashoka had a stone pillar erected at Sarnath, where the Buddha gave his first sermon. The shining sculpture on its top, of four lions seated back to back, the Lion Capital, became India's State Emblem on 26 January 1950."
+description: "Around 250 BCE Ashoka raised a pillar at Sarnath, where the Buddha preached. Its four-lion capital became India's State Emblem on 26 January 1950."
 tags: ["maurya", "ashoka", "buddhism", "architecture", "uttar-pradesh", "national-symbol"]
-series: { id: maurya-samrajya-ki-kahani, order: 18 }
+series: { id: maurya-samrajya-ki-kahani, order: 20 }
 sources:
   - title: "Lion Capital of Ashoka — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka

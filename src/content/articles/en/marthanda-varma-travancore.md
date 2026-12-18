@@ -3,9 +3,12 @@ title: "Marthanda Varma — The Maker of Travancore from Little Venad"
 era: madhyakaal
 kab: { start: 1729, end: 1758 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Marthanda Varma", "Ramayyan Dalawa", "Ettuveettil Pillamar", "Eustachius De Lannoy", "Rama Varma (Dharma Raja)", "Padmanabha Swamy"]
 kahan: ["Venad", "Thiruvananthapuram", "Padmanabhapuram", "Colachel", "Kollam", "Kayamkulam", "Ambalappuzha"]
 saar: "Marthanda Varma, who came to the throne in 1729, turned the small southern Kerala state of Venad into powerful Travancore. He first broke the power of rebellious nobles and rival claimants at home, then conquered many neighbouring principalities and defeated the Dutch at Colachel in 1741. In 1750 he dedicated his kingdom to the family deity Sri Padmanabha and ruled as 'Padmanabha Dasa'. By his death in 1758 Travancore stretched from Kanyakumari to the borders of Kochi."
+description: "Marthanda Varma (r. 1729-58) built Travancore from small Venad: crushed rebel nobles, beat the Dutch at Colachel (1741) and gave the state to Padmanabha (1750)."
 tags: ["travancore", "kerala", "marthanda-varma", "venad", "padmanabhaswamy", "dutch"]
 series: { id: kshetriya-shaktiyan, order: 44 }
 sources:
@@ -15,6 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Travancore
   - title: "Ettuveetil Pillamar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ettuveetil_Pillamar
+  - title: "Marthanda Varma and the Battle of Colachel — Live History India"
+    url: https://www.livehistoryindia.com/story/people/marthanda-varma-and-the-battle-of-colachel
+  - title: "P. Shungoonny Menon, A History of Travancore from the Earliest Times (1878) — Internet Archive"
+    url: https://archive.org/details/historyoftravanc0000shun
+  - title: "V. Nagam Aiya, The Travancore State Manual (1906) — Internet Archive"
+    url: https://archive.org/details/travancorestate00aiyagoog
 image:
   src: /images/lekh/marthanda-varma-travancore.webp
   alt: "A nineteenth-century black-and-white drawing: Maharaja Marthanda Varma seated against a cushion on a carved bench, wearing a tall jewelled cap, a pearl necklace and a patterned shawl over his shoulders, his right hand resting on a sword planted on the ground"

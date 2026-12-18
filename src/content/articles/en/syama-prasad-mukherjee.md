@@ -3,9 +3,13 @@ title: "Syama Prasad Mukherjee — Educationist, Minister and Founder of the Jan
 era: adhunik
 kab: { start: 1901, end: 1953 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Syama Prasad Mukherjee", "Ashutosh Mukherjee", "A. K. Fazlul Huq", "Jawaharlal Nehru", "Liaquat Ali Khan", "Sheikh Abdullah"]
 kahan: ["Calcutta", "London", "New Delhi", "Lakhanpur, Jammu", "Srinagar"]
 saar: "Born in Calcutta in 1901, Syama Prasad Mukherjee became, at 33, the youngest Vice-Chancellor of the University of Calcutta. He was Finance Minister of Bengal, president of the Hindu Mahasabha, and then Minister of Industry and Supply in Nehru's first cabinet. After resigning in protest against the Nehru–Liaquat Pact of 1950, he founded the Bharatiya Jana Sangh in 1951. Arrested in May 1953 for entering Jammu and Kashmir without a permit in protest against its special arrangements, he died in custody on 23 June 1953, and the circumstances of his death are still debated."
+seoTitle: "Syama Prasad Mukherjee (1901-1953): Life and Jana Sangh"
+description: "Syama Prasad Mukherjee (1901-1953): Vice-Chancellor at 33, Union minister and founder of the Jana Sangh in 1951. His 1953 death in custody is still debated."
 tags: ["syama-prasad-mukherjee", "jana-sangh", "hindu-mahasabha", "bengal", "kashmir", "article-370", "politics"]
 series: { id: aazadi-ke-nayak, order: 22 }
 sources:

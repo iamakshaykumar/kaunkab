@@ -4,9 +4,12 @@ seoTitle: "Pattadakal Temples: Chalukya Architecture"
 era: madhyakaal
 kab: { start: 740, circa: true, label: "7th–8th century CE (Virupaksha Temple about 740–745 CE)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chalukyas of Badami", "Vikramaditya II", "Queen Lokamahadevi", "Queen Trailokyamahadevi", "Vijayaditya"]
 kahan: ["Pattadakal (Bagalkot district, Karnataka)", "Malaprabha River", "Badami", "Aihole"]
 saar: "The temples of Pattadakal on the bank of the Malaprabha river in Karnataka were built by the Chalukyas of Badami in the 7th–8th century. Temples of both the North Indian Nagara and South Indian Dravida styles stand together here. The largest, the Virupaksha Temple, was built by Queen Lokamahadevi in about 740–745 CE. In 1987 this group became a UNESCO World Heritage Site."
+description: "Karnataka's Pattadakal temples, built by the Badami Chalukyas in the 7th-8th century, mix Nagara and Dravida styles. UNESCO listed them in 1987."
 tags: ["temple", "architecture", "chalukya", "karnataka", "world-heritage", "dravida-style", "nagara-style"]
 series: { id: mandir-sthapatya, order: 4 }
 sources:

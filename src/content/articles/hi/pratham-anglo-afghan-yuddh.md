@@ -3,9 +3,13 @@ title: प्रथम आंग्ल-अफ़ग़ान युद्ध —
 era: adhunik
 kab: { start: 1838, end: 1842 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [लॉर्ड ऑकलैंड, दोस्त मोहम्मद ख़ान, शाह शुजा, वज़ीर अकबर ख़ान, विलियम मैकनॉटन, अलेक्ज़ेंडर बर्न्स, विलियम एल्फ़िंस्टन, विलियम ब्राइडन, जॉर्ज पोलक]
 kahan: [काबुल, कंधार, ग़ज़नी, जलालाबाद, गंडमक, बोलन दर्रा, ख़ैबर दर्रा]
 saar: रूस के बढ़ते प्रभाव के डर से ईस्ट इंडिया कंपनी ने 1838 में अफ़ग़ानिस्तान पर हमला किया, ताकि अमीर दोस्त मोहम्मद ख़ान को हटाकर अपने समर्थक शाह शुजा को गद्दी पर बिठाया जा सके। 1839 में काबुल पर क़ब्ज़ा तो हो गया, पर 1841 में अफ़ग़ान विद्रोह भड़क उठा। जनवरी 1842 में काबुल से पीछे हटती ब्रिटिश-भारतीय सेना रास्ते में लगभग पूरी तरह नष्ट हो गई। बदले की कार्रवाई के बाद अंग्रेज़ लौट आए और दोस्त मोहम्मद फिर अमीर बने, यानी यह युद्ध कंपनी के लिए एक महँगी असफलता साबित हुआ।
+description: "प्रथम आंग्ल-अफ़ग़ान युद्ध (1838–42): काबुल पर क़ब्ज़ा, 1841 का विद्रोह और जनवरी 1842 की विनाशकारी वापसी, जिसमें ब्रिटिश-भारतीय सेना लगभग नष्ट हुई।"
+seoTitle: "प्रथम आंग्ल-अफ़ग़ान युद्ध (1838–42): कारण, काबुल की वापसी"
 tags: [company-raj, afghanistan, great-game, kabul, east-india-company, yuddh]
 series: { id: company-raj, order: 38 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/1842_retreat_from_Kabul
   - title: "Dost Mohammad Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dost_Mohammad_Khan
+  - title: "Anglo-Afghan Wars — Encyclopaedia Iranica"
+    url: https://www.iranicaonline.org/articles/anglo-afghan-wars
+  - title: "J. W. Kaye, History of the War in Afghanistan, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/historyofwarinaf01kayeuoft
 image:
   src: /images/lekh/pratham-anglo-afghan-yuddh.webp
   alt: "एलिज़ाबेथ बटलर का 1879 का तैल-चित्र: सूनी पथरीली घाटी में एक थका, झुका हुआ घुड़सवार अपने थके घोड़े पर जलालाबाद की ओर बढ़ रहा है; यह डॉ. विलियम ब्राइडन को दिखाता है"

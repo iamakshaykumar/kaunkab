@@ -1,12 +1,15 @@
 ---
 title: "Kanheri Caves — A Thousand-Year-Old Buddhist Monastery in Mumbai's Forest"
-seoTitle: "Kanheri Caves, Mumbai: Buddhist Monastery"
 era: prachin
 kab: { start: -100, end: 1000, circa: true, label: "c. 1st century BCE/CE to 10th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yajna Sri Satakarni", "Vasishthiputra Satakarni", "Atisha Dipankara"]
 kahan: ["Sanjay Gandhi National Park (Borivali, Mumbai)", "Salsette Island", "Sopara", "Kalyan"]
 saar: "The more than 100 caves of Kanheri, cut into a basalt hill in Mumbai's Sanjay Gandhi National Park, were a major Buddhist monastic centre for about a thousand years. Its huge chaitya hall, inscriptions of the Satavahana kings, rainwater cisterns and Pahlavi-script inscriptions make it one of the most interesting archaeological sites of western India."
+description: "The 100-plus Kanheri caves in Mumbai were a Buddhist monastery for about a thousand years, with a chaitya, Satavahana inscriptions, cisterns."
+seoTitle: "Kanheri Caves, Mumbai: Buddhist Monastery"
 tags: ["cave-temples", "buddhism", "architecture", "maharashtra", "satavahana", "inscriptions"]
 series: { id: prachin-gyan-aur-kala, order: 5 }
 sources:

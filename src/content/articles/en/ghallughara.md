@@ -3,9 +3,13 @@ title: "The Chhota and Vadda Ghallughara — the Sikh Massacres of 1746 and 1762
 era: madhyakaal
 kab: { start: 1746, end: 1762 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lakhpat Rai", "Jaspat Rai", "Yahiya Khan", "Ahmad Shah Abdali", "Jassa Singh Ahluwalia", "Charat Singh Sukerchakia", "Zain Khan", "Bhikhan Khan"]
 kahan: ["Lahore", "Kahnuwan (Gurdaspur)", "Basohli", "Kup-Rahira (Malerkotla)", "Barnala", "Amritsar"]
 saar: "Ghallughara means great destruction or massacre. Two events in Sikh history are remembered by this name — the Chhota (lesser) Ghallughara of 1746, when the army of Lahore's diwan Lakhpat Rai surrounded and killed Sikhs in the marshy forests of Kahnuwan, and the Vadda (great) Ghallughara of 5 February 1762, when Ahmad Shah Abdali attacked a Sikh convoy at Kup-Rahira near Malerkotla. Thousands of Sikhs were killed in both, yet within a few years the Sikhs had established their control over Punjab."
+description: "Ghallughara names two Sikh massacres: the Chhota (1746) and the Vadda (5 February 1762, by Abdali). Thousands died, yet soon the Sikhs held Punjab."
+seoTitle: "Chhota and Vadda Ghallughara: Sikh Massacres 1746, 1762"
 tags: ["sikh", "ghallughara", "abdali", "mughal", "punjab", "massacre"]
 series: { id: sikh-itihas, order: 17 }
 sources:

@@ -3,6 +3,8 @@ title: थियोसोफ़िकल सोसाइटी (अड्या�
 era: adhunik
 kab: { start: 1882, month: 12, label: "दिसंबर 1882 — अड्यार में मुख्यालय" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [हेलेना ब्लावत्स्की, हेनरी स्टील ऑल्कॉट, विलियम क्वान जज, एनी बेसेंट, चार्ल्स लेडबीटर, जिद्दू कृष्णमूर्ति]
 kahan: ["अड्यार (मद्रास, अब चेन्नई)", "न्यूयॉर्क (अमेरिका)", बंबई, बनारस]
 saar: 1875 में न्यूयॉर्क में स्थापित थियोसोफ़िकल सोसाइटी ने 1882 में अपना मुख्यालय मद्रास के पास अड्यार में बनाया। इस संस्था ने भारतीय धर्म-दर्शन, संस्कृत ग्रंथों और प्राचीन संस्कृति के प्रति आदर का प्रचार किया। 1893 में भारत आईं एनी बेसेंट ने बनारस में सेंट्रल हिंदू कॉलेज खोला, 1907 से 1933 तक सोसाइटी की अध्यक्ष रहीं और बाद में होम रूल आंदोलन तथा कांग्रेस की राजनीति में भी बड़ी भूमिका निभाई।
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Annie_Besant
   - title: "Theosophical Society — Wikipedia"
     url: https://en.wikipedia.org/wiki/Theosophical_Society
+  - title: "Theosophical Society is Founded — EBSCO Research Starters"
+    url: https://www.ebsco.com/research-starters/history/theosophical-society-founded/
+  - title: "Theosophical Societies, History of — Theosophy World"
+    url: https://www.theosophy.world/encyclopedia/theosophical-societies-history
 image:
   src: /images/lekh/theosophical-society-annie-besant.webp
   alt: "एनी बेसेंट का श्वेत-श्याम चित्र — सफ़ेद ढीले वस्त्र और गले में मोतियों की माला पहने, कुर्सी पर बैठी हुई"

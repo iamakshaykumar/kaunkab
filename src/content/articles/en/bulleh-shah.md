@@ -3,9 +3,12 @@ title: "Bulleh Shah — The Punjabi Sufi Poet of Kasur"
 era: madhyakaal
 kab: { start: 1680, end: 1757, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bulleh Shah (Abdullah Shah)", "Shah Muhammad Darwaish", "Shah Inayat Qadiri", "Waris Shah"]
 kahan: ["Uch", "Pandoke", "Kasur", "Lahore"]
 saar: "Bulleh Shah (c. 1680–1757), whose real name was Abdullah Shah, is among the most popular Sufi poets of the Punjabi language. Born into a Sayyid family, he took as his teacher the Qadiri saint Shah Inayat of Lahore, who came from the Arain (farming) community, which his family objected to. His kafis carry the notes of divine love, criticism of caste and religious hypocrisy, and human equality. His dargah is in Kasur (Pakistan), and lines of his such as 'Bulla ki jaana main kaun' are still sung today in everything from qawwali to rock music."
+description: "Bulleh Shah (c. 1680-1757), the Sufi poet of Kasur, took Shah Inayat as guru despite family objections. Learn about his life and famous kafis."
 tags: ["sufi", "qadiri", "punjab", "punjabi-literature", "kafi", "kasur"]
 series: { id: bhakti-aur-sufi, order: 47 }
 sources:

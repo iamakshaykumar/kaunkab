@@ -3,10 +3,12 @@ title: दादासाहेब फाल्के और 'राजा ह�
 era: adhunik
 kab: { start: 1913, month: 4, day: 21, label: "21 अप्रैल 1913 (प्रीमियर); जीवन 1870–1944" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [दादासाहेब फाल्के, दत्तात्रेय दाबके, अण्णा सालुंके, भालचंद्र फाल्के, दुर्गाबाई कामत, कमलाबाई गोखले]
 kahan: ["त्र्यंबक (नासिक)", बंबई, बड़ौदा, लंदन, "दादर (बंबई)", "ओलंपिया थिएटर (बंबई)", "कोरोनेशन सिनेमा (गिरगाँव)", नासिक]
 saar: 30 अप्रैल 1870 को नासिक के त्र्यंबक में जन्मे धुंडिराज गोविंद फाल्के — दादासाहेब फाल्के — ने 'द लाइफ़ ऑफ़ क्राइस्ट' फ़िल्म देखकर भारतीय कथाओं को परदे पर उतारने का सपना देखा। लंदन से कैमरा और उपकरण लाकर उन्होंने 'राजा हरिश्चंद्र' बनाई, जिसका प्रीमियर 21 अप्रैल 1913 को बंबई के ओलंपिया थिएटर में हुआ और 3 मई 1913 से यह आम दर्शकों के लिए दिखाई गई। भारत सरकार इसे पहली भारतीय फ़ीचर फ़िल्म मानती है और फाल्के को 'भारतीय सिनेमा का जनक' कहा जाता है।
-description: दादासाहेब फाल्के ने 1913 में 'राजा हरिश्चंद्र' बनाकर भारतीय फ़ीचर फ़िल्म की नींव रखी — पूरी कहानी।
+description: "दादासाहेब फाल्के ने 'राजा हरिश्चंद्र' (1913) बनाकर भारत की पहली फ़ीचर फ़िल्म रची: प्रीमियर, फ़िल्म बनाने का संघर्ष, तारामती की भूमिका और फाल्के पुरस्कार।"
 tags: [bhartiya-cinema, dadasaheb-phalke, raja-harishchandra, mook-film, "1913", bambai, kala-sanskriti]
 series: { id: vigyan-kala-aur-khel, order: 12 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Raja_Harishchandra
   - title: "Dadasaheb Phalke Award — Wikipedia"
     url: https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award
+  - title: "Behind the scenes of 'Raja Harishchandra', the first Indian feature film — Scroll.in"
+    url: https://scroll.in/reel/836441/here-is-what-went-into-the-making-of-the-first-indian-feature-film
 image:
   src: /images/lekh/dadasaheb-phalke.webp
   alt: "1913 की मूक फ़िल्म 'राजा हरिश्चंद्र' का श्वेत-श्याम दृश्य — पेड़ और फूस की झोंपड़ी के पास सफ़ेद वस्त्रों में लंबे बालों वाला दाढ़ीदार पात्र तारामती बने कलाकार को खींचता हुआ"

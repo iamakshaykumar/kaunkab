@@ -3,9 +3,12 @@ title: Kulothunga Chola I — Where Chalukya and Chola Blood Met
 era: madhyakaal
 kab: { start: 1025, end: 1122, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kulothunga Chola I", "Rajaraja Narendra", "Ammanga Devi", "Virarajendra Chola", "Athirajendra Chola", "Vikramaditya VI", "Karunakara Tondaiman"]
 kahan: ["Vengi", "Gangaikonda Cholapuram", "Kalinga", "Sri Lanka", "Visakhapatnam (Kulothunga Cholapatnam)"]
 saar: "Kulothunga I was born as Rajendra, an Eastern Chalukya prince of Vengi, but his mother and grandmother were Chola princesses. When the Chola throne fell empty in 1070 he became Chola emperor and united Vengi and the Chola kingdom. In his reign of about 52 years there were campaigns against Kalinga, embassies were exchanged with China and Srivijaya, and because he removed internal tolls he was called 'Sungam Tavirtta Chola'."
+description: "Kulottunga Chola I was born Rajendra of the Eastern Chalukyas. He became Chola emperor in 1070, united Vengi with the Chola realm, and ruled for about 52 years."
 tags: ["chola", "chalukya", "vengi", "south-india", "tamil-nadu", "andhra-pradesh"]
 series: { id: dakshin-ke-rajvansh, order: 10 }
 sources:

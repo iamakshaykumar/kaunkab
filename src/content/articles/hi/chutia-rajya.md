@@ -3,9 +3,13 @@ title: सदिया का चुटिया राज्य — ब्र�
 era: madhyakaal
 kab: { start: 1350, end: 1524, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सत्यनारायण, धर्मनारायण, धीरनारायण, सुहुंगमुंग, देउरी पुरोहित, सदियाखोवा गोहाईं]
 kahan: [सदिया, "तिनसुकिया, असम", लखीमपुर, धेमाजी, अरुणाचल प्रदेश, ताम्रेश्वरी मंदिर]
 saar: असम के पूर्वी छोर पर सदिया को केंद्र बनाकर चुटिया राज्य चौदहवीं और पंद्रहवीं सदी में ब्रह्मपुत्र के उत्तरी तट की बड़ी शक्ति था। इसके राजाओं के ताम्रपत्र, सिक्के और ताम्रेश्वरी मंदिर का 1442 का अभिलेख इस राज्य के सबसे पक्के प्रमाण हैं। अहोम राज्य से लंबे संघर्ष के बाद 1523–24 में राजा सुहुंगमुंग ने इसे अपने राज्य में मिला लिया। चुटिया कारीगरों, बंदूक़ बनाने वालों और देउरी पुरोहितों के ज़रिए इसकी विरासत अहोम असम में घुल-मिल गई।
+seoTitle: "चुटिया राज्य (सदिया): इतिहास, ताम्रेश्वरी, अहोम संघर्ष"
+description: "सदिया का चुटिया राज्य (लगभग 1350–1524): ताम्रेश्वरी मंदिर, ताम्रपत्र, अहोमों से संघर्ष और 1523–24 में राजा सुहुंगमुंग के हाथों विलय।"
 tags: [chutia, sadiya, assam, ahom, northeast, rajvansh]
 series: { id: kshetriya-shaktiyan, order: 13 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Tamreswari_Temple
   - title: "Sadiya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Sadiya
+  - title: "Remains at Bhismaknagar — ASI Guwahati Circle"
+    url: https://www.asiguwahaticircle.gov.in/bhismaknagar.html
+  - title: "Ruins of Copper Temple (Tamreswari) — ASI Guwahati Circle"
+    url: https://www.asiguwahaticircle.gov.in/coppertemple.html
 image:
   src: /images/lekh/chutia-rajya.webp
   alt: "ताम्रेश्वरी मंदिर से मिला चुटिया राजा धर्मनारायण के समय का 1442 ईस्वी का शिलालेख: काले पत्थर पर पाँच पंक्तियों में उकेरे गए सफ़ेद दिखते अक्षर"

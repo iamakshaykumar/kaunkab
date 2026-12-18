@@ -1,12 +1,15 @@
 ---
 title: Harappa — The City That Gave Its Name to a Whole Civilisation
-seoTitle: "Harappa: The City of the Indus Civilisation"
 era: prachin
 kab: { start: -2600, end: -1900, circa: true, label: "Mature phase c. 2600 – 1900 BCE (settlement began centuries earlier)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Daya Ram Sahni", "John Marshall", "Madho Sarup Vats", "Mortimer Wheeler", "Alexander Cunningham"]
 kahan: ["Harappa (Sahiwal District, Punjab, Pakistan)", "Ravi River"]
 saar: Harappa, on the old course of the Ravi river in Pakistan's Punjab, is the first city whose excavation revealed the Indus Valley Civilisation to the world. After Daya Ram Sahni's excavation in 1921, the whole civilisation came to be called the "Harappan Civilisation" after this city.
+description: "Harappa, near the Ravi in Pakistan, was the first Indus Valley city excavated. After Daya Ram Sahni's 1921 dig the whole civilisation took its name from it."
+seoTitle: "Harappa: The City That Named a Civilisation"
 tags: ["indus-valley", "harappa", "archaeology", "town-planning", "pakistan", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 7 }
 sources:

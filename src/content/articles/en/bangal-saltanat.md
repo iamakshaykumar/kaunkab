@@ -4,9 +4,12 @@ seoTitle: "Bengal Sultanate (1352–1576)"
 era: madhyakaal
 kab: { start: 1352, end: 1576 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shamsuddin Ilyas Shah", "Sikandar Shah", "Ghiyasuddin Azam Shah", "Raja Ganesha", "Alauddin Husain Shah", "Nusrat Shah", "Maladhar Basu", "Daud Khan Karrani"]
 kahan: ["Pandua (Malda)", "Gauda (Lakhnauti)", "Sonargaon", "Ekdala, Bengal", "Rajmahal"]
 saar: "In 1352 Shamsuddin Ilyas Shah joined Lakhnauti, Satgaon and Sonargaon to form an independent Bengal Sultanate, which lasted about two and a quarter centuries. Pandua and Gauda were its capitals. Sultans such as Alauddin Husain Shah patronised Bengali literature, and after the Battle of Rajmahal in 1576 Bengal was absorbed into the Mughal empire."
+description: "Shamsuddin Ilyas Shah founded the independent Bengal Sultanate in 1352; it lasted about 225 years. Pandua and Gauda were capitals; Husain Shah a famed sultan."
 tags: ["sultanate-period", "bengal", "bengali-literature", "architecture", "regional-sultanate", "eastern-india"]
 series: { id: kshetriya-shaktiyan, order: 6 }
 sources:

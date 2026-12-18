@@ -4,9 +4,12 @@ seoTitle: "Koch Kingdom: Naranarayan and Chilarai"
 era: madhyakaal
 kab: { start: 1515, end: 1587, circa: true, label: "c. 1515–1587 CE (undivided Koch kingdom)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Biswa Singha", "Naranarayan", "Chilarai (Shuklabdhaj)", "Sankardev", "Raghudev", "Lakshminarayan", "Sulaiman Karrani"]
 kahan: ["Kamata kingdom", "Cooch Behar", "Nilachal Hill (Guwahati)", "Brahmaputra valley", "Koch Hajo"]
 saar: "In the sixteenth century Biswa Singha laid the foundation of the Koch kingdom in north Bengal and western Assam. Under his son King Naranarayan and the commander Chilarai it became the greatest power of the north-east, the Kamakhya temple was rebuilt, and Sankardev's Vaishnava movement received patronage. After 1581 the kingdom split into Cooch Behar and Koch Hajo."
+description: "Biswa Singha founded the Koch kingdom in the sixteenth century. Under Naranarayan and Chilarai it became a northeastern power; Kamakhya Temple was rebuilt."
 tags: ["koch-kingdom", "assam", "bengal", "north-east-india", "dynasty", "kamakhya"]
 series: { id: kshetriya-shaktiyan, order: 23 }
 sources:

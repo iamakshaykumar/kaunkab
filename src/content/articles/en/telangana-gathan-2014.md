@@ -4,6 +4,8 @@ seoTitle: "Formation of Telangana (2014)"
 era: adhunik
 kab: { start: 2014, end: 2014, month: 6, day: 2, label: "2 June 2014" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["K. Chandrashekar Rao", "Prof. K. Jayashankar", "M. Kodandaram", "Marri Chenna Reddy", "P. Chidambaram", "Justice B. N. Srikrishna", "E. S. L. Narasimhan"]
 kahan: ["Hyderabad", "Warangal", "Andhra Pradesh", "Telangana", "New Delhi"]
 saar: "In 1956 the Telangana region of Hyderabad State was merged with Andhra State to create Andhra Pradesh. The demand for a separate state continued from the major agitation of 1969 to the Telangana Rashtra Samithi founded in 2001 and the mass movement of 2009–2013. In February 2014 Parliament passed the Andhra Pradesh Reorganisation Act, and on 2 June 2014 Telangana became India's 29th state, with K. Chandrashekar Rao as its first Chief Minister."

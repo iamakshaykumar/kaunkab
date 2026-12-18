@@ -3,9 +3,13 @@ title: त्रिपुरा का माणिक्य वंश — र�
 era: madhyakaal
 kab: { start: 1400, end: 1949, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महा माणिक्य, धर्म माणिक्य प्रथम, रत्न माणिक्य प्रथम, धन्य माणिक्य, विजय माणिक्य द्वितीय, बीरचंद्र माणिक्य, रवींद्रनाथ टैगोर, कंचन प्रभा देवी]
 kahan: [त्रिपुरा, "उदयपुर (रांगामाटी)", अगरतला, कैलाशहर, चटगाँव]
 saar: माणिक्य वंश ने लगभग 1400 से 1949 तक त्रिपुरा पर राज किया, जो भारत के सबसे लंबे समय तक चले राजवंशों में है। इस वंश का दरबारी इतिहास 'राजमाला' बांग्ला पद्य में लिखा गया, जिसका पहला भाग 15वीं सदी में धर्म माणिक्य प्रथम के समय रचा गया। सोलहवीं सदी में यह राज्य गारो पहाड़ियों से बंगाल की खाड़ी तक फैला था, बाद में मुग़लों और फिर अंग्रेज़ों के प्रभाव में आया। 1949 में रानी कंचन प्रभा देवी ने भारत में विलय के समझौते पर हस्ताक्षर किए।
+description: "त्रिपुरा का माणिक्य वंश (लगभग 1400–1949): राजमाला में दर्ज राजाओं का इतिहास, मुग़ल और अंग्रेज़ों से संबंध और 1949 में भारत में विलय।"
+seoTitle: "त्रिपुरा का माणिक्य वंश: इतिहास, राजा और राजमाला"
 tags: [tripura, manikya, rajmala, agartala, northeast, rajvansh]
 series: { id: kshetriya-shaktiyan, order: 14 }
 sources:
@@ -19,6 +23,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Ratna_Manikya_I
   - title: "Ujjayanta Palace — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ujjayanta_Palace
+  - title: "Tripura — Banglapedia"
+    url: https://en.banglapedia.org/index.php/Tripura
+  - title: "Sri Rajmala, Vol. 1 (ed. Kaliprasanna Sen Vidyabhushan, 1929) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.303440
 image:
   src: /images/lekh/manikya-vansh-tripura.webp
   alt: "अगरतला का सफ़ेद उज्जयंत महल, जिसके बीच में गुंबद है; सामने लंबा जलकुंड जिसमें महल की परछाईं दिख रही है, दोनों ओर ताड़ के पेड़ और बगीचा"

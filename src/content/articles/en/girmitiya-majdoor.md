@@ -1,11 +1,15 @@
 ---
 title: "The Girmitiya Labourers — Indian Migration to Mauritius, Fiji and Trinidad"
+seoTitle: "Girmitiya Labourers: Indian Indenture to Mauritius, Fiji"
 era: adhunik
 kab: { start: 1834, end: 1920 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Girmitiya labourers", "Totaram Sanadhya", "Gopal Krishna Gokhale", "Mohandas Karamchand Gandhi", "C. F. Andrews", "Hugh Tinker"]
 kahan: ["Mauritius", "Fiji", "Trinidad", "British Guiana", "Suriname", "Natal (South Africa)", "Calcutta", "Madras"]
 saar: "After slavery ended in the British Empire in 1834, plantation owners began bringing labourers on contract from India. Under the 'girmit', a word formed from 'agreement', more than a million Indians went between 1834 and 1917 to colonies such as Mauritius, the Caribbean, South Africa and Fiji to work in the sugar-cane fields. Because of the harsh conditions, the historian Hugh Tinker called it 'a new system of slavery'. After opposition from Indian nationalists this recruitment was stopped in 1917, and by 1920 the remaining contracts had been ended."
+description: "Girmitiya labourers: Indians taken on contract to Mauritius, Fiji, Trinidad and other colonies between 1834 and 1917, their conditions and the end of indenture."
 tags: ["company-raj", "girmitiya", "diaspora", "mauritius", "fiji", "trinidad", "labour"]
 series: { id: company-raj, order: 36 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Indo-Fijians
   - title: "Indo-Trinidadians and Tobagonians — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Trinidadians_and_Tobagonians
+  - title: "Aapravasi Ghat — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/1227
 image:
   src: /images/lekh/girmitiya-majdoor.webp
   alt: "A bronze plaque set into a round wooden platform at the Aapravasi Ghat in Port Louis, Mauritius, bearing two bare footprints and the English words 'Landing place of indentured immigrants'; pebbles are spread all around and a rope barrier stands in front"

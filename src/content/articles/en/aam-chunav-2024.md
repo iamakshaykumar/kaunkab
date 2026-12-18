@@ -4,6 +4,8 @@ seoTitle: "2024 Lok Sabha Election: The 18th Lok Sabha"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 4, day: 19, label: "19 April – 4 June 2024" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Rahul Gandhi", "Akhilesh Yadav", "N. Chandrababu Naidu", "Nitish Kumar", "Mamata Banerjee", "Rajiv Kumar", "Om Birla"]
 kahan: ["All of India", "Uttar Pradesh", "Andhra Pradesh", "Odisha", "New Delhi"]
 saar: "The 2024 general election was held in seven phases from 19 April to 1 June, and the votes were counted on 4 June. With about 970 million registered voters, it was the largest election in the world. The BJP emerged as the largest party with 240 seats but fell short of a majority (272) on its own; the National Democratic Alliance (NDA) won 293 seats and Narendra Modi took the oath as Prime Minister for a third consecutive time on 9 June 2024. The opposition 'INDIA' alliance won about 234 seats."

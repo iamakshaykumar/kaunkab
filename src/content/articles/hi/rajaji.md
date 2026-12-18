@@ -3,9 +3,13 @@ title: सी. राजगोपालाचारी (राजाजी) — 
 era: adhunik
 kab: { start: 1878, end: 1972 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सी. राजगोपालाचारी, महात्मा गांधी, जवाहरलाल नेहरू, के. कामराज, मुहम्मद अली जिन्ना, मीनू मसानी, सी. एन. अन्नादुरै]
 kahan: ["थोरापल्ली (होसुर)", सेलम, मद्रास, वेदारण्यम, कलकत्ता, नई दिल्ली]
 saar: चक्रवर्ती राजगोपालाचारी (1878–1972), जिन्हें राजाजी कहा जाता है, सेलम के वकील से गांधीजी के निकट सहयोगी बने और 1930 में वेदारण्यम में नमक क़ानून तोड़ा। वे मद्रास प्रेसीडेंसी के प्रधानमंत्री, पश्चिम बंगाल के राज्यपाल और 1948–50 में भारत के अंतिम (और एकमात्र भारतीय) गवर्नर-जनरल रहे। बाद में वे नेहरू की नीतियों के आलोचक बनकर स्वतंत्र पार्टी के संस्थापक बने। रामायण-महाभारत के उनके पुनर्कथन आज भी बहुत पढ़े जाते हैं, और 1954 में उन्हें पहले भारत रत्न सम्मानों में से एक मिला।
+description: "सी. राजगोपालाचारी (राजाजी, 1878–1972): वेदारण्यम नमक सत्याग्रह, मद्रास के प्रधानमंत्री, 1948–50 में अंतिम गवर्नर-जनरल और स्वतंत्र पार्टी के संस्थापक।"
+seoTitle: "राजाजी (1878–1972): अंतिम गवर्नर-जनरल, स्वतंत्र पार्टी"
 tags: [swatantrata-sangram, rajaji, madras, governor-general, swatantra-party, bharat-ratna]
 series: { id: aazadi-ke-nayak, order: 16 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Swatantra_Party
   - title: "Interim Government of India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Interim_Government_of_India
+  - title: "Rajmohan Gandhi, Rajaji: A Life (1997) — Internet Archive"
+    url: https://archive.org/details/rajajilife0000gand
+  - title: "Rajmohan Gandhi, The Rajaji Story: A Warrior from the South (1978) — Internet Archive"
+    url: https://archive.org/details/warriorfromsouth00rajm
 image:
   src: /images/lekh/rajaji.webp
   alt: "26 जनवरी 1950, नई दिल्ली: राष्ट्रपति भवन के दरबार हॉल में मंच पर खड़े गवर्नर-जनरल सी. राजगोपालाचारी भारत के गणराज्य बनने की घोषणा पढ़ते हुए, सामने बैठे अतिथि और पीछे खड़े अधिकारी (श्वेत-श्याम फ़ोटो)"

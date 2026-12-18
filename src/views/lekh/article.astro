@@ -11,14 +11,14 @@ import EditLink from '../../components/EditLink.astro';
 import MarkRead from '../../components/MarkRead.astro';
 import Ornament from '../../components/Ornament.astro';
 import ArticleVideo from '../../components/ArticleVideo.astro';
-import { findVideo } from '../../lib/videos';
+import { findVideo, videoUploaded } from '../../lib/videos';
 import { articleUrl, editUrl, getArticles, getSeriesArticles, slugOf, type Article } from '../../lib/content';
 import { crossLinksFor } from '../../lib/crossLinks';
 import { relatedArticles } from '../../lib/related';
 import { langFromUrl, pick, ui } from '../../i18n';
 import { findImage } from '../../lib/images';
 import { eraTitle } from '../../lib/eras';
-import { LICENSE, ORG_NAME, abs, breadcrumb, isoDate, isoDateTime, siteBase, websiteRef } from '../../lib/seo';
+import { LICENSE, abs, breadcrumb, isoDate, isoDateTime, orgName, personNode, siteBase, websiteRef } from '../../lib/seo';
 
 interface Props {
   article: Article;
@@ -72,7 +72,10 @@ const published = isoDateTime(d.published);
 const modified = isoDateTime(d.updated ?? d.published);
 const otherLang = lang === 'en' ? 'hi' : 'en';
 const otherUrl = `${site}${otherLang === 'en' ? '/en' : ''}/lekh/${slug}/`;
-const person = (name: string) => ({ '@type': 'Person', name });
+const person = (name: string) => personNode(name, site);
+const ORG = orgName(lang);
+/** seconds -> ISO 8601 duration, e.g. 386 -> PT6M26S */
+const isoDuration = (sec: number) => `PT${Math.floor(sec / 60) ? `${Math.floor(sec / 60)}M` : ''}${sec % 60 ? `${sec % 60}S` : ''}` || 'PT0S';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -90,8 +93,14 @@ const jsonLd = {
       datePublished: published,
       dateModified: modified,
       image: [abs(imgPath ?? '/images/og-default.jpg', site)],
-      author: d.author ? person(d.author) : { '@type': 'Organization', '@id': `${site}/#organization`, name: ORG_NAME, url: `${site}/` },
-      publisher: { '@type': 'Organization', '@id': `${site}/#organization`, name: ORG_NAME, logo: { '@type': 'ImageObject', url: `${site}/logo.png` } },
+      author: d.author ? person(d.author) : { '@type': 'Organization', '@id': `${site}/#organization`, name: ORG, url: `${site}/` },
+      publisher: {
+        '@type': 'Organization',
+        '@id': `${site}/#organization`,
+        name: ORG,
+        url: `${site}/`,
+        logo: { '@type': 'ImageObject', url: `${site}/logo.png`, width: 512, height: 512 },
+      },
       isPartOf: series
         ? [websiteRef(site, lang), { '@id': `${site}${P}/series/${d.series!.id}/` }]
         : websiteRef(site, lang),
@@ -104,20 +113,22 @@ const jsonLd = {
             video: {
               '@type': 'VideoObject',
               name: lang === 'en' ? `${d.title} (video, in Hindi)` : `${d.title} — वीडियो`,
-              description: d.description ?? d.saar,
-              thumbnailUrl: [abs(imgPath ?? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`, site)],
+              description: lang === 'en' ? `Video lesson in Hindi: ${d.saar}` : `वीडियो पाठ: ${d.saar}`,
+              // YouTube's own frame first (what the video shows), the article banner as a fallback
+              thumbnailUrl: [`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`, ...(imgPath ? [abs(imgPath, site)] : [])],
               embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`,
+              contentUrl: `https://www.youtube.com/watch?v=${video.id}`,
               url: `https://www.youtube.com/watch?v=${video.id}`,
-              ...(video.sec ? { duration: `PT${video.sec}S` } : {}),
-              uploadDate: published,
+              ...(video.sec ? { duration: isoDuration(video.sec) } : {}),
+              uploadDate: videoUploaded(video.id) ? `${videoUploaded(video.id)}T00:00:00+05:30` : published,
               inLanguage: 'hi',
+              publisher: { '@id': `${site}/#organization` },
             },
           }
         : {}),
       license: LICENSE,
       wordCount: words,
       timeRequired: `PT${readingMinutes}M`,
-      ...(d.tags?.length ? { keywords: d.tags.join(', ') } : {}),
       articleSection: eraTitle(d.era, lang),
       about: [
         ...(d.wikidata ? [{ '@type': 'Thing', name: d.title.split(/\s+—\s+|:\s/)[0], sameAs: `https://www.wikidata.org/wiki/${d.wikidata}` }] : []),

@@ -3,9 +3,13 @@ title: "The Six Darshanas — Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Ved
 era: prachin
 kab: { start: -500, end: 500, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akshapada Gautama", "Kanada", "Kapila", "Ishvarakrishna", "Patanjali", "Jaimini", "Badarayana", "Vatsyayana"]
 kahan: ["Mithila", "Varanasi", "Taxila"]
 saar: "In the Indian tradition the six philosophies that accept the authority of the Vedas are called the 'Shad-darshana' or astika philosophies — Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Vedanta. They are understood in three pairs: Nyaya-Vaisheshika emphasise logic and atoms, Sankhya-Yoga emphasise prakriti-purusha and spiritual practice, and Mimamsa-Vedanta emphasise the interpretation of the Vedas. Each school is credited with a root sutra text and a founder, and they hold different views on the means of knowledge (pramanas). The count of 'six schools' itself became fixed only in the later medieval period."
+description: "The Shad-darshana are six Vedic-authority philosophies: Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Vedanta. Learn their founders and key differences."
+seoTitle: "Six Darshanas of Indian Philosophy Explained"
 tags: ["philosophy", "nyaya", "vaisheshika", "sankhya", "yoga", "mimamsa", "vedanta", "indian-philosophy"]
 series: { id: vaidik-se-magadh, order: 30 }
 sources:

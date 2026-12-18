@@ -1,11 +1,15 @@
 ---
 title: "The Indo-Greek Kingdoms — Demetrius, Coins and the Meeting of Greek and Indian Culture"
+seoTitle: "Indo-Greek Kingdoms: History, Demetrius, Coins"
 era: prachin
 kab: { start: -190, end: 10, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Demetrius I", "Agathocles", "Eucratides I", "Menander I", "Antialcidas", "Hermaeus", "Strato II", "Patanjali", "James Prinsep"]
 kahan: ["Bactria", "Ai-Khanoum", "Taxila", "Sagala (Sialkot)", "Pushkalavati", "Gandhara", "Punjab", "Saketa"]
 saar: "In about 190–180 BCE the Greek king of Bactria (today's northern Afghanistan), Demetrius I, crossed the Hindu Kush and invaded north-western India, beginning the age of the Indo-Greek kingdoms, which lasted about two hundred years. For more than thirty Greek kings we know mostly from their coins, which carried Greek on one side and Kharosthi or Brahmi script on the other. These coins also carry some of the oldest images of Indian deities such as Balarama, Krishna and Lakshmi. By about 10 CE this political era ended at the hands of the Shakas, but the imprint of the Greek-Indian meeting remained on art, coinage and astrology."
+description: "The Indo-Greek kingdoms, c. 190 BCE to 10 CE: Demetrius's invasion, bilingual coins, Menander and the meeting of Greek and Indian culture in north-west India."
 tags: ["indo-greek", "yavana", "coins", "bactria", "gandhara", "taxila"]
 series: { id: maurya-se-gupta, order: 1 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Agathocles_of_Bactria
   - title: "Eucratides I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Eucratides_I
+  - title: "Demetrius — Encyclopaedia Iranica"
+    url: https://www.iranicaonline.org/articles/demetrius/
+  - title: "Vincent A. Smith, The Oxford History of India, Book II, Chapter 3 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/2/3*.html
 image:
   src: /images/lekh/hind-yavan-rajya.webp
   alt: "Both sides of a silver coin of Demetrius I: on one side the king's head wearing a crown like an elephant's scalp, on the other a standing Heracles crowning himself, with the king's name in Greek letters"

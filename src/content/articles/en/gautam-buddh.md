@@ -1,11 +1,15 @@
 ---
 title: "Gautama Buddha — A Life's Journey from Lumbini to Kushinagar"
+seoTitle: "Gautama Buddha: Life, Teachings, Lumbini to Kushinagar"
 era: prachin
 kab: { start: -563, end: -483, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Siddhartha Gautama", "Suddhodana", "Maya Devi", "Mahaprajapati Gautami", "Yashodhara", "Rahula", "Ananda", "Bimbisara", "Prasenajit", "Anathapindika"]
 kahan: ["Lumbini", "Kapilavastu", "Bodh Gaya", "Sarnath", "Rajagriha", "Shravasti", "Vaishali", "Kushinagar"]
 saar: "Siddhartha Gautama, a prince of the Shakya clan, was born at Lumbini (today in Nepal). Leaving home at the age of 29, he practised for years and at 35 attained awakening at Bodh Gaya, becoming known as 'the Buddha'. After his first sermon at Sarnath he taught the Middle Way for about 45 years, wandering across the Ganga valley, and at the age of 80 attained the mahaparinirvana at Kushinagar. Scholars disagree about his exact dates — the traditional date is 563–483 BCE, while many historians prefer about 480–400 BCE."
+description: "The life of Gautama Buddha: birth at Lumbini, awakening at Bodh Gaya, the first sermon at Sarnath and death at Kushinagar, with the debate over his dates."
 tags: ["buddha", "buddhism", "lumbini", "bodh-gaya", "sarnath", "kushinagar"]
 series: { id: vaidik-se-magadh, order: 24 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Lumbini_pillar_inscription
   - title: "Kushinagar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kushinagar
+  - title: "Lumbini, the Birthplace of the Lord Buddha — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/666
+  - title: "Maha-parinibbana Sutta: Last Days of the Buddha (DN 16) — Access to Insight"
+    url: https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html
 image:
   src: /images/lekh/gautam-buddh.webp
   alt: "The inscription in Brahmi script carved on Ashoka's pillar at Lumbini — four lines of letters on brown sandstone, recording the emperor's visit to the Buddha's birthplace"

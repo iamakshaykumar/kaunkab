@@ -3,9 +3,12 @@ title: "The Pindaris — Malwa's Horsemen and the Campaign of 1817–18"
 era: adhunik
 kab: { start: 1817, end: 1818 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chitu", "Karim Khan", "Wasil Muhammad", "Amir Khan", "Lord Hastings", "Thomas Hislop", "John Malcolm", "Daulat Rao Scindia"]
 kahan: ["Malwa", "Narmada valley", "Guntur", "Gwalior", "Tonk", "Asirgarh", "Gorakhpur"]
 saar: "The Pindaris were bands of irregular horsemen who rode first with Mughal and then with Maratha armies, taking a share of plunder instead of pay. As Maratha power weakened they settled in Malwa and launched far-reaching raids. In 1817–18 Governor-General Lord Hastings mounted a campaign with about 120,000 troops to encircle them, which merged into the Third Anglo-Maratha War. By the end of the campaign the Pindari bands had scattered and their leaders had met surrender, suicide or death in the jungle."
+description: "The Pindaris were irregular horsemen of Malwa. Lord Hastings' 1817-18 campaign of about 120,000 troops scattered them, merging into the Third Anglo-Maratha War."
 tags: ["pindari", "maratha", "malwa", "company", "hastings", "scindia"]
 series: { id: company-raj, order: 31 }
 sources:

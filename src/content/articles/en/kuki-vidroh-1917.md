@@ -3,9 +3,13 @@ title: "The Kuki Uprising (1917–1919) — The First World War, the Labour Corp
 era: adhunik
 kab: { start: 1917, end: 1919 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chengjapao", "Pache", "Ngulkhup", "Khutinthang", "Ngullen", "Tintong", "J. C. Higgins", "Henry Keary"]
 kahan: ["Manipur", "Mombi", "Aisan", "Chassad", "Jampi", "Chin Hills (Burma)", "Sadiya", "Imphal"]
 saar: "During the First World War the British government wanted to recruit a 'Labour Corps' of workers from the hills of Manipur to send to France, which the Kuki chiefs strongly opposed. In 1917 the chiefs sacrificed a mithun and swore that no one would go to France, and from December 1917 armed conflict broke out across a large area of Manipur, the Naga Hills and the Chin Hills. The British, using the Assam Rifles and detachments from Burma, burned at least 126 villages, and by the spring of 1919 the main chiefs had surrendered. Whether the event should be called the 'Kuki Rebellion' or the 'Anglo-Kuki War' is still disputed in Manipur today."
+description: "In 1917-19 Kuki chiefs in Manipur resisted recruitment for the Labour Corps sent to France in the First World War. The British crushed the revolt by force."
+seoTitle: "Kuki Uprising 1917-1919: Labour Corps and Manipur Hills"
 tags: ["manipur", "kuki", "northeast", "first-world-war", "adivasi", "uprising"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 43 }
 sources:

@@ -3,10 +3,12 @@ title: "The 2014 General Election to the 16th Lok Sabha"
 era: adhunik
 kab: { start: 2014, end: 2014, month: 4, day: 7, label: "7 April – 16 May 2014" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Rahul Gandhi", "Manmohan Singh", "V. S. Sampath", "J. Jayalalithaa", "Mamata Banerjee", "Naveen Patnaik", "Arvind Kejriwal"]
 kahan: ["India", "Varanasi", "Vadodara", "Uttar Pradesh", "New Delhi"]
 saar: "The election to the 16th Lok Sabha, held in nine phases from 7 April to 12 May 2014, had about 834 million registered voters, and turnout was 66.4 per cent, the highest until then. In the results announced on 16 May, the BJP won 282 seats, giving a single party a majority on its own for the first time since 1984, while the Congress was reduced to 44 seats. On 26 May 2014 Narendra Modi became Prime Minister."
-description: "The 2014 Lok Sabha election: nine phases, 66.4% turnout, 282 seats for the BJP, 44 for the Congress, NOTA for the first time and a single-party majority after 30 years."
+description: "The 2014 Lok Sabha election: nine phases, 66.4% turnout, 282 seats for the BJP and 44 for the Congress, and the first single-party majority since 1984."
 tags: ["general-election", "lok-sabha", "election-commission", "bjp", "congress", "democracy", "independent-india", "2014"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 26 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Results_of_the_2014_Indian_general_election
   - title: "16th Lok Sabha — Wikipedia"
     url: https://en.wikipedia.org/wiki/16th_Lok_Sabha
+  - title: "General election 2014 — Election Commission of India"
+    url: https://old.eci.gov.in/general-election/general-elections-2014/
 image:
   src: /images/lekh/aam-chunav-2014.webp
   alt: "Men and women voters standing in a long queue outside a polling station in Sikkim to cast their votes in the fourth phase of the 2014 Lok Sabha election, with a security guard on duty"

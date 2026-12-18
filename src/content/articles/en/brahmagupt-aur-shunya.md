@@ -4,9 +4,12 @@ seoTitle: "Brahmagupta and Zero (628 CE)"
 era: prachin
 kab: { start: 628, label: "Composition of the Brahmasphutasiddhanta, 628 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Brahmagupta", "Vyaghramukha", "Bhaskara II", "Al-Fazari"]
 kahan: ["Bhillamala (Bhinmal, Rajasthan)", "Ujjain"]
 saar: "In 628 CE, Brahmagupta, a mathematician and astronomer of Bhillamala (today's Bhinmal), wrote the 'Brahmasphutasiddhanta'. It is the first known text that treats zero as an independent number, giving rules for adding, subtracting and multiplying with it, and also sets out a systematic mathematics of negative numbers."
+description: "In 628 CE, Brahmagupta of Bhillamala wrote the Brahmasphutasiddhanta, the first known text with rules for adding, subtracting and multiplying zero."
 tags: ["science", "mathematics", "astronomy", "sanskrit", "rajasthan"]
 series: { id: prachin-gyan-aur-kala, order: 31 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "M. Visvesvaraya (1861–1962): Engineers' Day"
 era: adhunik
 kab: { start: 1861, end: 1962, month: 9, day: 15, label: "15 September 1861 – 14 April 1962" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mokshagundam Visvesvaraya", "Maharaja Krishnaraja Wadiyar IV"]
 kahan: ["Muddenahalli (Karnataka)", "Pune (Khadakwasla)", "Hyderabad", "Mysore", "Krishna Raja Sagara (Mandya)", "Bengaluru"]
 saar: "Sir Mokshagundam Visvesvaraya (1861–1962) was one of India's great engineers and administrators. He built automatic gates for dams, gave Hyderabad a plan to protect it from floods, built the Krishna Raja Sagara dam on the Kaveri, and served as Diwan of Mysore from 1912 to 1918. He received the Bharat Ratna in 1955, and his birthday, 15 September, is celebrated in India as Engineers' Day."

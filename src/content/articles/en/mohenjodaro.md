@@ -3,9 +3,13 @@ title: "Mohenjo-daro — The Great Bath, the Citadel and the Planned City"
 era: prachin
 kab: { start: -2500, end: -1900, circa: true, label: "c. 2500 BCE (Mature Harappan phase) to c. 1900 BCE; last traces of settlement somewhat later" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rakhaldas Banerji", "John Marshall", "Kashinath Narayan Dikshit", "Ernest Mackay", "Mortimer Wheeler", "George Dales", "Jonathan Mark Kenoyer"]
 kahan: ["Mohenjo-daro", "Larkana, Sindh", "Indus River", "Harappa"]
 saar: "Mohenjo-daro, on the Indus in Pakistan's Sindh province, is the largest and best-preserved city of the Harappan civilisation, flourishing around 2500 BCE. The city was divided into a high citadel and a lower town below, with straight streets, baked-brick houses, hundreds of wells and covered drains. The Great Bath on the citadel, waterproofed with bitumen, is among the oldest public water tanks in the world. In 1980 UNESCO declared it South Asia's first World Heritage Site."
+description: "Mohenjo-daro was the largest, best-preserved Harappan city, flourishing c. 2500 BCE. Its citadel and Great Bath are famous, and UNESCO listed it in 1980."
+seoTitle: "Mohenjo-daro: Great Bath, Citadel and Planned City"
 tags: ["indus-valley", "harappan", "mohenjodaro", "great-bath", "urban-planning", "sindh", "unesco"]
 series: { id: sabhyata-ki-shuruaat, order: 16 }
 sources:

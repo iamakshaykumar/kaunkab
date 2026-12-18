@@ -3,9 +3,12 @@ title: The First World War and India (1914–1918)
 era: adhunik
 kab: { start: 1914, end: 1918, month: 8, day: 4, label: "1914–1918" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khudadad Khan", "Darwan Singh Negi", "Gabbar Singh Negi", "Mahatma Gandhi", "Bal Gangadhar Tilak", "Edwin Lutyens"]
 kahan: ["France and Belgium (Western Front)", "Gallipoli (Turkey)", "Mesopotamia (present-day Iraq)", "Egypt and Palestine", "East Africa", "India Gate (New Delhi)"]
 saar: "As soon as Britain entered the war in August 1914, India too was automatically drawn into the First World War. More than a million Indian soldiers and labourers were sent to the fronts of France, Gallipoli, Mesopotamia, Egypt and East Africa, of whom more than 74,000 were killed. The economic burden of the war and shattered hopes gave a new direction to the national movement in India."
+description: "India joined the First World War with Britain in August 1914. Over a million Indians served abroad, 74,000 died, and the national movement took a new turn."
 tags: ["world-war", "british-rule", "army", "freedom-struggle", "india-gate", "home-rule"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 55 }
 sources:

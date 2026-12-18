@@ -3,6 +3,8 @@ title: "Prarthana Samaj (1867) and Mahadev Govind Ranade"
 era: adhunik
 kab: { start: 1867, month: 3, day: 31, label: "31 March 1867" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Atmaram Pandurang", "Keshub Chandra Sen", "Mahadev Govind Ranade", "Ramakrishna Gopal Bhandarkar", "Narayan Ganesh Chandavarkar", "Ramabai Ranade", "Vitthal Ramji Shinde"]
 kahan: ["Bombay", "Pune", "Niphad (Nashik)", "Maharashtra"]
 saar: "On 31 March 1867, Dr Atmaram Pandurang and his colleagues founded the Prarthana Samaj in Bombay, a theistic reform movement inspired by the Brahmo Samaj. It opposed idol worship and caste discrimination and worked for widow remarriage, women's education and the uplift of Dalits. Justice Mahadev Govind Ranade became its most influential leader, linking social reform with national progress."

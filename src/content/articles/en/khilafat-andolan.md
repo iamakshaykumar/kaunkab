@@ -4,6 +4,8 @@ seoTitle: "Khilafat Movement (1919–1924): When It Began, Khilafat Day"
 era: adhunik
 kab: { start: 1919, end: 1924 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Maulana Muhammad Ali", "Maulana Shaukat Ali", "Mahatma Gandhi", "Maulana Abul Kalam Azad", "Hakim Ajmal Khan", "Dr. M. A. Ansari", "Hasrat Mohani"]
 kahan: ["Delhi", "Lucknow", "Karachi", "Calcutta", "Bombay"]

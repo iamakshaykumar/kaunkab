@@ -4,6 +4,8 @@ seoTitle: "MGNREGA 2005: Rural Employment Guarantee Act"
 era: adhunik
 kab: { start: 2005, end: 2025, month: 9, day: 5, label: "5 September 2005 (Act); 2 February 2006 (launch); December 2025 (replaced by a new law)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Manmohan Singh", "Sonia Gandhi", "National Advisory Council", "Jean Drèze", "Aruna Roy", "Y. S. Rajasekhara Reddy"]
 kahan: ["Bandlapalli (Anantapur, Andhra Pradesh)", "Rural India", "Maharashtra"]
 saar: "The National Rural Employment Guarantee Act 2005 gave every rural household the legal right to at least 100 days of wage employment a year. It was launched in 200 districts on 2 February 2006 from Bandlapalli village in Andhra Pradesh, and by 2008 it covered all of rural India. In 2009 it was renamed after Mahatma Gandhi. In December 2025 Parliament passed the 'Viksit Bharat — Guarantee for Rozgar and Ajeevika Mission (Gramin)' Act to replace it."

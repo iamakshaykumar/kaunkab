@@ -4,7 +4,7 @@ description: "From Pratapgad and Shivaji's coronation to the Peshwas, Panipat an
 order: 16
 ---
 
-Maratha power is followed here from Shahaji Bhonsle, a commander in the Deccan sultanates and father of Shivaji, to the last Anglo-Maratha war, which ended in 1818. The twenty-one parts cover a little over two centuries in which a regional kingdom became the dominant power across much of India and then lost that position to the British.
+Maratha power is followed here from Shahaji Bhonsle, a commander in the Deccan sultanates and father of Shivaji, to the last Anglo-Maratha war, which ended in 1818. The series covers a little over two centuries in which a regional kingdom became the dominant power across much of India and then lost that position to the British.
 
 The first half is Shivaji's story, told through specific episodes. The [battle of Pratapgarh](/en/lekh/pratapgarh-ka-yuddh/) against Afzal Khan in 1659 and Baji Prabhu's stand at Pavan Khind in 1660 are followed by the Treaty of Purandar, the escape from Agra and Tanaji Malusare's capture of Sinhagad. The [coronation of 1674](/en/lekh/shivaji-ka-rajyabhishek/) closes this section.
 

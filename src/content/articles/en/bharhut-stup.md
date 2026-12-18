@@ -3,9 +3,12 @@ title: Bharhut Stupa — Jataka Tales Written in Stone
 era: prachin
 kab: { start: -125, end: -75, circa: true, label: "Railing c. 125–100 BCE, gateway c. 100–75 BCE (Shunga period; some scholars consider it later)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alexander Cunningham", "Joseph David Beglar", "Dhanabhuti"]
 kahan: ["Bharhut (Satna district, Madhya Pradesh)", "Indian Museum (Kolkata)"]
 saar: "The Buddhist stupa of Bharhut in Satna district, Madhya Pradesh, is famous for its carved stone railing and gateway, on which scenes from the Jataka tales and the life of the Buddha are carved with Brahmi 'captions'. Alexander Cunningham discovered it in 1873, and today a large part of it is in the Indian Museum in Kolkata."
+description: "The railing and gateway of the Bharhut Stupa in Madhya Pradesh show Jataka scenes with Brahmi captions. Found by Cunningham in 1873; much is now in Kolkata."
 tags: ["bharhut", "stupa", "buddhism", "shunga", "madhya-pradesh", "sculpture", "ancient-india"]
 series: { id: maurya-se-gupta, order: 3 }
 sources:

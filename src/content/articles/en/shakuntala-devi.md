@@ -3,9 +3,13 @@ title: Shakuntala Devi — The 'Human Computer' Who Counted Faster Than Machines
 era: adhunik
 kab: { start: 1929, end: 2013, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shakuntala Devi", "Arthur Jensen", "Indira Gandhi", "Vidya Balan"]
 kahan: ["Bengaluru", "Mysore", "London", "Dallas (USA)", "Medak (Telangana)"]
 saar: "Born in Bengaluru in 1929, Shakuntala Devi amazed the world by doing huge calculations in her head without any formal schooling. In 1980 at Imperial College London she multiplied two 13-digit numbers in 28 seconds, a feat recorded in the Guinness Book. She wrote books on mathematics, puzzles and astrology, and in 1980 she also contested a Lok Sabha election. She died in 2013, and in 2020 a film was made on her life."
+description: "Shakuntala Devi, born in Bengaluru in 1929, did huge sums in her head without schooling; in 1980 in London she multiplied two 13-digit numbers in 28 seconds."
+seoTitle: "Shakuntala Devi: The 'Human Computer' and Her Records"
 tags: ["mathematics", "science", "women", "bengaluru", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 41 }
 sources:

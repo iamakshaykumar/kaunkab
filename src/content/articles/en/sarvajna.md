@@ -3,9 +3,12 @@ title: Sarvajna — The Kannada Poet of the Tripadi
 era: madhyakaal
 kab: { start: 1500, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sarvajna", "Kumbara Mala", "Mallaladevi", "Uttangi Channappa", "B.S. Yediyurappa", "M. Karunanidhi"]
 kahan: ["Abalur (Haveri district)", "Masur (Haveri district)", "Karnataka", "Chennai", "Bengaluru"]
 saar: "Sarvajna was a Kannada poet of around the sixteenth century, whose three-line poems are called 'tripadi' and are still spoken like proverbs in Karnataka. Born in Abalur in Haveri district, Sarvajna lived a wandering life, reciting his tripadis from village to village. He wrote in plain language on subjects such as morality, farming, household life, caste discrimination and hypocrisy. In 2009 his statue was unveiled in Chennai as a symbol of goodwill between Tamil Nadu and Karnataka."
+description: "Sarvajna, a Kannada poet of around the sixteenth century, wrote three-line 'tripadi' verses that are still quoted like proverbs in Karnataka."
 tags: ["sarvajna", "kannada", "poetry", "tripadi", "karnataka", "social-reform"]
 series: { id: bhakti-aur-sufi, order: 38 }
 sources:

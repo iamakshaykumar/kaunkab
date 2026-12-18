@@ -4,9 +4,12 @@ seoTitle: "Dholavira: Harappan City in the Rann of Kutch"
 era: prachin
 kab: { start: -2650, end: -1450, circa: true, label: "c. 2650 – 1450 BCE (the original excavation chronology; newer studies place the beginning earlier)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jagat Pati Joshi", "Ravindra Singh Bisht", "Shambhudan Gadhvi"]
 kahan: ["Dholavira (Khadir Bet, Bhachau taluka, Kutch district, Gujarat)", "Great Rann of Kutch"]
 saar: "Dholavira, set on the island of Khadir Bet in the Rann of Kutch in Gujarat, was one of the largest cities of the Harappan civilisation. This city, built almost entirely of stone, has a unique water system of dams and reservoirs, and a 'signboard' with ten large Indus script signs was also found here. In 2021 it became a UNESCO World Heritage Site."
+description: "Dholavira, a stone-built Harappan city on Khadir Bet in the Rann of Kutch, is known for its water system, an Indus-script 'signboard' and UNESCO status in 2021."
 tags: ["indus-valley", "harappa", "gujarat", "archaeology", "water-management", "world-heritage"]
 series: { id: sabhyata-ki-shuruaat, order: 11 }
 sources:

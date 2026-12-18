@@ -3,6 +3,8 @@ title: सचिन तेंदुलकर — 24 साल का सफ़�
 era: adhunik
 kab: { start: 1973, month: 4, day: 24, label: "जन्म 24 अप्रैल 1973" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [सचिन तेंदुलकर, रमेश तेंदुलकर, रमाकांत आचरेकर, विनोद कांबली, महेंद्र सिंह धोनी]
 kahan: [मुंबई, कराची, मैनचेस्टर, शारजाह, ग्वालियर, मीरपुर]
 saar: मुंबई में जन्मे सचिन तेंदुलकर ने 1989 में केवल 16 वर्ष की उम्र में कराची में टेस्ट पदार्पण किया और अगले 24 वर्षों तक भारतीय बल्लेबाज़ी की धुरी बने रहे। वे अंतरराष्ट्रीय क्रिकेट में सबसे अधिक रन (34,357) बनाने वाले और सौ अंतरराष्ट्रीय शतक लगाने वाले एकमात्र बल्लेबाज़ हैं; 2010 में उन्होंने वनडे इतिहास का पहला दोहरा शतक भी लगाया। छह विश्व कप खेलने के बाद 2011 में वे विश्व विजेता टीम का हिस्सा बने। नवंबर 2013 में 200वें टेस्ट के बाद संन्यास लेने पर वे भारत रत्न पाने वाले पहले खिलाड़ी बने।
@@ -16,6 +18,9 @@ sources:
     url: https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar
   - title: "2011 Cricket World Cup final — Wikipedia"
     url: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final
+  - title: "Sachin Tendulkar wins Bharat Ratna on 4 February 2014 — Republic World"
+    url: https://www.republicworld.com/sports/cricket/sachin-tendulkar-wins-highest-indian-civilian-award-bharat-ratna-on-feb-4-2014-watch
+  - title: "Sachin Tendulkar with Boria Majumdar, Playing It My Way: My Autobiography (Hodder & Stoughton, 2014)"
 image:
   src: /images/lekh/sachin-tendulkar.webp
   alt: "फ़रवरी 2012 में सिडनी क्रिकेट ग्राउंड पर एक वनडे मैच: नीली भारतीय जर्सी, हेलमेट और पैड पहने सचिन तेंदुलकर पीले स्टंप के पास क्रीज़ पर खड़े, पास में हरी वर्दी वाला ऑस्ट्रेलियाई क्षेत्ररक्षक और पीछे दर्शकों से भरा स्टैंड"

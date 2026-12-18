@@ -1,12 +1,15 @@
 ---
 title: "The Iron Pillar of Mehrauli — Iron That Has Fought Rust for 1,600 Years"
-seoTitle: "Iron Pillar of Mehrauli: 1,600 Years Rust-Free"
 era: prachin
 kab: { start: 400, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chandra (probably Chandragupta II)", "Anangpal Tomar", "Iltutmish", "James Prinsep", "Bhau Daji Lad", "R. Balasubramaniam"]
 kahan: ["Qutb complex (Mehrauli, Delhi)", "Vishnupada hill (probably Udayagiri, Vidisha)", "Vanga", "Indus River"]
 saar: "The iron pillar standing in Delhi's Qutb complex, about 7.2 metres tall and weighing more than six tons, is a wonderful example of Gupta-period metalwork. It bears a eulogy of a king named 'Chandra', whom most scholars identify as Chandragupta II. Because of its high phosphorus content and a protective layer formed on its surface, it has hardly rusted even after about 1,600 years."
+description: "Delhi's 7.2-metre, six-tonne Gupta-era iron pillar has resisted rust for 1,600 years. Its inscription praises a king 'Chandra', most likely Chandragupta II."
+seoTitle: "Iron Pillar of Mehrauli: Age, Inscription, No Rust"
 tags: ["gupta-period", "metallurgy", "inscription", "delhi", "science-and-technology"]
 series: { id: maurya-se-gupta, order: 27 }
 sources:

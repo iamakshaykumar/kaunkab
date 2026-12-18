@@ -3,9 +3,12 @@ title: The Poona Pact (1932)
 era: adhunik
 kab: { start: 1932, month: 9, day: 24 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. B. R. Ambedkar", "Mahatma Gandhi", "Madan Mohan Malaviya", "Ramsay MacDonald"]
 kahan: ["Yerawada Jail (Pune)", "London"]
 saar: "The 'Communal Award' of August 1932 gave separate electorates to the Depressed Classes (the Dalits), against which Gandhi went on a fast unto death in Yerawada Jail. In the Poona Pact of 24 September 1932 between Dr. Ambedkar and Hindu leaders, reserved seats with joint electorates were agreed in place of separate electorates."
+description: "The Poona Pact of 24 September 1932 replaced separate electorates for Dalits with reserved seats in joint electorates, after Gandhi's fast in Yerawada Jail."
 tags: ["ambedkar", "gandhi", "dalit-movement", "reservation", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 20 }
 sources:

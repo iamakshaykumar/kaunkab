@@ -3,9 +3,12 @@ title: "Jassa Singh Ahluwalia — 'Sultan-ul-Qaum' and the Dal Khalsa"
 era: madhyakaal
 kab: { start: 1718, end: 1783 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jassa Singh Ahluwalia", "Mata Sundari", "Nawab Kapur Singh", "Ahmad Shah Abdali", "Zain Khan", "Adina Beg", "Jassa Singh Ramgarhia"]
 kahan: ["Ahlu", "Delhi", "Amritsar", "Lahore", "Sirhind", "Kapurthala"]
 saar: "Jassa Singh Ahluwalia (1718–1783) was among the most influential Sikh leaders of the eighteenth century. Brought up in Delhi under the care of Mata Sundari, wife of Guru Gobind Singh, Jassa Singh became head of the Dal Khalsa in 1748. After the capture of Lahore in 1761 he was called 'Sultan-ul-Qaum' (King of the Nation). His long struggle against Ahmad Shah Abdali, the conquest of Sirhind in 1764 and the founding of the Ahluwalia misl — from which the princely state of Kapurthala later grew — are his main achievements."
+description: "Jassa Singh Ahluwalia (1718–83) led the Dal Khalsa from 1748, took Lahore in 1761 and was called Sultan-ul-Qaum; he joined the 1764 Sirhind victory."
 tags: ["sikh", "dal-khalsa", "misl", "ahluwalia", "kapurthala", "abdali", "punjab"]
 series: { id: sikh-itihas, order: 16 }
 sources:

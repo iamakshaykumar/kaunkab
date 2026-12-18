@@ -3,9 +3,12 @@ title: "Raskhan — The Muslim Poet of Krishna Bhakti in Braj"
 era: madhyakaal
 kab: { start: 1548, end: 1628, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raskhan (Sayyid Ibrahim)", "Goswami Vitthalnath", "Vallabhacharya", "Shri Krishna"]
 kahan: ["Mahaban", "Gokul", "Vrindavan", "Mathura", "Delhi", "Pihani, Hardoi"]
 saar: "Raskhan's real name is said to have been Sayyid Ibrahim; he was a Muslim from a Pathan family who, immersed in devotion to Krishna, became a poet of Braj. According to tradition he was initiated by Goswami Vitthalnath at Gokul and joined the Pushtimarg. 'Sujan Raskhan' and 'Premvatika' are his best-known works, and his savaiyas are still sung in Braj today. His samadhi (tomb) is at Mahaban near Mathura."
+description: "Raskhan, said to be Sayyid Ibrahim by birth, was a Krishna-devotee poet of Braj. 'Sujan Raskhan' and 'Premvatika' are famous; his savaiyas are still sung there."
 tags: ["bhakti", "krishna", "braj", "poetry", "pushtimarg", "mughal", "uttar-pradesh"]
 series: { id: bhakti-aur-sufi, order: 43 }
 sources:

@@ -3,9 +3,12 @@ title: चित्तरंजन दास 'देशबंधु' — अद�
 era: adhunik
 kab: { start: 1870, end: 1925 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चित्तरंजन दास, बसंती देवी, अरविंद घोष, मोतीलाल नेहरू, सुभाष चंद्र बोस, महात्मा गांधी]
 kahan: [कलकत्ता, लंदन, "अलीपुर, कलकत्ता", गया, दार्जिलिंग]
 saar: 1870 में कलकत्ता में जन्मे चित्तरंजन दास ने 1908-09 के अलीपुर बम मुक़दमे में अरविंद घोष का सफल बचाव करके ख्याति पाई। असहयोग आंदोलन में उन्होंने अपनी विशाल वकालत छोड़ दी, जेल गए और 1922 में गया कांग्रेस के अध्यक्ष बने। परिषद-प्रवेश के प्रश्न पर उन्होंने मोतीलाल नेहरू के साथ 1923 में स्वराज पार्टी बनाई, बंगाल पैक्ट के ज़रिए हिंदू-मुस्लिम सहयोग की कोशिश की और कलकत्ता के पहले महापौर बने। 16 जून 1925 को दार्जिलिंग में उनका निधन हुआ।
+description: "चित्तरंजन दास 'देशबंधु' (1870–1925): अलीपुर मुक़दमे में अरविंद घोष का बचाव, 1922 में गया अध्यक्षता, स्वराज पार्टी, बंगाल पैक्ट और कलकत्ता के पहले महापौर।"
 tags: [chittaranjan-das, deshbandhu, swaraj-party, bengal, kolkata, azadi-andolan, subhas-bose]
 series: { id: aazadi-ke-nayak, order: 5 }
 sources:
@@ -15,6 +18,12 @@ sources:
     url: https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%82%E0%A4%9C%E0%A4%A8_%E0%A4%A6%E0%A4%BE%E0%A4%B8
   - title: "Swaraj Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swaraj_Party
+  - title: "Das, Chitta Ranjan — Banglapedia"
+    url: https://en.banglapedia.org/index.php/Das,_Chitta_Ranjan
+  - title: "Bengal Pact, 1923 — Banglapedia"
+    url: https://en.banglapedia.org/index.php?title=Bengal_Pact%2C_1923
+  - title: "Chittaranjan Das — Victoria Memorial Hall, Museums of India"
+    url: https://museumsofindia.gov.in/repository/record/vmh_kol-R3209-19961
 image:
   src: /images/lekh/chittaranjan-das.webp
   alt: "1925 का श्वेत-श्याम फ़ोटो: दार्जिलिंग में पहाड़ी सड़क और रेल-पटरी के किनारे पैदल चलते महात्मा गांधी, चित्तरंजन दास और उनके साथी; पीछे हैट पहने एक महिला और रिक्शा दिखते हैं"

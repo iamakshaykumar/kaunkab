@@ -3,9 +3,13 @@ title: Baba Deep Singh — Scholar of Damdama Sahib and Martyr of Amritsar
 era: madhyakaal
 kab: { start: 1682, end: 1757 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Baba Deep Singh", "Guru Gobind Singh", "Bhai Mani Singh", "Nawab Kapur Singh", "Ahmad Shah Abdali", "Jahan Khan", "Jassa Singh Ramgarhia"]
 kahan: ["Pahuwind (Tarn Taran)", "Anandpur Sahib", "Talwandi Sabo (Damdama Sahib)", "Amritsar", "Chabba and Gohalwar", "Harmandir Sahib"]
 saar: "Baba Deep Singh (1682–1757) is counted among the most honoured martyrs of Sikh history. After receiving amrit from Guru Gobind Singh in 1700, he worked with Bhai Mani Singh at Damdama Sahib preparing copies of the Guru Granth Sahib and became the first head of the Shaheedan Misl. In 1757, on hearing that Ahmad Shah Abdali's Afghan officers had damaged the Harmandir Sahib, he marched towards Amritsar with a jatha at about 75 years of age. He was martyred in the battle of November 1757; the story of him fighting with his head on his palm is very famous in Sikh tradition."
+description: "Baba Deep Singh (1682 to 1757) prepared copies of the Guru Granth Sahib at Damdama Sahib and was martyred in 1757 defending Amritsar."
+seoTitle: "Baba Deep Singh (1682–1757): Life and Martyrdom"
 tags: ["sikh", "martyr", "amritsar", "damdama-sahib", "abdali", "punjab"]
 series: { id: sikh-itihas, order: 12 }
 sources:

@@ -3,9 +3,13 @@ title: "Zamindari Abolition and the First Constitutional Amendment (1951)"
 era: adhunik
 kab: { start: 1948, end: 1952 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Kameshwar Singh", "Syama Prasad Mookerjee", "Charan Singh", "Govind Ballabh Pant"]
 kahan: ["New Delhi", "Patna", "Uttar Pradesh", "Bihar", "Madras", "Madhya Pradesh"]
 saar: "After independence the states passed laws to end the zamindari system inherited from British times — that is, the intermediaries between the cultivator and the government. When the Patna High Court declared Bihar's land reform law unconstitutional in March 1951, the Nehru government had the First Constitutional Amendment passed on 18 June 1951. By adding Articles 31A and 31B and the Ninth Schedule, it shielded 13 zamindari abolition laws from challenge in court, and it also added new restrictions on freedom of expression and special provisions for backward classes. To this day the amendment is central to the debate on the relationship between Parliament and the judiciary."
+seoTitle: "Zamindari Abolition and First Amendment (1951)"
+description: "In March 1951 the Patna High Court struck down Bihar's land reform law; the First Constitutional Amendment of 1951 cleared the way for abolishing zamindari."
 tags: ["zamindari", "land-reform", "constitution", "amendment", "nehru", "farmers"]
 series: { id: naye-bharat-ka-nirman, order: 10 }
 sources:

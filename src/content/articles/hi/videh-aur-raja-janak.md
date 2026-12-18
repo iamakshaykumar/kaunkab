@@ -1,11 +1,15 @@
 ---
 title: विदेह और राजा जनक — मिथिला, याज्ञवल्क्य और दार्शनिकों का दरबार
+seoTitle: "विदेह और राजा जनक: मिथिला, याज्ञवल्क्य और उपनिषद-संवाद"
 era: prachin
 kab: { start: -900, end: -600, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [राजा जनक, याज्ञवल्क्य, गार्गी वाचक्नवी, उद्दालक आरुणि, विदग्ध शाकल्य, विदेघ माथव, गोतम राहूगण]
 kahan: [मिथिला, विदेह, सदानीरा (गंडक), जनकपुर, वैशाली]
 saar: विदेह उत्तर बिहार और आज के नेपाल के तराई क्षेत्र में फैला एक वैदिक राज्य था, जिसकी राजधानी मिथिला थी। शतपथ ब्राह्मण की कथा बताती है कि वैदिक अग्नि और यज्ञ-संस्कृति सदानीरा नदी पार करके यहाँ पहुँची। लगभग 8वीं-7वीं सदी ईसा पूर्व के राजा जनक का दरबार याज्ञवल्क्य, गार्गी और उद्दालक आरुणि जैसे दार्शनिकों का केंद्र बना, जिनके संवाद बृहदारण्यक उपनिषद् में सुरक्षित हैं। बाद में विदेह वज्जि संघ का हिस्सा बना और अंततः मगध में मिल गया।
+description: "विदेह और राजा जनक: मिथिला राजधानी, याज्ञवल्क्य, गार्गी और उद्दालक आरुणि के संवाद, और वज्जि संघ से होते हुए मगध में विलय तक की पूरी कहानी।"
 tags: [videh, mithila, janak, upanishad, bihar, vaidik-kaal]
 series: { id: vaidik-se-magadh, order: 9 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Janaka
   - title: "Brihadaranyaka Upanishad — Wikipedia"
     url: https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad
+  - title: "The legend of Janaka and Yajnavalkya — Brihadaranyaka Upanishad study (Borthakur Madhusnita), WisdomLib"
+    url: https://www.wisdomlib.org/hinduism/essay/brihadaranyaka-upanishad-study/d/doc1888714.html
+  - title: "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin, 2002)"
 image:
   src: /images/lekh/videh-aur-raja-janak.webp
   alt: "नेपाल के जनकपुर का जानकी मंदिर — सफ़ेद संगमरमर-सा चमकता विशाल भवन, गुंबददार मीनारें, रंगीन जालियाँ और सामने खुले प्रांगण में चलते लोग"

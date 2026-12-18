@@ -3,9 +3,12 @@ title: "Umaji Naik — The Ramoshi Rebel of Maharashtra"
 era: adhunik
 kab: { start: 1791, end: 1832 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Umaji Naik", "Nana Raghu Chavan", "Captain Mackintosh", "Jijai"]
 kahan: ["Bhiwadi, Purandar (Pune)", "Purandar fort", "Jejuri", "Saswad", "Bhor", "Pune"]
 saar: "Born in 1791 at Bhiwadi near Pune, Umaji Naik was a leader of the Ramoshi community, whose traditional livelihood was guarding Purandar fort and the villages. With the fall of Maratha rule and the coming of British rule this livelihood was lost, and in the 1820s Umaji waged an armed revolt against the British in the Jejuri-Purandar area. In 1831 he issued a proclamation against the British. Captured after a companion betrayed him, he was hanged in Pune on 3 February 1832."
+description: "Umaji Naik, a Ramoshi leader born in 1791, rebelled against the British in the Jejuri-Purandar region near Pune in the 1820s. Read his story."
 tags: ["ramoshi", "revolt", "maharashtra", "pune", "jejuri", "purandar"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 4 }
 sources:

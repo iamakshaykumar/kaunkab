@@ -4,11 +4,14 @@ seoTitle: "Bindusara (r. 297–273 BCE): Mauryan Emperor"
 era: prachin
 kab: { start: -297, end: -273, circa: true, label: "Reign c. 297 – 273 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bindusara", "Chandragupta Maurya", "Chanakya", "Ashoka", "Susima", "Deimachus", "Antiochus I"]
 kahan: ["Pataliputra", "Taxila", "Magadha"]
 saar: "Bindusara, son of Chandragupta Maurya and father of Ashoka, ruled the Mauryan Empire from about 297 to 273 BCE. Greek writers called him 'Amitrochates'. Deimachus, an envoy of the Seleucid dynasty, stayed at his court, and Buddhist texts mention an Ajivika soothsayer at his court."
+description: "Bindusara, son of Chandragupta and father of Ashoka, ruled c. 297-273 BCE. Greeks called him Amitrochates, and the envoy Deimachus lived at his court."
 tags: ["maurya", "magadha", "empire", "bihar", "greek-contact", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 8 }
+series: { id: maurya-samrajya-ki-kahani, order: 9 }
 sources:
   - title: "Bindusara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bindusara

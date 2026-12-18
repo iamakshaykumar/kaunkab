@@ -1,12 +1,15 @@
 ---
 title: "Gandhara and Mathura Art — The First Images of the Buddha"
-seoTitle: "Gandhara and Mathura Art: First Buddha Images"
 era: prachin
 kab: { start: 1, end: 300, circa: true, label: "c. 1st to 3rd century CE (Kushan period)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kanishka", "Alfred Foucher", "Ananda Coomaraswamy"]
 kahan: ["Gandhara (Peshawar valley, Taxila, Swat; today's north-western Pakistan and eastern Afghanistan)", "Mathura (Uttar Pradesh)", "Sarnath"]
 saar: "In the Kushan period two great styles of sculpture flourished in the Indian subcontinent: Gandhara art with Greco-Roman influence in the north-west, and Mathura art in red sandstone on the banks of the Yamuna. In these two centres the Buddha was for the first time carved in human form on a large scale. Where the first Buddha image was made is still a subject of debate."
+description: "In the Kushan era, Gandhara (Greco-Roman style) and Mathura (red sandstone) art first carved the Buddha as a human. Where the first image arose is debated."
+seoTitle: "Gandhara and Mathura Art: First Buddha Images"
 tags: ["kushan", "art", "sculpture", "buddhism", "gandhara", "mathura"]
 series: { id: prachin-gyan-aur-kala, order: 11 }
 sources:

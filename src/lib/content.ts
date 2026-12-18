@@ -12,7 +12,7 @@ export const articleUrl = (entry: { id: string }): string =>
   `${langOf(entry) === 'en' ? '/en' : ''}/lekh/${slugOf(entry)}/`;
 
 export const editUrl = (entry: { id: string }): string =>
-  `https://github.com/iamakshaykumar/kaunkab/edit/main/src/content/articles/${entry.id}.md`;
+  `https://github.com/iamakshaykumar/kaunkab/edit/master/src/content/articles/${entry.id}.md`;
 
 /** All articles of a language (Hindi by default), chronological by kab.start. */
 export async function getArticles(lang: Lang = 'hi'): Promise<Article[]> {

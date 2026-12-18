@@ -3,9 +3,13 @@ title: "Durga Bhabhi — Durgawati Devi, the Revolutionaries' Fearless Comrade"
 era: adhunik
 kab: { start: 1907, end: 1999 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Durgawati Devi (Durga Bhabhi)", "Bhagwati Charan Vohra", "Bhagat Singh", "Rajguru", "Sukhdev", "Chandrashekhar Azad", "Sachindra Vohra"]
 kahan: ["Allahabad", "Lahore", "Kanpur", "Lucknow", "Calcutta", "Bombay", "Ghaziabad"]
 saar: "Durgawati Devi, whom her revolutionary comrades called 'Durga Bhabhi', was the wife of the HSRA ideologue Bhagwati Charan Vohra. After the killing of Saunders in December 1928 she posed as Bhagat Singh's 'wife' and helped him slip safely out of Lahore. Even after her husband's death in 1930 she remained active in revolutionary work and went to jail. After independence she ran a school for poor children in Lucknow, and she died in obscurity in Ghaziabad in 1999."
+description: "After Saunders's killing in December 1928, Durga Bhabhi (Durgawati Devi) posed as Bhagat Singh's wife and helped him leave Lahore. An HSRA revolutionary."
+seoTitle: "Durga Bhabhi (Durgawati Devi): Revolutionary Comrade"
 tags: ["revolutionary", "women", "hsra", "bhagat-singh", "lahore", "lucknow"]
 series: { id: krantikari-andolan, order: 25 }
 sources:

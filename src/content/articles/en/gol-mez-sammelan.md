@@ -3,9 +3,12 @@ title: The Round Table Conferences (1930–1932)
 era: adhunik
 kab: { start: 1930, end: 1932, month: 11, day: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Lord Irwin", "Ramsay MacDonald", "Dr. B. R. Ambedkar", "Tej Bahadur Sapru", "Muhammad Ali Jinnah", "Aga Khan III", "Sarojini Naidu"]
 kahan: ["London", "Delhi", "Karachi"]
 saar: "Between 1930 and 1932 the British government called three Round Table Conferences in London to discuss India's future constitution. Congress boycotted the first and third, while after the Gandhi–Irwin Pact of 5 March 1931 Gandhi went to the second as Congress's sole representative. The conferences stalled on the question of minority representation, but they paved the way for the Government of India Act 1935."
+description: "The three Round Table Conferences in London (1930–32) debated India's constitution. Congress boycotted two; Gandhi attended the second. The 1935 Act followed."
 tags: ["round-table-conference", "gandhi", "freedom-struggle", "constitutional-reform", "ambedkar"]
 series: { id: azadi-ki-raah, order: 19 }
 sources:

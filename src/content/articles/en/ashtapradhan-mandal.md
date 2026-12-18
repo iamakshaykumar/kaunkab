@@ -3,9 +3,13 @@ title: "The Ashtapradhan Mandal — Shivaji's Council of Ministers and System of
 era: madhyakaal
 kab: { start: 1674 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shivaji", "Moropant Trimbak Pingle", "Annaji Datto", "Hambirrao Mohite", "Ramchandrapant Amatya", "Niraji Raoji", "Raghunath Pandit"]
 kahan: ["Raigad", "Rajgad", "Maharashtra", "Konkan"]
 saar: "At the time of his coronation at Raigad in 1674, Shivaji gave his system of government a formal shape, at the centre of which was a council of eight ministers, the 'Ashtapradhan Mandal'. The Peshwa, Amatya, Sachiv, Mantri, Senapati, Sumant, Nyayadhish and Panditrao each had a department of his own, but the final decision belonged to the king. In the same period the language of the court was turned from Persian towards Marathi and the 'Rajavyavaharakosha' was prepared. Later these posts became hereditary and the post of Peshwa became the most powerful."
+description: "At his 1674 coronation at Raigad, Shivaji formalised a council of eight ministers, the Ashtapradhan Mandal. Learn the roles of Peshwa, Amatya and Senapati."
+seoTitle: "Ashtapradhan Mandal: Shivaji's Council of Ministers"
 tags: ["maratha", "shivaji", "administration", "ashtapradhan", "raigad", "maharashtra"]
 series: { id: maratha-shakti, order: 13 }
 sources:

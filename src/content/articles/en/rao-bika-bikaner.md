@@ -3,9 +3,12 @@ title: Rao Bika — Bikaner, a City Born of a Taunt
 era: madhyakaal
 kab: { start: 1465, end: 1504 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rao Bika", "Rao Jodha", "Rawat Kandhal", "Karni Mata", "Rao Shekha", "Rao Lunkaran"]
 kahan: ["Jodhpur", "Bikaner", "Jangladesh", "Deshnoke", "Pugal", "Mandore"]
 saar: "Rao Bika (1438–1504) was a son of Rao Jodha, the founder of Jodhpur. According to tradition, taking a joking taunt from his father as a challenge, he set out in 1465 with his uncle Rawat Kandhal towards Jangladesh, the desert region to the north. With Karni Mata's blessing, the help of Jat clans and a marriage alliance with the Bhatis, he built a new kingdom and in 1488 laid the foundation of the city of Bikaner. The kingdom he founded stayed in the hands of the Rathore dynasty until its merger into Rajasthan in 1949."
+description: "Rao Bika (1438-1504), son of Rao Jodha, went to Jangladesh in 1465 and founded Bikaner in 1488; the kingdom stayed with the Rathores until 1949."
 tags: ["rajasthan", "bikaner", "rathore", "rao-bika", "karni-mata", "thar"]
 series: { id: kshetriya-shaktiyan, order: 19 }
 sources:

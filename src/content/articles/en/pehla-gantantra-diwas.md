@@ -3,9 +3,12 @@ title: "The First Republic Day — 26 January 1950"
 era: adhunik
 kab: { start: 1950, month: 1, day: 26 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Rajendra Prasad", "C. Rajagopalachari", "Jawaharlal Nehru", "Sukarno", "Harilal Kania"]
 kahan: ["New Delhi", "Government House (Rashtrapati Bhavan)", "Irwin Amphitheatre (National Stadium)"]
 saar: "On 26 January 1950 the Constitution of India came into force and the country changed from a British dominion into a sovereign republic. The date was chosen because on this day in 1930 the Congress had celebrated 'Purna Swaraj' Day. At 10:18 in the morning the republic was proclaimed in the Durbar Hall of Government House and Dr. Rajendra Prasad took the oath as the first President. In the afternoon he rode in a horse-drawn carriage to the Irwin Amphitheatre, where about 3,000 troops and police paraded; Indonesia's President Sukarno was the chief guest."
+description: "On 26 January 1950 the Constitution took effect and India became a sovereign republic. Rajendra Prasad took oath as first President; Sukarno was chief guest."
 tags: ["republic-day", "constitution", "rajendra-prasad", "delhi", "national-festival", "1950"]
 series: { id: naye-bharat-ka-nirman, order: 12 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Ramananda: Bhakti Saint of North India"
 era: madhyakaal
 kab: { start: 1400, end: 1475, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ramananda", "Raghavananda", "Kabir", "Raidas (Ravidas)", "Pipa", "Sain", "Dhanna", "Anantananda", "Sursuri", "Padmavati"]
 kahan: ["Prayag (Prayagraj)", "Kashi (Varanasi)", "Panchganga Ghat", "Gangetic plain"]
 saar: "Ramananda was among the most influential teachers of the bhakti movement in north India. Born at Prayag and settled at Kashi, Ramananda preached in the language of the people, Hindi, instead of Sanskrit, and took disciples without distinction of caste. According to tradition Kabir, Raidas, Pipa, Sain and Dhanna were his disciples. His dates are disputed — roughly between the 14th and 15th centuries."
+description: "Ramananda, an influential bhakti teacher of north India, preached in Hindi instead of Sanskrit and took disciples regardless of caste. His dates are disputed."
 tags: ["bhakti", "sant-tradition", "ramanandi", "uttar-pradesh", "varanasi"]
 series: { id: bhakti-aur-sufi, order: 25 }
 sources:

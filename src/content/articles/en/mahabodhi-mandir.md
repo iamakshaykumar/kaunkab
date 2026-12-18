@@ -4,9 +4,12 @@ seoTitle: "Mahabodhi Temple, Bodh Gaya"
 era: prachin
 kab: { start: -250, end: 600, circa: true, label: "From the 3rd century BCE (Ashoka's temple) to about the 5th–6th century CE (present temple)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gautama Buddha", "Ashoka", "Faxian", "Alexander Cunningham", "Joseph David Beglar", "Anagarika Dharmapala"]
 kahan: ["Bodh Gaya (Gaya district, Bihar)"]
 saar: "The Mahabodhi Temple at Bodh Gaya in Bihar stands on the spot where, according to tradition, Siddhartha Gautama attained enlightenment under the Bodhi tree. The first temple here was built by Emperor Ashoka; today's brick temple, about 55 metres high, is considered to date from the Gupta period. In 2002 it became a UNESCO World Heritage Site."
+description: "Mahabodhi Temple at Bodh Gaya stands where, by tradition, Siddhartha gained enlightenment under the Bodhi tree. It is a UNESCO World Heritage Site."
 tags: ["buddhism", "bihar", "maurya", "gupta", "architecture", "world-heritage"]
 series: { id: prachin-gyan-aur-kala, order: 2 }
 sources:

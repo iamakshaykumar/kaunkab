@@ -3,6 +3,8 @@ title: "The Muslim League's Lahore Resolution (1940)"
 era: adhunik
 kab: { start: 1940, month: 3, day: 23, label: "22–24 March 1940" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad Ali Jinnah", "A. K. Fazlul Huq", "Chaudhry Khaliquzzaman", "Sikandar Hayat Khan", "Liaquat Ali Khan", "Choudhary Rahmat Ali"]
 kahan: ["Minto Park (today Greater Iqbal Park), Lahore", "Punjab", "Bengal", "Delhi"]
 saar: "At the Muslim League session held in Lahore's Minto Park from 22 to 24 March 1940, a resolution was passed demanding that the Muslim-majority regions of north-western and eastern India be grouped to form 'Independent States'. The word 'Pakistan' did not appear in the resolution, yet it came to be called the 'Pakistan Resolution', and it later became the basis of the demand for the partition of India."

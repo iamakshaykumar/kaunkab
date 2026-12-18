@@ -1,12 +1,15 @@
 ---
 title: "The Montagu-Chelmsford Reforms and the Government of India Act 1919 (Dyarchy)"
-seoTitle: "Montagu-Chelmsford Reforms (1919): Dyarchy"
 era: adhunik
 kab: { start: 1917, end: 1921 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Edwin Montagu", "Lord Chelmsford", "Indian National Congress", "Mahatma Gandhi", "Liberal (Moderate) leaders"]
 kahan: ["London", "Delhi", "Shimla", "Provinces of British India"]
 saar: "On 20 August 1917 the Secretary of State for India, Edwin Montagu, announced the gradual introduction of 'responsible government' in India. On the basis of his and Viceroy Chelmsford's report of 1918, the Government of India Act 1919 was made, which introduced 'dyarchy' in the provinces and a two-house legislature at the Centre. Nationalists considered these reforms inadequate."
+description: "On 20 August 1917 Montagu announced responsible government for India. The Government of India Act 1919 brought dyarchy to the provinces, seen as inadequate."
+seoTitle: "Montagu-Chelmsford Reforms 1919: What Was Dyarchy?"
 tags: ["british-rule", "freedom-struggle", "constitution", "administration", "congress", "law"]
 series: { id: azadi-ki-raah, order: 4 }
 sources:

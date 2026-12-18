@@ -3,9 +3,13 @@ title: "Ghiyasuddin Tughlaq and Tughlaqabad — The Third City of Delhi"
 era: madhyakaal
 kab: { start: 1320, end: 1325 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ghiyasuddin Tughlaq", "Khusrau Khan", "Jauna Khan (Muhammad bin Tughlaq)", "Alauddin Khalji", "Nizamuddin Auliya", "Ibn Battuta"]
 kahan: ["Tughlaqabad", "Delhi", "Dipalpur", "Warangal", "Bengal", "Tirhut"]
 saar: "A frontier general named Ghazi Malik defeated Khusrau Khan in 1320, became Sultan of Delhi as Ghiyasuddin Tughlaq and founded the Tughlaq dynasty. He began building Tughlaqabad, a fortified city with massive stone walls, south of Delhi. In 1325, while returning from his Bengal campaign, he died when a wooden pavilion collapsed. His tomb with its sloping walls and the legends linked to Nizamuddin Auliya remain the identity of Tughlaqabad today."
+description: "Ghazi Malik became Sultan Ghiyasuddin Tughlaq in 1320 and began Tughlaqabad, Delhi's third city. He died in 1325 when a pavilion fell; his tomb still stands."
+seoTitle: "Ghiyasuddin Tughlaq and Tughlaqabad, Third City of Delhi"
 tags: ["delhi-sultanate", "tughlaq", "tughlaqabad", "delhi", "architecture", "fort"]
 series: { id: dilli-saltanat-ki-kahani, order: 19 }
 sources:

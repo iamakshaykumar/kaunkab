@@ -4,9 +4,12 @@ seoTitle: "Elephanta Caves: Shiva Cave Temple in the Sea"
 era: prachin
 kab: { start: 550, circa: true, label: "c. 5th–6th century CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kalachuri king Krishnaraja (probable)"]
 kahan: ["Gharapuri (Elephanta Island)", "Mumbai Harbour", "Maharashtra"]
 saar: "The rock-cut Elephanta Caves on Gharapuri island in the sea near Mumbai are dedicated to Shiva. Their most famous sculpture is that of the three-faced Sadashiva (Trimurti). Most scholars date them to the fifth-sixth century, and in 1987 they were declared a UNESCO World Heritage Site."
+description: "The Elephanta Caves off Mumbai honour Shiva; the three-faced Sadashiva is most famous. The 5th-6th century caves joined UNESCO's list in 1987."
 tags: ["architecture", "temple", "world-heritage", "maharashtra", "cave-temple"]
 series: { id: prachin-gyan-aur-kala, order: 28 }
 sources:

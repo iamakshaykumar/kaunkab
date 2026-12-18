@@ -4,11 +4,14 @@ seoTitle: "Raja Man Singh I of Amber (r. 1589–1614)"
 era: madhyakaal
 kab: { start: 1589, end: 1614, label: "Reign 1589–1614 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Raja Man Singh I", "Raja Bhagwant Das", "Raja Bharmal", "Akbar", "Jahangir", "Khusrau", "Maharana Pratap"]
 kahan: ["Amber (Rajasthan)", "Haldighati", "Kabul", "Bihar", "Odisha", "Bengal", "Rajmahal (Akbarnagar)", "Vrindavan", "Elichpur"]
 saar: "Born in 1550, Raja Man Singh was the Kachhwaha king of Amber and one of Akbar's most trusted commanders. He led Mughal campaigns from Haldighati to Kabul, Bihar, Odisha and Bengal, and had the Amber Fort and the Govind Dev temple of Vrindavan built."
+description: "Raja Man Singh (born 1550), Kachhwaha king of Amber, was a trusted commander of Akbar who led Mughal campaigns from Haldighati to Bengal and built Amber Fort."
 tags: ["amber", "kachhwaha", "rajput", "mughal-empire", "akbar", "rajasthan", "architecture"]
-series: { id: mughal-samrajya-ka-uday, order: 21 }
+series: { id: mughal-samrajya-ka-uday, order: 22 }
 sources:
   - title: "Abul Fazl — Akbarnama, trans. H. Beveridge"
   - title: "Satish Chandra — Medieval India: From Sultanat to the Mughals, Part 2"

@@ -3,9 +3,13 @@ title: "Jagjivan Ram — 'Babuji', Champion of Equality and Defence Minister in 
 era: adhunik
 kab: { start: 1908, end: 1986 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jagjivan Ram", "Madan Mohan Malaviya", "Jawaharlal Nehru", "Indira Gandhi", "Morarji Desai", "Meira Kumar"]
 kahan: ["Chandwa, Arrah (Bhojpur)", "Varanasi", "Calcutta", "Patna", "Sasaram", "New Delhi"]
 saar: "Born in 1908 in the village of Chandwa near Arrah in Bihar, Jagjivan Ram faced caste discrimination from childhood and became associated with organisations such as the All India Depressed Classes League to fight for Dalit rights. He went to jail twice during the freedom struggle and in 1946 became the youngest minister in Nehru's interim government. As a Union minister for more than thirty years he held ministries such as labour, railways, agriculture and defence; he was Defence Minister during the 1971 war and became Deputy Prime Minister in 1979."
+description: "Jagjivan Ram (1908–86), 'Babuji', fought caste discrimination, became the youngest minister in Nehru's 1946 interim government and was Defence Minister in 1971."
+seoTitle: "Jagjivan Ram: Babuji, Equality and 1971 Defence Minister"
 tags: ["jagjivan-ram", "dalit", "equality", "congress", "defence-minister", "bihar", "war-1971"]
 series: { id: aazadi-ke-nayak, order: 24 }
 sources:

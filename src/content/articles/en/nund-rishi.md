@@ -3,9 +3,13 @@ title: Nund Rishi — Sheikh Nooruddin and the Rishi Order of Kashmir
 era: madhyakaal
 kab: { start: 1377, end: 1438, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nund Rishi (Sheikh Nooruddin Noorani)", "Lalleshwari (Lal Ded)", "Sultan Zain-ul-Abidin", "Bamuddin", "Zainuddin", "Latifuddin", "Nasruddin"]
 kahan: ["Kaimoh (Kulgam)", "Charar-e-Sharif (Budgam)", "Srinagar", "Kashmir Valley"]
 saar: "Nund Rishi, also called Sheikh Nooruddin Noorani or Sheikh-ul-Alam, was a Kashmiri Sufi saint and poet born around 1377 near Kulgam. He is regarded as the chief founder of Kashmir's native 'Rishi' order, which stressed simplicity, vegetarianism, non-violence and love for all. His short poems, the 'shruks', are a priceless heritage of Kashmiri literature. He died around 1438, and his shrine is at Charar-e-Sharif in Budgam district, where Hindus and Muslims alike go with reverence."
+description: "Nund Rishi (Sheikh Nooruddin), born near Kulgam c. 1377, was a Kashmiri Sufi poet. Regarded as founder of Kashmir's Rishi order, his shrine is at Charar-i-Sharief."
+seoTitle: "Nund Rishi: Sheikh Nooruddin and Kashmir's Rishi Order"
 tags: ["kashmir", "sufi", "rishi", "poetry", "bhakti", "jammu-kashmir"]
 series: { id: bhakti-aur-sufi, order: 24 }
 sources:

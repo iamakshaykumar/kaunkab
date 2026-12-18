@@ -4,6 +4,8 @@ seoTitle: "Chandrayaan-1 (2008): India's First Moon Mission"
 era: adhunik
 kab: { start: 2008, end: 2009, month: 10, day: 22, label: "22 October 2008 – 28 August 2009" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Atal Bihari Vajpayee", "G. Madhavan Nair", "Mylswamy Annadurai", "A. P. J. Abdul Kalam", "ISRO", "NASA"]
 kahan: ["Sriharikota (Andhra Pradesh)", "Satish Dhawan Space Centre", "The Moon", "Shackleton crater (lunar south pole)", "Jawahar Point", "Bengaluru"]
 saar: "On 22 October 2008 ISRO launched Chandrayaan-1 from Sriharikota on the PSLV-C11 rocket, and it reached lunar orbit on 8 November 2008. On 14 November its 'Moon Impact Probe' struck near the Moon's south pole, and India became the fifth country to reach the lunar surface. This mission, which lasted about 312 days, played a key role in detecting the widespread presence of water molecules (and hydroxyl) on the Moon's surface."

@@ -1,12 +1,14 @@
 ---
 title: The Nehru Report (1928) and Jinnah's Fourteen Points
-seoTitle: "Nehru Report (1928) and Jinnah's 14 Points"
 era: adhunik
 kab: { start: 1928, end: 1929, month: 8, day: 28 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Motilal Nehru", "Jawaharlal Nehru", "Tej Bahadur Sapru", "Subhas Chandra Bose", "Ali Imam", "Shuaib Qureshi", "M. S. Aney", "Mangal Singh", "G. R. Pradhan", "Muhammad Ali Jinnah", "Lord Birkenhead"]
 kahan: ["Delhi", "Bombay", "Lucknow", "Calcutta"]
 saar: After the boycott of the Simon Commission, Indian parties took up the task of drafting a constitution themselves. The report of the committee headed by Motilal Nehru was placed before the All Parties Conference at Lucknow in August 1928, and it spoke of dominion status for India, fundamental rights and joint electorates. A large section of the Muslim League rejected it, and in 1929 Jinnah put forward his 'Fourteen Points'.
+description: "Motilal Nehru's committee report of August 1928 proposed dominion status and fundamental rights. The Muslim League rejected it; Jinnah issued his Fourteen Points."
 tags: ["nehru-report", "motilal-nehru", "freedom-struggle", "congress", "muslim-league", "jinnah", "constitution", "dominion-status"]
 series: { id: azadi-ki-raah, order: 15 }
 sources:

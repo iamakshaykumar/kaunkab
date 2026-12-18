@@ -4,7 +4,7 @@ description: "The Cholas, Hoysalas, Kakatiyas, Vijayanagara, the Bahmanis and th
 order: 9
 ---
 
-Medieval South India and the Deccan, from the Rashtrakuta emperor Amoghavarsha I in the ninth century to the Qutb Shahi and Adil Shahi sultanates of the seventeenth, are the subject of this series. Its seventeen parts follow the kingdoms that rose and fell south of the Narmada over some eight hundred years.
+Medieval South India and the Deccan, from the Rashtrakuta emperor Amoghavarsha I in the ninth century to the Qutb Shahi and Adil Shahi sultanates of the seventeenth, are the subject of this series. Its parts follow the kingdoms that rose and fell south of the Narmada over some eight hundred years.
 
 After [Amoghavarsha I](/en/lekh/amoghvarsha-rashtrakut/), a ruler remembered as much for scholarship as for war, the series turns to the [Chola Empire](/en/lekh/chola-samrajya/) and to [Rajendra Chola's campaigns](/en/lekh/rajendra-chola-ke-abhiyan/), which reached the Ganga and, by sea, Srivijaya in 1025. The Chalukyas of Kalyani, the Tamil poet Kambar, the Hoysala temples at Belur and Halebidu, the Yadavas of Devagiri and the Kakatiya queen [Rudrama Devi](/en/lekh/rudrama-devi-kakatiya/) carry the story to the end of the thirteenth century.
 

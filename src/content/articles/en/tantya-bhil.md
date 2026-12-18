@@ -4,6 +4,8 @@ seoTitle: "Tantya Bhil (Tantya Mama) of Nimar"
 era: adhunik
 kab: { start: 1878, end: 1889, label: "1878 – 4 December 1889" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tantya Bhil", "Ganpat", "Holkar State", "British administration"]
 kahan: ["Pandhana (Khandwa district)", "Nimar", "Khandwa", "Satpura and Vindhya forests", "Indore (Holkar State)", "Jabalpur", "Patalpani"]
 saar: "Tantya Bhil, affectionately called 'Tantya Mama', was a Bhil people's hero of the Nimar region of central India in the last decades of the nineteenth century. After escaping from Khandwa jail in 1878, he challenged British authority and the moneylenders for about eleven years from the forests of Satpura and Nimar. British records call him a dacoit, while the people regard him as a protector of the poor; he was hanged at Jabalpur in 1889."

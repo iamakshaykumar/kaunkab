@@ -3,9 +3,13 @@ title: Kartar Singh Sarabha — The Nineteen-Year-Old Martyr of the Ghadar Party
 era: adhunik
 kab: { start: 1896, end: 1915, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kartar Singh Sarabha", "Sohan Singh Bhakna", "Lala Har Dayal", "Rash Behari Bose", "Vishnu Ganesh Pingle", "Kirpal Singh", "Bhagat Singh"]
 kahan: ["Sarabha (Ludhiana)", "San Francisco", "Astoria", "Lahore", "Ferozepur", "Sargodha"]
 saar: "Kartar Singh of Sarabha village in Ludhiana went to America to study in 1912 and there joined the Ghadar Party, formed in 1913, as one of its youngest and most active members. During the First World War he returned to India and worked on a plan to bring Indian units of the British army to revolt in February 1915. An informer caused the plan to fail, and in the Lahore Conspiracy Case he was sentenced to death. On 16 November 1915, aged only 19, he was hanged in Lahore Central Jail."
+description: "Kartar Singh Sarabha was among the youngest Ghadar Party members. After the failed 1915 plan he was hanged in the Lahore Conspiracy Case at nineteen."
+seoTitle: "Kartar Singh Sarabha: Ghadar Party Martyr of 1915"
 tags: ["ghadar", "revolutionary", "punjab", "lahore", "freedom-struggle"]
 series: { id: krantikari-andolan, order: 21 }
 sources:

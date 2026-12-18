@@ -4,6 +4,8 @@ seoTitle: "Farmers' Protest (2020–21) and Farm Laws Repeal"
 era: adhunik
 kab: { start: 2020, end: 2021, month: 9, label: "September 2020 – December 2021" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Narendra Singh Tomar", "Samyukt Kisan Morcha", "Rakesh Tikait", "Bharatiya Kisan Union", "President Ram Nath Kovind"]
 kahan: ["Delhi", "Singhu border", "Tikri border", "Ghazipur border", "Punjab", "Haryana", "Western Uttar Pradesh", "Lakhimpur Kheri"]
 saar: "In September 2020 Parliament passed three laws on agriculture. According to the government they gave farmers the freedom to sell produce outside the mandis, while the protesting farmers' unions feared they would weaken the mandi system and the minimum support price (MSP). From November 2020 thousands of farmers camped on Delhi's borders for about a year. On 19 November 2021 the Prime Minister announced the laws would be withdrawn, on 29 November Parliament repealed them, and from 11 December 2021 the farmers began returning home."

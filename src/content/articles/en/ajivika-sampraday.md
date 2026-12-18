@@ -3,9 +3,12 @@ title: "The Ajivika Sect — Shramanas Who Believed in Fate"
 era: prachin
 kab: { start: -500, circa: true, label: "c. 5th century BCE (time of Makkhali Gosala)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Makkhali Gosala", "Mahavira", "Ashoka", "Dasharatha Maurya", "Bindusara"]
 kahan: ["Shravasti (Uttar Pradesh)", "Barabar and Nagarjuni hills (Jehanabad, Bihar)"]
 saar: "Among the shramana sects that arose in the time of the Buddha and Mahavira, the Ajivikas were a major one, and its most famous teacher was Makkhali Gosala. They believed that everything is fixed in advance by 'niyati' (fate). The Mauryan emperor Ashoka and his grandson Dasharatha donated caves to them in the Barabar-Nagarjuni hills of Bihar."
+description: "The Ajivikas were a shramana sect of the Buddha's age led by Makkhali Gosala, who taught that all is fixed by niyati (fate). Mauryan kings gave them caves."
 tags: ["ajivika", "shramana-tradition", "philosophy", "maurya", "bihar", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 25 }
 sources:

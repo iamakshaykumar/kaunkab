@@ -4,9 +4,12 @@ seoTitle: "Chhatrapati Rajaram and Jinji (1689–1700)"
 era: madhyakaal
 kab: { start: 1689, end: 1700 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhatrapati Rajaram", "Aurangzeb", "Zulfiqar Khan", "Santaji Ghorpade", "Dhanaji Jadhav", "Ramchandra Pant Amatya", "Prahlad Niraji", "Chennamma of Keladi", "Tarabai"]
 kahan: ["Raigad", "Jinji (Tamil Nadu)", "Vishalgad", "Satara", "Sinhagad", "Dodderi"]
 saar: "In 1689, with Sambhaji captured and Raigad under siege, his younger brother Rajaram took the reins of the Maratha state and made the Jinji fort in the far south its centre. The siege of Jinji, which lasted about eight years, kept the Mughal army tied down, while commanders such as Santaji and Dhanaji carried out guerrilla attacks on the Mughals from Maharashtra to Karnataka."
+description: "After Sambhaji's capture in 1689, Rajaram led the Maratha state from Jinji fort. The roughly eight-year siege of Jinji kept the Mughal army tied down."
 tags: ["maratha", "maharashtra", "mughal-empire", "aurangzeb", "south-india", "tamil-nadu", "war"]
 series: { id: maratha-shakti, order: 17 }
 sources:

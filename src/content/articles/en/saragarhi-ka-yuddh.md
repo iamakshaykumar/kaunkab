@@ -4,9 +4,12 @@ seoTitle: "Battle of Saragarhi (1897): 21 Sikh Soldiers"
 era: adhunik
 kab: { start: 1897, month: 9, day: 12 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Havildar Ishar Singh", "Signaller Gurmukh Singh", "36th Sikh Regiment", "Orakzai and Afridi tribes"]
 kahan: ["Saragarhi post (Samana Ridge, Tirah)", "Fort Lockhart", "Fort Gulistan", "North-West Frontier (today Khyber Pakhtunkhwa, Pakistan)", "Ferozepur", "Amritsar"]
 saar: "On 12 September 1897, at the Saragarhi signalling post on the North-West Frontier, 21 soldiers of the 36th Sikhs under Havildar Ishar Singh held off thousands of Orakzai and Afridi tribesmen for several hours and fell fighting to the end. All 21 were posthumously awarded the Indian Order of Merit, and 12 September is still observed as 'Saragarhi Day'."
+description: "On 12 September 1897, 21 soldiers of the 36th Sikhs under Havildar Ishar Singh held off thousands of tribesmen at Saragarhi and died fighting."
 tags: ["war", "sikh-history", "punjab", "british-rule", "army"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 23 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Nayaks of Madurai (1529–1736)"
 era: madhyakaal
 kab: { start: 1529, end: 1736 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Viswanatha Nayak", "Ariyanatha Mudaliar", "Tirumala Nayak", "Rani Mangammal", "Vijayaranga Chokkanatha", "Rani Meenakshi", "Chanda Sahib"]
 kahan: ["Madurai", "Tiruchirappalli", "Ramanathapuram", "Tamil Nadu"]
 saar: "In 1529 the Vijayanagara emperor Krishnadevaraya made Viswanatha Nayak the governor of Madurai. His descendants ruled the southern Tamil country for about two centuries, created the palayam system and built grand structures such as the Meenakshi temple and the Tirumala Nayak Palace. Their independent rule ended in 1736 with Chanda Sahib's capture."
+description: "In 1529 Krishnadevaraya made Visvanatha Nayaka governor of Madurai. His line ruled about two centuries, built the palayam system and extended Meenakshi Temple."
 tags: ["nayak-dynasty", "madurai", "south-india", "vijayanagara-empire", "tamil-nadu", "architecture"]
 series: { id: dakshin-ke-rajvansh, order: 31 }
 sources:

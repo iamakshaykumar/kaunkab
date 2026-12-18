@@ -3,6 +3,8 @@ title: मंडल आयोग और ओबीसी आरक्षण (1990
 era: adhunik
 kab: { start: 1990, end: 1992, month: 8, day: 7, label: "7 अगस्त 1990 – 16 नवंबर 1992" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बी. पी. मंडल, मोरारजी देसाई, वी. पी. सिंह, पी. वी. नरसिम्हा राव, राजीव गोस्वामी, इंदिरा साहनी]
 kahan: [नई दिल्ली, संसद भवन, सर्वोच्च न्यायालय]
 saar: 1979 में बने दूसरे पिछड़ा वर्ग आयोग, जिसे उसके अध्यक्ष बी. पी. मंडल के नाम पर 'मंडल आयोग' कहा जाता है, ने दिसंबर 1980 में अपनी रिपोर्ट में अन्य पिछड़े वर्गों (ओबीसी) के लिए केंद्र सरकार की नौकरियों में 27 प्रतिशत आरक्षण की सिफ़ारिश की। 7 अगस्त 1990 को प्रधानमंत्री वी. पी. सिंह ने इसे लागू करने की घोषणा की, जिस पर देश भर में तीखे विरोध और समर्थन हुए। 16 नवंबर 1992 को सर्वोच्च न्यायालय ने इंदिरा साहनी मामले में 27 प्रतिशत आरक्षण को सही ठहराया, पर 'क्रीमी लेयर' को बाहर रखा और कुल आरक्षण की सीमा 50 प्रतिशत तय की।
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Indra_Sawhney_%26_Others_v._Union_of_India
   - title: "Other Backward Class — Wikipedia"
     url: https://en.wikipedia.org/wiki/Other_Backward_Class
+  - title: "Indra Sawhney v. Union of India (16 November 1992), Supreme Court judgment — Indian Kanoon"
+    url: https://indiankanoon.org/doc/1363234/
+  - title: "Mandal, the Face Behind the Six Letters That Changed India in 1990 — The Wire"
+    url: https://m.thewire.in/article/caste/mandal-the-face-behind-the-six-letters-that-changed-india-in-1990
 image:
   src: /images/lekh/mandal-ayog-1990.webp
   alt: "15 अगस्त 1990 को लाल क़िले की प्राचीर से स्वतंत्रता दिवस का भाषण देते प्रधानमंत्री वी. पी. सिंह — सफ़ेद अचकन में शीशे के मंच के पीछे माइक्रोफ़ोन, पीछे लाल बलुआ पत्थर की दीवार (दूरदर्शन वीडियो से लिया गया चित्र)"

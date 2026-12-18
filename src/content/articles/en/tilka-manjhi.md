@@ -4,6 +4,8 @@ seoTitle: "Tilka Manjhi and the Rajmahal Hills (1780s)"
 era: adhunik
 kab: { start: 1784, end: 1785, circa: true, label: "1780s (by tradition 1784–85)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tilka Manjhi", "Augustus Cleveland", "Warren Hastings", "Pahariya community", "Santhal community"]
 kahan: ["Bhagalpur", "Rajmahal Hills", "Sultanganj", "Jungle Terai (Santhal Parganas region)", "Dumka"]
 saar: "In the 1780s, the tribal tract of Bhagalpur and the Rajmahal Hills saw resistance against the expansion of the East India Company. Folk tradition regards Tilka Manjhi as the hero of this resistance, and he is counted among India's earliest tribal freedom fighters. Many details of his life rest on folk memory, and historians have long debated the historical evidence about him."

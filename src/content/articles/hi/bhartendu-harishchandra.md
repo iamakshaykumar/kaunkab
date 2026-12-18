@@ -3,6 +3,8 @@ title: भारतेंदु हरिश्चंद्र और आधु�
 era: adhunik
 kab: { start: 1850, end: 1885, month: 9, day: 9, label: "9 सितंबर 1850 – 6 जनवरी 1885" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [भारतेंदु हरिश्चंद्र, "गोपालचंद्र 'गिरधरदास'", प्रतापनारायण मिश्र, बालकृष्ण भट्ट, बदरीनारायण चौधरी 'प्रेमघन', राजा शिवप्रसाद 'सितारे-हिंद']
 kahan: ["वाराणसी (काशी)", उत्तर प्रदेश]
 saar: काशी के भारतेंदु हरिश्चंद्र (1850–1885) को आधुनिक हिंदी साहित्य और हिंदी रंगमंच का जनक माना जाता है। केवल 34 वर्ष के जीवन में उन्होंने नाटक, कविता, निबंध और पत्रकारिता के ज़रिए खड़ी बोली हिंदी गद्य को नया रूप दिया। 'कविवचनसुधा', 'हरिश्चंद्र मैगज़ीन' और 'बालाबोधिनी' जैसी पत्रिकाओं तथा 'अंधेर नगरी' और 'भारत दुर्दशा' जैसे नाटकों से उन्होंने देश की दुर्दशा, सामाजिक कुरीतियों और अपनी भाषा के गौरव की बात की। उनके नाम पर 1850 से 1900 के आसपास के काल को 'भारतेंदु युग' कहा जाता है।
@@ -14,6 +16,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bharatendu_Harishchandra
   - title: "भारतेन्दु हरिश्चन्द्र — हिन्दी विकिपीडिया"
     url: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%81_%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%8D%E0%A4%B0
+  - title: "Bharatendu Harishchandra — Bharatkosh (Bharat Discovery)"
+    url: https://bharatdiscovery.org/india/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%81_%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0
+  - title: "Birth of Modern Hindi Theatre and Its Evolution in Agra — Sahapedia"
+    url: http://www.sahapedia.org/birth-modern-hindi-theatre-and-its-evolution-agra
 image:
   src: /images/lekh/bhartendu-harishchandra.webp
   alt: "1976 में भारतीय डाक द्वारा जारी भारतेंदु हरिश्चंद्र का स्मारक डाक-टिकट — घुँघराले लंबे बालों और मूँछों वाला उनका चित्र, नीचे 'भारतेन्दु हरिश्चन्द्र 1850–1885' लिखा है"

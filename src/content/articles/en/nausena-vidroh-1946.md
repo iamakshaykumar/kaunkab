@@ -3,9 +3,12 @@ title: The Naval Mutiny (1946)
 era: adhunik
 kab: { start: 1946, month: 2, day: 18 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["M. S. Khan", "Madan Singh", "Balai Chandra Dutt", "Sardar Vallabhbhai Patel", "Muhammad Ali Jinnah", "Aruna Asaf Ali"]
 kahan: ["Bombay (Mumbai)", "Karachi", "Calcutta", "Madras"]
 saar: On 18 February 1946, a strike by sailors began at HMIS Talwar, the naval training establishment in Bombay, in protest against bad food and racial insults. Within a few days it spread to dozens of ships and shore establishments of the Royal Indian Navy. On 23 February the sailors surrendered, but the mutiny showed that the British Raj could no longer trust the loyalty of Indian soldiers.
+description: "On 18 February 1946 sailors at HMIS Talwar, Bombay, struck over bad food and racial insult, and it spread to dozens of ships. They surrendered on 23 February."
 tags: ["mutiny-1946", "freedom-struggle", "navy", "bombay", "british-rule"]
 series: { id: azadi-ki-raah, order: 52 }
 sources:

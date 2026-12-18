@@ -4,9 +4,12 @@ seoTitle: "Silappatikaram: Tamil Epic of Kannagi"
 era: prachin
 kab: { start: 200, end: 600, circa: true, label: "Date of composition disputed — between about the 2nd and 6th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ilango Adigal", "Kannagi", "Kovalan", "Madhavi", "Nedunjeliyan", "Senguttuvan", "Gajabahu", "U. V. Swaminatha Iyer"]
 kahan: ["Puhar (Kaveripattinam)", "Madurai", "Vanji", "Tamil Nadu", "Kerala", "Sri Lanka"]
 saar: "The Silappatikaram (the story of the anklet) is regarded as the oldest epic of the Tamil language. Tradition attributes it to Ilango Adigal. It tells the story of Kovalan and Kannagi, which travels from Puhar to Madurai and then to the Chera country, and paints a picture of life in all three Tamil kingdoms. The date of its composition is disputed."
+description: "The Silappatikaram, traditionally by Ilango Adigal, is regarded as the oldest Tamil epic. It tells the story of Kovalan and Kannagi; its date is disputed."
 tags: ["literature", "tamil", "sangam", "epic", "south-india", "kannagi"]
 series: { id: prachin-dakshin-bharat, order: 6 }
 sources:

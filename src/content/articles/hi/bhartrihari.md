@@ -3,9 +3,12 @@ title: भर्तृहरि — शतकत्रय के कवि औ�
 era: prachin
 kab: { start: 485, end: 540, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [भर्तृहरि, पतंजलि, इत्सिंग, हेलाराज, पुण्यराज, गोरखनाथ]
 kahan: [उज्जयिनी, मालवा, कश्मीर]
 saar: भर्तृहरि के नाम से दो बिल्कुल अलग तरह की रचनाएँ जुड़ी हैं — नीति, श्रृंगार और वैराग्य पर सौ-सौ श्लोकों वाला 'शतकत्रय', और भाषा-दर्शन का गंभीर ग्रंथ 'वाक्यपदीय'। वाक्यपदीय में उन्होंने 'स्फोट' और 'शब्द-ब्रह्म' का सिद्धांत रखा, जिसने भारतीय भाषा-चिंतन को गहराई से प्रभावित किया। आधुनिक विद्वान वैयाकरण भर्तृहरि को लगभग पाँचवीं सदी का मानते हैं, जबकि कवि और वैयाकरण एक ही व्यक्ति थे या नहीं, इस पर मतभेद है। लोक-परंपरा उन्हें उज्जैन का राजा और विक्रमादित्य का भाई मानती है, जिसका ऐतिहासिक प्रमाण नहीं है।
+description: "भर्तृहरि: 'शतकत्रय' के कवि और 'वाक्यपदीय' के दार्शनिक। स्फोट-सिद्धांत, लगभग पाँचवीं सदी की तिथि और कवि-वैयाकरण की पहचान पर विद्वानों के मतभेद।"
 tags: [sanskrit, darshan, vyakaran, kavya, ujjain]
 series: { id: prachin-gyan-aur-kala, order: 25 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Śatakatraya
   - title: "भर्तृहरि — हिन्दी विकिपीडिया"
     url: https://hi.wikipedia.org/wiki/भर्तृहरि
+  - title: "Bhartrihari — Internet Encyclopedia of Philosophy"
+    url: https://iep.utm.edu/bhartrihari/
+  - title: "The Practice of Translation in India (on Bhartrihari's Vakyapadiya) — Sahapedia"
+    url: https://www.sahapedia.org/the-practice-of-translation-india
 image:
   src: /images/lekh/bhartrihari.webp
   alt: "पुराने भूरे-पीले कागज़ की दो फटी किनारों वाली पट्टियों पर भर्तृहरि के शतकत्रय की हस्तलिखित पांडुलिपि, काली स्याही में संस्कृत पाठ, कहीं-कहीं लाल अंक और ऊपरी पट्टी के बीच में फूलों जैसे सजावटी चिह्न"

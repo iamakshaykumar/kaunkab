@@ -3,9 +3,12 @@ title: अवनींद्रनाथ टैगोर — 'भारत म�
 era: adhunik
 kab: { start: 1871, end: 1951 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अवनींद्रनाथ टैगोर, ई. बी. हैवेल, भगिनी निवेदिता, गगनेंद्रनाथ टैगोर, नंदलाल बोस, ओकाकुरा काकुज़ो, योकोयामा ताइकान]
 kahan: [कोलकाता, जोड़ासाँको, शांतिनिकेतन]
 saar: अवनींद्रनाथ टैगोर (1871–1951) को आधुनिक भारतीय चित्रकला की 'बंगाल शैली' का प्रवर्तक माना जाता है। अंग्रेज़ी कला-विद्यालयों की पश्चिमी अकादमिक शैली के बजाय उन्होंने मुग़ल, राजपूत और अजंता की परंपराओं तथा जापानी 'वॉश' तकनीक से एक नई भारतीय शैली गढ़ी। स्वदेशी आंदोलन के दौर में 1905 में बनी उनकी 'भारत माता' राष्ट्रवाद का प्रसिद्ध दृश्य प्रतीक बनी। वे बच्चों के लिए बांग्ला में लिखी कहानियों के लिए भी याद किए जाते हैं।
+description: "अवनींद्रनाथ टैगोर (1871–1951) ने 1905 में 'भारत माता' चित्र बनाया और बंगाल चित्रकला शैली की नींव रखी। जानिए उनकी शैली, शिष्य और स्वदेशी आंदोलन से संबंध।"
 tags: [chitrakala, bengal-school, bharat-mata, swadeshi, kolkata, adhunik-kala]
 series: { id: vigyan-kala-aur-khel, order: 10 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bengal_School_of_Art
   - title: "Indian Society of Oriental Art — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Society_of_Oriental_Art
+  - title: "Bharat Mata [Mother India] — Victoria Memorial Hall, Museums of India"
+    url: https://museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706
+  - title: "Bharat Mata: From Art to Reality — Live History India"
+    url: https://www.livehistoryindia.com/story/art-history/bharat-mata-from-art-to-reality
 image:
   src: /images/lekh/abanindranath-tagore.webp
   alt: "अवनींद्रनाथ टैगोर का 1905 का जलरंग चित्र 'भारत माता': प्रभामंडल वाली, केसरिया वस्त्र पहने चार भुजाओं वाली स्त्री, जिसके हाथों में पुस्तक, धान की बालियाँ, श्वेत वस्त्र और माला है और पैरों के पास श्वेत कमल हैं"

@@ -7,7 +7,7 @@ const L = (p: string) => localize(p, lang);
 import { ERAS, eraBlurb, eraLabel, eraRangeLabel } from '../lib/eras';
 import { slugOf, type Article } from '../lib/content';
 import ProgressCount from './ProgressCount.astro';
-import { findImage } from '../lib/images';
+import { findImage, smallSrcset } from '../lib/images';
 
 interface Props {
   articles: Article[];
@@ -20,7 +20,7 @@ const { articles } = Astro.props;
     const img = findImage(`kaal/${e.id}`);
     return (
       <a class={`tile era-${e.id}`} href={L(`/kaal/${e.id}/`)}>
-        {img && <img src={img} alt="" width="1200" height="800" loading="lazy" decoding="async" />}
+        {img && <img src={img} srcset={smallSrcset(img, 1200)} sizes="(max-width: 700px) 100vw, 400px" alt="" width="1200" height="800" loading="lazy" decoding="async" />}
         <div class="shade" />
         <div class="content">
           <span class="range">{eraRangeLabel(e.id, lang)}</span>

@@ -3,9 +3,12 @@ title: The Merger of Sikkim with India (1975)
 era: adhunik
 kab: { start: 1975, month: 5, day: 16 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Palden Thondup Namgyal", "Kazi Lhendup Dorjee", "Indira Gandhi", "Fakhruddin Ali Ahmed", "Hope Cooke"]
 kahan: ["Gangtok (Sikkim)", "New Delhi"]
 saar: "The Himalayan state of Sikkim, ruled for centuries by the Chogyals (kings) of the Namgyal dynasty, was a protectorate of India under the treaty of 1950. After the people's movement of 1973, the status of 'associate state' in 1974 and the referendum of 14 April 1975, Sikkim became the 22nd state of India on 16 May 1975 through the 36th Constitutional Amendment, and the monarchy came to an end."
+description: "Sikkim, a protectorate since the 1950 treaty, voted in a referendum on 14 April 1975 and became India's 22nd state on 16 May 1975, ending the monarchy."
 tags: ["independent-india", "sikkim", "chogyal", "state-merger", "constitutional-amendment", "northeast"]
 series: { id: badalta-bharat, order: 19 }
 sources:

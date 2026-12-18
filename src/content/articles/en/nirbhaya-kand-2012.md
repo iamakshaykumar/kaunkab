@@ -4,6 +4,8 @@ seoTitle: "Nirbhaya Case (2012) and the Change in Law"
 era: adhunik
 kab: { start: 2012, end: 2013, month: 12, day: 16, label: "16 December 2012 – 2 April 2013" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nirbhaya (the victim)", "Asha Devi", "Justice J. S. Verma", "Justice Leila Seth", "Gopal Subramanium", "Pranab Mukherjee", "Manmohan Singh"]
 kahan: ["Munirka (New Delhi)", "Safdarjung Hospital", "Mount Elizabeth Hospital (Singapore)", "India Gate", "Raisina Hill", "Jantar Mantar"]
 saar: "On the night of 16 December 2012 in Delhi, a young physiotherapy intern was gang-raped and brutally beaten in a moving private bus; on 29 December she died in a hospital in Singapore. Unprecedented protests against this incident took place across the country. Following the recommendations of the Justice J. S. Verma Committee, the Criminal Law (Amendment) Act, 2013 was enacted, which made the laws on sexual offences considerably stricter."

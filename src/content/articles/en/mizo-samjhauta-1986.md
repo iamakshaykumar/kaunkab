@@ -3,9 +3,13 @@ title: "The Mizo Accord (1986) — From Twenty Years of Insurgency to Peace and 
 era: adhunik
 kab: { start: 1986, month: 6, day: 30 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Laldenga", "Rajiv Gandhi", "R. D. Pradhan", "Lalkhama", "Lal Thanhawla", "Indira Gandhi"]
 kahan: ["Mizoram", "Aizawl", "New Delhi", "Lushai Hills"]
 saar: "On 30 June 1986 the Mizo Peace Accord was signed in New Delhi between the Government of India, the Government of Mizoram and the Mizo National Front (MNF). It ended an armed insurgency of nearly twenty years that had begun in 1966, and the MNF laid down its arms and agreed to do politics within the framework of the Constitution. In return, on 20 February 1987 Mizoram became India's 23rd state and Laldenga became its Chief Minister. It is counted among India's most successful peace agreements."
+description: "The Mizo Accord, signed in New Delhi on 30 June 1986 by the Centre, Mizoram and the MNF, ended nearly twenty years of insurgency. Mizoram became a state in 1987."
+seoTitle: "Mizo Accord 1986: End of Insurgency, Mizoram Statehood"
 tags: ["mizoram", "mizo-accord", "northeast", "laldenga", "rajiv-gandhi", "peace-accord"]
 series: { id: badalta-bharat, order: 45 }
 sources:

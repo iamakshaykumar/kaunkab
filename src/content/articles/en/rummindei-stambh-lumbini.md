@@ -3,11 +3,14 @@ title: The Rummindei Pillar — Ashoka's Inscription at Lumbini
 era: prachin
 kab: { start: -249, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Gautama Buddha", "Khadga Shumsher Rana", "Alois Anton Führer", "Xuanzang", "Ripumalla"]
 kahan: ["Lumbini (Rummindei)", "Rupandehi, Nepal", "Maya Devi Temple", "Kapilavastu", "Nigliva"]
 saar: "Ashoka's pillar standing at Rummindei in Lumbini, in the Nepal Terai, is considered the oldest written evidence for the Buddha's birthplace. Its inscription, in Brahmi script and the Prakrit language, says that King Priyadarshi came here in person twenty years after his consecration, because 'here the Buddha Shakyamuni was born', and reduced the tax on the village of Lumbini. In December 1896 the inscription was found buried below ground during excavation. Since 1997 Lumbini has been a UNESCO World Heritage Site."
+description: "Ashoka's Rummindei pillar at Lumbini bears the oldest written evidence of the Buddha's birthplace. Lumbini has been a UNESCO World Heritage Site since 1997."
 tags: ["ashoka", "lumbini", "buddha", "inscription", "brahmi", "nepal"]
-series: { id: maurya-samrajya-ki-kahani, order: 20 }
+series: { id: maurya-samrajya-ki-kahani, order: 22 }
 sources:
   - title: "Lumbini pillar inscription — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lumbini_pillar_inscription

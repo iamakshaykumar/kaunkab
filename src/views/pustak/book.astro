@@ -4,7 +4,7 @@ import PageHero from '../../components/PageHero.astro';
 import { render, getEntry } from 'astro:content';
 import { bookSlug, chapterSlug, chapterUrl, type Book, type Chapter } from '../../lib/books';
 import { findImage } from '../../lib/images';
-import { abs, breadcrumb, siteBase, websiteRef } from '../../lib/seo';
+import { LICENSE, abs, breadcrumb, isoDateTime, orgName, personNode, siteBase, websiteRef } from '../../lib/seo';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
 
 interface Props {
@@ -25,11 +25,18 @@ const translated = !!(await getEntry('books', `${lang === 'en' ? 'hi' : 'en'}/${
 
 const site = siteBase(Astro.site);
 const url = `${site}${P}/pustak/${slug}/`;
+const original = {
+  '@type': 'Book',
+  '@id': `${site}/pustak/${slug}/#original`,
+  name: d.originalTitle,
+  author: { '@type': d.authorType ?? 'Person', name: d.authorEn ?? d.author },
+  datePublished: String(d.year),
+};
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'WebPage',
+      '@type': 'CollectionPage',
       '@id': url,
       url,
       name: d.title,
@@ -37,18 +44,31 @@ const jsonLd = {
       inLanguage: lang,
       isPartOf: websiteRef(site, lang),
       ...(img ? { image: abs(img, site) } : {}),
-      about: {
-        '@type': 'Book',
-        name: d.originalTitle,
-        author: { '@type': d.authorType ?? 'Person', name: d.authorEn ?? d.author },
-        datePublished: String(d.year),
-      },
-      mainEntity: {
-        '@type': 'ItemList',
-        numberOfItems: chapters.length,
-        itemListOrder: 'https://schema.org/ItemListOrderAscending',
-        itemListElement: chapters.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site}${chapterUrl(c)}`, name: c.data.title })),
-      },
+      mainEntity: { '@id': `${url}#book` },
+    },
+    {
+      // this site's edition: retold / explained in our own words, based on the original book
+      '@type': 'Book',
+      '@id': `${url}#book`,
+      name: d.title,
+      url,
+      inLanguage: lang,
+      isBasedOn: original,
+      publisher: { '@type': 'Organization', '@id': `${site}/#organization`, name: orgName(lang) },
+      author: personNode('Akshay Kumar', site),
+      ...(d.published ? { datePublished: isoDateTime(d.published), dateModified: isoDateTime(d.updated ?? d.published) } : {}),
+      ...(img ? { image: abs(img, site) } : {}),
+      license: LICENSE,
+      numberOfPages: chapters.length,
+      hasPart: chapters.map((c) => ({ '@id': `${site}${chapterUrl(c)}#article` })),
+      ...(translated ? { [lang === 'en' ? 'translationOfWork' : 'workTranslation']: { '@id': `${site}${lang === 'en' ? '' : '/en'}/pustak/${slug}/#book` } } : {}),
+    },
+    {
+      '@type': 'ItemList',
+      '@id': `${url}#chapters`,
+      numberOfItems: chapters.length,
+      itemListOrder: 'https://schema.org/ItemListOrderAscending',
+      itemListElement: chapters.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site}${chapterUrl(c)}`, name: c.data.title })),
     },
     breadcrumb([
       { name: t.siteName, url: `${site}${P}/` },

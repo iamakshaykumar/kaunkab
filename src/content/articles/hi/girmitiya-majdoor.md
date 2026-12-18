@@ -1,11 +1,15 @@
 ---
 title: गिरमिटिया मज़दूर — मॉरीशस, फ़िजी और त्रिनिदाद तक भारतीयों का प्रवास
+seoTitle: "गिरमिटिया मज़दूर: इतिहास, कारण, मॉरीशस-फ़िजी प्रवास"
 era: adhunik
 kab: { start: 1834, end: 1920 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गिरमिटिया मज़दूर, तोताराम सनाढ्य, गोपाल कृष्ण गोखले, मोहनदास करमचंद गांधी, सी. एफ़. एंड्रयूज़, ह्यू टिंकर]
 kahan: [मॉरीशस, फ़िजी, त्रिनिदाद, ब्रिटिश गयाना, सूरीनाम, नटाल (दक्षिण अफ़्रीका), कलकत्ता, मद्रास]
 saar: 1834 में ब्रिटिश साम्राज्य में दास-प्रथा ख़त्म होने के बाद बाग़ान-मालिकों ने भारत से अनुबंध पर मज़दूर मँगाने शुरू किए। 'एग्रीमेंट' शब्द से बने 'गिरमिट' के तहत 1834 से 1917 के बीच दस लाख से अधिक भारतीय मॉरीशस, कैरिबियन, दक्षिण अफ़्रीका और फ़िजी जैसे उपनिवेशों में गन्ने के खेतों में काम करने गए। कठोर परिस्थितियों के कारण इतिहासकार ह्यू टिंकर ने इसे 'दासता की नई व्यवस्था' कहा। भारतीय राष्ट्रवादियों के विरोध के बाद 1917 में यह भर्ती बंद हुई, और 1920 तक शेष अनुबंध समाप्त कर दिए गए।
+description: "गिरमिटिया मज़दूर: 1834 से 1917 तक मॉरीशस, फ़िजी और त्रिनिदाद जैसे उपनिवेशों में गए भारतीय अनुबंध-मज़दूर, उनके हालात और प्रथा का अंत।"
 tags: [company-raj, girmitiya, pravasi, mauritius, fiji, trinidad, majdoor]
 series: { id: company-raj, order: 36 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Indo-Fijians
   - title: "Indo-Trinidadians and Tobagonians — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indo-Trinidadians_and_Tobagonians
+  - title: "Aapravasi Ghat — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/1227
 image:
   src: /images/lekh/girmitiya-majdoor.webp
   alt: "मॉरीशस के पोर्ट लुई में आप्रवासी घाट पर लकड़ी के गोल चबूतरे में जड़ी काँसे की पट्टिका, जिस पर दो नंगे पैरों के निशान और अंग्रेज़ी में 'Landing place of indentured immigrants' लिखा है; चारों ओर कंकड़ बिछे हैं और आगे रस्सी की घेराबंदी है"

@@ -4,9 +4,12 @@ seoTitle: "Kheda Satyagraha (1918)"
 era: adhunik
 kab: { start: 1918, month: 3, day: 22 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahatma Gandhi", "Vallabhbhai Patel", "Indulal Yagnik", "Mohanlal Pandya", "Anasuya Sarabhai", "Ambalal Sarabhai", "Shankarlal Banker"]
 kahan: ["Kheda district (Gujarat)", "Nadiad", "Uttarsanda", "Ahmedabad"]
 saar: "In 1918 in Gujarat, Gandhi ran two struggles almost simultaneously — the strike of Ahmedabad's mill workers for a wage increase, during which he kept his first fast in India, and the no-rent satyagraha of the farmers of Kheda. It was through these movements that Vallabhbhai Patel became Gandhi's close associate."
+description: "In 1918 Gandhi led the Ahmedabad mill workers' strike and the Kheda peasants' no-tax satyagraha. These struggles brought Vallabhbhai Patel into Gandhi's camp."
 tags: ["satyagraha", "peasant-movement", "labour-movement", "gandhi", "sardar-patel", "gujarat", "freedom-struggle"]
 series: { id: azadi-ki-raah, order: 3 }
 sources:

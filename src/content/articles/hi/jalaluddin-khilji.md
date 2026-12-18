@@ -3,9 +3,12 @@ title: जलालुद्दीन ख़िलजी — 1290 की ख़�
 era: madhyakaal
 kab: { start: 1290, end: 1296 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जलालुद्दीन फ़ीरोज़ ख़िलजी, अलाउद्दीन ख़िलजी (अली गुरशास्प), कैक़ुबाद, शम्सुद्दीन कैमूर्स, मलिक छज्जू, सीदी मौला, अमीर ख़ुसरो, ज़ियाउद्दीन बरनी]
 kahan: [किलोखड़ी, दिल्ली, कड़ा-मानिकपुर, रणथंभौर, झाईन, देवगिरि]
 saar: 1290 में वृद्ध सेनापति जलालुद्दीन ख़िलजी ने बलबन के वंश के अंतिम शासकों को हटाकर दिल्ली सल्तनत में ख़िलजी वंश की नींव रखी, जिसे इतिहासकार 'ख़िलजी क्रांति' कहते हैं। लगभग सत्तर वर्ष की उम्र में सुल्तान बने जलालुद्दीन विद्रोहियों तक को क्षमा करने वाले नरम शासक के रूप में जाने गए। उन्होंने मंगोल आक्रमण को रोका, पर रणथंभौर का घेरा छोड़ दिया। जुलाई 1296 में कड़ा-मानिकपुर में उनके भतीजे और दामाद अलाउद्दीन ने उनकी हत्या करवा दी।
+description: "जलालुद्दीन ख़िलजी (शासन 1290–1296): ख़िलजी क्रांति, नरम स्वभाव का सुल्तान, मंगोलों की हार, रणथंभौर से वापसी और अलाउद्दीन के हाथों हत्या।"
 tags: [dilli-saltanat, khilji, madhyakaal, mongol, rajniti, delhi]
 series: { id: dilli-saltanat-ki-kahani, order: 15 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Khalji_Revolution
   - title: "Khalji dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Khalji_dynasty
+  - title: "K. S. Lal, History of the Khaljis, 1290-1320 (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.98691
+  - title: "Sultanates: Delhi — Encyclopedia.com"
+    url: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sultanates-delhi
 image:
   src: /images/lekh/jalaluddin-khilji.webp
   alt: "जलालुद्दीन फ़ीरोज़ ख़िलजी (1290–1296) का दिल्ली टकसाल का चाँदी का टंका, जिस पर अरबी लिपि में लेख है; नासिक के INHCRF सिक्का संग्रहालय में प्रदर्शित"

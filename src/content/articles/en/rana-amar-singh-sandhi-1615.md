@@ -3,9 +3,13 @@ title: Rana Amar Singh and the Treaty of 1615 — The Mewar–Mughal Settlement
 era: madhyakaal
 kab: { start: 1597, end: 1620, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rana Amar Singh I", "Maharana Pratap", "Jahangir", "Prince Khurram (Shah Jahan)", "Kunwar Karan Singh", "Abdullah Khan", "Mahabat Khan"]
 kahan: ["Udaipur", "Chittorgarh", "Gogunda", "Ajmer", "Dewair", "Mewar"]
 saar: "Rana Amar Singh I, son of Maharana Pratap, faced Mughal armies for about eighteen years from 1597. In 1613 Jahangir himself came to Ajmer and Prince Khurram tightened the siege of Mewar. An exhausted Mewar made a treaty in February 1615, under which the Rana was excused from attending the Mughal court in person and Chittor was returned, but its repair was forbidden. The treaty is regarded as a major turning point in Rajput–Mughal relations."
+description: "In the February 1615 treaty, Rana Amar Singh I of Mewar was excused from attending the Mughal court and got Chittor back, but could not repair it."
+seoTitle: "Rana Amar Singh and the Mewar-Mughal Treaty of 1615"
 tags: ["mewar", "rajput", "mughal", "jahangir", "treaty", "rajasthan"]
 series: { id: kshetriya-shaktiyan, order: 37 }
 sources:

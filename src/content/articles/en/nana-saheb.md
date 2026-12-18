@@ -3,6 +3,8 @@ title: "Nana Saheb Peshwa — Leading Kanpur in 1857"
 era: adhunik
 kab: { start: 1857, end: 1859, label: "1857–1859 (Kanpur uprising: 5 June 1857)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nana Saheb", "Baji Rao II", "Azimullah Khan", "Tatya Tope", "Bala Saheb", "General Hugh Wheeler", "General Henry Havelock", "Brigadier James Neill", "Lord Dalhousie"]
 kahan: ["Bithur", "Kanpur", "Satichaura Ghat", "Bibighar", "Nepal"]
 saar: "Nana Saheb (Dhondu Pant) was the adopted son of the last Peshwa, Baji Rao II. After Baji Rao's death in 1851 the Company stopped his pension. Following the rising of the sepoys at Kanpur in June 1857, Nana Saheb became its leader, besieged the British entrenchment and declared himself Peshwa. The events at Satichaura Ghat and Bibighar turned this struggle into one of the most controversial chapters of 1857. After losing Kanpur in July 1857 he went underground and finally vanished in the Terai of Nepal."

@@ -1,12 +1,15 @@
 ---
 title: Battle of Talikota (1565) — The Fall of Vijayanagara's Capital
-seoTitle: "Battle of Talikota (1565): Fall of Vijayanagara"
 era: madhyakaal
 kab: { start: 1565, month: 1, day: 23, label: "23 January 1565 (the date is debated)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aliya Rama Raya", "Sadasiva Raya", "Tirumala Deva Raya", "Hussain Nizam Shah I", "Ali Adil Shah I", "Ibrahim Qutb Shah", "Ali Barid Shah"]
 kahan: ["Rakkasagi-Tangadagi (near the Krishna River, Karnataka)", "Talikota", "Hampi (Vijayanagara)", "Penukonda"]
 saar: "In January 1565, at Rakkasagi-Tangadagi near the Krishna River, the combined army of four Deccan sultanates defeated the Vijayanagara army. Aliya Rama Raya, the real ruler of Vijayanagara, was killed and the capital Vijayanagara (Hampi) was plundered. The empire survived, but its centre shifted southward."
+seoTitle: "Battle of Talikota (1565): Fall of Vijayanagara"
+description: "In January 1565 four Deccan sultanates defeated Vijayanagara at Talikota. Aliya Rama Raya was killed and Hampi was plundered. Read the causes and results."
 tags: ["battle", "vijayanagara-empire", "deccan-sultanates", "south-india", "hampi"]
 series: { id: dakshin-ke-rajvansh, order: 30 }
 sources:

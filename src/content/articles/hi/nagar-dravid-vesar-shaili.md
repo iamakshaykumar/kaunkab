@@ -3,9 +3,12 @@ title: नागर, द्रविड़ और वेसर — भारत�
 era: prachin
 kab: { start: 600, end: 1300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गुप्त, चालुक्य, पल्लव, चोल, चंदेल, होयसल, एडम हार्डी]
 kahan: [खजुराहो, भुवनेश्वर, तंजावुर, कांचीपुरम, पट्टदकल, "बेलूर, कर्नाटक"]
 saar: भारतीय मंदिरों को मोटे तौर पर तीन शैलियों में बाँटा जाता है — उत्तर की नागर, दक्षिण की द्रविड़ और दक्कन की मिश्रित वेसर। नागर मंदिरों की पहचान गर्भगृह के ऊपर उठता घुमावदार शिखर है, जबकि द्रविड़ मंदिरों में सीढ़ीनुमा पिरामिड जैसा विमान, ऊँची चारदीवारी और विशाल गोपुरम होते हैं। वेसर शैली, जो मुख्यतः कर्नाटक में विकसित हुई, दोनों की विशेषताएँ मिलाती है। यह वर्गीकरण उपयोगी है, पर विद्वान याद दिलाते हैं कि असली मंदिर अक्सर इन खाँचों से कहीं अधिक विविध हैं।
+description: "नागर, द्रविड़ और वेसर मंदिर शैलियों में अंतर: शिखर, विमान और गोपुरम की पहचान, प्रसिद्ध उदाहरण और 600 से 1300 ई. के बीच इन शैलियों का विकास।"
 tags: [mandir-sthapatya, nagar, dravid, vesar, shilpshastra, kala]
 series: { id: mandir-sthapatya, order: 2 }
 sources:
@@ -17,6 +20,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Dravidian_architecture
   - title: "Vesara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vesara
+  - title: "Percy Brown, Indian Architecture (Buddhist and Hindu Periods) — Internet Archive"
+    url: https://archive.org/details/indianarchitectu0001unse
+  - title: "Khajuraho Group of Monuments — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/240
+  - title: "Group of Monuments at Pattadakal — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/239
 image:
   src: /images/lekh/nagar-dravid-vesar-shaili.webp
   alt: "कर्नाटक के पट्टदकल में गलगनाथ मंदिर समूह: नीले आसमान के नीचे घुमावदार शिखर वाला बलुआ पत्थर का मंदिर, आसपास अन्य प्राचीन मंदिर और सामने हरी घास का मैदान"

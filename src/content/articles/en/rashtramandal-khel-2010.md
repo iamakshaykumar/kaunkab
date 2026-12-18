@@ -3,10 +3,13 @@ title: The Delhi Commonwealth Games (2010) — 101 Medals, New Roads and Big Con
 era: adhunik
 kab: { start: 2010, end: 2010, month: 10, day: 3, label: "3–14 October 2010" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Prince Charles", "Pratibha Patil", "Suresh Kalmadi", "Saina Nehwal", "Sushil Kumar", "Gagan Narang", "Krishna Poonia", "A. R. Rahman"]
 kahan: ["New Delhi", "Jawaharlal Nehru Stadium", "Commonwealth Games Village", "Montego Bay (Jamaica)", "Ahmedabad"]
 saar: "From 3 to 14 October 2010 the 19th Commonwealth Games were held in New Delhi — the first time in India. Among more than 4,000 athletes from 71 nations and territories, India won 101 medals including 38 golds, its best performance ever, and took second place in the medal table. Before the Games, construction delays, the collapse of a footbridge and allegations of corruption raised questions about the country's image, and the head of the organising committee, Suresh Kalmadi, was arrested in 2011. Infrastructure such as the metro, flyovers and the airport became the lasting legacy of these Games."
-description: "The 2010 Delhi Commonwealth Games — India's 101 medals, a grand opening, controversies over preparations, corruption allegations and a lasting impact on Delhi."
+seoTitle: "Delhi Commonwealth Games 2010: 101 Medals, Controversy"
+description: "At the Delhi Commonwealth Games (3-14 October 2010) India won 101 medals, 38 of them gold, amid controversies over preparations and corruption allegations."
 tags: ["commonwealth-games", "delhi-2010", "sport", "delhi", "corruption", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 17 }
 sources:

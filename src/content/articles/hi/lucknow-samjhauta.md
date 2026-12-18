@@ -3,9 +3,12 @@ title: लखनऊ समझौता (1916)
 era: adhunik
 kab: { start: 1916, month: 12, day: 29 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बाल गंगाधर तिलक, मोहम्मद अली जिन्ना, अंबिका चरण मजूमदार, एनी बेसेंट]
 kahan: [लखनऊ]
 saar: दिसंबर 1916 में लखनऊ में कांग्रेस और मुस्लिम लीग ने संवैधानिक सुधारों की एक साझा माँग रखी, जिसमें कांग्रेस ने मुसलमानों के लिए पृथक निर्वाचन स्वीकार किया। इसी अधिवेशन में नरम और गरम दल नौ साल बाद फिर एक मंच पर आए।
+description: "दिसंबर 1916 में लखनऊ में कांग्रेस और मुस्लिम लीग ने सुधारों की साझा माँग रखी; कांग्रेस ने मुसलमानों के पृथक निर्वाचन को स्वीकार किया। नरम-गरम दल भी फिर एक हुए।"
 tags: [swatantrata-sangram, congress, muslim-league, tilak, jinnah, hindu-muslim-ekta]
 series: { id: azadi-ki-raah, order: 1 }
 sources:

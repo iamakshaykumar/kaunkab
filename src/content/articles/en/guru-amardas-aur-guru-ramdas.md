@@ -1,12 +1,15 @@
 ---
 title: Guru Amar Das and Guru Ram Das — From Goindwal to Ramdaspur
-seoTitle: "Guru Amar Das and Guru Ram Das"
 era: madhyakaal
 kab: { start: 1552, end: 1581 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Amar Das", "Guru Ram Das", "Guru Angad Dev", "Bibi Bhani", "Guru Arjan Dev", "Prithi Chand", "Akbar"]
 kahan: ["Goindwal", "Basarke", "Lahore", "Ramdaspur (Amritsar)"]
 saar: "The third Sikh Guru, Amar Das (1552–1574), built the baoli at Goindwal, made langar compulsory for all, and organised far-off congregations through the 'manji' system. His son-in-law and the fourth Guru, Ram Das (1574–1581), founded the town of Ramdaspur, which later came to be called Amritsar."
+description: "Guru Amar Das (1552–74) built the Goindwal baoli, made langar universal and set up the manji system; Guru Ram Das (1574–81) founded Ramdaspur, later Amritsar."
+seoTitle: "Guru Amar Das and Guru Ram Das"
 tags: ["sikh-history", "sikh-gurus", "punjab", "amritsar", "langar"]
 series: { id: sikh-itihas, order: 3 }
 sources:

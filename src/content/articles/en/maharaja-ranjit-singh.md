@@ -3,9 +3,12 @@ title: "Maharaja Ranjit Singh and the Sikh Empire"
 era: adhunik
 kab: { start: 1799, end: 1839, month: 7, day: 7 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharaja Ranjit Singh", "Maha Singh", "Hari Singh Nalwa", "Zaman Shah"]
 kahan: ["Lahore", "Gujranwala", "Amritsar", "Multan", "Kashmir", "Peshawar"]
 saar: "On 7 July 1799, the nineteen-year-old Ranjit Singh took Lahore and in 1801 became Maharaja of the Punjab. Over the next four decades he joined the scattered Sikh misls and built a powerful Sikh empire stretching from the Sutlej to the Khyber."
+description: "Ranjit Singh took Lahore on 7 July 1799 and became Maharaja of the Punjab in 1801. He united the Sikh misls into an empire from the Sutlej to the Khyber."
 tags: ["empire", "sikhism", "punjab"]
 series: { id: sikh-itihas, order: 21 }
 sources:

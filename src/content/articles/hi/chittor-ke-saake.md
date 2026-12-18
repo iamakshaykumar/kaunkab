@@ -3,9 +3,12 @@ title: चित्तौड़ के तीन साके — 1303, 1535 औ
 era: madhyakaal
 kab: { start: 1303, end: 1568 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रत्नसिंह, अलाउद्दीन ख़िलजी, अमीर ख़ुसरो, विक्रमादित्य (मेवाड़), रानी कर्णावती, बहादुर शाह (गुजरात), उदयसिंह द्वितीय, जयमल राठौड़, पत्ता चूंडावत, अकबर, मलिक मुहम्मद जायसी]
 kahan: [चित्तौड़गढ़, मेवाड़, दिल्ली, गुजरात, उदयपुर, आगरा]
 saar: मेवाड़ की राजधानी चित्तौड़गढ़ ने तीन बड़े घेरे झेले — 1303 में अलाउद्दीन ख़िलजी, 1535 में गुजरात के बहादुर शाह और 1567–68 में अकबर का। तीनों बार क़िला गिरा, और परंपरा के अनुसार हर बार स्त्रियों ने जौहर और पुरुषों ने केसरिया पहनकर अंतिम युद्ध (साका) किया। रानी पद्मिनी की प्रसिद्ध कथा 1540 के काव्य 'पद्मावत' से आती है, जिसे अधिकतर इतिहासकार ऐतिहासिक तथ्य नहीं मानते।
+description: "चित्तौड़गढ़ के तीन साके: 1303 में अलाउद्दीन ख़िलजी, 1535 में बहादुर शाह और 1567–68 में अकबर का घेरा, जौहर की परंपरा और पद्मिनी कथा पर इतिहासकारों के मत।"
 tags: [chittorgarh, mewar, rajput, jauhar, alauddin-khilji, akbar, rajasthan]
 series: { id: kshetriya-shaktiyan, order: 5 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567%E2%80%931568)
   - title: "Padmavat — Wikipedia"
     url: https://en.wikipedia.org/wiki/Padmavat
+  - title: "Jauhar Mela, Chittorgarh — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/jauhar-mela
 image:
   src: /images/lekh/chittor-ke-saake.webp
   alt: "चित्तौड़गढ़ क़िले के भीतर नीले आसमान और सफ़ेद बादलों के नीचे एक पुराने महल की कई मंज़िला, झरोखों वाली पत्थर की इमारत और साथ लगी कंगूरेदार दीवारें"

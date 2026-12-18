@@ -3,9 +3,13 @@ title: Ramanand Sagar's 'Ramayan' — When the Country Stood Still on Sunday Mor
 era: adhunik
 kab: { start: 1987, end: 1988 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ramanand Sagar", "Arun Govil", "Dipika Chikhlia", "Sunil Lahri", "Dara Singh", "Arvind Trivedi", "Ravindra Jain"]
 kahan: ["Doordarshan", "New Delhi", "Mumbai", "Umargam (Gujarat)"]
 saar: "From 25 January 1987 to 31 July 1988 Ramanand Sagar's serial 'Ramayan' was broadcast on Doordarshan every Sunday morning at 9:30. During this 78-episode serial the streets would empty and people sat before the TV with folded hands. It sped up the spread of television in India and made actors such as Arun Govil and Dipika Chikhlia household faces. Its rebroadcast during the 2020 lockdown again drew record audiences."
+description: "Ramanand Sagar's serial 'Ramayan' aired on Doordarshan from 25 January 1987 to 31 July 1988. Its 78 episodes sped up the spread of television in India."
+seoTitle: "Ramanand Sagar's Ramayan (1987): The Serial's Story"
 tags: ["television", "doordarshan", "ramayana", "culture", "media", "1980s"]
 series: { id: badalta-bharat, order: 46 }
 sources:

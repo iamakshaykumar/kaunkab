@@ -1,4 +1,5 @@
 ---
+import { clip } from '../lib/text';
 import { langFromUrl, localize, pick, ui } from '../i18n';
 const lang = langFromUrl(Astro.url);
 const t = ui(lang);
@@ -33,7 +34,7 @@ const img = featured
   <div class="body">
     <p class="meta"><span class="era-chip">{eraLabel(d.era, lang)}</span><span class="clamp-1 when" title={formatKab(d.kab, lang)}>{formatKab(d.kab, lang)}</span></p>
     <h3 class="title">{d.title}</h3>
-    <p class="saar">{d.saar}</p>
+    <p class="saar">{featured ? clip(d.saar, 320) : clip(d.saar, 150)}</p>
   </div>
 </a>
 

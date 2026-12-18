@@ -3,6 +3,8 @@ title: "Jhalkari Bai — The Heroine of Jhansi"
 era: adhunik
 kab: { start: 1857, end: 1858, label: "1857–1858 (siege of Jhansi: March–April 1858)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jhalkari Bai", "Rani Lakshmibai", "Puran Singh", "Sir Hugh Rose", "Vrindavan Lal Verma"]
 kahan: ["Bhojla village", "Jhansi", "Jhansi Fort", "Bundelkhand"]
 saar: "Jhalkari Bai was the daughter of an ordinary Kori family of Bhojla village near Jhansi, who joined Rani Lakshmibai's women's army. According to Bundelkhand folk tradition, during the British siege in April 1858 she, resembling the Rani, disguised herself as the queen and went towards the British camp so that the real Rani could escape safely. She is barely mentioned in written records, but folk memory has made her a leading heroine of 1857."

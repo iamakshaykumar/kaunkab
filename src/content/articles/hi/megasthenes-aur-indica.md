@@ -3,11 +3,15 @@ title: मेगस्थनीज़ और 'इंडिका' — एक य
 era: prachin
 kab: { start: -303, end: -290, circa: true, label: "लगभग 303 ई.पू. के बाद (यात्रा की ठीक तिथि अनिश्चित)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मेगस्थनीज़, चंद्रगुप्त मौर्य, सेल्यूकस प्रथम, एरियन, स्ट्रैबो]
 kahan: ["पाटलिपुत्र (पटना, बिहार)", अराकोसिया (कंधार क्षेत्र)]
 saar: यूनानी राजदूत मेगस्थनीज़ सेल्यूकस प्रथम की ओर से चंद्रगुप्त मौर्य के दरबार में आया और उसने भारत पर 'इंडिका' नाम का ग्रंथ लिखा। मूल ग्रंथ खो चुका है, पर एरियन, स्ट्रैबो और डायोडोरस जैसे बाद के लेखकों के उद्धरणों में इसके अंश बचे हैं — जिनमें पाटलिपुत्र का वर्णन और भारतीय समाज के "सात वर्ग" प्रसिद्ध हैं।
+description: "यूनानी राजदूत मेगस्थनीज़ सेल्यूकस की ओर से चंद्रगुप्त के दरबार में आया और 'इंडिका' लिखी। मूल ग्रंथ खो गया, पर एरियन और स्ट्रैबो के उद्धरणों में बचा है।"
+seoTitle: "मेगस्थनीज़ और इंडिका: मौर्य भारत का यूनानी वृत्तांत"
 tags: [maurya, chandragupt-maurya, yunani, videshi-yatri, pataliputra]
-series: { id: maurya-samrajya-ki-kahani, order: 6 }
+series: { id: maurya-samrajya-ki-kahani, order: 7 }
 sources:
   - title: "Megasthenes — Wikipedia"
     url: https://en.wikipedia.org/wiki/Megasthenes

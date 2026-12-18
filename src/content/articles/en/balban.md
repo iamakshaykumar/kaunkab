@@ -4,9 +4,12 @@ seoTitle: "Ghiyas-ud-din Balban (r. 1266–1287)"
 era: madhyakaal
 kab: { start: 1266, end: 1287 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ghiyas-ud-din Balban", "Iltutmish", "Nasir-ud-din Mahmud", "Prince Muhammad", "Tughril Khan", "Bughra Khan", "Qaiqubad", "Ziauddin Barani"]
 kahan: ["Delhi", "Mewat", "Bengal (Lakhnauti)", "Multan", "Mehrauli"]
 saar: "Ghiyas-ud-din Balban, who ruled the Delhi Sultanate from 1266 to 1287, adopted a strict theory of kingship that described the sultan as the 'shadow of God'. He broke the power of the strong Turkish nobles, introduced court rituals such as sijda and paibos, and defended the north-western frontier against Mongol invasions."
+description: "Ghiyas-ud-din Balban ruled Delhi from 1266 to 1287. Read about his theory of the sultan as 'shadow of God', sijda and paibos rituals and Mongol defence."
 tags: ["delhi-sultanate", "mamluk-dynasty", "sultan", "mongol", "administration"]
 series: { id: dilli-saltanat-ki-kahani, order: 12 }
 sources:

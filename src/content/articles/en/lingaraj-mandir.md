@@ -4,9 +4,12 @@ seoTitle: "Lingaraja Temple, Bhubaneswar"
 era: madhyakaal
 kab: { start: 1090, circa: true, label: "Latter part of the 11th century CE (approx.)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Somavamshi king Yayati (Jajati Keshari)", "Eastern Ganga dynasty"]
 kahan: ["Bhubaneswar (Odisha)", "Bindusagar tank", "Ekamra Kshetra"]
 saar: "The Lingaraja Temple of Bhubaneswar is considered the most mature example of Odisha's Kalinga architectural style. This Shiva temple, with a spire about 55 metres high, was built in the 11th century under the Somavamshi rulers and was later expanded by the Ganga rulers. Here Shiva is also worshipped in the form of Harihara (Shiva-Vishnu)."
+description: "The Lingaraja Temple in Bhubaneswar is seen as the peak of mature Kalinga style. This Shiva temple with a 55 m spire dates to the 11th century, Somavamshi era."
 tags: ["temple", "architecture", "odisha", "kalinga-style", "shiva-worship"]
 series: { id: mandir-sthapatya, order: 17 }
 sources:

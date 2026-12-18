@@ -4,6 +4,8 @@ seoTitle: "Akka Mahadevi: 12th-Century Vachana Poet"
 era: madhyakaal
 kab: { start: 1130, end: 1160, circa: true, label: "c. 1130–1160 CE (12th century)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akka Mahadevi", "Allama Prabhu", "Basavanna", "Siddharama", "King Kaushika", "Harihara (poet)", "A. K. Ramanujan"]
 kahan: ["Udutadi (Shivamogga, Karnataka)", "Kalyana (Basavakalyan)", "Anubhava Mantapa", "Srisailam", "Kadali forest"]
 saar: "Akka Mahadevi (c. 1130–1160) was a 12th-century Kannada poet and a leading 'vachanakara' of the Veerashaiva (Lingayat) bhakti movement. Born at Udutadi in Shivamogga, Mahadevi took Shiva, whom she called 'Chennamallikarjuna' (the beautiful lord, white as jasmine), as her husband, gave up royal life, met Allama Prabhu and Basavanna at the Anubhava Mantapa in Kalyana, and finally gave up her body while practising austerities in the Kadali forest of Srisailam. About 350–430 of her vachanas survive."

@@ -4,9 +4,12 @@ seoTitle: "Vajji Confederacy: Republic of Vaishali"
 era: prachin
 kab: { start: -600, circa: true, label: "c. 6th century BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Licchavis", "Chetaka", "Mahavira", "Gautama Buddha", "Ajatashatru", "Vassakara", "Amrapali"]
 kahan: ["Vaishali (Bihar)", "Kundagrama", "Rajagriha", "Kolhua"]
 saar: "Around the sixth century BCE, the Vajji confederacy in North Bihar was a state where not one king but an assembly of the heads of clans ruled. The capital of this gana-sangha, led by the Licchavis, was Vaishali. The Buddha praised its unity, and finally Ajatashatru of Magadha conquered it."
+description: "The Vajji confederacy of north Bihar (c. 6th century BCE) was ruled by an assembly of clan heads, not a king. Its capital was Vaishali; Magadha conquered it."
 tags: ["mahajanapada", "gana-sangha", "vaishali", "licchavi", "bihar", "buddhism", "jainism"]
 series: { id: vaidik-se-magadh, order: 15 }
 sources:

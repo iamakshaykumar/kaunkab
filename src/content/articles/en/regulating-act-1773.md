@@ -4,9 +4,12 @@ seoTitle: "Regulating Act 1773: East India Company"
 era: adhunik
 kab: { start: 1773, end: 1784 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord North", "Warren Hastings", "Sir Elijah Impey", "Philip Francis", "General Clavering", "George Monson", "Richard Barwell", "William Pitt the Younger"]
 kahan: ["London", "Calcutta (Fort William)", "Madras", "Bombay"]
 saar: "In 1773, under Lord North's government, the British Parliament passed the Regulating Act and for the first time set up control over the East India Company's rule in India. Warren Hastings, the governor of Bengal, became 'Governor-General of Fort William (Bengal)', Madras and Bombay came under him, and in 1774 the Supreme Court was established at Calcutta. Pitt's India Act came in 1784 to remove its shortcomings."
+description: "The Regulating Act of 1773 first set Parliament's control over Company rule in India. Hastings became Governor-General; Calcutta got a Supreme Court in 1774."
 tags: ["british-rule", "east-india-company", "warren-hastings", "law", "calcutta"]
 series: { id: company-raj, order: 12 }
 sources:

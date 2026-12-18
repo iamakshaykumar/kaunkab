@@ -98,6 +98,9 @@ const books = defineCollection({
     /** 'Organization' for a body such as the Constituent Assembly */
     authorType: z.enum(['Person', 'Organization']).optional(),
     year: z.number().int(),
+    /** when this edition went up on the site, and its last substantive revision (used for schema.org dates) */
+    published: z.coerce.date().optional(),
+    updated: z.coerce.date().optional(),
     /** short note shown under the contents list (how this edition was made) */
     note: z.string().optional(),
     /** note shown above each chapter's full original text; [label](url) links allowed */

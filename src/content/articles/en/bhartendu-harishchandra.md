@@ -4,6 +4,8 @@ seoTitle: "Bharatendu Harishchandra and Modern Hindi"
 era: adhunik
 kab: { start: 1850, end: 1885, month: 9, day: 9, label: "9 September 1850 – 6 January 1885" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bharatendu Harishchandra", "Gopal Chandra 'Girdhardas'", "Pratapnarayan Mishra", "Balkrishna Bhatt", "Badrinarayan Chaudhary 'Premghan'", "Raja Shivprasad 'Sitara-e-Hind'"]
 kahan: ["Varanasi (Kashi)", "Uttar Pradesh"]
 saar: "Bharatendu Harishchandra (1850–1885) of Kashi is regarded as the father of modern Hindi literature and Hindi theatre. In a life of only 34 years he gave a new shape to Khari Boli Hindi prose through drama, poetry, essays and journalism. Through magazines such as 'Kavivachan Sudha', 'Harishchandra Magazine' and 'Balabodhini', and plays such as 'Andher Nagari' and 'Bharat Durdasha', he wrote about the country's plight, social evils and the pride of one's own language. The period from about 1850 to 1900 is called the 'Bharatendu Age' after him."
@@ -15,6 +17,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bharatendu_Harishchandra
   - title: "Bharatendu Harishchandra — Hindi Wikipedia"
     url: https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%81_%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%8D%E0%A4%B0
+  - title: "Bharatendu Harishchandra — Bharatkosh (Bharat Discovery)"
+    url: https://bharatdiscovery.org/india/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%81_%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0
+  - title: "Birth of Modern Hindi Theatre and Its Evolution in Agra — Sahapedia"
+    url: http://www.sahapedia.org/birth-modern-hindi-theatre-and-its-evolution-agra
 image:
   src: /images/lekh/bhartendu-harishchandra.webp
   alt: "Commemorative postage stamp issued by India Post in 1976: a portrait of Bharatendu Harishchandra with long curly hair and a moustache, captioned 'Bharatendu Harishchandra 1850–1885'"

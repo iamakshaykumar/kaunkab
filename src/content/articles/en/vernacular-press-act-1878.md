@@ -4,6 +4,8 @@ seoTitle: "Vernacular Press Act 1878"
 era: adhunik
 kab: { start: 1878, end: 1882, month: 3, day: 14, label: "14 March 1878 – 1882" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Lytton", "Lord Ripon", "Sisir Kumar Ghosh", "Motilal Ghosh", "Surendranath Banerjee", "Dwarkanath Vidyabhushan"]
 kahan: ["Calcutta", "Bengal", "British India"]
 saar: "On 14 March 1878 the council of Viceroy Lord Lytton passed the Vernacular Press Act, which applied only to newspapers in Indian languages. Under it a district magistrate could demand a bond from publishers, forfeit their security for objectionable content, and no appeal against his decision could be made in a court. English newspapers were exempt, so it was called a discriminatory 'Gagging Act'. The law was repealed in 1882 under Lord Ripon."
@@ -17,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Amrita_Bazar_Patrika
   - title: "George Robinson, 1st Marquess of Ripon — Wikipedia"
     url: https://en.wikipedia.org/wiki/George_Robinson,_1st_Marquess_of_Ripon
+  - title: "Vernacular Press Act, 1878 — Vajiram & Ravi"
+    url: https://vajiramandravi.com/upsc-exam/vernacular-press-act/
+  - title: "Bipan Chandra et al., India's Struggle for Independence (Penguin, 1988)"
 image:
   src: /images/lekh/vernacular-press-act-1878.webp
   alt: "A nineteenth-century engraved portrait of Viceroy Lord Lytton — with a thick beard, a long coat and a rolled paper in his hand"

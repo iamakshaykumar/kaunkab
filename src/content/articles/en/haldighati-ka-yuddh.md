@@ -3,11 +3,14 @@ title: The Battle of Haldighati and Maharana Pratap
 era: madhyakaal
 kab: { start: 1576, month: 6, day: 18 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharana Pratap", "Raja Man Singh", "Hakim Khan Sur", "Rana Punja Bhil", "Jhala Bida", "Chetak"]
 kahan: ["Haldighati Pass", "Khamnor", "Gogunda", "Chavand"]
 saar: On 18 June 1576, a historic battle was fought in the Haldighati pass of Rajasthan between Maharana Pratap and the army of the Mughal emperor Akbar. With limited resources, but with the help of the Bhils and the valour of Chetak, the Maharana raised a banner of self-respect and freedom that became immortal.
+description: "On 18 June 1576 Maharana Pratap fought Akbar's Mughal army, led by Man Singh, at Haldighati. Read the causes, the Bhils' role, Chetak and the outcome."
 tags: ["mewar", "rajput", "war", "freedom"]
-series: { id: mughal-samrajya-ka-uday, order: 20 }
+series: { id: mughal-samrajya-ka-uday, order: 21 }
 sources:
   - title: "Abdul Qadir Badayuni — Muntakhab-ut-Tawarikh (16th-century eyewitness historian)"
     url: https://archive.org/details/muntakhabuttw02badauoft

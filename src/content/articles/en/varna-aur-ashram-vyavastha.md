@@ -1,11 +1,15 @@
 ---
 title: "The Varna and Ashrama System — What the Texts Say and What Changed Over Time"
+seoTitle: "Varna and Ashrama System: What the Texts Say, What Changed"
 era: prachin
 kab: { start: -1000, end: 300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satyakama Jabala", "Gautama Buddha", "Manu", "Patrick Olivelle", "Jyotiba Phule", "Bhimrao Ambedkar"]
 kahan: ["Sapta-Sindhu", "Ganga valley", "Magadha", "Kosala"]
 saar: "The varna system was a theoretical framework dividing society into four classes — Brahmana, Kshatriya, Vaishya and Shudra — while the ashrama system divided a person's life into brahmacharya, grihastha, vanaprastha and sannyasa. In the Rigveda the four varnas are mentioned only in the Purusha Sukta, which many scholars consider a later composition; by the time of the Dharmasutras and the Manusmriti the rules had become rigid. Buddhist and Jain texts, some stories in the Upanishads and the bhakti saints also questioned birth-based hierarchy. Varna was a textual ideal, while on the ground there were thousands of jatis — historians stress understanding the difference between the two."
+description: "Varna and ashrama: what the texts say, from the Rigveda's Purusha Sukta to the Dharmasutras and Manusmriti, and how practice changed over time."
 tags: ["varna", "ashrama", "society", "vedic-period", "dharmashastra"]
 series: { id: vaidik-se-magadh, order: 8 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Ashrama_(stage)
   - title: "Purusha Sukta — Wikipedia"
     url: https://en.wikipedia.org/wiki/Purusha_Sukta
+  - title: "Patrick Olivelle (trans.), Manu's Code of Law: A Critical Edition and Translation of the Manava-Dharmasastra (Oxford University Press, 2005)"
+  - title: "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin, 2002)"
 image:
   src: /images/lekh/varna-aur-ashram-vyavastha.webp
   alt: "A page of Max Muller's printed edition of the Rigveda — the Purusha Sukta of the tenth mandala (10.90), its first two verses and Sayana's Sanskrit commentary, in Devanagari"

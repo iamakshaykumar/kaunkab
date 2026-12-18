@@ -1,11 +1,15 @@
 ---
 title: "Foreign Travellers in Vijayanagara — Niccolò de' Conti, Abdur Razzaq, Paes and Nuniz"
+seoTitle: "Foreign Travellers in Vijayanagara: Conti, Razzaq, Paes"
 era: madhyakaal
 kab: { start: 1420, end: 1537, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Niccolò de' Conti", "Abdur Razzaq Samarqandi", "Domingo Paes", "Fernão Nuniz", "Deva Raya II", "Krishnadevaraya", "Achyuta Deva Raya", "Robert Sewell"]
 kahan: ["Vijayanagara (Hampi)", "Calicut (Kozhikode)", "Goa", "Herat", "Venice"]
 saar: "In the fifteenth and sixteenth centuries several travellers from Italy, Persia and Portugal reached the capital of Vijayanagara and described its vast size, fortifications, markets and festivals. The accounts of Niccolò de' Conti (about 1420), Abdur Razzaq (1443), Domingo Paes (about 1520) and Fernão Nuniz (1535–37) are today among the most important sources for understanding the ruins of Hampi. Historians consider them valuable, but also keep their exaggerations and limitations in mind."
+description: "Foreign travellers in Vijayanagara: the accounts of Niccolo de' Conti (c. 1420), Abdur Razzaq (1443), Paes (c. 1520) and Nuniz (1535-37), and their limits."
 tags: ["vijayanagara", "hampi", "travellers", "abdur-razzaq", "domingo-paes", "nuniz", "niccolo-de-conti", "krishnadevaraya", "karnataka"]
 series: { id: dakshin-ke-rajvansh, order: 24 }
 sources:
@@ -19,6 +23,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Fern%C3%A3o_Nunes
   - title: "Medieval City of Vijayanagara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Medieval_City_of_Vijayanagara
+  - title: "Foreign Travellers to the Vijayanagara Empire — Substack (Deepak)"
+    url: https://indeepak.substack.com/p/foreign-travellers-to-the-vijayanagara
+  - title: "Robert Sewell, A Forgotten Empire (Vijayanagar): A Contribution to the History of India (1900)"
 image:
   src: /images/lekh/videshi-yatri-vijaynagar.webp
   alt: "A sunset view from Matanga hill at Hampi: in a valley surrounded by huge round granite boulders, a straight bazaar street formed by long rows of stone-pillared shops, and on the right the long shadow of the photographer on a rock"

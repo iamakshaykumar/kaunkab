@@ -3,9 +3,12 @@ title: The Three Sakas of Chittor — 1303, 1535 and 1568
 era: madhyakaal
 kab: { start: 1303, end: 1568 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ratnasimha", "Alauddin Khalji", "Amir Khusrau", "Vikramaditya (Mewar)", "Rani Karnavati", "Bahadur Shah (Gujarat)", "Udai Singh II", "Jaimal Rathore", "Patta Chundawat", "Akbar", "Malik Muhammad Jayasi"]
 kahan: ["Chittorgarh", "Mewar", "Delhi", "Gujarat", "Udaipur", "Agra"]
 saar: "Chittorgarh, the capital of Mewar, endured three great sieges — by Alauddin Khalji in 1303, by Bahadur Shah of Gujarat in 1535 and by Akbar in 1567–68. Each time the fort fell, and according to tradition each time the women performed jauhar and the men wore saffron and fought a last battle (saka). The famous tale of Rani Padmini comes from the poem 'Padmavat' of 1540, which most historians do not regard as historical fact."
+description: "The three sakas of Chittor: Alauddin Khalji in 1303, Bahadur Shah in 1535 and Akbar in 1567-68, the jauhar tradition and historians on the Padmini story."
 tags: ["chittorgarh", "mewar", "rajput", "jauhar", "alauddin-khilji", "akbar", "rajasthan"]
 series: { id: kshetriya-shaktiyan, order: 5 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567%E2%80%931568)
   - title: "Padmavat — Wikipedia"
     url: https://en.wikipedia.org/wiki/Padmavat
+  - title: "Jauhar Mela, Chittorgarh — Incredible India (Ministry of Tourism)"
+    url: https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/jauhar-mela
 image:
   src: /images/lekh/chittor-ke-saake.webp
   alt: "Inside Chittorgarh Fort, under a blue sky and white clouds, a multi-storeyed stone building of an old palace with jharokha balconies and adjoining battlemented walls"

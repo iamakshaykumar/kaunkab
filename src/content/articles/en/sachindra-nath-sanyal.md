@@ -3,9 +3,13 @@ title: Sachindra Nath Sanyal — Founder of the Hindustan Republican Association
 era: adhunik
 kab: { start: 1893, end: 1942, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sachindra Nath Sanyal", "Rash Behari Bose", "Ram Prasad Bismil", "Jogesh Chandra Chatterjee", "Rajendra Nath Lahiri", "Chandrashekhar Azad", "Mahatma Gandhi"]
 kahan: ["Benares (Varanasi)", "Patna", "Kanpur", "Andaman (Cellular Jail)", "Kakori", "Gorakhpur"]
 saar: "Born in Benares, Sachindra Nath Sanyal was a close associate of Rash Behari Bose, and for his part in the Ghadar plan of 1915 he was sent to the Cellular Jail in the Andamans, about which he wrote 'Bandi Jivan'. After his release, in 1924 he formed the Hindustan Republican Association (HRA) with Ram Prasad Bismil and other comrades and wrote its manifesto, 'The Revolutionary'. In the Kakori case he again received a life sentence. In 1942 he died of tuberculosis while interned in Gorakhpur."
+description: "Sachindra Nath Sanyal formed the Hindustan Republican Association with Ram Prasad Bismil in 1924, got life in the Kakori case, and died in 1942 in Gorakhpur."
+seoTitle: "Sachindra Nath Sanyal: Life and the HRA"
 tags: ["revolutionary", "hra", "kakori", "andaman", "varanasi", "freedom-struggle"]
 series: { id: krantikari-andolan, order: 19 }
 sources:

@@ -3,9 +3,13 @@ title: "Har Gobind Khorana — The Scientist Who Read the Genetic Code"
 era: adhunik
 kab: { start: 1922, end: 2011 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Har Gobind Khorana", "Robert Holley", "Marshall Nirenberg", "Vladimir Prelog", "Alexander Todd", "Esther Khorana"]
 kahan: ["Raipur (near Multan)", "Lahore", "Liverpool", "Cambridge", "Vancouver", "Madison, Wisconsin", "Massachusetts Institute of Technology (MIT)"]
 saar: "Born in a small village in Punjab, Har Gobind Khorana used chemistry to explain how the 'letters' written in DNA and RNA give the instructions for making proteins. For this work he received the 1968 Nobel Prize in Medicine together with Robert Holley and Marshall Nirenberg. In the 1970s his team built the first artificial gene in the laboratory, which later strengthened the foundations of biotechnology. He died in the United States in 2011."
+description: "Har Gobind Khorana showed how DNA and RNA 'letters' code for proteins and shared the 1968 Nobel Prize in Medicine. His team built the first artificial gene."
+seoTitle: "Har Gobind Khorana: Genetic Code and Nobel Prize 1968"
 tags: ["science", "nobel", "genetics", "dna", "punjab", "khorana"]
 series: { id: vigyan-kala-aur-khel, order: 35 }
 sources:

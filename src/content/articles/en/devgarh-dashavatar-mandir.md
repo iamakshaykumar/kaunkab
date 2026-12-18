@@ -3,9 +3,13 @@ title: "The Dashavatara Temple at Deogarh — An Early Stone Temple of the Gupta
 era: prachin
 kab: { start: 500, end: 525, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishnu", "Alexander Cunningham", "P. C. Mukherji", "Charles Strahan"]
 kahan: ["Deogarh", "Lalitpur", "Betwa River", "Uttar Pradesh", "National Museum (New Delhi)"]
 saar: "The Dashavatara temple at Deogarh, on the bank of the Betwa river in Lalitpur district of Uttar Pradesh, is a Vishnu temple built around 500 CE, in the last phase of the Gupta period. Built on a high square platform, it is among the oldest surviving temples in north India with evidence of a shikhara (tower-like superstructure), and it is considered an early example of the panchayatana style. The Gajendra Moksha, Nara-Narayana and Sheshashayi Vishnu panels on its walls are masterpieces of Indian sculpture. It is a milestone for understanding the development of Indian temple architecture."
+description: "The Dashavatara Temple at Deogarh, Uttar Pradesh, is a Vishnu temple of c. 500 CE from the late Gupta period, among north India's oldest surviving temples."
+seoTitle: "Dashavatara Temple, Deogarh: Gupta Stone Temple"
 tags: ["gupta", "temple", "architecture", "vishnu", "uttar-pradesh", "sculpture"]
 series: { id: maurya-se-gupta, order: 35 }
 sources:

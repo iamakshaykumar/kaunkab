@@ -3,10 +3,12 @@ title: 2011 क्रिकेट विश्व कप — 28 साल बा
 era: adhunik
 kab: { start: 2011, end: 2011, month: 4, day: 2, label: "19 फ़रवरी – 2 अप्रैल 2011" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महेंद्र सिंह धोनी, सचिन तेंदुलकर, युवराज सिंह, गौतम गंभीर, ज़हीर ख़ान, वीरेंद्र सहवाग, गैरी कर्स्टन, महेला जयवर्धने, कुमार संगकारा]
 kahan: [मुंबई, वानखेड़े स्टेडियम, "मीरपुर (ढाका)", बेंगलुरु, अहमदाबाद, मोहाली]
 saar: 2 अप्रैल 2011 को मुंबई के वानखेड़े स्टेडियम में भारत ने श्रीलंका को छह विकेट से हराकर दूसरी बार क्रिकेट विश्व कप जीता — 1983 के 28 साल बाद। कप्तान महेंद्र सिंह धोनी ने नाबाद 91 रन बनाए और छक्का लगाकर मैच ख़त्म किया, जबकि गौतम गंभीर ने 97 रन जोड़े। ऑलराउंडर युवराज सिंह 362 रन और 15 विकेट के साथ 'प्लेयर ऑफ़ द टूर्नामेंट' बने। भारत अपनी ही धरती पर फ़ाइनल जीतने वाला पहला मेज़बान देश बना, और सचिन तेंदुलकर का विश्व कप जीतने का सपना अपने छठे विश्व कप में पूरा हुआ।
-description: धोनी का छक्का, गंभीर के 97 और युवराज का ऑलराउंड खेल — 2011 में भारत की दूसरी विश्व कप जीत की पूरी कहानी।
+description: "2011 विश्व कप फ़ाइनल: 2 अप्रैल को वानखेड़े में भारत ने श्रीलंका को छह विकेट से हराया; धोनी नाबाद 91, गंभीर 97 और युवराज प्लेयर ऑफ़ द टूर्नामेंट।"
 tags: [cricket, world-cup, dhoni, tendulkar, yuvraj-singh, khel, swatantra-bharat]
 series: { id: ikkisvi-sadi-ka-bharat, order: 19 }
 sources:
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/2011_Cricket_World_Cup
   - title: "Yuvraj Singh — Wikipedia"
     url: https://en.wikipedia.org/wiki/Yuvraj_Singh
+  - title: "Match Report: Ind v SL, 2011 CWC Final — BCCI"
+    url: https://www.bcci.tv/news/article/match-report-ind-v-sl-2011-cwc-final
+  - title: "Men's Cricket World Cup 2011 overview — ICC"
+    url: https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-2011-overview
 image:
   src: /images/lekh/cricket-world-cup-2011.webp
   alt: "2 अप्रैल 2011 को विश्व कप फ़ाइनल की पहली पारी के दौरान दर्शकों से भरा वानखेड़े स्टेडियम; हरे मैदान पर नीली पोशाक में भारतीय क्षेत्ररक्षक और स्कोरबोर्ड पर श्रीलंका 19/1"

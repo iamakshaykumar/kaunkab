@@ -3,9 +3,12 @@ title: The Kanva Dynasty — Magadha's Last Brahmin Dynasty
 era: prachin
 kab: { start: -73, end: -28, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vasudeva Kanva", "Devabhuti", "Bhumimitra", "Narayana", "Susharman", "Banabhatta"]
 kahan: ["Magadha", "Pataliputra", "Vidisha", "Kaushambi", "Panchala"]
 saar: "The Kanva dynasty ruled Magadha from about 73 to 28 BCE, roughly 45 years. Its founder, Vasudeva Kanva, was a minister of the Shunga king Devabhuti who had his master killed and took the throne. The dynasty had only four kings — Vasudeva, Bhumimitra, Narayana and Susharman. According to the Puranas, the Andhra (Satavahana) power killed the last Kanva king and ended the dynasty, but historians disagree about the date and details of this event."
+description: "The Kanva dynasty ruled Magadha from about 73 to 28 BCE. Vasudeva seized power from the Shunga king Devabhuti; four kings reigned before the line ended."
 tags: ["kanva", "magadha", "shunga", "satavahana", "pataliputra", "vidisha"]
 series: { id: maurya-se-gupta, order: 7 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Sant Dnyaneshwar: The Marathi Gita"
 era: madhyakaal
 kab: { start: 1275, end: 1296, circa: true, label: "Traditional dates: 1275–1296 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Dnyaneshwar (Dnyandev)", "Nivruttinath", "Sopandev", "Muktabai", "Vitthalpant", "Rukminibai", "Namdev"]
 kahan: ["Apegaon", "Paithan", "Nevasa", "Alandi", "Pandharpur (Maharashtra)"]
 saar: "In his teens, the thirteenth-century saint Dnyaneshwar composed a Marathi commentary on the Bhagavad Gita called the 'Dnyaneshwari', which brought deep philosophy to ordinary people in their own language. According to tradition, he took sanjeevan samadhi at Alandi at about the age of 21; he is regarded as a founding pillar of the Warkari tradition."
+description: "As a teenager the thirteenth-century saint Dnyaneshwar wrote the Dnyaneshwari, a Marathi commentary on the Gita. Tradition says he took samadhi at Alandi at 21."
 tags: ["bhakti", "sant-poet", "marathi-literature", "varkari", "maharashtra"]
 series: { id: bhakti-aur-sufi, order: 17 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Rash Behari Bose (1886–1945)"
 era: adhunik
 kab: { start: 1886, end: 1945, month: 5, day: 25, label: "1886–1945" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rash Behari Bose", "Lord Hardinge", "Basanta Kumar Biswas", "Kartar Singh Sarabha", "Toyama Mitsuru", "Toshiko Soma", "Mohan Singh", "Subhas Chandra Bose"]
 kahan: ["Subaldaha (Bardhaman, Bengal)", "Chandannagar", "Dehradun", "Chandni Chowk (Delhi)", "Lahore", "Tokyo", "Bangkok", "Singapore"]
 saar: "Rash Behari Bose, the chief planner of the 1912 bomb attack on Viceroy Hardinge in Delhi and of the 1915 Ghadar revolt plan, escaped the British and reached Japan. Living there for three decades, he laid the foundation of the Indian Independence League and the first Indian National Army, and in 1943 handed over the leadership to Subhas Chandra Bose."
+description: "Rash Behari Bose planned the 1912 attack on Viceroy Hardinge and the 1915 Ghadar plan. In Japan he founded the Indian Independence League."
 tags: ["freedom-struggle", "revolution", "ghadar-party", "indian-national-army", "japan", "rash-behari-bose"]
 series: { id: krantikari-andolan, order: 13 }
 sources:

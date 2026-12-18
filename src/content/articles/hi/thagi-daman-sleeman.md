@@ -3,9 +3,12 @@ title: विलियम स्लीमैन और 'ठगी' के ख़
 era: adhunik
 kab: { start: 1830, end: 1839 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [विलियम हेनरी स्लीमैन, फ़िरंगिया, लॉर्ड विलियम बेंटिंक, फ़िलिप मीडोज़ टेलर]
 kahan: [जबलपुर, सागर, मध्य भारत, बुंदेलखंड, लखनऊ]
 saar: उन्नीसवीं सदी की शुरुआत में मध्य और उत्तर भारत की सड़कों पर यात्रियों को धोखे से साथ लेकर, गला घोंटकर मारने और लूटने वाले गिरोहों को अंग्रेज़ 'ठग' कहते थे। कंपनी अधिकारी विलियम हेनरी स्लीमैन ने 1830 के दशक में मुख़बिरों (अप्रूवरों) की मदद से इन गिरोहों के ख़िलाफ़ बड़ा अभियान चलाया, 1835 में ठगी विभाग बना और 1836 के क़ानून ने ठग गिरोह का सदस्य होना ही अपराध बना दिया। 1839 तक स्लीमैन ने ठगी को लगभग समाप्त घोषित कर दिया। आज इतिहासकार इस पर बहस करते हैं कि 'ठगी' कितना वास्तविक संगठित पंथ था और कितना औपनिवेशिक धारणाओं से गढ़ी गई छवि।
+description: "विलियम स्लीमैन का ठगी-दमन अभियान (1830 का दशक): ठग कौन थे, 1835 का ठगी विभाग, और इतिहासकार आज इस औपनिवेशिक कहानी पर क्या बहस करते हैं।"
 tags: [company-raj, thuggee, sleeman, police, central-india, colonial-law]
 series: { id: company-raj, order: 35 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/William_Henry_Sleeman
   - title: "Thuggee and Dacoity Department — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thuggee_and_Dacoity_Department
+  - title: "Thuggee — Savage Minds (2007)"
+    url: https://savageminds.org/2007/12/22/thuggee/
+  - title: "Kim A. Wagner, Thuggee: Banditry and the British in Early Nineteenth-Century India (Palgrave Macmillan, 2007)"
+  - title: "Mike Dash, Thug: The True Story of India's Murderous Cult (Granta, 2005)"
 image:
   src: /images/lekh/thagi-daman-sleeman.webp
   alt: "1850 के दशक की श्वेत-श्याम तस्वीर: पगड़ी पहने कुछ पकड़े गए ठग-मुख़बिर ज़मीन पर लेटे एक व्यक्ति को दबोचकर गला घोंटने का तरीक़ा दिखाते हुए"

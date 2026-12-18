@@ -3,10 +3,12 @@ title: दारुल उलूम देवबंद की स्थापन
 era: adhunik
 kab: { start: 1866, month: 5, day: 31, label: "31 मई 1866 (15 मुहर्रम 1283 हिजरी)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मौलाना मुहम्मद क़ासिम नानौतवी, हाजी सैयद मुहम्मद आबिद, मौलाना रशीद अहमद गंगोही, मुल्ला महमूद देवबंदी, मौलाना महमूद हसन, मौलाना हुसैन अहमद मदनी, मौलाना उबैदुल्लाह सिंधी]
 kahan: [देवबंद, छत्ता मस्जिद, "सहारनपुर ज़िला (उत्तर प्रदेश)", माल्टा]
 saar: 1857 के विद्रोह के बाद, 31 मई 1866 को सहारनपुर ज़िले के क़स्बे देवबंद की छत्ता मस्जिद में एक छोटे अरबी मदरसे की शुरुआत हुई, जो आगे चलकर दारुल उलूम देवबंद बना। मौलाना मुहम्मद क़ासिम नानौतवी और हाजी सैयद मुहम्मद आबिद जैसे विद्वानों ने इसे सरकारी सहायता के बजाय जनता के चंदे से चलाया। यह दक्षिण एशिया के सबसे प्रभावशाली इस्लामी शिक्षा-केंद्रों में गिना जाता है और इसके कई विद्वानों ने स्वतंत्रता आंदोलन में भाग लिया।
-description: 1866 में देवबंद की छत्ता मस्जिद से शुरू हुए दारुल उलूम देवबंद का इतिहास — संस्थापक, उद्देश्य, रेशमी रूमाल आंदोलन और विरासत।
+description: "देवबंद की छत्ता मस्जिद में 1866 में शुरू हुआ दारुल उलूम देवबंद: संस्थापक, उद्देश्य, रेशमी रुमाल आंदोलन और इसकी विरासत की पूरी कहानी।"
 tags: [darul-uloom-deoband, deoband, islami-shiksha, qasim-nanautavi, reshmi-rumal-andolan, british-raj, "1866"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 28 }
 sources:
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Foundation_of_Darul_Uloom_Deoband
   - title: "Silk Letter Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Silk_Letter_Movement
+  - title: "The Silk Letter Movement — Shaikhul Hind Academy, Darul Uloom Deoband (Internet Archive)"
+    url: https://archive.org/details/thesilklettermovement
+  - title: "Ziya-ul-Hasan Faruqi, The Deoband School and the Demand for Pakistan (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.119160
 image:
   src: /images/lekh/darul-uloom-deoband.webp
   alt: "दारुल उलूम देवबंद (सहारनपुर) का परिसर — सफ़ेद गुंबद और हरी खिड़कियों वाली गुलाबी इमारत, सामने खुला मैदान, ताड़ के पेड़ और आते-जाते छात्र (2018)"

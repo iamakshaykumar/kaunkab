@@ -3,9 +3,12 @@ title: "Begum Hazrat Mahal — Leading Lucknow in 1857"
 era: adhunik
 kab: { start: 1857, end: 1879 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Begum Hazrat Mahal", "Birjis Qadr", "Wajid Ali Shah", "Henry Lawrence", "Colin Campbell", "Nana Sahib", "Jung Bahadur Rana"]
 kahan: ["Faizabad", "Lucknow", "Qaisar Bagh", "Bahraich", "Kathmandu (Nepal)"]
 saar: "Begum Hazrat Mahal, wife of the deposed Nawab of Awadh Wajid Ali Shah, had her minor son Birjis Qadr proclaimed ruler of Awadh in 1857 and ran a rebel government in Lucknow as his regent. Even after Lucknow was lost in March 1858 she kept fighting from the Awadh countryside and openly answered Queen Victoria's proclamation. Finally in 1859 she took refuge in Nepal, where she died at Kathmandu on 7 April 1879."
+description: "Begum Hazrat Mahal had her son Birjis Qadr proclaimed ruler of Awadh in 1857 and ran the rebel government at Lucknow. After it fell in 1858 she went to Nepal."
 tags: ["revolt-of-1857", "freedom-struggle", "british-rule", "awadh", "lucknow", "women"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 28 }
 sources:

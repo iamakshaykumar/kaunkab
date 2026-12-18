@@ -1,12 +1,15 @@
 ---
 title: The Panchsheel Agreement (1954) — Five Principles of India-China Friendship
-seoTitle: "Panchsheel Agreement (1954): India-China"
 era: adhunik
 kab: { start: 1954, end: 1962, month: 4, day: 29, label: "29 April 1954 (in force until 1962)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Zhou Enlai", "N. Raghavan", "Chang Han-fu", "B. R. Ambedkar", "Acharya Kripalani"]
 kahan: ["Peking (Beijing)", "New Delhi", "Tibet", "Yatung", "Gyantse", "Gartok", "Kalimpong", "Bandung"]
 saar: On 29 April 1954 in Peking, India and China signed an agreement on 'Trade and Intercourse between the Tibet Region and India', in whose preamble the five principles of peaceful coexistence — Panchsheel — were written. In this period the slogan 'Hindi-Chini Bhai-Bhai' became popular, but this agreement, with a term of eight years, expired in June 1962 and in October of the same year war broke out between the two countries.
+description: "The India-China Tibet agreement signed at Peking on 29 April 1954 set out the Panchsheel principles in its preamble. It lapsed in June 1962; war followed in October."
+seoTitle: "Panchsheel 1954: Five Principles of India-China Relations"
 tags: ["panchsheel", "india-china-relations", "foreign-policy", "tibet", "nehru", "non-aligned-movement", "independent-india"]
 series: { id: naye-bharat-ka-nirman, order: 16 }
 sources:

@@ -4,9 +4,12 @@ seoTitle: "Rudradaman's Junagadh Inscription (c. 150 CE)"
 era: prachin
 kab: { start: 150, circa: true, label: "c. 150 CE (Shaka year 72)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rudradaman I", "Chashtana", "Suvishakha", "Pushyagupta", "Tushaspha", "Satakarni", "Skandagupta"]
 kahan: ["Junagadh (Gujarat)", "Girnar", "Saurashtra", "Ujjain"]
 saar: "Around 150 CE the Western Kshatrapa ruler Rudradaman I had a long inscription in Sanskrit carved on a rock near Girnar. It describes the breaching and repair of the dam of Sudarshana Lake, built in the Mauryan period. It is regarded as the first long inscription written entirely in Sanskrit."
+description: "About 150 CE Rudradaman I had a long Sanskrit inscription carved near Girnar, describing the breach and repair of the Sudarshana Lake dam."
 tags: ["rock-inscription", "kshatrapa", "gujarat", "sanskrit", "maurya", "satavahana"]
 series: { id: maurya-se-gupta, order: 15 }
 sources:

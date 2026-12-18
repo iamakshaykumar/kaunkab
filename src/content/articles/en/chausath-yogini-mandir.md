@@ -3,9 +3,13 @@ title: "The Chausath Yogini Temples — The Open-Sky Circular Shrines of Hirapur
 era: madhyakaal
 kab: { start: 864, end: 1075, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Queen Hiradevi", "Yuvaraja II (Kalachuri)", "Devapala (Kachchhapaghata)", "Vidya Dehejia"]
 kahan: ["Hirapur, Odisha", "Bhedaghat, Jabalpur", "Mitaoli, Morena", "Ranipur-Jharial", "Khajuraho", "Narmada River"]
 saar: "The Chausath Yogini temples are unusual temples that are usually circular and roofless, with images of yoginis — goddesses of the Tantric tradition — installed in cells set into their inner wall. The Hirapur temple in Odisha (about the 9th century) is the smallest and best preserved, the temple at Bhedaghat near Jabalpur (early 11th century) is the largest, and the Mitaoli temple in Morena district (11th century) is built on a hill. These temples are believed to be linked to the yogini cult and Kaula Tantric practice that flourished between the 9th and 12th centuries."
+seoTitle: "Chausath Yogini Temples: Hirapur, Bhedaghat, Mitaoli"
+description: "The Chausath Yogini temples: round, roofless Tantric shrines at Hirapur (9th c.), Bhedaghat and Mitaoli, the yogini cult, Kaula practice and architecture."
 tags: ["yogini", "tantra", "temple", "odisha", "madhyapradesh", "kalachuri", "architecture"]
 series: { id: mandir-sthapatya, order: 8 }
 sources:
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Jabalpur
   - title: "Chausath Yogini Temple, Mitaoli — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Mitaoli
+  - title: "Hirapur: The Secret Cult of Yoginis — Live History India"
+    url: https://www.livehistoryindia.com/story/monuments/hirapur-the-secret-cult-of-yoginis
+  - title: "Chausathi Yogini Temple, Hirapur — Odisha Tourism"
+    url: https://odishatourism.gov.in/en/places/chausathi-yogini-temple-hirapur
+  - title: "Mitaoli's Yogini Temple: From obscurity to global fame — MP Tourism"
+    url: https://www.mptourism.com/mitaolis-yogini-temple-from-obscurity-to-global-fame.html
 image:
   src: /images/lekh/chausath-yogini-mandir.webp
   alt: "The Chausath Yogini temple at Mitaoli: a circular stone temple on the flat rocky top of a hill, with steps leading to its entrance and fields stretching far behind"

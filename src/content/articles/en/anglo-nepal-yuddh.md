@@ -3,9 +3,13 @@ title: "The Anglo-Nepalese War — From Nalapani to the Treaty of Sugauli"
 era: adhunik
 kab: { start: 1814, end: 1816 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhimsen Thapa", "Amar Singh Thapa", "Balbhadra Kunwar", "Bhakti Thapa", "David Ochterlony", "Rollo Gillespie", "Lord Hastings", "King Girvan Yuddha Bikram Shah"]
 kahan: ["Nepal", "Butwal", "Nalapani (Khalanga), Dehradun", "Malaun", "Almora", "Makwanpur", "Sugauli", "Kumaon", "Garhwal"]
 saar: "From 1814 to 1816 a war was fought between the Gorkha kingdom of Nepal and the East India Company, rooted in a dispute over Butwal and Sheoraj on the Terai frontier. At the fort of Nalapani near Dehradun, Balbhadra Kunwar's small band held off the British for a month. After David Ochterlony's campaigns the Treaty of Sugauli was concluded in 1816, under which Nepal lost about one-third of its territory. The tradition of recruiting 'Gurkhas' into the British army began with this war."
+description: "In the Anglo-Nepalese War of 1814 to 1816, Balbhadra Kunwar held Nalapani against the Company; by the Treaty of Sugauli (1816) Nepal lost territory."
+seoTitle: "Anglo-Nepalese War (1814–1816): Nalapani and Sugauli"
 tags: ["nepal", "gorkha", "sugauli", "company", "uttarakhand", "kumaon", "garhwal"]
 series: { id: company-raj, order: 30 }
 sources:

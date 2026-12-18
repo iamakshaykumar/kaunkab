@@ -1,12 +1,14 @@
 ---
 title: Nana Phadnavis — Diplomat of the Pune Court (1773–1800)
-seoTitle: "Nana Phadnavis (1773–1800): Maratha Diplomat"
 era: adhunik
 kab: { start: 1773, end: 1800 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nana Phadnavis", "Peshwa Narayanrao", "Sawai Madhavrao", "Raghunathrao", "Mahadji Shinde", "Baji Rao II", "Daulat Rao Shinde"]
 kahan: ["Satara", "Pune", "Panipat", "Salbai", "Kharda", "Menavali"]
 saar: Balaji Janardan Bhanu, known as Nana Phadnavis, was the real manager of the Peshwa government at Pune for about three decades after the murder of Peshwa Narayanrao in 1773. Through the 'Barbhai' council, financial management and diplomacy, he blocked the alliance between Raghunathrao and the British and kept the Maratha confederacy together. After his death on 13 March 1800, Maratha power quickly fell apart.
+description: "After Peshwa Narayanrao's murder in 1773, Nana Phadnavis effectively ran Pune for three decades, holding the Marathas together by diplomacy. He died in 1800."
 tags: ["maratha", "peshwa", "diplomacy", "anglo-maratha-war", "pune"]
 series: { id: maratha-shakti, order: 34 }
 sources:

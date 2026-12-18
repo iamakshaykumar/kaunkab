@@ -3,9 +3,12 @@ title: Avvaiyar — The Tamil Poetess Whose Name Became a Title
 era: prachin
 kab: { start: 100, end: 1200, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Avvaiyar", "Athiyaman Neduman Anji", "Thondaiman", "Kapilar", "Paranar"]
 kahan: ["Thagadur (Dharmapuri)", "Kanchipuram", "Muppandal (Kanyakumari)", "Marina Beach (Chennai)", "Tamilakam"]
 saar: "Avvaiyar is the best-loved poetess of Tamil literature, but scholars think at least three poetesses bore this name in different centuries. Some 59 poems of the Sangam-age Avvaiyar survive in anthologies such as the Purananuru, and she was the friend and envoy of the chieftain Athiyaman. Children's maxims such as the Athichudi are linked to a later Avvaiyar. Even today children in Tamil Nadu begin their studies with her lines."
+description: "Avvaiyar is Tamil literature's best-loved poetess, but scholars think at least three poets bore the name. About 59 Sangam-age poems survive in anthologies."
 tags: ["sangam", "tamil", "poetry", "women", "tamil-nadu", "south-india"]
 series: { id: prachin-dakshin-bharat, order: 12 }
 sources:

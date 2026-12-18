@@ -3,9 +3,13 @@ title: The Maruti 800 — The Small Car That Put India on Wheels (1983)
 era: adhunik
 kab: { start: 1983, end: 2014 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sanjay Gandhi", "Indira Gandhi", "Harpal Singh", "V. Krishnamurthy", "R. C. Bhargava", "Osamu Suzuki"]
 kahan: ["Gurgaon (Gurugram)", "New Delhi", "Japan"]
 saar: "On 14 December 1983 Prime Minister Indira Gandhi handed the keys of the first Maruti 800 to Harpal Singh of Delhi. The car was built in Gurgaon through a partnership between the state-owned Maruti Udyog and Japan's Suzuki, and its price of about 50 thousand rupees brought it within reach of the middle class. In the era of the Ambassador and the Premier Padmini, this small, light and fuel-efficient car changed the direction of India's car industry. Production stopped in January 2014, by which time more than about 2.8 million cars had been built."
+description: "On 14 December 1983 Indira Gandhi handed Harpal Singh the first Maruti 800. Priced near Rs 50,000, it reached the middle class; production ended in January 2014."
+seoTitle: "Maruti 800 (1983): India's Small Car, Price and History"
 tags: ["maruti", "car", "industry", "economy", "suzuki", "haryana"]
 series: { id: badalta-bharat, order: 42 }
 sources:

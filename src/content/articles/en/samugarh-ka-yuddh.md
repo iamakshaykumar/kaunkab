@@ -3,9 +3,13 @@ title: "The Mughal War of Succession (1657–59) and the Battle of Samugarh"
 era: madhyakaal
 kab: { start: 1657, end: 1659 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Jahan", "Dara Shikoh", "Aurangzeb", "Murad Bakhsh", "Shah Shuja", "Sulaiman Shikoh", "Jaswant Singh", "Chhatrasal Hada"]
 kahan: ["Samugarh", "Agra", "Dharmat", "Bahadurpur", "Khajwa", "Deorai", "Delhi"]
 saar: "As soon as Shah Jahan fell ill in September 1657, war broke out among his four sons — Dara, Shuja, Aurangzeb and Murad — for the throne. On 29 May 1658, at Samugarh near Agra, the armies of Aurangzeb and Murad decisively defeated Dara Shikoh. After this Shah Jahan was confined in Agra Fort, Murad was imprisoned and Aurangzeb became emperor. With the defeats of Shuja and Dara in the battles of Khajwa and Deorai (1659), the struggle was almost over."
+description: "When Shah Jahan fell ill in 1657, his four sons fought for the throne. On 29 May 1658 at Samugarh, Aurangzeb defeated Dara Shikoh and became emperor."
+seoTitle: "Battle of Samugarh (1658) and the Mughal War of Succession"
 tags: ["mughal", "aurangzeb", "dara-shikoh", "shahjahan", "war-of-succession", "samugarh", "agra", "battle"]
 series: { id: mughal-shikhar-aur-patan, order: 18 }
 sources:

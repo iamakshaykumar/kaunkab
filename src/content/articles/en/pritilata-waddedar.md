@@ -3,9 +3,13 @@ title: "Pritilata Waddedar — The Raid on the Pahartali European Club (1932)"
 era: adhunik
 kab: { start: 1911, end: 1932 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pritilata Waddedar", "Surya Sen (Masterda)", "Nirmal Sen", "Kalpana Datta", "Lila Nag"]
 kahan: ["Dhalghat (Patiya)", "Chittagong", "Pahartali", "Dhaka", "Calcutta"]
 saar: "Born in Chittagong in 1911, Pritilata Waddedar was a brilliant philosophy graduate and a school headmistress who joined Surya Sen's revolutionary group. In September 1932 Surya Sen gave her command of an attack on the Pahartali European Club, which is said to have carried the sign 'Dogs and Indians not allowed'. Trapped after the attack, she swallowed potassium cyanide rather than be arrested. Her sacrifice at only 21 became an inspiration for women revolutionaries in Bengal."
+description: "Pritilata Waddedar (born 1911) led the September 1932 attack on Pahartali European Club and, trapped, took cyanide at 21 rather than be arrested."
+seoTitle: "Pritilata Waddedar: Pahartali Club Attack (1932)"
 tags: ["revolutionary", "women", "chittagong", "bengal", "surya-sen", "bangladesh"]
 series: { id: krantikari-andolan, order: 26 }
 sources:

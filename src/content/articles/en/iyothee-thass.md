@@ -3,9 +3,13 @@ title: Iyothee Thass Pandithar — Pioneer of the Tamil Buddhist Revival
 era: adhunik
 kab: { start: 1845, end: 1914, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["C. Iyothee Thass Pandithar", "Rev. John Rathinam", "Colonel Henry Steel Olcott", "Hikkaduwe Sumangala", "Rettamalai Srinivasan", "Periyar", "B. R. Ambedkar"]
 kahan: ["Madras (Chennai)", "Nilgiris", "Ooty", "Sri Lanka", "Royapettah", "Kolar Gold Fields"]
 saar: "C. Iyothee Thass Pandithar (1845–1914), also written Ayothidas, was a Siddha physician, Tamil scholar and journalist of Madras, counted among the earliest anti-caste leaders of the Madras Presidency. He argued that Dalit communities were originally Buddhists and that the caste system was imposed later. After taking Buddhist initiation in Sri Lanka in 1898 he founded the 'Sakya Buddhist Society' in Madras, and in 1907 he started the weekly 'Oru Paisa Tamizhan'. Before the movements of Periyar and Ambedkar, he raised many questions of caste and identity."
+description: "Iyothee Thass Pandithar (1845–1914), a Madras Siddha physician and journalist, argued Dalits were originally Buddhists and led the Tamil Buddhist revival."
+seoTitle: "Iyothee Thass: Pioneer of the Tamil Buddhist Revival"
 tags: ["samajsudhar", "tamilnadu", "bauddh", "dalit", "patrakarita", "chennai"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 17 }
 sources:

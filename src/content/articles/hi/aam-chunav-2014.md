@@ -3,10 +3,12 @@ title: 16वीं लोकसभा का आम चुनाव (2014)
 era: adhunik
 kab: { start: 2014, end: 2014, month: 4, day: 7, label: "7 अप्रैल – 16 मई 2014" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [नरेंद्र मोदी, राहुल गांधी, मनमोहन सिंह, वी. एस. संपत, जे. जयललिता, ममता बनर्जी, नवीन पटनायक, अरविंद केजरीवाल]
 kahan: [भारत, वाराणसी, वडोदरा, उत्तर प्रदेश, नई दिल्ली]
 saar: 7 अप्रैल से 12 मई 2014 तक नौ चरणों में हुए 16वीं लोकसभा के चुनाव में लगभग 83.4 करोड़ पंजीकृत मतदाता थे और 66.4 प्रतिशत मतदान हुआ, जो तब तक का सबसे अधिक था। 16 मई को आए नतीजों में भाजपा ने 282 सीटें जीतकर 1984 के बाद पहली बार किसी एक दल को अपने दम पर बहुमत दिलाया, जबकि कांग्रेस 44 सीटों पर सिमट गई। 26 मई 2014 को नरेंद्र मोदी प्रधानमंत्री बने।
-description: 2014 का लोकसभा चुनाव — नौ चरण, 66.4% मतदान, भाजपा को 282 सीटें, कांग्रेस को 44, पहली बार नोटा और 30 साल बाद एक दल का बहुमत।
+description: "2014 का लोकसभा चुनाव: नौ चरणों में 66.4% मतदान, भाजपा को अकेले 282 सीटें, कांग्रेस 44 पर सिमटी और 1984 के बाद पहली बार किसी एक दल को पूर्ण बहुमत।"
 tags: [aam-chunav, lok-sabha, chunav-aayog, bhajpa, congress, loktantra, swatantra-bharat, "2014"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 26 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Results_of_the_2014_Indian_general_election
   - title: "16th Lok Sabha — Wikipedia"
     url: https://en.wikipedia.org/wiki/16th_Lok_Sabha
+  - title: "General election 2014 — Election Commission of India"
+    url: https://old.eci.gov.in/general-election/general-elections-2014/
 image:
   src: /images/lekh/aam-chunav-2014.webp
   alt: "2014 लोकसभा चुनाव के चौथे चरण में सिक्किम के एक मतदान केंद्र के बाहर वोट डालने के लिए लंबी क़तार में खड़े स्त्री-पुरुष मतदाता और पहरा देता एक सुरक्षाकर्मी"

@@ -4,9 +4,12 @@ seoTitle: "Dasarajna: Battle of Ten Kings in the Rigveda"
 era: prachin
 kab: { start: -1400, circa: true, label: "Estimated, c. 14th century BCE (known only from the hymns of the Rigveda)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sudas Paijavana", "Vasishtha", "Vishvamitra", "Bheda"]
 kahan: ["Parushni river (today's Ravi, Punjab)", "Yamuna river", "Sapta Sindhu"]
 saar: "Some hymns of the seventh book of the Rigveda tell how Sudas, king of the Bharata tribe, defeated a confederation of the Puru, Yadu, Turvasha, Anu, Druhyu and other tribes on the banks of the Parushni (Ravi). Our knowledge of this 'Battle of the Ten Kings' comes only from these poetic hymns, so its date and details rest on conjecture."
+description: "The Rigveda's seventh book says Sudas of the Bharatas defeated a tribal alliance on the Parushni (Ravi). Dates and details of the battle are debated."
 tags: ["vedic-age", "rigveda", "bharata-tribe", "war", "punjab", "ancient-india"]
 series: { id: vaidik-se-magadh, order: 2 }
 sources:

@@ -3,6 +3,8 @@ title: "Neeraj Chopra's Tokyo Olympic Gold (2021)"
 era: adhunik
 kab: { start: 2021, end: 2021, month: 8, day: 7, label: "7 August 2021" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Neeraj Chopra", "Jakub Vadlejch", "Vitezslav Vesely", "Arshad Nadeem", "Uwe Hohn", "Klaus Bartonietz", "Jan Zelezny"]
 kahan: ["Tokyo", "Khandra (Panipat, Haryana)", "Budapest", "Paris", "Doha", "Zurich"]
 saar: "On 7 August 2021 at the Tokyo Olympics, Neeraj Chopra won the gold medal in the javelin final with a throw of 87.58 metres. It was India's first medal and first gold in Olympic athletics (track and field). After this Neeraj won Diamond League, World Championship and Asian Games titles, took silver at Paris 2024 and crossed 90 metres for the first time in 2025."

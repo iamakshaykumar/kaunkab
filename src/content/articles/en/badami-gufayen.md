@@ -4,9 +4,12 @@ seoTitle: "Badami Caves: Chalukya Rock-Cut Temples"
 era: prachin
 kab: { start: 578, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pulakeshin I", "Kirtivarman I", "Mangalesha", "Pulakeshin II", "Narasimhavarman I"]
 kahan: ["Badami (Vatapi, Bagalkot district, Karnataka)", "Agastya Tirtha Lake", "Aihole", "Pattadakal"]
 saar: "The four cave temples cut into the sandstone rock at Badami (ancient Vatapi) in Karnataka are the hallmark of early Chalukya art. According to the inscription in Cave 3, it was dedicated by Mangalesha in Shaka year 500 (578–79 CE). Of these, one is a Shiva cave, two are Vishnu caves and one is a cave of the Jain Tirthankaras."
+description: "The four cave temples at Badami (Vatapi) in Karnataka mark early Chalukya art. By the inscription in Cave 3, Mangalesha dedicated it in 578 to 579 CE."
 tags: ["chalukya", "cave-temple", "sculpture", "karnataka", "south-india"]
 series: { id: prachin-dakshin-bharat, order: 21 }
 sources:

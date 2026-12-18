@@ -3,9 +3,13 @@ title: "The Western Kshatrapas of Ujjain — Nahapana, Chashtana and Their Silve
 era: prachin
 kab: { start: 35, end: 415, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhumaka", "Nahapana", "Ushavadata", "Chashtana", "Jayadaman", "Rudradaman I", "Rudrasimha III", "Gautamiputra Satakarni", "Chandragupta II"]
 kahan: ["Ujjain", "Bharuch (Bhrigukachchha)", "Nashik", "Karla", "Saurashtra", "Kutch", "Malwa"]
 saar: "The Western Kshatrapas were rulers of Shaka origin from Central Asia who ruled parts of Gujarat, Malwa, Rajasthan and Maharashtra from about the first century to the beginning of the fifth century CE. First Nahapana of the Kshaharata dynasty controlled the sea trade of Bharuch and was defeated by the Satavahana king Gautamiputra Satakarni; then Chashtana's Kardamaka dynasty made Ujjain its capital and ruled for about three hundred years. Their silver coins carried the king's name, his father's name and the year of minting in the Shaka era, making this one of the best-dated dynasties of ancient India. Around 400 CE the Gupta emperor Chandragupta II ended their rule."
+description: "The Western Kshatrapas of Ujjain (c. 35-415 CE): Nahapana, Chashtana and Rudradaman, the Bharuch sea trade, their silver coins and the Junagadh inscription."
+seoTitle: "Western Kshatrapas: Nahapana, Chashtana, Rudradaman"
 tags: ["western-kshatrapas", "shaka", "ujjain", "coins", "gujarat", "malwa"]
 series: { id: maurya-se-gupta, order: 11 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Chastana
   - title: "Rudradaman I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Rudradaman_I
+  - title: "E. J. Rapson, Catalogue of the Coins of the Andhra Dynasty, the Western Ksatrapas, the Traikutaka Dynasty and the Bodhi Dynasty (1908) — Internet Archive"
+    url: https://archive.org/details/catalogueofcoins00brit
+  - title: "V. V. Mirashi, The History and Inscriptions of the Satavahanas and the Western Kshatrapas (1981) — Internet Archive"
+    url: https://archive.org/details/the-history-and-inscriptions-of-the-satavahanas-and-the-western-kshatrapas
 image:
   src: /images/lekh/pashchimi-kshatrap.webp
   alt: "Both sides of a silver drachm of Nahapana: on one side the king's head surrounded by Greek letters, on the other the arrow and thunderbolt symbols with a Brahmi and Kharosthi legend around the edge"

@@ -1,12 +1,15 @@
 ---
 title: The Planning Commission and the First Five-Year Plan (1950–1956)
-seoTitle: "First Five-Year Plan (1951–1956)"
 era: adhunik
 kab: { start: 1951, end: 1956, label: "1951–1956" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "Gulzarilal Nanda", "K. N. Raj"]
 kahan: ["New Delhi", "Bhakra (Himachal Pradesh)", "Nangal (Punjab)", "Hirakud (Odisha)", "Damodar Valley"]
 saar: The Planning Commission was formed on 15 March 1950 under the chairmanship of Prime Minister Nehru, and India's first Five-Year Plan began in 1951. In a country struggling with Partition and famine, this plan gave priority to agriculture, irrigation and power; projects like Bhakra-Nangal became its hallmark and the growth rate went beyond the target.
+description: "The Planning Commission was formed under Nehru on 15 March 1950 and the First Five-Year Plan began in 1951, stressing farming, irrigation and power."
+seoTitle: "First Five-Year Plan (1951–56) and Planning Commission"
 tags: ["independent-india", "five-year-plan", "planning-commission", "nehru", "bhakra-nangal", "economy"]
 series: { id: naye-bharat-ka-nirman, order: 15 }
 sources:

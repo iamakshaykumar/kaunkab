@@ -4,9 +4,12 @@ seoTitle: "Bhikaiji Cama and the Stuttgart Flag (1907)"
 era: adhunik
 kab: { start: 1907, month: 8, day: 22 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhikaiji Rustom Cama", "Rustomji Cama", "Dadabhai Naoroji", "Shyamji Krishna Varma", "S. R. Rana", "Vinayak Damodar Savarkar", "Hemchandra Kanungo"]
 kahan: ["Bombay (Mumbai)", "London", "Paris", "Stuttgart (Germany)", "Vichy (France)", "Pune (Maratha and Kesari Library)"]
 saar: On 22 August 1907, on the platform of the International Socialist Congress at Stuttgart in Germany, Madame Bhikaiji Cama unfurled a flag of India's freedom and placed India's demand for independence before the world. This woman from a wealthy Parsi family of Bombay lived in exile in Europe for about three decades, sending revolutionary papers and ideas to India.
+description: "On 22 August 1907, Madame Bhikaiji Cama unfurled a flag of Indian independence at the Socialist Congress in Stuttgart. Read about her exile in Europe."
 tags: ["freedom-struggle", "revolution-abroad", "national-flag", "india-house", "women-freedom-fighters", "parsi"]
 series: { id: krantikari-andolan, order: 7 }
 sources:

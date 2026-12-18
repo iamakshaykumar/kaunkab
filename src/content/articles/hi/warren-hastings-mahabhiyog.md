@@ -1,11 +1,15 @@
 ---
 title: वॉरेन हेस्टिंग्स का महाभियोग — सात साल चला ऐतिहासिक मुक़दमा (1788–1795)
+seoTitle: "वॉरेन हेस्टिंग्स का महाभियोग (1788-95): आरोप और फ़ैसला"
 era: adhunik
 kab: { start: 1788, end: 1795 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [वॉरेन हेस्टिंग्स, एडमंड बर्क, रिचर्ड ब्रिंस्ली शेरिडन, चार्ल्स जेम्स फ़ॉक्स, फ़िलिप फ़्रांसिस, महाराजा नंदकुमार, राजा चेत सिंह]
 kahan: [वेस्टमिंस्टर हॉल, लंदन, कलकत्ता, बनारस, अवध]
 saar: बंगाल के पहले गवर्नर-जनरल वॉरेन हेस्टिंग्स 1785 में इंग्लैंड लौटे, तो एडमंड बर्क के नेतृत्व में उन पर भ्रष्टाचार, ज़ुल्म और सत्ता के दुरुपयोग के आरोप लगे। 13 फ़रवरी 1788 को लंदन के वेस्टमिंस्टर हॉल में हाउस ऑफ़ लॉर्ड्स के सामने उनका महाभियोग-मुक़दमा शुरू हुआ, जो रुक-रुककर सात साल चला। अप्रैल 1795 में वे सभी आरोपों से बरी हुए, पर मुक़दमे ने उन्हें आर्थिक रूप से तोड़ दिया। यह मुक़दमा इस सवाल का प्रतीक बना कि भारत में अंग्रेज़ अधिकारियों की जवाबदेही किसके प्रति है।
+description: "वॉरेन हेस्टिंग्स का महाभियोग (1788-1795): बर्क के आरोप, वेस्टमिंस्टर हॉल में सात साल चला मुक़दमा और अप्रैल 1795 में सभी आरोपों से बरी होना।"
 tags: [company-raj, warren-hastings, impeachment, edmund-burke, bengal, east-india-company]
 series: { id: company-raj, order: 22 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Warren_Hastings
   - title: "Edmund Burke — Wikipedia"
     url: https://en.wikipedia.org/wiki/Edmund_Burke
+  - title: "The Impeachment Trial of Warren Hastings (1788-1795) — Edgepedia"
+    url: https://www.edgepedia.org/impeachment-of-warren-hastings
+  - title: "Warren Hastings — Encyclopedia.com"
+    url: https://www.encyclopedia.com/people/history/south-asian-history-biographies/warren-hastings
 image:
   src: /images/lekh/warren-hastings-mahabhiyog.webp
   alt: "18वीं सदी का श्वेत-श्याम उत्कीर्ण चित्र: वेस्टमिंस्टर हॉल की ऊँची लकड़ी की छत के नीचे दोनों ओर दर्शकों से भरी दीर्घाएँ और बीच में जजों, वकीलों और लॉर्ड्स की बैठकें — हेस्टिंग्स का मुक़दमा"

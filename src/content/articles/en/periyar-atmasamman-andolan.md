@@ -3,9 +3,12 @@ title: Periyar and the Self-Respect Movement (1925)
 era: adhunik
 kab: { start: 1925 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["E. V. Ramasamy 'Periyar'", "S. Ramanathan", "W. P. A. Soundarapandian", "Nagammai", "C. Rajagopalachari", "C. N. Annadurai"]
 kahan: ["Erode (Tamil Nadu)", "Cheranmahadevi (Tirunelveli)", "Kanchipuram", "Chengalpattu", "Vaikom", "Madras Presidency"]
 saar: "After leaving the Congress in 1925, E. V. Ramasamy 'Periyar' led the Self-Respect Movement (Suyamariyadai Iyakkam) in the Tamil region. It raised its voice against caste discrimination, Brahmin dominance, superstition and the inequality of women, and began priest-free 'self-respect marriages'. Its sharp anti-Brahmin and anti-religious language has also been criticised."
+description: "After leaving the Congress in 1925, Periyar led the Tamil Self-Respect Movement against caste and superstition. Its harsh language has also been criticised."
 tags: ["social-reform", "anti-caste", "tamil-nadu", "periyar", "dravidian-movement", "womens-rights"]
 series: { id: azadi-ki-raah, order: 12 }
 sources:

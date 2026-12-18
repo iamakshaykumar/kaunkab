@@ -3,9 +3,12 @@ title: Banawali — The Fortified Harappan Town of Haryana
 era: prachin
 kab: { start: -2600, end: -1700, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["R. S. Bisht", "Archaeological Survey of India", "People of the Harappan Civilisation"]
 kahan: ["Banawali", "Fatehabad", "Haryana", "Dry valley of the Sarasvati (Ghaggar)", "Kalibangan"]
 saar: "Banawali in Haryana's Fatehabad district was a small but very well-planned town of the Harappan Civilisation, brought to light by R. S. Bisht from 1974. Three layers were found here: pre-Harappan, Mature Harappan and the later 'Bara' period. In the mature phase the whole town lay inside a strong wall, with both a raised 'citadel' and a lower town. A clay plough model found here is regarded as a unique piece of evidence for Harappan farming."
+description: "Banawali in Haryana's Fatehabad district was a well-planned Harappan town. R. S. Bisht excavated it from 1974 and found three cultural layers."
 tags: ["harappa", "indus-valley", "haryana", "banawali", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 13 }
 sources:

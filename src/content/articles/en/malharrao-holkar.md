@@ -3,9 +3,12 @@ title: "Malhar Rao Holkar — Founder of the Holkar House of Indore"
 era: madhyakaal
 kab: { start: 1693, end: 1766 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Malhar Rao Holkar", "Peshwa Bajirao I", "Khande Rao Holkar", "Ahilyabai Holkar", "Ranoji Shinde", "Sadashivrao Bhau", "Male Rao Holkar"]
 kahan: ["Hol (Pune)", "Indore", "Malwa", "Maheshwar", "Kumher", "Panipat", "Alampur (Bhind)"]
 saar: "Malhar Rao Holkar rose from an ordinary shepherd family to become one of Peshwa Bajirao I's most trusted sardars. In return for establishing Maratha power in Malwa he received the Indore territory, and from there began the Holkar dynasty. For forty years he took part in nearly every major Maratha campaign in north India, but his role at Panipat (1761) is still debated. He died at Alampur in 1766, and his daughter-in-law Ahilyabai went on to rule Indore."
+description: "Malharrao Holkar rose from a shepherd family to become Peshwa Baji Rao I's trusted general and founded the Holkar line at Indore. He died at Alampur in 1766."
 tags: [maratha, holkar, indore, malwa, peshwa, panipat]
 series: { id: maratha-shakti, order: 18 }
 sources:

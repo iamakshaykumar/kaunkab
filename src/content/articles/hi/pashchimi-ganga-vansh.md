@@ -3,9 +3,12 @@ title: पश्चिमी गंग वंश — तलकाड के र�
 era: prachin
 kab: { start: 350, end: 1004, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [कोंगणिवर्मा माधव, दुर्विनीत, श्रीपुरुष, शिवमार द्वितीय, बूतुग द्वितीय, मारसिंह द्वितीय, चावुंडराय, राजराज चोल प्रथम]
 kahan: [गंगवाडी, कोलार, तलकाड, श्रवणबेलगोला, तक्कोलम, कावेरी नदी]
 saar: पश्चिमी गंग वंश ने लगभग 350 से 1004 ई. तक दक्षिण कर्नाटक के 'गंगवाडी' क्षेत्र पर राज किया, पहले कोलार से और फिर कावेरी किनारे तलकाड से। ये कभी पल्लवों से लड़े, कभी बादामी के चालुक्यों और राष्ट्रकूटों के सहयोगी रहे, और 949 ई. के तक्कोलम युद्ध में चोलों के विरुद्ध निर्णायक भूमिका निभाई। गंग राजाओं ने जैन धर्म को विशेष संरक्षण दिया; उनके मंत्री चावुंडराय ने श्रवणबेलगोला में गोमटेश्वर (बाहुबली) की विशाल प्रतिमा बनवाई। लगभग 1004 ई. में चोलों ने तलकाड जीतकर इस वंश का राज समाप्त कर दिया।
+description: "पश्चिमी गंग वंश (लगभग 350–1004 ई.): कोलार और तलकाड के राजा, जैन धर्म को संरक्षण, 949 ई. का तक्कोलम युद्ध और चावुंडराय की गोमटेश्वर प्रतिमा।"
 tags: [ganga, gangavadi, talakad, karnataka, jain-dharm, shravanabelagola, prachin-dakshin]
 series: { id: prachin-dakshin-bharat, order: 17 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Talakadu
   - title: "Gommateshwara statue — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gommateshwara_statue
+  - title: "M. V. Krishna Rao, The Gangas of Talkad (1936) — Internet Archive"
+    url: https://archive.org/details/dli.csl.7205
+  - title: "B. Lewis Rice, Mysore and Coorg from the Inscriptions (1909) — Internet Archive"
+    url: https://archive.org/details/dli.ministry.04588
 image:
   src: /images/lekh/pashchimi-ganga-vansh.webp
   alt: "श्रवणबेलगोला में गोमटेश्वर (बाहुबली) की विशाल खड़ी प्रतिमा, जिसके पैरों और बाँहों पर लताएँ उकेरी गई हैं; पीछे अभिषेक के लिए बना मचान और नीचे श्रद्धालु"

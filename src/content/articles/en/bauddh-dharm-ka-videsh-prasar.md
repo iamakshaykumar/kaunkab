@@ -4,11 +4,14 @@ seoTitle: "Spread of Buddhism Outside India"
 era: prachin
 kab: { start: -250, circa: true, label: "From about the 3rd century BCE onward" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Moggaliputta Tissa", "Mahinda", "Sanghamitta", "Devanampiya Tissa", "Kanishka", "An Shigao", "Kumarajiva", "Padmasambhava", "Shantarakshita"]
 kahan: ["Pataliputra", "Anuradhapura and Mihintale (Sri Lanka)", "Gandhara", "Luoyang (China)", "Samye (Tibet)", "Suvarnabhumi"]
 saar: "The teachings of the Buddha left the borders of India and spread across a large part of Asia. In Ashoka's time (3rd century BCE) Mahinda went to Sri Lanka, in the 1st–2nd century CE Buddhism reached China along the Silk Road, in the 8th century Shantarakshita and Padmasambhava went to Tibet, and by sea routes it spread to Southeast Asia."
+description: "In Ashoka's time Mahinda went to Sri Lanka, and Buddhism reached China along the Silk Road. Learn how and when it spread to Tibet and Southeast Asia."
 tags: ["buddhism", "ashoka", "maurya", "silk-road", "china", "tibet", "sri-lanka", "trade", "ancient-india"]
-series: { id: maurya-samrajya-ki-kahani, order: 17 }
+series: { id: maurya-samrajya-ki-kahani, order: 19 }
 sources:
   - title: "Mahinda (Buddhist monk) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)

@@ -3,11 +3,15 @@ title: The Kandahar Bilingual Inscription — Ashoka's Message in Greek and Aram
 era: prachin
 kab: { start: -260, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ashoka", "Chandragupta Maurya", "Seleucus I", "Umberto Scerrato"]
 kahan: ["Kandahar, Afghanistan", "Chehel Zina (Chil Zena)", "Arachosia", "Kabul Museum", "Taxila"]
 saar: "In 1958 an inscription of Ashoka was found on the rock of Chehel Zina near Kandahar in Afghanistan, written not in Prakrit or Brahmi but in the Greek and Aramaic languages. Dating to about 260 BCE, it is among Ashoka's oldest known inscriptions and says that ten years after his consecration the king showed people the path of 'dhamma'. The Greek text chooses the word 'eusebeia' (piety) for dhamma. The inscription shows that Greek- and Iranian-speaking people on the western frontier of the Mauryan empire were also Ashoka's subjects."
+description: "Found near Kandahar in 1958, Ashoka's Greek-Aramaic inscription (c. 260 BCE) gives his dhamma message ten years after coronation and shows the empire's west."
+seoTitle: "Kandahar Bilingual Inscription of Ashoka (c. 260 BCE)"
 tags: ["ashoka", "maurya", "inscription", "kandahar", "afghanistan", "greek"]
-series: { id: maurya-samrajya-ki-kahani, order: 16 }
+series: { id: maurya-samrajya-ki-kahani, order: 18 }
 sources:
   - title: "Kandahar Bilingual Rock Inscription — Wikipedia"
     url: https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription

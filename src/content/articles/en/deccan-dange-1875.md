@@ -4,6 +4,8 @@ seoTitle: "Deccan Riots (1875) and the Relief Act"
 era: adhunik
 kab: { start: 1875, end: 1879, month: 5, day: 12, label: "12 May 1875 – 1879" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kunbi peasants of the Deccan", "Sahukars (moneylenders)", "Deccan Riots Commission"]
 kahan: ["Supa", "Poona district", "Ahmednagar district", "Satara district", "Bombay Presidency"]
 saar: "On 12 May 1875 a revolt of Deccan peasants began in the village of Supa in Poona district. Debt-ridden peasants socially boycotted the moneylenders and attacked their houses and shops, burning their debt bonds and account books. The fall in cotton prices after the American Civil War, high land revenue and the moneylenders' high interest rates were the main causes. After the Deccan Riots Commission set up to investigate, the Deccan Agriculturists' Relief Act was passed in 1879."

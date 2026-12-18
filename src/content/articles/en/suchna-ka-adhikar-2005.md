@@ -4,6 +4,8 @@ seoTitle: "Right to Information Act (2005)"
 era: adhunik
 kab: { start: 2005, end: 2005, month: 6, day: 15, label: "15 June 2005 (Presidential assent); 12 October 2005 (fully in force)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aruna Roy", "Nikhil Dey", "Shankar Singh", "Mazdoor Kisan Shakti Sangathan", "Dr. Manmohan Singh", "Wajahat Habibullah"]
 kahan: ["Devdungri (Rajsamand, Rajasthan)", "Beawar (Rajasthan)", "New Delhi"]
 saar: "The Right to Information Act 2005 gave every citizen of India the legal right to seek information from government offices. Its roots lay in the 1990s movement of the Mazdoor Kisan Shakti Sangathan (MKSS) in the villages of Rajasthan, which demanded an account of government spending through public hearings. Parliament passed the law in May 2005, it received Presidential assent on 15 June, and it came fully into force on 12 October 2005. It generally requires a reply within 30 days."

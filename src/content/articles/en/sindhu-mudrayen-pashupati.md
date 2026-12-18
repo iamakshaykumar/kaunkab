@@ -3,9 +3,13 @@ title: Indus Seals — The Unicorn, the 'Pashupati' Seal and What Seals Were For
 era: prachin
 kab: { start: -2600, end: -1900, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["John Marshall", "Ernest Mackay", "Jonathan Mark Kenoyer", "Doris Srinivasan", "Archibald Sayce"]
 kahan: ["Mohenjo-daro", "Harappa", "Mesopotamia", "National Museum, New Delhi"]
 saar: "The small square seals of the Indus valley are the most recognisable objects of the Harappan Civilisation. Mostly carved in reverse on steatite, they carry an animal and a short inscription of a few signs; the most common animal is the one-horned 'unicorn'. Seals were pressed onto wet clay to close and mark bundles of goods and jars. John Marshall regarded the 'Pashupati' seal of Mohenjo-daro as a 'proto-Shiva', but scholars remain divided on this interpretation even today."
+description: "Indus seals are the most recognisable Harappan objects, with an animal and a few signs. Marshall saw the 'Pashupati' seal as proto-Shiva; scholars disagree."
+seoTitle: "Indus Seals: The Unicorn and the Pashupati Seal"
 tags: ["harappa", "indus-valley", "seals", "indus-script", "mohenjo-daro", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 15 }
 sources:

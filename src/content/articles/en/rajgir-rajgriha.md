@@ -3,9 +3,13 @@ title: Rajagriha (Rajgir) — Magadha's First Capital and Its Giant Stone Wall
 era: prachin
 kab: { start: -600, end: -460, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bimbisara", "Ajatashatru", "Udayin", "Jarasandha", "Gautama Buddha", "Mahavira", "Mahakashyapa"]
 kahan: ["Rajgir", "Gridhrakuta (Vulture's Peak)", "Venuvana", "Saptaparni Cave", "Pataliputra", "Nalanda"]
 saar: "Ringed by five hills, Rajagriha, known today as Rajgir, was the first capital of the Magadha empire. The Haryanka kings Bimbisara and Ajatashatru ruled from here, and both the Buddha and Mahavira spent long periods in the city. A mortarless stone wall, the 'Cyclopean Wall', which runs for about 40 kilometres along the hilltops, is believed to predate the Mauryan period. In the fifth century BCE the capital moved to Pataliputra, but Rajgir remained a major Buddhist and Jain pilgrimage centre."
+description: "Rajgir (Rajagriha), ringed by five hills, was Magadha's first capital under Bimbisara and Ajatashatru. The Buddha and Mahavira both spent long periods there."
+seoTitle: "Rajgir (Rajagriha): Magadha's First Capital"
 tags: ["magadh", "rajgir", "bimbisara", "ajatashatru", "buddha", "bihar"]
 series: { id: vaidik-se-magadh, order: 20 }
 sources:

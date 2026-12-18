@@ -3,9 +3,13 @@ title: "The Satnami Revolt (1672) — The Peasants of Narnaul against the Mughal
 era: madhyakaal
 kab: { start: 1672 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Birbhan", "Aurangzeb", "Saqi Mustaid Khan", "Jagjivandas", "Guru Ghasidas"]
 kahan: ["Narnaul", "Bairat", "Delhi", "Mahendragarh district, Haryana", "Mewat"]
 saar: "In 1672 peasants, artisans and labourers of the Satnami sect around Narnaul (in present-day Haryana) rose against Mughal authority. Beginning with a quarrel with a Mughal foot soldier in a field, the struggle spread so far that the Satnamis seized Narnaul and set up their own administration. Aurangzeb crushed it by sending a large army with artillery, and thousands of Satnamis were killed. Historians regard it mainly as a peasant revolt in which religious and social identity were also involved."
+description: "In 1672 Satnami peasants and artisans around Narnaul rose against the Mughals and seized the town. Aurangzeb's large army crushed the revolt."
+seoTitle: "Satnami Revolt (1672): Narnaul Peasants vs the Mughals"
 tags: ["mughal", "aurangzeb", "satnami", "peasant-revolt", "narnaul", "haryana"]
 series: { id: mughal-shikhar-aur-patan, order: 21 }
 sources:

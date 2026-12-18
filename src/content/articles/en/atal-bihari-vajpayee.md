@@ -4,6 +4,8 @@ seoTitle: "Atal Bihari Vajpayee (1924–2018): PM and Poet"
 era: adhunik
 kab: { start: 1924, end: 2018, month: 12, day: 25, label: "1924–2018" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Atal Bihari Vajpayee", "Krishna Bihari Vajpayee", "Syama Prasad Mookerjee", "L. K. Advani", "Nawaz Sharif", "Pervez Musharraf", "Pranab Mukherjee"]
 kahan: ["Gwalior", "Kanpur", "Balrampur", "Lucknow", "New Delhi", "Lahore", "Agra", "United Nations (New York)"]
 saar: "Born in Gwalior on 25 December 1924, Atal Bihari Vajpayee was among the founding members of the Bharatiya Jana Sangh and in 1980 became the first president of the Bharatiya Janata Party. He was Prime Minister for 13 days in 1996 and again from 1998 to 2004; his tenure saw the Pokhran nuclear tests, the historic Lahore bus journey of February 1999, the Kargil War and the Golden Quadrilateral highway project. A powerful orator and poet, Vajpayee received the Bharat Ratna in 2015; he died in Delhi on 16 August 2018."

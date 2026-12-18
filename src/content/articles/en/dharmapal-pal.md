@@ -3,9 +3,13 @@ title: "Dharmapala of the Palas — Gopala's Election, the End of Matsyanyaya an
 era: madhyakaal
 kab: { start: 770, end: 821, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gopala", "Dharmapala", "Devapala", "Rannadevi", "Indrayudha", "Chakrayudha", "Vatsaraja", "Dhruva", "Nagabhata II", "Govinda III", "Taranatha"]
 kahan: ["Gauda", "Varendra", "Magadha", "Kannauj", "Munger", "Vikramashila", "Somapura (Paharpur)"]
 saar: "In the middle of the eighth century Bengal was long sunk in 'matsyanyaya' — a disorder like big fish swallowing small ones — which ended when Gopala was chosen king. His son Dharmapala (c. 770/781–821) made the Pala kingdom a major power of northern India, placed his protégé Chakrayudha on the throne of Kannauj and held a grand assembly there. Despite several defeats by the Pratiharas and Rashtrakutas he kept his kingdom safe and built great monasteries such as Vikramashila and Somapura."
+description: "In mid-8th-century Bengal, Gopala ended matsyanyaya by election; his son Dharmapala made the Palas a north Indian power and installed his own king at Kannauj."
+seoTitle: "Dharmapala of the Pala Dynasty: Rise and Kannauj"
 tags: ["pala-dynasty", "dharmapala", "gopala", "matsyanyaya", "kannauj", "bengal"]
 series: { id: harsh-se-tarain, order: 12 }
 sources:

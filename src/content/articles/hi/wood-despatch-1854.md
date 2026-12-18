@@ -1,11 +1,15 @@
 ---
 title: वुड का घोषणापत्र (1854) — भारत में आधुनिक शिक्षा-व्यवस्था और पहले विश्वविद्यालय
+seoTitle: "वुड का घोषणापत्र 1854: सिफ़ारिशें और 1857 के विश्वविद्यालय"
 era: adhunik
 kab: { start: 1854, end: 1857, month: 7, day: 19 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [चार्ल्स वुड, लॉर्ड डलहौज़ी, बंकिमचंद्र चट्टोपाध्याय, जदुनाथ बोस]
 kahan: [कलकत्ता, बंबई, मद्रास, लंदन]
 saar: 19 जुलाई 1854 को बोर्ड ऑफ़ कंट्रोल के अध्यक्ष चार्ल्स वुड ने गवर्नर-जनरल डलहौज़ी को एक लंबा शिक्षा-पत्र भेजा, जिसे 'वुड्स डिस्पैच' या वुड का घोषणापत्र कहा जाता है। इसमें प्राथमिक से विश्वविद्यालय तक एक जुड़ी हुई शिक्षा-व्यवस्था, हर प्रांत में शिक्षा विभाग, निजी स्कूलों को अनुदान, स्त्री-शिक्षा और शिक्षक-प्रशिक्षण की सिफ़ारिश की गई। इसी के आधार पर 1857 में कलकत्ता, बंबई और मद्रास में लंदन विश्वविद्यालय के नमूने पर भारत के पहले आधुनिक विश्वविद्यालय बने। इस व्यवस्था ने नए शिक्षित मध्यवर्ग को जन्म दिया, हालाँकि यह मुख्यतः शहरी और अंग्रेज़ी-केंद्रित रही।
+description: "वुड का घोषणापत्र (19 जुलाई 1854): प्राथमिक से विश्वविद्यालय तक शिक्षा की योजना, जिससे 1857 में कलकत्ता, बंबई और मद्रास विश्वविद्यालय बने।"
 tags: [company-raj, shiksha, vishwavidyalaya, wood-despatch, calcutta-university, dalhousie]
 series: { id: company-raj, order: 44 }
 sources:
@@ -17,6 +21,9 @@ sources:
     url: https://en.wikipedia.org/wiki/University_of_Mumbai
   - title: "University of Madras — Wikipedia"
     url: https://en.wikipedia.org/wiki/University_of_Madras
+  - title: "Wood's Despatch 1854: Recommendations and Significance — Digitally Learn"
+    url: https://digitallylearn.com/history/woods-despatch-1854/
+  - title: "Syed Nurullah and J. P. Naik, A History of Education in India (During the British Period) (Macmillan, 1943)"
 image:
   src: /images/lekh/wood-despatch-1854.webp
   alt: "चार्ल्स वुड का अधूरा तैल-चित्र: भूरे पृष्ठभूमि पर घुँघराले बालों और गलमुच्छों वाले युवा वुड दाईं ओर देख रहे हैं, ऊँचे काले कॉलर वाला कोट पहने, एक हाथ आगे टिकाए हुए; तस्वीर के दोनों ओर उसी चित्र का धुँधला विस्तार है"

@@ -3,9 +3,13 @@ title: राजराज चोल प्रथम — विजय अभि�
 era: madhyakaal
 kab: { start: 985, end: 1014 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [राजराज चोल प्रथम, सुंदर चोल, कुंदवै, आदित्य करिकाल, उत्तम चोल, राजेंद्र चोल प्रथम, नंबियांडार नंबी, सत्याश्रय]
 kahan: [तंजावुर, कांदलूर शालै, अनुराधापुर, पोलोन्नरुवा, वेंगी, नागपट्टिनम, मालदीव]
 saar: अरुलमोऴि वर्मन के नाम से जन्मे राजराज चोल प्रथम ने 985 से 1014 ई. तक शासन किया और चोल राज्य को दक्षिण भारत की सबसे बड़ी शक्ति बना दिया। उन्होंने चेर और पांड्य राज्यों, श्रीलंका के उत्तरी भाग और मालदीव तक अपना प्रभाव फैलाया तथा वेंगी के पूर्वी चालुक्यों से वैवाहिक संबंध जोड़े। लगभग 1000 ई. में उन्होंने भूमि का व्यापक सर्वेक्षण कराकर कर-व्यवस्था और प्रशासन को नए सिरे से संगठित किया। 1010 में पूरा हुआ तंजावुर का बृहदीश्वर मंदिर उनकी सबसे प्रसिद्ध विरासत है।
+description: "राजराज चोल प्रथम (985–1014 ई.): चेर, पांड्य और श्रीलंका की विजय, लगभग 1000 ई. का भूमि सर्वेक्षण और तंजावुर का भव्य बृहदीश्वर मंदिर।"
+seoTitle: "राजराज चोल प्रथम: विजय, भूमि सर्वेक्षण, बृहदीश्वर"
 tags: [chola, rajaraja, thanjavur, tamilnadu, navy, srilanka, administration]
 series: { id: dakshin-ke-rajvansh, order: 9 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur
   - title: "Chudamani Vihara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chudamani_Vihara
+  - title: "Great Living Chola Temples — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/250
 image:
   src: /images/lekh/rajaraja-chol.webp
   alt: "तंजावुर के बृहदीश्वर मंदिर का 11वीं सदी का भित्तिचित्र, जिसमें दो आकृतियाँ हैं; परंपरागत रूप से इन्हें राजराज चोल और उनके गुरु करुवूर देवर माना जाता है"

@@ -4,9 +4,12 @@ seoTitle: "Bakhtiyar Khilji: Bihar-Bengal Campaigns"
 era: madhyakaal
 kab: { start: 1193, end: 1206, circa: true, label: "c. 1193–1206 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad bin Bakhtiyar Khalji", "Lakshmana Sena", "Muhammad of Ghor", "Qutb-ud-din Aibak", "Ali Mardan Khalji", "Minhaj-i-Siraj", "Dharmasvamin"]
 kahan: ["Odantapuri (Bihar Sharif)", "Nalanda", "Vikramashila", "Nadia (Navadvipa)", "Lakhnauti (Gauda)", "Devkot"]
 saar: "In the late 12th century, the Ghurid commander Muhammad bin Bakhtiyar Khalji raided Bihar and, around 1204, suddenly seized the Sena capital Nadia and set up his rule at Lakhnauti. It was during these campaigns that Buddhist mahaviharas such as Odantapuri, Vikramashila and Nalanda were ruined — though historians debate how directly he was involved in the destruction of Nalanda."
+description: "Muhammad bin Bakhtiyar Khalji raided Bihar in the late 12th century and took Nadia around 1204. See what sources say on Odantapuri, Vikramashila and Nalanda."
 tags: ["bakhtiyar-khilji", "bihar", "bengal", "buddhism", "nalanda", "delhi-sultanate"]
 series: { id: dilli-saltanat-ki-kahani, order: 4 }
 sources:

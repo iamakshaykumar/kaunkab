@@ -3,9 +3,12 @@ title: Jama Masjid, Delhi — Shah Jahan's 'World-Reflecting' Mosque
 era: madhyakaal
 kab: { start: 1650, end: 1656 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shah Jahan", "Sadullah Khan", "Fazil Khan", "Syed Abdul Ghafoor Shah Bukhari", "Aurangzeb"]
 kahan: ["Shahjahanabad", "Old Delhi", "Bhojla Pahari", "Red Fort", "Lahore"]
 saar: "The Jama Masjid, whose real name is Masjid-i-Jahan-Numa, was built by the Mughal emperor Shah Jahan in his new capital, Shahjahanabad. Its foundation was laid in 1650 and it was completed in 1656, at a cost of about one million rupees. Built of red sandstone and white marble, its courtyard can hold thousands of worshippers at once. After 1857 the British confiscated it, and it was returned to the Muslims in 1862."
+description: "Shah Jahan laid the foundation of Delhi's Jama Masjid (Masjid-i-Jahan-Numa) in 1650; it was completed in 1656, in red sandstone and white marble."
 tags: ["mughal", "shahjahan", "delhi", "mosque", "architecture", "shahjahanabad"]
 series: { id: mughal-shikhar-aur-patan, order: 17 }
 sources:

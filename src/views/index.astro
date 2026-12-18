@@ -9,7 +9,7 @@ import Ornament from '../components/Ornament.astro';
 import { byPublishedDesc, getArticles, getSeriesArticles, getSeriesList, slugOf } from '../lib/content';
 import { formatYear } from '../lib/dates';
 import { langFromUrl, localize, pick, ui } from '../i18n';
-import { findImage } from '../lib/images';
+import { findImage, smallSrcset } from '../lib/images';
 import { totalVideoSeconds } from '../lib/videos';
 import { ERAS, eraRangeLabel } from '../lib/eras';
 import { storyPool } from '../lib/storyPool';
@@ -18,7 +18,7 @@ const t = ui(lang);
 const tr = pick(lang);
 const L = (p: string) => localize(p, lang);
 const P = lang === 'en' ? '/en' : '';
-import { LICENSE, ORG_ALT_NAMES, ORG_NAME, organization, siteBase, websiteId } from '../lib/seo';
+import { LICENSE, ORG_ALT_NAMES, ORG_NAME, organization, personNode, siteBase, websiteId } from '../lib/seo';
 
 const heroImg = findImage('hero');
 const articles = await getArticles(lang);
@@ -50,6 +50,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     organization(site),
+    personNode('Akshay Kumar', site),
     {
       '@type': 'WebSite',
       '@id': websiteId(site, lang),
@@ -125,7 +126,7 @@ const jsonLd = {
             {tr("आज की कहानी", "Story of the day")}
           </p>
           <a class="st-media" href={pick0.h} data-st-link tabindex="-1" aria-hidden="true">
-            <img src={pick0.i} alt="" width="640" height="360" data-st-img />
+            <img src={pick0.i} alt={pick0.t} width="640" height="360" data-st-img />
             <span class="st-year" data-st-year>{pick0.y}</span>
           </a>
           <div class="st-body">
@@ -212,7 +213,7 @@ const jsonLd = {
           {seriesList.slice(0, 6).map(({ s, id, img, items }) => (
             <a class="series-card" href={L(`/series/${id}/`)}>
               <div class="s-media">
-                {img && <img src={img} alt="" width="1200" height="675" loading="lazy" decoding="async" />}
+                {img && <img src={img} srcset={smallSrcset(img, 1200)} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px" alt="" width="1200" height="675" loading="lazy" decoding="async" />}
                 <span class="parts">{items.length} {tr("भाग", "parts")}</span>
               </div>
               <div class="s-body">
@@ -268,6 +269,7 @@ const jsonLd = {
     const play = q<HTMLButtonElement>('[data-st-play]');
     if (p) {
       q<HTMLImageElement>('[data-st-img]').src = p.i;
+      q<HTMLImageElement>('[data-st-img]').alt = p.t;
       q('[data-st-year]').textContent = p.y;
       const era = q('[data-st-era]');
       era.className = `st-era era-${p.e}`;

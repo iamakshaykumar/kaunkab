@@ -4,9 +4,12 @@ seoTitle: "APJ Abdul Kalam (1931–2015): The Missile Man"
 era: adhunik
 kab: { start: 1931, end: 2015, month: 10, day: 15, label: "1931–2015" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["A. P. J. Abdul Kalam", "Vikram Sarabhai", "Satish Dhawan", "V. S. Arunachalam", "R. Venkataraman", "Atal Bihari Vajpayee", "Lakshmi Sahgal", "K. R. Narayanan"]
 kahan: ["Rameswaram", "Tiruchirappalli", "Madras", "Thumba", "Sriharikota", "Hyderabad", "Pokhran", "Rashtrapati Bhavan", "Shillong"]
 saar: "Born on 15 October 1931 into a humble family in Rameswaram, Avul Pakir Jainulabdeen Abdul Kalam led ISRO's project for SLV-3, India's first indigenous satellite launch vehicle, which put the Rohini satellite into orbit on 18 July 1980. His work at DRDO on missiles such as Agni and Prithvi earned him the name 'Missile Man'. He was President of India from 2002 to 2007 and died on 27 July 2015 while addressing students in Shillong."
+description: "A. P. J. Abdul Kalam (1931 to 2015), born in Rameswaram, led the SLV-3 project at ISRO and served as India's President from 2002 to 2007. Read his life story."
 tags: ["apj-abdul-kalam", "president", "isro", "drdo", "missile", "space", "science", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 25 }
 sources:

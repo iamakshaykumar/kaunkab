@@ -3,9 +3,12 @@ title: "The Battle of Palkhed — How Bajirao Trapped the Nizam"
 era: madhyakaal
 kab: { start: 1728, month: 2, day: 25 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Peshwa Bajirao I", "Nizam-ul-Mulk Asaf Jah I", "Chhatrapati Shahu", "Sambhaji II (Kolhapur)", "Malharrao Holkar", "Ranoji Shinde", "Iwaz Khan"]
 kahan: ["Palkhed", "Aurangabad", "Pune", "Khandesh", "Burhanpur", "Gujarat", "Mungi-Shevgaon"]
 saar: "In 1727–28 Nizam-ul-Mulk of Hyderabad backed Sambhaji II of Kolhapur instead of Chhatrapati Shahu and stopped paying chauth to the Marathas. Instead of a head-on clash, Peshwa Bajirao I used fast cavalry to ravage the Nizam's territories and then trapped him near Palkhed, west of Aurangabad, in country cut off from water and supplies. In the Treaty of Mungi-Shevgaon of 6 March 1728 the Nizam accepted Shahu as the sole Maratha king and recognised the Maratha right to chauth and sardeshmukhi in the Deccan. The campaign is regarded as a classic example of military mobility."
+description: "The Battle of Palkhed (25 February 1728): Peshwa Bajirao I used fast cavalry to trap Nizam-ul-Mulk and force the Treaty of Mungi-Shevgaon."
 tags: ["maratha", "bajirao", "nizam", "palkhed", "deccan", "maharashtra", "battle"]
 series: { id: maratha-shakti, order: 27 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Treaty_of_Mungi-Shevgaon
   - title: "Asaf Jah I — Wikipedia"
     url: https://en.wikipedia.org/wiki/Asaf_Jah_I
+  - title: "James Grant Duff, A History of the Mahrattas, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/historyofmahratt01duff
 image:
   src: /images/lekh/palkhed-ka-yuddh.webp
   alt: "A line map of Maharashtra showing, with orange arrows, the 1727–28 movements of Bajirao I and, with green arrows, those of Nizam-ul-Mulk; places such as Pune, Jalna, Washim, Bharuch, Betawad, Aurangabad and Palkhed are marked with red dots"

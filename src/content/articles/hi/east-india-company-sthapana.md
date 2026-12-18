@@ -1,11 +1,15 @@
 ---
 title: ईस्ट इंडिया कंपनी की स्थापना — लंदन के व्यापारियों से एक साम्राज्य तक
+seoTitle: "ईस्ट इंडिया कंपनी की स्थापना (1600): चार्टर, पहली यात्रा"
 era: madhyakaal
 kab: { start: 1600, month: 12, day: 31 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [महारानी एलिज़ाबेथ प्रथम, सर थॉमस स्मिथ, जेम्स लैंकेस्टर, विलियम हॉकिन्स, सर थॉमस रो, जहाँगीर]
 kahan: [लंदन, बांटम (जावा), आचे (सुमात्रा), सूरत, आगरा]
 saar: 31 दिसंबर 1600 को इंग्लैंड की महारानी एलिज़ाबेथ प्रथम ने लंदन के व्यापारियों की एक कंपनी को पूर्वी देशों से व्यापार का शाही चार्टर दिया, जो आगे चलकर ईस्ट इंडिया कंपनी के नाम से जानी गई। चार्टर ने कंपनी को केप ऑफ़ गुड होप के पूर्व में अंग्रेज़ी व्यापार का 15 वर्ष का एकाधिकार दिया। कंपनी की पहली यात्राएँ मसालों के लिए इंडोनेशिया गईं, पर जल्द ही भारत का कपड़ा व्यापार उसका केंद्र बन गया। एक व्यापारिक संस्था के रूप में शुरू हुई यह कंपनी लगभग ढाई सौ वर्ष में भारत के बड़े भाग की शासक बन गई और 1874 में भंग हुई।
+description: "31 दिसंबर 1600 को एलिज़ाबेथ प्रथम के चार्टर से बनी ईस्ट इंडिया कंपनी: पहली यात्राएँ, व्यापार से शासन तक का सफ़र और 1874 में उसका अंत।"
 tags: [east-india-company, angrez, vyapar, company-raj, london, charter]
 series: { id: company-raj, order: 2 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/James_Lancaster
   - title: "Thomas Smythe — Wikipedia"
     url: https://en.wikipedia.org/wiki/Thomas_Smythe
+  - title: "Charter granted to the East India Company, December 31, 1600 — HISTORY"
+    url: https://www.history.com/this-day-in-history/charter-granted-to-the-east-india-company
+  - title: "English East India Company (EIC) — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/english-east-india-company-eic
 image:
   src: /images/lekh/east-india-company-sthapana.webp
   alt: "काष्ठ-चित्र (वुडकट): पूरे पाल फैलाए और क्रॉस वाले झंडे लहराता लकड़ी का तीन मस्तूलों वाला जहाज़ — जेम्स लैंकेस्टर का 'रेड ड्रैगन'"

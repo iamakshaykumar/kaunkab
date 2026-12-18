@@ -3,9 +3,13 @@ title: "Rani Padmini and Jayasi's 'Padmavat' (1540) — History and Legend"
 era: madhyakaal
 kab: { start: 1540, end: 1589, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Malik Muhammad Jayasi", "Rani Padmini", "Ratansen", "Alauddin Khalji", "Gora-Badal", "Hemratan", "James Tod", "Amir Khusrau"]
 kahan: ["Chittorgarh", "Jais (Amethi)", "Singhal Dvipa", "Delhi", "Arakan"]
 saar: "The famous story of Rani Padmini first appears in 'Padmavat', the Awadhi epic of the Sufi poet Malik Muhammad Jayasi, written around 1540 — more than two hundred years after the siege of Chittor in 1303. Alauddin Khalji and Ratan Singh, king of Chittor, are historical figures, but contemporary writers do not mention Padmini, so most historians regard her as a literary character. After Jayasi the story was retold again and again in new forms in Rajasthani, Persian, Bengali and English works and became a symbol of Rajput valour and national feeling. This article explains the poem, its changing forms and its relationship with history."
+description: "Rani Padmini's story first appears in Jayasi's Padmavat (c. 1540), over 200 years after Alauddin's 1303 siege of Chittor. Where history ends and legend begins."
+seoTitle: "Rani Padmini and Padmavat (1540): History or Legend?"
 tags: ["padmavat", "jayasi", "padmini", "chittorgarh", "awadhi", "legend", "sufi-literature"]
 series: { id: kshetriya-shaktiyan, order: 27 }
 sources:
@@ -15,6 +19,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Rani_Padmini
   - title: "Malik Muhammad Jayasi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Malik_Muhammad_Jayasi
+  - title: "Tracing the Many Lives of Rani Padmavati through Oral Narratives — Confluence: Journal of Indian Dynamics and Cultural Studies (CJIDS)"
+    url: https://cjids.in/volume-iii-2019/tracing-the-many-lives-of-rani-padmavati-through-oral-narratives/tracing-the-many-lives-of-rani-padmavati-through-oral-narratives/
+  - title: "Hazariprasad Dwivedi, Jayasi and His Padmavat (1956) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.429816
+  - title: "Mahomed Kasim Ferishta, History of the Rise of the Mahomedan Power in India (trans. J. Briggs) — Internet Archive"
+    url: https://archive.org/details/history-of-the-rise-of-the-mahomedan-power-in-india-vol.-1
 image:
   src: /images/lekh/padmavat-aur-rani-padmini.webp
   alt: "A miniature of about 1765, 'Princess Padmavati': a woman in a yellow dress and jewellery sitting at a window, with bottles and plates of fruit in niches behind her and a red floral border all round"

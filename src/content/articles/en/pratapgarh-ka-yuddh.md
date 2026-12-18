@@ -4,9 +4,12 @@ seoTitle: "Battle of Pratapgarh (1659): Shivaji, Afzal Khan"
 era: madhyakaal
 kab: { start: 1659, month: 11, day: 10 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shivaji", "Afzal Khan", "Ali Adil Shah II", "Netaji Palkar", "Kanhoji Jedhe"]
 kahan: ["Pratapgarh (Satara, Maharashtra)", "Javali", "Bijapur", "Panhala", "Kolhapur"]
 saar: "On 10 November 1659 Shivaji met Afzal Khan, the commander of Bijapur, below the Pratapgarh fort, and Afzal Khan was killed. Immediately afterwards the Maratha army defeated the Adilshahi army in the forests of Javali. This victory established Shivaji as a major power of the Deccan."
+description: "On 10 November 1659, below Pratapgarh fort, Shivaji killed Bijapur's commander Afzal Khan. The Javali victory made Shivaji a major Deccan power."
 tags: ["maratha", "shivaji", "bijapur", "adilshahi", "war", "fort"]
 series: { id: maratha-shakti, order: 4 }
 sources:

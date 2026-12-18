@@ -4,10 +4,12 @@ seoTitle: "India-Sri Lanka Accord (1987) and the IPKF"
 era: adhunik
 kab: { start: 1987, end: 1990, month: 7, day: 29, label: "29 July 1987 – 24 March 1990" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajiv Gandhi", "J. R. Jayewardene", "Ranasinghe Premadasa", "Velupillai Prabhakaran", "Lt Gen Depinder Singh", "Lt Gen A. S. Kalkat", "Major Ramaswamy Parameswaran", "V. P. Singh"]
 kahan: ["Sri Lanka", "Colombo", "Jaffna", "Trincomalee", "Palaly", "Northern and Eastern Provinces"]
 saar: "On 29 July 1987 in Colombo, Prime Minister Rajiv Gandhi and Sri Lankan President J. R. Jayewardene signed the India-Sri Lanka Accord, which aimed to find a political solution to Sri Lanka's ethnic conflict by getting Tamil militant groups to lay down their arms. The Indian Peace Keeping Force (IPKF) sent under it soon had to fight a war against the LTTE. In about two and a half years 1,165 Indian soldiers were killed, and the force returned in March 1990."
-description: "The India-Sri Lanka Accord (29 July 1987) and the Indian Peace Keeping Force (IPKF): Operation Poomalai, Operation Pawan, the war with the LTTE and the 1990 withdrawal."
+description: "The India-Sri Lanka Accord (29 July 1987) and the IPKF: Operation Poomalai, Operation Pawan, the war with the LTTE and the withdrawal completed in March 1990."
 tags: ["ipkf", "peacekeeping", "sri-lanka", "ltte", "rajiv-gandhi", "indian-army", "foreign-policy", "independent-india", "1987"]
 series: { id: badalta-bharat, order: 26 }
 sources:
@@ -17,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Indo-Sri_Lanka_Accord
   - title: "Ramaswamy Parameswaran — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ramaswamy_Parameswaran
+  - title: "Brig. S. P. Sinha, Unmasking of Prabhakaran — Indian Defence Review (via SATP)"
+    url: https://www.satp.org/satporgtp/publication/idr/vol_17(2)/sp_sinha.htm
 image:
   src: /images/lekh/ipkf-sri-lanka-1987.webp
   alt: "The Indian Peace Keeping Force memorial in Colombo (Sri Lanka): a wreath in tricolour shades before a white statue of a soldier, Indian Army officers saluting and soldiers sounding bugles (1 December 2015)"

@@ -3,9 +3,12 @@ title: "Peshwa Bajirao I (1720–1740)"
 era: madhyakaal
 kab: { start: 1720, end: 1740, month: 4, day: 17 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Peshwa Bajirao I", "Chhatrapati Shahu", "Nizam-ul-Mulk", "Chhatrasal", "Chimaji Appa", "Mastani", "Muhammad Shah"]
 kahan: ["Pune", "Palkhed", "Bundelkhand", "Malwa", "Delhi", "Bhopal", "Vasai", "Raverkhedi"]
 saar: "Becoming Peshwa in 1720 at the age of twenty, Bajirao I took Maratha power from the Deccan to North India with a swift cavalry style of warfare. In 1728 he surrounded the Nizam at Palkhed and forced him to a treaty, in 1737 he raided up to the outskirts of Delhi, and in 1738 he gained control of Malwa."
+description: "Peshwa Bajirao I (1720 to 1740) took Maratha power to North India with fast cavalry. He forced the Nizam to terms at Palkhed in 1728 and raided Delhi in 1737."
 tags: ["maratha", "peshwa", "bajirao", "nizam", "malwa", "battle"]
 series: { id: maratha-shakti, order: 25 }
 sources:

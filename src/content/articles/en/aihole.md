@@ -4,9 +4,12 @@ seoTitle: "Aihole: Cradle of Indian Temple Architecture"
 era: prachin
 kab: { start: 634, label: "634–635 CE (Ravikirti's Aihole inscription)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pulakeshin II", "Ravikirti", "Harshavardhana", "Chalukyas of Badami"]
 kahan: ["Aihole (Bagalkot district, Karnataka)", "Malaprabha river", "Badami", "Pattadakal"]
 saar: "Aihole, on the banks of the Malaprabha river in Karnataka, has more than 120 stone and cave temples, where new styles of temple building were tried out in the Chalukya period. Here, on the wall of the Meguti Jain temple, is Ravikirti's Sanskrit inscription of 634–635 CE, which praises Pulakeshin II."
+description: "Aihole in Karnataka has over 120 Chalukya-era temples where new styles were tried out; the Meguti temple carries Ravikirti's inscription of 634 to 635 CE."
 tags: ["chalukya", "karnataka", "architecture", "temple", "inscription", "south-india", "jainism"]
 series: { id: prachin-dakshin-bharat, order: 25 }
 sources:

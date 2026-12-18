@@ -3,9 +3,13 @@ title: Bodhidharma — The Monk Who Went from South India to China, and the Stor
 era: prachin
 kab: { start: 470, end: 540, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bodhidharma", "Huike", "Emperor Wu of Liang", "Yang Xuanzhi", "Tanlin", "Daoxuan"]
 kahan: ["South India", "Kanchipuram", "Luoyang", "Shaolin Monastery", "Mount Song", "Japan"]
 saar: "Bodhidharma was an Indian (or Central Asian) Buddhist monk of the 5th–6th century, regarded in China as the first patriarch of Chan (in Japan, Zen) Buddhism. The oldest Chinese sources say very little about him; one calls him 'Persian' and another the third son of a South Indian king. Famous stories such as the dialogue with Emperor Wu, nine years of meditation facing a wall, and Shaolin kung fu were added centuries later. Even so, in East Asia he is among the greatest symbols of meditation and perseverance."
+description: "Bodhidharma, a 5th-6th century monk, is seen as the first teacher of Chan (Zen). See what the oldest Chinese sources say and how much of the legend is history."
+seoTitle: "Bodhidharma: Legend, History and the Origins of Zen"
 tags: ["buddhism", "zen", "chan", "china", "japan", "south-india"]
 series: { id: prachin-gyan-aur-kala, order: 23 }
 sources:

@@ -3,9 +3,12 @@ title: Doordarshan — From the 1959 Experiment to National TV
 era: adhunik
 kab: { start: 1959 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dr. Rajendra Prasad", "Indira Gandhi", "Pratima Puri", "Vikram Sarabhai", "Ramanand Sagar", "B. R. Chopra"]
 kahan: ["Delhi", "Akashvani Bhavan", "Bombay", "Amritsar", "Kheda", "New Delhi"]
 saar: "On 15 September 1959 an experiment in television began in Delhi with a small transmitter and a makeshift studio, inaugurated by President Rajendra Prasad. At first it was part of All India Radio and showed programmes on education and community development; a daily service began in 1965, and on 1 April 1976 Doordarshan separated from All India Radio. In 1982 colour broadcasting and national telecasts via satellite began, and in the 1980s serials such as 'Hum Log', 'Ramayan' and 'Mahabharat' brought the whole country together in front of the TV. Since 1997 it has been part of Prasar Bharati."
+description: "On 15 September 1959, President Rajendra Prasad inaugurated an experimental television service in Delhi; daily broadcasts began in 1965. History of Doordarshan."
 tags: ["doordarshan", "media", "television", "new-india", "delhi", "modern"]
 series: { id: naye-bharat-ka-nirman, order: 30 }
 sources:

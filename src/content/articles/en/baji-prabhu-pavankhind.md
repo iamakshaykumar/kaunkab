@@ -4,9 +4,12 @@ seoTitle: "Baji Prabhu and the Battle of Pavan Khind (1660)"
 era: madhyakaal
 kab: { start: 1660, month: 7, day: 13 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Baji Prabhu Deshpande", "Fulaji Prabhu Deshpande", "Chhatrapati Shivaji Maharaj", "Siddi Jauhar", "Siddi Masud", "Fazl Khan", "Shiva Kashid", "Ali Adil Shah II"]
 kahan: ["Panhala (Kolhapur)", "Ghodkhind / Pavan Khind", "Vishalgad", "Bijapur"]
 saar: "In 1660 the Bijapur general Siddi Jauhar besieged Shivaji in Panhala fort. On a rainy night Shivaji broke through the siege and set out for Vishalgad. To hold back the pursuing Adil Shahi army, Baji Prabhu Deshpande took a stand in a narrow pass called Ghodkhind and died fighting until Shivaji had safely reached his destination. This pass later came to be called Pavan Khind."
+description: "In 1660 Siddi Jauhar besieged Shivaji at Panhala. Baji Prabhu Deshpande held the Adil Shahi army at Pavan Khind so Shivaji could reach Vishalgad."
 tags: ["maratha", "shivaji", "adil-shahi", "bijapur", "maharashtra", "battle"]
 series: { id: maratha-shakti, order: 5 }
 sources:

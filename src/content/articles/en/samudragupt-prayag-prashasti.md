@@ -1,14 +1,16 @@
 ---
 title: "Samudragupta and the Prayag Prashasti — The Story of Two Empires on One Pillar"
-seoTitle: "Prayag Prashasti: Samudragupta's Allahabad Pillar Inscription"
+seoTitle: "Prayag Prashasti: Samudragupta's Allahabad Pillar"
 era: prachin
 kab: { start: 335, end: 375, circa: true, label: "c. 335–375 CE (reign of Samudragupta; dates disputed)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Samudragupta", "Harishena", "Chandragupta I", "Kumaradevi", "Ashoka", "James Prinsep"]
 kahan: ["Fort of Prayagraj (Allahabad)", "Kaushambi", "Aryavarta", "Dakshinapatha"]
 saar: "The Prayag Prashasti (Allahabad Pillar inscription) belongs to the Gupta emperor Samudragupta (c. 335–375 CE); his court poet Harishena composed it in Sanskrit and had it engraved on an ancient pillar of Ashoka that stands in the fort of Prayagraj. The inscription is the most important source for Samudragupta's campaigns, his policies and the political map of India in his time."
-description: "The Prayag Prashasti (Allahabad Pillar inscription) praises the Gupta emperor Samudragupta; his court poet Harishena wrote it in Sanskrit on an Ashokan pillar."
+description: "In the Prayag Prashasti the court poet Harishena praises the Gupta emperor Samudragupta in Sanskrit; it is engraved on an Ashokan pillar in Prayagraj fort."
 tags: ["gupta", "inscription", "prashasti", "samudragupta", "prayagraj", "sanskrit"]
 series: { id: maurya-se-gupta, order: 23 }
 sources:

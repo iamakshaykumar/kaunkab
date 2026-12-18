@@ -3,9 +3,13 @@ title: "The Western Ganga Dynasty — The Kings of Talakad and the Legacy of Gom
 era: prachin
 kab: { start: 350, end: 1004, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Konganivarma Madhava", "Durvinita", "Sripurusha", "Shivamara II", "Butuga II", "Marasimha II", "Chavundaraya", "Rajaraja Chola I"]
 kahan: ["Gangavadi", "Kolar", "Talakad", "Shravanabelagola", "Takkolam", "Kaveri River"]
 saar: "The Western Ganga dynasty ruled the 'Gangavadi' region of southern Karnataka from about 350 to 1004 CE, first from Kolar and then from Talakad on the bank of the Kaveri. At times they fought the Pallavas, at times they were allies of the Chalukyas of Badami and of the Rashtrakutas, and they played a decisive role against the Cholas in the Battle of Takkolam in 949 CE. The Ganga kings gave special patronage to Jainism; their minister Chavundaraya had the colossal image of Gommateshwara (Bahubali) made at Shravanabelagola. Around 1004 CE the Cholas conquered Talakad and ended the dynasty's rule."
+description: "The Western Ganga dynasty (c. 350-1004 CE): kings of Kolar and Talakad, Jain patronage, the 949 CE battle of Takkolam and Chavundaraya's Gommateshwara statue."
+seoTitle: "Western Ganga Dynasty: Talakad Kings, Gommateshwara"
 tags: ["ganga", "gangavadi", "talakad", "karnataka", "jainism", "shravanabelagola", "ancient-south-india"]
 series: { id: prachin-dakshin-bharat, order: 17 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Talakadu
   - title: "Gommateshwara statue — Wikipedia"
     url: https://en.wikipedia.org/wiki/Gommateshwara_statue
+  - title: "M. V. Krishna Rao, The Gangas of Talkad (1936) — Internet Archive"
+    url: https://archive.org/details/dli.csl.7205
+  - title: "B. Lewis Rice, Mysore and Coorg from the Inscriptions (1909) — Internet Archive"
+    url: https://archive.org/details/dli.ministry.04588
 image:
   src: /images/lekh/pashchimi-ganga-vansh.webp
   alt: "The colossal standing image of Gommateshwara (Bahubali) at Shravanabelagola, with creepers carved on its legs and arms; behind it scaffolding for the ritual bathing, and devotees below"

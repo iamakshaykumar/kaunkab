@@ -4,6 +4,8 @@ seoTitle: "Lord Ripon and Local Self-Government (1882)"
 era: adhunik
 kab: { start: 1882, month: 5, day: 18, label: "18 May 1882" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Ripon", "Lord Mayo", "William Gladstone", "Surendranath Banerjee"]
 kahan: ["Calcutta", "Simla", "British India"]
 saar: "On 18 May 1882 the government of Viceroy Lord Ripon issued a resolution on local self-government, which called for local boards at the district and taluka level, a majority of non-official members on them, elections wherever possible, and less government control. Ripon saw it as a means of 'political and popular education' for Indians. In 1883–85 local board and municipal laws followed in several provinces, and Ripon came to be called the 'father of local self-government in India'."

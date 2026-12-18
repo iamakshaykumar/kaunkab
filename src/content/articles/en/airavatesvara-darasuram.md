@@ -3,9 +3,13 @@ title: "Airavatesvara Temple, Darasuram — Rajaraja II's Chariot of Stone"
 era: madhyakaal
 kab: { start: 1150, end: 1166, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajaraja II", "Kulottunga III", "Sekkizhar", "The 63 Nayanars"]
 kahan: ["Darasuram", "Kumbakonam", "Thanjavur district, Tamil Nadu", "Gangaikondacholapuram"]
 saar: "The Airavatesvara temple is a Shiva temple at Darasuram near Kumbakonam in Tamil Nadu, built in the mid-12th century by the Chola king Rajaraja II (reigned c. 1146–1173). It is smaller than the vast temples of Thanjavur and Gangaikondacholapuram, but is famous for its fine sculpture, its chariot-shaped mandapa and its 'singing steps'. The stories of the 63 Nayanar Shaiva saints are carved on its walls. In 2004 it was added to the UNESCO World Heritage list as part of the 'Great Living Chola Temples' group."
+seoTitle: "Airavatesvara Temple, Darasuram: History and Architecture"
+description: "Airavatesvara Temple at Darasuram, a 12th-century Chola Shiva temple of Rajaraja II: its stone chariot hall, Nayanar carvings and UNESCO World Heritage status."
 tags: ["chola", "temple", "darasuram", "kumbakonam", "tamilnadu", "unesco", "architecture", "shaiva"]
 series: { id: mandir-sthapatya, order: 19 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Rajaraja_II
   - title: "Great Living Chola Temples — Wikipedia"
     url: https://en.wikipedia.org/wiki/Great_Living_Chola_Temples
+  - title: "Great Living Chola Temples — Archaeological Survey of India"
+    url: https://asi.nic.in/pages/WorldHeritageCholaTemples
 image:
   src: /images/lekh/airavatesvara-darasuram.webp
   alt: "The inner courtyard of the Airavatesvara temple at Darasuram: the carved vimana on the right, a small shrine in the middle, a pillared cloister on the left and a carved pillar in the foreground"

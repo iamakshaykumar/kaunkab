@@ -3,9 +3,13 @@ title: R. K. Laxman — India Speaking Through the Silence of the 'Common Man'
 era: adhunik
 kab: { start: 1921, end: 2015, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["R. K. Laxman", "R. K. Narayan", "Bal Thackeray", "Kamala Laxman"]
 kahan: ["Mysore", "Mumbai (Bombay)", "Pune", "Worli Sea Face (Mumbai)"]
 saar: "Born in Mysore in 1921, R. K. Laxman is regarded as India's most famous cartoonist. The 'Common Man' of his daily cartoon 'You Said It', which ran in 'The Times of India' for about fifty years — an ordinary man in a dhoti and checked coat, silently watching everything — became the witness of independent India's politics and everyday troubles. He created Asian Paints' mascot 'Gattu' and illustrated the stories of his elder brother R. K. Narayan. He received the Padma Vibhushan and the Ramon Magsaysay Award, and died in Pune in 2015."
+description: "R. K. Laxman (born 1921, Mysore), India's most famous cartoonist, drew the 'Common Man' of 'You Said It' in The Times of India for about fifty years."
+seoTitle: "R. K. Laxman: The Common Man and the Cartoonist's Life"
 tags: ["art", "cartoon", "journalism", "mumbai", "mysore", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 34 }
 sources:

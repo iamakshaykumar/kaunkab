@@ -3,9 +3,12 @@ title: "Rani Didda — The Powerful Ruler of Kashmir"
 era: madhyakaal
 kab: { start: 958, end: 1003, label: "958–1003 CE (regent from 958, independent ruler 980–1003)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Didda", "Kshemagupta", "Simharaja", "Abhimanyu II", "Nandigupta", "Tribhuvanagupta", "Bhimagupta", "Tunga", "Samgramaraja", "Kalhana"]
 kahan: ["Kashmir", "Srinagar", "Lohara (Poonch region)"]
 saar: "Didda, the daughter of King Simharaja of Lohara, became the queen of King Kshemagupta of Kashmir. After her husband's death in 958 CE she ruled first in the name of her son and then of three grandsons, and from 980 to 1003 CE she herself ruled Kashmir. Kalhana's Rajatarangini shows her as a ruthless but skilful politician."
+description: "After her husband Kshemagupta died in 958 CE, Queen Didda ruled Kashmir in her son's and grandsons' names, then in her own right from 980 to 1003 CE."
 tags: ["kashmir", "queen", "rajatarangini", "lohara-dynasty", "woman-ruler"]
 series: { id: harsh-se-tarain, order: 19 }
 sources:

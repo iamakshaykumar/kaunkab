@@ -4,9 +4,12 @@ seoTitle: "Chalukyas of Kalyani: Vikramaditya VI"
 era: madhyakaal
 kab: { start: 973, end: 1189, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tailapa II", "Someshvara I", "Vikramaditya VI", "Bilhana", "Vijnaneshvara", "Someshvara III", "Bijjala Kalachuri"]
 kahan: ["Kalyani (today's Basavakalyan, Karnataka)", "Manyakheta", "Vengi", "Lakkundi", "Itagi"]
 saar: "In 973 CE Tailapa II displaced the Rashtrakutas and re-established Chalukya power in the western Deccan, with its capital later becoming Kalyani. The kingdom was at its peak under Vikramaditya VI (1076–1126); at his court the Kashmiri poet Bilhana wrote the 'Vikramankadevacharita' and the jurist Vijnaneshvara wrote the 'Mitakshara'. Around 1189 the kingdom split among the Hoysala, Yadava and Kakatiya powers."
+description: "In 973 CE Taila II ousted the Rashtrakutas and founded the Kalyani Chalukyas. Under Vikramaditya VI (1076-1126) Bilhana and the Mitakshara flourished."
 tags: ["chalukya-dynasty", "deccan", "karnataka", "literature", "law", "temple"]
 series: { id: dakshin-ke-rajvansh, order: 8 }
 sources:

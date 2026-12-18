@@ -3,9 +3,12 @@ title: "The Battle of Saraighat and Lachit Borphukan"
 era: madhyakaal
 kab: { start: 1671, month: 3 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lachit Borphukan", "Raja Ram Singh I", "Udayaditya Singha", "Atan Buragohain", "Munawwar Khan"]
 kahan: ["Saraighat (Guwahati)", "Brahmaputra river", "Alaboi", "Kaliabor"]
 saar: "In March 1671, at Saraighat on the Brahmaputra river near Guwahati, the Ahom army under the commander Lachit Borphukan defeated the Mughal army that had come under Raja Ram Singh of Amber. This victory, resting on knowledge of the river's geography and naval skill, saved Assam from coming under Mughal control at that time."
+description: "In March 1671 at Saraighat near Guwahati, the Ahom commander Lachit Borphukan defeated Ram Singh's Mughal army, saving Assam from Mughal rule."
 tags: ["ahom", "assam", "north-east", "war", "navy", "mughal-empire"]
 series: { id: kshetriya-shaktiyan, order: 39 }
 sources:

@@ -3,9 +3,12 @@ title: "Sindhudurg and Shivaji's Navy — Guarding Swarajya at Sea"
 era: madhyakaal
 kab: { start: 1664, end: 1667 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shivaji", "Hiroji Indulkar", "Maynak Bhandari", "Daulat Khan", "The Siddis of Janjira", "Kanhoji Angre"]
 kahan: ["Sindhudurg", "Malvan", "Kalyan", "Vijaydurg", "Khanderi", "Janjira", "The Konkan coast"]
 saar: "In the mid-seventeenth century Shivaji realised that swarajya was incomplete without the defence of the Konkan coast, because the sea was dominated by the Siddis of Janjira, the Portuguese, the English and the Dutch. From the late 1650s he built up his own navy, and between 1664 and 1667 he had the sea fort of Sindhudurg built on an island near Malvan. The fort became a major base of the Maratha navy. In 2025 Sindhudurg was inscribed on the UNESCO World Heritage List as part of the 'Maratha Military Landscapes'."
+description: "Shivaji built a navy from the late 1650s to guard the Konkan coast and raised Sindhudurg near Malvan in 1664-67; it became a UNESCO World Heritage Site in 2025."
 tags: ["maratha", "shivaji", "navy", "fort", "sindhudurg", "konkan", "unesco", "maharashtra"]
 series: { id: maratha-shakti, order: 6 }
 sources:

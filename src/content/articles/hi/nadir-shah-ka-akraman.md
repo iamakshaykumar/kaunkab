@@ -3,11 +3,14 @@ title: नादिर शाह का आक्रमण और करना�
 era: madhyakaal
 kab: { start: 1739, month: 2, day: 24 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [नादिर शाह, मुहम्मद शाह, सआदत ख़ान, ख़ान-ए-दौरान, निज़ाम-उल-मुल्क]
 kahan: [करनाल, दिल्ली, लाहौर, काबुल]
 saar: 24 फ़रवरी 1739 को ईरान के शासक नादिर शाह ने करनाल में मुग़ल बादशाह मुहम्मद शाह की विशाल सेना को तीन घंटे से भी कम समय में हरा दिया। इसके बाद दिल्ली में हुए क़त्ल-ए-आम और मयूर सिंहासन व कोहिनूर की लूट ने मुग़ल साम्राज्य की कमज़ोरी पूरी दुनिया के सामने खोल दी।
+description: "24 फ़रवरी 1739 को नादिर शाह ने करनाल में मुहम्मद शाह की मुग़ल सेना को तीन घंटे से कम में हराया। दिल्ली में क़त्ल-ए-आम और मयूर सिंहासन व कोहिनूर की लूट हुई।"
 tags: [mughal-samrajya, videshi-akraman, dilli, iran, yuddh]
-series: { id: mughal-shikhar-aur-patan, order: 31 }
+series: { id: mughal-shikhar-aur-patan, order: 32 }
 sources:
   - title: "Battle of Karnal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Karnal

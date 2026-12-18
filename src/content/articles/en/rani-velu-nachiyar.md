@@ -3,9 +3,12 @@ title: "Rani Velu Nachiyar — The Heroine of Sivaganga"
 era: adhunik
 kab: { start: 1780, circa: true, label: "c. 1780 (recapture of Sivaganga)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Velu Nachiyar", "Muthu Vaduganatha Thevar", "Hyder Ali", "Marudu Brothers", "Kuyili", "Thandavarayan Pillai", "Vellachi"]
 kahan: ["Sivaganga (Tamil Nadu)", "Ramanathapuram", "Kalaiyarkoil", "Virupakshi (near Dindigul)"]
 saar: "Velu Nachiyar, princess of Ramanathapuram and queen of Sivaganga, prepared for about eight years in exile after her husband's death and the loss of her kingdom in 1772. With the help of Hyder Ali and the Marudu brothers she won back Sivaganga around 1780. In Tamil memory she is counted among the earliest queens to fight the British."
+description: "Rani Velu Nachiyar prepared for eight years in exile after losing Sivaganga in 1772, then won it back around 1780 with Hyder Ali's help."
 tags: ["heroine", "tamil-nadu", "british-rule", "east-india-company", "resistance"]
 series: { id: company-raj, order: 17 }
 sources:

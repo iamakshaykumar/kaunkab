@@ -3,6 +3,8 @@ title: "Satyendra Nath Bose and Bose-Einstein Statistics"
 era: adhunik
 kab: { start: 1924, label: "1924 (lifetime 1894–1974)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Satyendra Nath Bose", "Albert Einstein", "Meghnad Saha", "Max Planck", "Paul Dirac", "Marie Curie", "Louis de Broglie"]
 kahan: ["Calcutta", "Dhaka", "Berlin", "Paris", "Santiniketan"]
 saar: "In 1924 Satyendra Nath Bose, a young physicist at Dhaka University, derived Planck's radiation law by counting particles of light in a new statistical way and sent his paper directly to Albert Einstein. Einstein translated it into German, had it published, and extended the idea to atoms. This gave rise to 'Bose-Einstein statistics', and in Bose's honour a whole class of particles is called 'bosons'."

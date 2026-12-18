@@ -3,10 +3,13 @@ title: "Gama Pehalwan — 'Rustam-e-Zaman' and the London Bout of 1910"
 era: adhunik
 kab: { start: 1878, end: 1960, month: 5, day: 22, label: "22 May 1878 – 23 May 1960" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gama Pehalwan", "Imam Baksh", "Raheem Bakhsh Sultaniwala", "Stanislaus Zbyszko", "Benjamin Roller", "The Maharaja of Datia", "The Maharaja of Patiala"]
 kahan: ["Jabbowal", "Amritsar", "Datia", "London", "Allahabad", "Patiala", "Lahore"]
 saar: "Born into a Kashmiri Muslim family of wrestlers in Amritsar district, Ghulam Mohammad Baksh Butt, known to the world as 'The Great Gama', is among the most famous names in Indian wrestling. At the 1910 'John Bull' World Championship in London, after a draw of nearly three hours against Stanislaus Zbyszko of Poland, Gama was declared the winner when Zbyszko failed to return for the rematch. He later defeated Raheem Bakhsh Sultaniwala to win the title 'Rustam-e-Hind', and in 1928 in Patiala he beat Zbyszko in under a minute. After Partition he lived in Lahore, where he died on 23 May 1960."
-description: "The story of Gama Pehalwan: training in Datia, the 1910 London bout, the contests with Zbyszko, the Rustam-e-Hind title and the days of Partition."
+seoTitle: "Gama Pehalwan: Rustam-e-Zaman, 1910 London Bout"
+description: "Ghulam Muhammad Baksh Butt, 'The Great Gama', is a towering name in Indian wrestling. Read of the 1910 London bout, the Zbyszko contests and Rustam-e-Zaman."
 tags: ["gama-pehalwan", "wrestling", "pehlwani", "sport", "punjab", "lahore", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 11 }
 sources:

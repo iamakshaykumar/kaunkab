@@ -3,6 +3,8 @@ title: "Jayaprakash Narayan and 'Total Revolution'"
 era: adhunik
 kab: { start: 1974, end: 1975, month: 6, day: 5, label: "1974–75 (call for Total Revolution: 5 June 1974)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jayaprakash Narayan", "Prabhavati Devi", "Indira Gandhi", "Abdul Ghafoor", "Lalu Prasad Yadav", "Nanaji Deshmukh", "Morarji Desai", "Ramdhari Singh 'Dinkar'"]
 kahan: ["Sitab Diara", "Patna", "Gandhi Maidan", "Ahmedabad", "Ramlila Maidan, Delhi", "Bihar"]
 saar: "Freedom fighter and socialist leader Jayaprakash Narayan (JP) took over the leadership of the Bihar student movement in 1974 and, on 5 June 1974, called for 'Total Revolution' (Sampoorna Kranti) from Patna's Gandhi Maidan. Begun against corruption, inflation and unemployment, the movement soon became the national centre of opposition to the Indira Gandhi government. The Emergency was imposed in June 1975 and JP was arrested; in 1977 the Janata Party, formed under his inspiration, established the first non-Congress government at the Centre."

@@ -3,9 +3,13 @@ title: "Madras and Fort St. George — From a Coastal Strip to a Metropolis"
 era: madhyakaal
 kab: { start: 1639, month: 8, day: 22 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Francis Day", "Andrew Cogan", "Damarla Venkatadri Nayaka", "Streynsham Master", "Elihu Yale", "Robert Clive"]
 kahan: ["Madras (Chennai)", "Fort St. George", "Armagaon", "Chandragiri", "George Town"]
 saar: "On 22 August 1639 Francis Day and Andrew Cogan of the English East India Company obtained a strip of land near Madraspatnam on the Coromandel coast from Damarla Venkatadri, a local Nayaka under Vijayanagara. Fort St. George, built here, was the first English fort in India, and the city of Madras grew up around it. In 1746–49 it was also held by the French. It still houses the Tamil Nadu Legislative Assembly and Secretariat, and 'Madras Day' is celebrated on 22 August."
+description: "On 22 August 1639 Francis Day and Cogan of the Company got land at Madraspatnam on the Coromandel coast. Fort St George rose there and Madras grew big."
+seoTitle: "Madras and Fort St George: Founding in 1639"
 tags: ["chennai", "madras", "east-india-company", "fort", "tamil-nadu", "company-raj"]
 series: { id: company-raj, order: 5 }
 sources:

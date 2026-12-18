@@ -3,9 +3,13 @@ title: "Pradhan Mantri Jan Dhan Yojana — The Drive to Bring a Bank Account to 
 era: adhunik
 kab: { start: 2014, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narendra Modi", "Arun Jaitley", "Reserve Bank of India", "Public and private banks", "Bank Mitras (business correspondents)"]
 kahan: ["New Delhi", "Villages and towns of India"]
 saar: "The Pradhan Mantri Jan Dhan Yojana was announced on 15 August 2014 and launched on 28 August 2014. Its aim was to bring at least one bank account to every household — a zero-balance account with a RuPay debit card, accident insurance and an overdraft facility. According to government figures, more than 56 crore accounts had been opened by August 2025, over half of them held by women. Critics questioned the dormant and low-balance accounts, but these accounts are seen as playing a major role in Direct Benefit Transfer (DBT)."
+description: "PM Jan Dhan Yojana began on 28 August 2014 to give every household a bank account. Over 56 crore accounts were opened by August 2025; read benefits and limits."
+seoTitle: "PM Jan Dhan Yojana (2014): Accounts, Benefits, Data"
 tags: ["economy", "banking", "government-scheme", "2014"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 29 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "When Did the Non-Cooperation Movement Start? (1920–1922)"
 era: adhunik
 kab: { start: 1920, end: 1922, month: 8, day: 1 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Mahatma Gandhi", "Maulana Mohammad Ali", "Maulana Shaukat Ali", "Chittaranjan Das", "Motilal Nehru", "Lala Lajpat Rai"]
 kahan: ["Calcutta", "Nagpur", "Chauri Chaura (Gorakhpur)", "Bardoli"]

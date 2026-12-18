@@ -4,6 +4,8 @@ seoTitle: "Bhaskaracharya and the Lilavati (1150 CE)"
 era: madhyakaal
 kab: { start: 1150, label: "Composition of the Siddhanta Shiromani, 1150 CE" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhaskaracharya (Bhaskara II)", "Maheshvara", "Lilavati", "Changadeva", "Faizi", "Henry Thomas Colebrooke"]
 kahan: ["Vijjadavida", "Ujjain", "Patan (near Chalisgaon, Maharashtra)"]
 saar: "Bhaskaracharya, or Bhaskara II (c. 1114–1185), is regarded as the greatest mathematician-astronomer of medieval India. Head of the observatory at Ujjain, he completed the 'Siddhanta Shiromani' in 1150 CE at the age of 36; it has four parts — Lilavati (arithmetic), Bijaganita (algebra), Grahaganita and Goladhyaya. Solving difficult indeterminate equations with the 'chakravala method' and the idea of the instantaneous motion of planets are among his great achievements; the Lilavati remained a mathematics textbook in India for centuries."

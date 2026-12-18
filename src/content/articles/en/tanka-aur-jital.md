@@ -3,9 +3,12 @@ title: The Tanka and the Jital — Coins of the Delhi Sultanate
 era: madhyakaal
 kab: { start: 1210, end: 1526, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Iltutmish", "Alauddin Khalji", "Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Ziauddin Barani", "Sher Shah Suri"]
 kahan: ["Delhi", "Tughlaqabad", "Kabul", "Nashik (INHCRF Coin Museum)"]
 saar: "In the Delhi Sultanate the silver tanka was the large unit and the jital of billon (a silver-copper alloy) the small coin. In Iltutmish's time a silver tanka of about 11 grams, with the jital alongside it, became established, with one tanka generally reckoned equal to 48 jitals. Alauddin Khalji fixed market prices in jitals, and Muhammad bin Tughlaq made a failed experiment with token coins of copper and brass. The word 'taka' still lives on in Hindi idioms and in the name of Bangladesh's currency."
+description: "The Delhi Sultanate's silver tanka and billon jital: under Iltutmish the tanka of about 11 grams became standard, and one tanka was generally worth 48 jitals."
 tags: ["sikke", "delhisultanate", "iltutmish", "alauddinkhilji", "muhammadbintughlaq", "arthvyavastha"]
 series: { id: dilli-saltanat-ki-kahani, order: 8 }
 sources:

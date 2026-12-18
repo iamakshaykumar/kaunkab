@@ -1,14 +1,17 @@
 ---
 title: Humayun's Tomb — The Beginning of Mughal Garden-Tombs
-seoTitle: "Humayun's Tomb: First Mughal Garden-Tomb"
 era: madhyakaal
 kab: { start: 1565, end: 1572, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Humayun", "Bega Begum (Haji Begum)", "Mirak Mirza Ghiyas", "Sayyid Muhammad", "Akbar"]
 kahan: ["Nizamuddin", "Delhi"]
 saar: Humayun's Tomb, built near the Yamuna in Delhi, is the first major garden-tomb of the Indian subcontinent. Built between about 1565 and 1572 to a plan by the Persian architect Mirak Mirza Ghiyas, it set the course of Mughal architecture all the way to the Taj Mahal; in 1993 it became a UNESCO World Heritage Site.
+description: "Delhi's Humayun's Tomb (c. 1565–72) is the subcontinent's first major garden-tomb. Designed by Mirak Mirza Ghiyas, it led toward the Taj; World Heritage 1993."
+seoTitle: "Humayun's Tomb: First Mughal Garden-Tomb"
 tags: ["mughal-empire", "humayun", "architecture", "delhi", "world-heritage"]
-series: { id: mughal-samrajya-ka-uday, order: 10 }
+series: { id: mughal-samrajya-ka-uday, order: 11 }
 sources:
   - title: "Humayun's Tomb — Wikipedia"
     url: https://en.wikipedia.org/wiki/Humayun%27s_Tomb

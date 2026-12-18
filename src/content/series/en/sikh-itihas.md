@@ -4,7 +4,7 @@ description: "From Guru Nanak to Guru Tegh Bahadur, the Khalsa, Banda Singh, Mah
 order: 15
 ---
 
-Four centuries of Sikh history, from the birth of Guru Nanak in 1469 to the founding of the Singh Sabha in Amritsar in 1873, are told in this series. Its sixteen parts move from a community of disciples to a political power in Punjab, and then to the reform movements that followed British annexation.
+Four centuries of Sikh history, from the birth of Guru Nanak in 1469 to the founding of the Singh Sabha in Amritsar in 1873, are told in this series. The series moves from a community of disciples to a political power in Punjab, and then to the reform movements that followed British annexation.
 
 The opening parts follow the ten Gurus. [Guru Nanak](/en/lekh/guru-nanak-dev/) taught devotion to one God and the equality of all people; Guru Angad developed the Gurmukhi script and the langar; Guru Amar Das and Guru Ram Das built the centres at Goindwal and Ramdaspur, later Amritsar. [Guru Arjan Dev](/en/lekh/guru-arjan-dev/) compiled the Adi Granth and was executed in 1606. Guru Hargobind's doctrine of miri-piri and the Akal Takht marked a new emphasis on temporal authority, and Guru Tegh Bahadur was executed in Delhi in 1675.
 

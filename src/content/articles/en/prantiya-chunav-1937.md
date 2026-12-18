@@ -4,9 +4,12 @@ seoTitle: "1937 Provincial Elections in British India"
 era: adhunik
 kab: { start: 1937, end: 1939, label: "1937–1939" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jawaharlal Nehru", "C. Rajagopalachari", "Govind Ballabh Pant", "B. G. Kher", "Sri Krishna Sinha", "Dr. Khan Sahib", "Gopinath Bordoloi", "A. K. Fazlul Huq", "Sikandar Hayat Khan", "Muhammad Ali Jinnah", "Lord Linlithgow"]
 kahan: ["Madras", "Bombay", "United Provinces", "Bihar", "Central Provinces", "Orissa", "North-West Frontier Province", "Assam", "Bengal", "Punjab"]
 saar: "Under the Government of India Act 1935, elected governments in the provinces got greater powers from 1 April 1937. In the elections of January–February 1937 the Congress won a big victory and from July 1937 formed ministries in eight provinces. In protest against India being drawn into the Second World War without being consulted, these ministries resigned in October–November 1939."
+description: "Congress won the 1937 provincial elections and formed ministries in eight provinces. It resigned in 1939 over India being drawn into the Second World War."
 tags: ["government-of-india-act-1935", "election", "provincial-autonomy", "congress", "muslim-league", "freedom-struggle", "constitution"]
 series: { id: azadi-ki-raah, order: 22 }
 sources:

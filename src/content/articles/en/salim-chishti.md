@@ -3,9 +3,13 @@ title: "Shaikh Salim Chishti — The Sufi Saint of Sikri and the Birth of Jahang
 era: madhyakaal
 kab: { start: 1478, end: 1572 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shaikh Salim Chishti", "Akbar", "Jahangir (Salim)", "Mariam-uz-Zamani", "Baba Farid", "Qutbuddin Khan Koka", "Islam Khan Chishti"]
 kahan: ["Sikri", "Fatehpur Sikri", "Agra", "Delhi", "Ajmer"]
 saar: "Shaikh Salim Chishti (1478–1572) was a Sufi saint of the Chishti order, believed to be a descendant of Baba Farid, who lived on the Sikri ridge near Agra. Akbar came to him longing for a son, and the son born at Sikri in 1569 was named Salim in the saint's honour; he later became Jahangir. In gratitude Akbar made Sikri his capital and built the saint's white marble tomb in the courtyard of the Jama Masjid. People still tie threads of prayer on its screens today."
+description: "Shaikh Salim Chishti (1478-1572) was the Sufi saint of Sikri. Jahangir was born there in 1569, and Akbar built the saint's white marble tomb."
+seoTitle: "Shaikh Salim Chishti (1478-1572) of Sikri and Jahangir"
 tags: ["sufi", "chishti", "mughal", "akbar", "jahangir", "fatehpur-sikri", "uttar-pradesh"]
 series: { id: bhakti-aur-sufi, order: 33 }
 sources:

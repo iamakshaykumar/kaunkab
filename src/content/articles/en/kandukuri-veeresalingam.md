@@ -3,9 +3,13 @@ title: Kandukuri Veeresalingam — The Fight for Widow Remarriage in Andhra
 era: adhunik
 kab: { start: 1848, end: 1919, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kandukuri Veeresalingam", "Rajyalakshmi (Bapamma)", "Paida Ramakrishnayya", "Keshab Chandra Sen", "Ishwar Chandra Vidyasagar"]
 kahan: ["Rajamahendravaram (Rajahmundry)", "Dowlaiswaram", "Korangi", "Madras", "Visakhapatnam"]
 saar: "Kandukuri Veeresalingam (1848–1919) was one of Andhra's greatest social reformers and is called the 'father of the Telugu Renaissance'. On 11 December 1881 he arranged the first widow remarriage at his home in Rajahmundry and, despite fierce social boycott, went on to arrange dozens of such marriages. He opened schools for girls' education, brought out the journal 'Vivekavardhini' and wrote 'Rajasekhara Charitramu', regarded as the first Telugu novel. For his contribution to Telugu prose he was called 'Gadya Tikkana'."
+description: "Kandukuri Veeresalingam (1848-1919), Andhra reformer, held the first widow remarriage at Rajahmundry in 1881 and wrote the first Telugu novel."
+seoTitle: "Kandukuri Veeresalingam: Widow Remarriage in Andhra"
 tags: ["samajsudhar", "andhra", "telugu", "vidhvavivah", "shiksha", "brahmosamaj"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 19 }
 sources:

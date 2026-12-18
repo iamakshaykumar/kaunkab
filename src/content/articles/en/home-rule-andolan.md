@@ -3,9 +3,12 @@ title: The Home Rule Movement (1916)
 era: adhunik
 kab: { start: 1916, end: 1918 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bal Gangadhar Tilak", "Annie Besant", "George Arundale", "B. P. Wadia", "Joseph Baptista", "Muhammad Ali Jinnah"]
 kahan: ["Belgaum", "Madras (Adyar)", "Poona", "Ooty (Ootacamund)"]
 saar: In 1916 Bal Gangadhar Tilak and Annie Besant formed separate Home Rule Leagues and turned the demand for self-government for India within the British Empire into a mass movement. The slogan 'Swaraj is my birthright' rang out in this period.
+description: "In 1916 Tilak and Annie Besant founded separate Home Rule Leagues, turning the demand for self-government within the Empire into a mass movement."
 tags: ["freedom-struggle", "tilak", "annie-besant", "congress", "swaraj"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 56 }
 sources:

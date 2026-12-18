@@ -3,10 +3,13 @@ title: "Ustad Bismillah Khan — The Banaras Maestro Who Brought the Shehnai to 
 era: adhunik
 kab: { start: 1916, end: 2006, month: 3, day: 21, label: "21 March 1916 – 21 August 2006" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bismillah Khan", "Paigambar Bux Khan", "Rasool Bux Khan", "Jawaharlal Nehru", "Satyajit Ray", "Goutam Ghose"]
 kahan: ["Dumraon", "Varanasi", "Calcutta", "Red Fort, Delhi", "Edinburgh"]
 saar: "Born in Dumraon in Bihar, Qamaruddin, who later became known as Ustad Bismillah Khan, carried the shehnai — once confined to weddings and temples — to the great stage of classical music. The 1937 Calcutta music conference brought him recognition, and on the morning of independence, 15 August 1947, he played the shehnai at Delhi's Red Fort. His deep attachment to the Ganga and Banaras kept him away from the glamour of foreign lands, yet after the 1966 Edinburgh Festival he was heard all over the world. He received the Bharat Ratna in 2001, and national mourning was declared on his death on 21 August 2006."
-description: "The story of Ustad Bismillah Khan: from Dumraon to Banaras, the shehnai at the Red Fort in 1947, Ganga-Jamuni culture and the Bharat Ratna."
+seoTitle: "Ustad Bismillah Khan: Life, Shehnai and Bharat Ratna"
+description: "Born in Dumraon, Ustad Bismillah Khan took the shehnai from weddings and temples to the classical stage. The 1937 Calcutta conference made his name."
 tags: ["bismillah-khan", "shehnai", "music", "varanasi", "hindustani-classical-music", "bharat-ratna", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 27 }
 sources:

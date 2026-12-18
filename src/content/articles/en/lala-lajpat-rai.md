@@ -3,9 +3,12 @@ title: "Lala Lajpat Rai — 'Punjab Kesari'"
 era: adhunik
 kab: { start: 1865, end: 1928, month: 1, day: 28 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lala Lajpat Rai", "Mahatma Hansraj", "Bal Gangadhar Tilak", "Bipin Chandra Pal", "Sardar Ajit Singh", "John Morley", "James A. Scott", "Bhagat Singh"]
 kahan: ["Dhudike (Moga, Punjab)", "Hisar", "Lahore", "Mandalay (Burma)", "New York", "Calcutta"]
 saar: "Born on 28 January 1865 at Dhudike in Punjab, Lala Lajpat Rai was an Arya Samaj worker, lawyer, writer and a member of the extremist trio 'Lal-Bal-Pal'. In 1907 he was sent to Mandalay without trial, in 1920 he became president of the Congress special session, and after being beaten with batons on 30 October 1928 while protesting against the Simon Commission, he died on 17 November 1928."
+description: "Lala Lajpat Rai (1865-1928), Arya Samaj worker and one of Lal-Bal-Pal, died in 1928 of injuries from a police lathi charge at an anti-Simon Commission protest."
 tags: ["freedom-struggle", "lal-bal-pal", "extremists", "arya-samaj", "punjab", "simon-commission"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 27 }
 sources:

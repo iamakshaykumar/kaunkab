@@ -3,9 +3,13 @@ title: "Motilal Nehru — From the Height of the Bar to the Road to Swaraj"
 era: adhunik
 kab: { start: 1861, end: 1931 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Motilal Nehru", "Jawaharlal Nehru", "Nandlal Nehru", "Swarup Rani", "Chittaranjan Das", "Mahatma Gandhi"]
 kahan: ["Agra", "Khetri", "Kanpur", "Allahabad", "Anand Bhavan, Allahabad", "Lucknow"]
 saar: "Born in 1861, Motilal Nehru was one of the most successful lawyers of Allahabad, and in 1900 he bought Anand Bhavan. After Jallianwala Bagh he threw himself fully into the movement, became Congress president in 1919 and 1928, and during the Non-Cooperation Movement gave up his practice and went to jail. With Chittaranjan Das he founded the Swaraj Party, led the opposition in the Central Legislative Assembly, and chaired the committee that prepared the Nehru Report of 1928. He died in Lucknow on 6 February 1931."
+description: "Motilal Nehru (1861-1931): Allahabad's top lawyer turned Swaraj Party co-founder, Congress president in 1919 and 1928, and chair of the Nehru Report committee."
+seoTitle: "Motilal Nehru (1861-1931): Swaraj Party, Nehru Report"
 tags: ["motilal-nehru", "congress", "swaraj-party", "nehru-report", "freedom-movement", "prayagraj"]
 series: { id: aazadi-ke-nayak, order: 1 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Nehru_Report
   - title: "Swaraj Party — Wikipedia"
     url: https://en.wikipedia.org/wiki/Swaraj_Party
+  - title: "All Parties Conference 1928: Report of the Committee to determine the principles of the constitution for India (Nehru Report) — Internet Archive"
+    url: https://archive.org/details/dli.ministry.27585
 image:
   src: /images/lekh/motilal-nehru.webp
   alt: "A black-and-white photograph of about 1920: Motilal Nehru, with a thick, upturned moustache, seated in a chair wearing a striped coat, waistcoat and tie"

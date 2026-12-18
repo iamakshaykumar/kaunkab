@@ -3,10 +3,12 @@ title: "Aruna Asaf Ali and the Gowalia Tank Maidan (1942)"
 era: adhunik
 kab: { start: 1942, month: 8, day: 9, label: "9 August 1942 (life 1909–1996)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aruna Asaf Ali", "Asaf Ali", "Mahatma Gandhi", "Ram Manohar Lohia", "Jayaprakash Narayan", "Achyut Patwardhan"]
 kahan: ["Kalka (today Haryana)", "Gowalia Tank Maidan (today August Kranti Maidan), Bombay", "Delhi", "Tihar Jail"]
 saar: "On the morning of 9 August 1942, when almost all the senior Congress leaders including Gandhi had been arrested, 33-year-old Aruna Asaf Ali hoisted the tricolour at Bombay's Gowalia Tank Maidan and sounded the bugle of the Quit India Movement. After this she stayed underground for nearly four years, keeping the movement going. After independence she became Delhi's first Mayor, and in 1997 she was posthumously awarded the Bharat Ratna."
-description: "How Aruna Asaf Ali hoisted the tricolour at Gowalia Tank Maidan on 9 August 1942, her underground struggle, and her journey to Delhi's first Mayor and the Bharat Ratna."
+description: "How Aruna Asaf Ali hoisted the tricolour at Gowalia Tank Maidan on 9 August 1942, her underground years and her path to Delhi's first Mayor and Bharat Ratna."
 tags: ["aruna-asaf-ali", "quit-india-movement", "freedom-struggle", "women-freedom-fighters", "august-kranti-maidan", "bharat-ratna"]
 series: { id: aazadi-ke-nayak, order: 29 }
 sources:
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Quit_India_Movement
   - title: "August Kranti Maidan — Wikipedia"
     url: https://en.wikipedia.org/wiki/August_Kranti_Maidan
+  - title: "Mumbai's Historic Maidans (August Kranti Maidan) — Live History India"
+    url: https://www.livehistoryindia.com/story/religious-places-/mumbais-historic-maidans
 image:
   src: /images/lekh/aruna-asaf-ali.webp
   alt: "Black-and-white photograph of Aruna Asaf Ali from the 1940s — a light dupatta over her head, loose curly hair and a serious, determined face"

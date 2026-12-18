@@ -1,12 +1,14 @@
 ---
 title: "Malik Ambar — From Slave to Architect of the Deccan"
-seoTitle: "Malik Ambar: From Slave to Deccan Statesman"
 era: madhyakaal
 kab: { start: 1548, end: 1626, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Malik Ambar", "Chengiz Khan (Peshwa of Ahmednagar)", "Murtaza Nizam Shah II", "Jahangir", "Shahaji Bhosale", "Fateh Khan"]
 kahan: ["Harar (Ethiopia)", "Ahmednagar", "Junnar", "Khadki (Aurangabad/Chhatrapati Sambhajinagar)", "Bhatvadi", "Khuldabad"]
 saar: "Born in Ethiopia and sold as a slave several times, Malik Ambar revived the scattered Ahmednagar Sultanate after 1600. Guerrilla warfare with Maratha horsemen, land revenue reforms and the founding of the city of Khadki (today's Chhatrapati Sambhajinagar) are his major achievements."
+description: "Born in Ethiopia and sold as a slave, Malik Ambar rebuilt the Ahmadnagar Sultanate after 1600. Guerrilla war, revenue reform and founding Khadki are his legacy."
 tags: ["deccan", "ahmadnagar", "nizamshahi", "guerrilla-warfare", "maratha", "mughal-empire"]
 series: { id: kshetriya-shaktiyan, order: 32 }
 sources:

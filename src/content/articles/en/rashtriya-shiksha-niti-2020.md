@@ -3,9 +3,13 @@ title: "National Education Policy 2020 — A New Blueprint for Education after 3
 era: adhunik
 kab: { start: 2020, month: 7, day: 29 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["K. Kasturirangan", "T. S. R. Subramanian", "Prakash Javadekar", "Narendra Modi", "Amit Khare"]
 kahan: ["New Delhi", "India"]
 saar: "On 29 July 2020 the Union Cabinet approved the National Education Policy 2020, which replaced the education policy of 1986. Based on the draft of a committee chaired by K. Kasturirangan, the policy changed the school structure from 10+2 to 5+3+3+4, stressed teaching in the mother tongue up to Class 5, and opened the way to a four-year degree with multiple entry and exit points in higher education. Some states also raised objections to it over language policy and Centre-state relations."
+description: "The National Education Policy, approved 29 July 2020, replaced the 1986 policy. It set a 5+3+3+4 school structure and multiple exits in higher education."
+seoTitle: "National Education Policy 2020: Key Features and Changes"
 tags: ["shiksha", "nep-2020", "education-policy", "kasturirangan", "ikkisvi-sadi"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 47 }
 sources:

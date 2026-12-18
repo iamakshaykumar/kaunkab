@@ -3,9 +3,13 @@ title: "The Palaeolithic Age — Attirampakkam, Hunsgi, Isampur and India's Firs
 era: prachin
 kab: { start: -1500000, end: -10000, circa: true, label: "From about 1.5 million years ago (the oldest tools at Attirampakkam) to about 10,000 BCE" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Robert Bruce Foote", "William King", "Shanti Pappu", "K. Paddayya", "Michael Petraglia", "H. D. Sankalia"]
 kahan: ["Attirampakkam", "Pallavaram", "Hunsgi Valley, Karnataka", "Isampur", "Soan Valley", "Nevasa", "Bhimbetka"]
 saar: "The Palaeolithic is the longest period in India's history, when humans and their ancestors lived by hunting and gathering and made tools of stone. Hand-axes found at Attirampakkam in Tamil Nadu have been dated to about 1.5 million years ago, among the oldest evidence of human presence in India. The Hunsgi Valley and the Isampur quarry in Karnataka show where and how these people chose stone and shaped their tools. The story begins in 1863 with the discovery of a hand-axe at Pallavaram."
+description: "The Palaeolithic is India's longest period. Attirampakkam (Tamil Nadu) hand-axes, about 1.5 million years old, are among the oldest signs of humans in India."
+seoTitle: "Palaeolithic India: Attirampakkam and First Stone Tools"
 tags: ["prehistory", "palaeolithic", "stone-age", "acheulian", "tamilnadu", "karnataka", "archaeology"]
 series: { id: sabhyata-ki-shuruaat, order: 1 }
 sources:

@@ -3,9 +3,13 @@ title: "Ram Prasad 'Bismil' — Poet, Revolutionary and Founder of the Hindustan
 era: adhunik
 kab: { start: 1897, end: 1927 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ram Prasad Bismil", "Swami Somdev", "Genda Lal Dixit", "Ashfaqulla Khan", "Sachindra Nath Sanyal", "Ganesh Shankar Vidyarthi"]
 kahan: ["Shahjahanpur", "Mainpuri", "Lucknow", "Kanpur", "Gorakhpur"]
 saar: "Born in Shahjahanpur in 1897, Ram Prasad wrote patriotic poetry under the pen names 'Bismil', 'Ram' and 'Agyat'. Influenced by the Arya Samaj, he took part in the Mainpuri conspiracy of 1918 and later, with Sachindra Nath Sanyal and others, became a chief organiser of the Hindustan Republican Association. After the Kakori train action of 1925 he was put on trial and was hanged in Gorakhpur jail on 19 December 1927. The autobiography he wrote in jail before his execution is a priceless treasure of revolutionary literature."
+description: "Ram Prasad 'Bismil' (born 1897) was a poet and Hindustan Republican Association organiser. After the 1925 Kakori action he was hanged on 19 December 1927."
+seoTitle: "Ram Prasad Bismil: Life, Kakori Case and the HRA"
 tags: ["bismil", "revolutionary", "hra", "kakori", "shahjahanpur", "poetry"]
 series: { id: krantikari-andolan, order: 22 }
 sources:

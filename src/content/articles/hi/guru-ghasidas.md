@@ -3,9 +3,12 @@ title: गुरु घासीदास — छत्तीसगढ़ का
 era: madhyakaal
 kab: { start: 1756, end: 1850, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [गुरु घासीदास, गुरु बालकदास, बीरभान, जगजीवन दास]
 kahan: [गिरौदपुरी, बलौदा बाज़ार, छत्तीसगढ़, बिलासपुर, नारनौल]
 saar: गुरु घासीदास (परंपरा के अनुसार जन्म 18 दिसंबर 1756) ने छत्तीसगढ़ में लगभग 1820–30 के दौर में सतनाम पंथ को नया रूप दिया। उन्होंने 'सतनाम' यानी सत्य को ही ईश्वर माना, मूर्ति-पूजा और जाति-भेद को नकारा तथा मांस, शराब और तंबाकू से दूर रहने का उपदेश दिया। सफ़ेद झंडे वाला जैतखाम उनके पंथ का प्रतीक बना। आज छत्तीसगढ़ में उनकी जयंती बड़े पैमाने पर मनाई जाती है और एक केंद्रीय विश्वविद्यालय उनके नाम पर है।
+description: "गुरु घासीदास (जन्म 1756) और छत्तीसगढ़ का सतनाम पंथ: सत्य ही ईश्वर, जातिभेद और मूर्तिपूजा का विरोध, जैतखाम का प्रतीक और उनकी विरासत।"
 tags: [guru-ghasidas, satnami, satnam-panth, chhattisgarh, jati-virodh, sant-parampara, sudhar]
 series: { id: sudhar-aur-rashtriya-chetna, order: 1 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Satnampanth
   - title: "Guru Ghasidas Vishwavidyalaya — Wikipedia"
     url: https://en.wikipedia.org/wiki/Guru_Ghasidas_Vishwavidyalaya
+  - title: "Devotional Practices of the Satnamis — Sahapedia"
+    url: https://www.sahapedia.org/devotional-practices-of-the-satnamis
 image:
   src: /images/lekh/guru-ghasidas.webp
   alt: "छत्तीसगढ़ के गिरौदपुरी धाम में सफ़ेद स्तंभों और मेहराब वाला प्रवेश-मंडप, जिसके बीच में पीतल की घंटी लटकी है और पीछे जालीदार फाटक व हरे पेड़ दिखते हैं"

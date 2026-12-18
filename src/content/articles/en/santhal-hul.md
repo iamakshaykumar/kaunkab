@@ -3,9 +3,12 @@ title: "The Santhal Hul (1855–56)"
 era: adhunik
 kab: { start: 1855, end: 1856, month: 6, day: 30 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sido Murmu", "Kanhu Murmu", "Chand Murmu", "Bhairav Murmu", "Phulo Murmu", "Jhano Murmu"]
 kahan: ["Bhognadih (Sahibganj, Jharkhand)", "Damin-i-Koh", "Rajmahal Hills", "Pakur", "Birbhum"]
 saar: "On 30 June 1855, thousands of Santhals gathered at Bhognadih under the leadership of Sido and Kanhu Murmu and declared the 'Hul' (rebellion) against the exploitation of moneylenders, zamindars and the British administration. The Company government crushed it harshly under martial law, but afterwards the Santhal Parganas district was created."
+description: "On 30 June 1855 thousands of Santhals under Sido and Kanhu declared the Hul against moneylenders and the British. It was crushed; the Santhal Parganas followed."
 tags: ["adivasi-movement", "santhal", "rebellion", "jharkhand", "anti-british"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 19 }
 sources:

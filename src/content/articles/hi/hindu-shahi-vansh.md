@@ -1,11 +1,15 @@
 ---
 title: काबुल और उदभांडपुर के हिंदू शाही — जयपाल और आनंदपाल की कहानी
+seoTitle: "हिंदू शाही वंश: जयपाल, आनंदपाल, महमूद ग़ज़नवी से युद्ध"
 era: madhyakaal
 kab: { start: 822, end: 1026, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [कल्लर, भीमदेव, जयपाल, आनंदपाल, त्रिलोचनपाल, भीमपाल, सुबुक्तगीन, महमूद ग़ज़नवी, अल-बिरूनी, कल्हण]
 kahan: [काबुल, "उदभांडपुर (हुंड, पाकिस्तान)", पेशावर, लमगान, नंदना, लाहौर, गांधार]
 saar: "हिंदू शाही वंश ने लगभग 822 से 1026 तक काबुल, गांधार और पंजाब के इलाक़ों पर शासन किया; इसकी राजधानियाँ पहले काबुल और फिर सिंधु तट पर उदभांडपुर (आज का हुंड) रहीं। ग़ज़नी के उभार के साथ जयपाल (लगभग 964–1001) को सुबुक्तगीन और फिर महमूद ग़ज़नवी से लगातार युद्ध लड़ने पड़े, और 1001 में पेशावर की हार के बाद उनकी मृत्यु हुई। उनके बेटे आनंदपाल और उनके वंशज लगभग पच्चीस साल और संघर्ष करते रहे, पर 1026 तक यह राज्य ग़ज़नवी साम्राज्य में मिल गया।"
+description: "हिंदू शाही वंश (लगभग 822–1026): काबुल और उदभांडपुर के शासक, जयपाल व आनंदपाल, महमूद ग़ज़नवी से संघर्ष और 1001 में पेशावर की हार के बाद पतन।"
 tags: [hindu-shahi, jaipal, anandpal, gandhar, mahmud-ghazni, punjab]
 series: { id: harsh-se-tarain, order: 15 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Jayapala
   - title: "Hund, Khyber Pakhtunkhwa (Udabhandapura) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Udabhandapura
+  - title: "Yogendra Mishra, The Hindu Sahis of Afghanistan and the Punjab (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.99741
 image:
   src: /images/lekh/hindu-shahi-vansh.webp
   alt: "पाकिस्तान के पंजाब की साल्ट रेंज (सून सकेसर घाटी) में अंब के मंदिरों के खंडहर: पहाड़ों की पृष्ठभूमि में ईंट-पत्थर का ऊँचा शिखर-मंदिर और पीछे एक छोटा मंदिर; इन्हें हिंदू शाही काल से जोड़ा जाता है"

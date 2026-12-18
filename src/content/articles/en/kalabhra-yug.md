@@ -3,9 +3,13 @@ title: The Kalabhra Age — Tamilakam's 'Dark Age' and the Debate Around It
 era: prachin
 kab: { start: 250, end: 590, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kalabhras", "Achyutavikranta", "Buddhadatta", "Kadungon", "Simhavishnu", "Nedunjadaiyan"]
 kahan: ["Tamilakam", "Madurai", "Kaveripattinam (Puhar)", "Velvikudi", "Kaveri delta"]
 saar: "From about the third to the sixth century CE, rulers called the Kalabhras are thought to have held sway over a large part of the Tamil region. Very little is known about them, and most of it comes from later sources written by their opponents, so this period was long called a 'dark age'. The eighth-century Velvikudi copper plates say that a Kalabhra king seized the Pandya country and also took villages granted to Brahmins. Today many historians question this 'dark' image and also see the period as one of Jain-Buddhist influence and active Tamil literature."
+description: "The Kalabhras ruled parts of Tamilakam from about the third to sixth century CE. Sources are scarce, so it was called a 'Dark Age', a label now disputed."
+seoTitle: "Kalabhra Age: Tamilakam's Dark Age and the Debate"
 tags: ["kalabhra", "tamilakam", "pandya", "pallava", "jainism", "buddhism", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 13 }
 sources:

@@ -3,6 +3,8 @@ title: "Annamacharya — the Pada Poet of Tirupati"
 era: madhyakaal
 kab: { start: 1408, end: 1503, label: "1408–1503 CE" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Tallapaka Annamacharya", "Ghana Vishnu", "Timmakka", "Pedda Tirumalacharya", "Tallapaka Chinnanna", "Saluva Narasimha", "Purandaradasa"]
 kahan: ["Tallapaka (Annamayya district, Andhra Pradesh)", "Tirumala", "Tirupati", "Ahobilam"]
 saar: "Tallapaka Annamacharya (1408–1503), also called Annamayya, was a Telugu devotional poet and composer who wrote 'sankirtanas' in praise of Lord Venkateswara of Tirumala. Tradition credits him with 32,000 sankirtanas, of which about 13,000–14,000 were found engraved on copper plates. As the earliest known composer of the pada (pallavi-charanam) form he is called the 'grandfather of pada poetry', and he deeply influenced Carnatic music."

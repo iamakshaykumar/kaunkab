@@ -3,9 +3,12 @@ title: The Hijrat of 1920 — When Thousands Set Out for Afghanistan
 era: adhunik
 kab: { start: 1920, end: 1920, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amir Amanullah Khan", "Maulana Abul Kalam Azad", "Shaukat Ali and Muhammad Ali", "Jan Muhammad Junejo", "Mahmud Tarzi", "Shaukat Usmani"]
 kahan: ["Peshawar", "Khyber Pass", "Landi Kotal", "Kabul", "Sindh", "Punjab", "Tashkent"]
 saar: "In the summer of 1920, at the height of the Khilafat movement, thousands of Muslims of British India set out for Afghanistan on 'hijrat', a religious migration. They felt that Islam was not safe under British rule and that Amir Amanullah of Afghanistan would welcome them. Estimates of the number of these muhajirin, who went from Sindh, Punjab and the Frontier Province, range from 18,000 to over 60,000. In August 1920 the Afghan government stopped entry and most people returned having lost everything."
+description: "In 1920, during the Khilafat movement, thousands of Indian Muslims made hijrat to Afghanistan. Kabul shut the border in August 1920; most returned ruined."
 tags: ["khilafat", "hijrat", "afghanistan", "peshawar", "khyber", "1920"]
 series: { id: azadi-ki-raah, order: 25 }
 sources:

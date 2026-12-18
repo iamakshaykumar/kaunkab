@@ -4,6 +4,8 @@ seoTitle: "1983 Cricket World Cup: Kapil Dev's India Wins"
 era: adhunik
 kab: { start: 1983, end: 1983, month: 6, day: 25, label: "9 – 25 June 1983" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kapil Dev", "Mohinder Amarnath", "Madan Lal", "Krishnamachari Srikkanth", "Balwinder Sandhu", "Roger Binny", "Sunil Gavaskar", "Syed Kirmani", "Clive Lloyd", "Vivian Richards"]
 kahan: ["Lord's (London)", "Tunbridge Wells", "Old Trafford (Manchester)", "England"]
 saar: "On 25 June 1983, at Lord's in London, India under Kapil Dev's captaincy beat two-time world champions West Indies by 43 runs to win the Cricket World Cup for the first time. After scoring only 183 runs, the Indian bowlers bowled West Indies out for 140; Mohinder Amarnath was named Man of the Match. Before the tournament India was considered a weak team, but this victory changed the picture of cricket in the country forever."

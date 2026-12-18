@@ -1,11 +1,15 @@
 ---
 title: "The Tomaras and Delhi — The Story of Anangpal, Lal Kot and Dhillika"
+seoTitle: "Tomar Dynasty of Delhi: Anangpal, Lal Kot, Dhillika"
 era: madhyakaal
 kab: { start: 736, end: 1152, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Anangpal I", "Anangpal II", "Vigraharaja IV (Visaladeva)", "Vibudh Shridhar", "Prithviraj Chauhan", "Alexander Cunningham"]
 kahan: ["Dhillika (Delhi)", "Lal Kot", "Mehrauli", "Anangpur (Faridabad, Haryana)", "Surajkund", "Haryana"]
 saar: "The Tomara dynasty ruled the region of today's Delhi and Haryana from about the eighth to the twelfth century, first as vassals of the Pratiharas and later independently. According to tradition Anangpal Tomar founded Dhillika (Delhi) and in the middle of the eleventh century built a fort called Lal Kot, regarded as Delhi's first known fortified city. In the middle of the twelfth century the Chahamana (Chauhan) king Vigraharaja IV of Shakambhari took Delhi. A large part of the Tomaras' history rests on bardic tradition and a handful of inscriptions, so many points are still disputed."
+description: "The Tomaras and Delhi: Anangpal, Dhillika, Lal Kot (11th century) and the fall to the Chahamanas, and how much is history and how much bardic tradition."
 tags: ["tomara-dynasty", "delhi", "anangpal", "lal-kot", "mehrauli", "haryana"]
 series: { id: harsh-se-tarain, order: 10 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Qila_Rai_Pithora
   - title: "Iron pillar of Delhi — Wikipedia"
     url: https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi
+  - title: "Anangpal II and the building of Lal Kot — Haryana.com"
+    url: https://www.haryana.com/history/anangpal-ii-lal-kot
+  - title: "Tomar dynasty founded: Dhillika and the Hariyana country — Haryana.com"
+    url: https://www.haryana.com/history/tomar-dynasty-founding-dhillika
 image:
   src: /images/lekh/tomar-vansh-dilli.webp
   alt: "Remains of the stone rampart of Lal Kot in Mehrauli, with the Qutb Minar visible in the distance beyond dense greenery"

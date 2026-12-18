@@ -1,12 +1,14 @@
 ---
 title: The Pandya Dynasty — Kings of Madurai with the Fish Banner
-seoTitle: "Pandya Dynasty: Kings of Madurai"
 era: prachin
 kab: { start: -300, end: 1335, circa: true, label: "About the 4th-3rd century BCE to the 14th century CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nedunjeliyan", "Kadungon", "Arikesari Maravarman", "Jatavarman Sundara Pandya", "Maravarman Kulasekhara", "Marco Polo", "Malik Kafur"]
 kahan: ["Madurai", "Korkai", "Tamiraparani River", "Kalugumalai", "Tirunelveli"]
 saar: "The Pandya dynasty, which ruled from Madurai in southern Tamil Nadu, is one of the longest-lasting dynasties of India. Evidence for it comes from Megasthenes and Ashoka's inscriptions to Sangam poems. It revived in the 6th century and became the greatest power of South India in the 13th century."
+description: "The Pandya dynasty ruled from Madurai and is among India's longest-lasting. It revived in the sixth century and became south India's top power in the thirteenth."
 tags: ["south-india", "tamil-nadu", "sangam", "madurai", "trade", "chola"]
 series: { id: prachin-dakshin-bharat, order: 5 }
 sources:

@@ -3,9 +3,12 @@ title: Rudra Singha — The Ahom Kingdom at Its Peak
 era: madhyakaal
 kab: { start: 1696, end: 1714 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rudra Singha", "Gadadhar Singha", "Joymoti Konwari", "Tamradhwaj", "Ram Singh", "Siva Singha", "Krishnaram Bhattacharya", "Murshid Quli Khan"]
 kahan: ["Rangpur", "Sivasagar", "Joysagar", "Jaintia (Jaintiapur)", "Dimasa Kachari kingdom", "Guwahati"]
 saar: "Rudra Singha (reigned 1696–1714) is regarded as the most illustrious of the Ahom kings, under whom the Ahom kingdom of Assam reached the height of its power. He forced the Dimasa Kachari and Jaintia kingdoms to accept his overlordship, adorned Rangpur as a new capital and had the huge Joysagar tank dug in memory of his mother Joymoti. He ended the persecution of the satras, adopted new arts and dress at court and prepared a great campaign against the Mughal territories of Bengal, but died at Guwahati in 1714."
+description: "Rudra Singha (r. 1696-1714) is regarded as the most illustrious Ahom king; the kingdom peaked under him. He adorned Rangpur and dug the Joysagar tank."
 tags: ["ahom", "assam", "rudra-singha", "sivasagar", "rangpur", "northeast"]
 series: { id: kshetriya-shaktiyan, order: 42 }
 sources:

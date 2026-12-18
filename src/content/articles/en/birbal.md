@@ -3,11 +3,14 @@ title: "Raja Birbal — The History Behind the Stories"
 era: madhyakaal
 kab: { start: 1528, end: 1586 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Birbal (Mahesh Das)", "Akbar", "Raja Ramchandra (Rewa)", "Zain Khan Koka", "Abu'l-Fazl", "Abdul Qadir Badayuni"]
 kahan: ["Kalpi", "Rewa", "Agra", "Fatehpur Sikri", "Malandari Pass", "Swat"]
 saar: "Akbar-Birbal stories are heard in every home in India, but behind them was a real person — Mahesh Das, born in 1528 into a Brahmin family near Kalpi, a poet in Braj Bhasha. Akbar gave him the titles 'Raja Birbal' and 'Kavi Rai'; he was a close adviser at court, a mansabdar and also a commander of military campaigns. In February 1586, during a campaign against the Yusufzai tribes in the north-west, he was killed in an ambush at the Malandari Pass, which caused Akbar deep grief."
+description: "Birbal was born Mahesh Das near Kalpi in 1528 and wrote Braj poetry. Learn who the real Birbal was behind Akbar's folk tales and his role at court."
 tags: ["birbal", "akbar", "mughal", "braj-bhasha", "navratna", "folklore"]
-series: { id: mughal-samrajya-ka-uday, order: 15 }
+series: { id: mughal-samrajya-ka-uday, order: 16 }
 sources:
   - title: "Birbal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Birbal

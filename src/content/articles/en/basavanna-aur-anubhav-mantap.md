@@ -4,9 +4,12 @@ seoTitle: "Basavanna and the Anubhava Mantapa"
 era: madhyakaal
 kab: { start: 1131, circa: true, label: "12th century" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Basavanna (Basaveshwara)", "Bijjala II (Kalachuri)", "Allama Prabhu", "Akka Mahadevi", "Channabasavanna"]
 kahan: ["Basavana Bagewadi", "Kalyana (present-day Basavakalyan, Karnataka)", "Kudalasangama"]
 saar: "Basavanna, a minister at the court of the Kalachuri king Bijjala in the 12th century, made the assembly called the 'Anubhava Mantapa' at Kalyana the centre of a movement of Shiva devotees that questioned caste distinctions, ritualism and high-low hierarchy. The Kannada 'vachanas' of him and his companions remain a heritage of the Lingayat tradition and of Kannada literature."
+description: "In the 12th century Basavanna, minister of King Bijjala at Kalyana, led a Shiva-devotee movement from the Anubhava Mantapa, questioning caste in his vachanas."
 tags: ["bhakti", "vachana-literature", "lingayat", "karnataka", "social-reform", "south-india"]
 series: { id: bhakti-aur-sufi, order: 8 }
 sources:

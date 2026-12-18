@@ -1,12 +1,15 @@
 ---
 title: Humayun's Exile — Chausa, Kannauj, Iran and the Return
-seoTitle: "Humayun's Exile and Return (1539–1556)"
 era: madhyakaal
 kab: { start: 1539, end: 1556 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Humayun", "Sher Shah Suri", "Kamran Mirza", "Hamida Banu Begum", "Akbar", "Shah Tahmasp", "Bairam Khan", "Sikandar Shah Suri", "Gulbadan Begum"]
 kahan: ["Chausa (Bihar)", "Kannauj (Uttar Pradesh)", "Sindh", "Amarkot", "Iran", "Kandahar", "Kabul", "Sirhind", "Delhi"]
 saar: Defeated by Sher Shah Suri at Chausa in 1539 and Kannauj in 1540, the Mughal emperor Humayun had to leave India. After wandering for about fifteen years and taking the help of Shah Tahmasp of Iran, he reconquered Delhi in 1555, but in January 1556 he died after falling from a staircase.
+description: "Beaten by Sher Shah at Chausa (1539) and Kannauj (1540), Humayun fled India, regained Delhi in 1555 with Shah Tahmasp's help and died in a fall in January 1556."
+seoTitle: "Humayun's Exile and Return (1539–1556)"
 tags: ["mughal-empire", "humayun", "sur-dynasty", "war", "exile"]
 series: { id: mughal-samrajya-ka-uday, order: 5 }
 sources:

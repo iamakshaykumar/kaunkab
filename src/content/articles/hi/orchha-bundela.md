@@ -3,9 +3,12 @@ title: ओरछा — रुद्र प्रताप, बीर सिं�
 era: madhyakaal
 kab: { start: 1531, end: 1783 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रुद्र प्रताप सिंह, मधुकर शाह, रानी गणेश कुँवरि, बीर सिंह देव, जहाँगीर, केशवदास, राय प्रवीण, जुझार सिंह]
 kahan: [ओरछा, बेतवा नदी, "निवाड़ी, मध्य प्रदेश", झाँसी, दतिया, टीकमगढ़]
 saar: बेतवा नदी के किनारे बसा ओरछा 1531 में बुंदेला राजपूत राजा रुद्र प्रताप सिंह ने अपनी राजधानी के रूप में बसाया। मधुकर शाह के समय यहाँ राम राजा की परंपरा शुरू हुई और बीर सिंह देव ने जहाँगीर से मित्रता के बल पर ओरछा को शिखर तक पहुँचाया, जहाँगीर महल जैसी इमारतें बनवाईं। जुझार सिंह के विद्रोह के बाद 1635 में मुग़लों ने ओरछा पर क़ब्ज़ा किया, और 1783 में राजधानी टीकमगढ़ चली गई। आज इसके महल, मंदिर और छतरियाँ बुंदेला स्थापत्य की सबसे सुंदर मिसाल हैं।
+description: "ओरछा का इतिहास (1531–1783): रुद्र प्रताप सिंह की स्थापना, राम राजा की परंपरा, बीर सिंह देव का जहाँगीर महल और बुंदेला स्थापत्य की पहचान।"
 tags: [orchha, bundela, bundelkhand, sthapatya, mughal, madhyapradesh]
 series: { id: kshetriya-shaktiyan, order: 26 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Orchha_Fort_complex
   - title: "Vir Singh Deo — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vir_Singh_Deo
+  - title: "Ed Rothfarb, Orchha and Beyond: Design at the Court of Raja Bir Singh Dev Bundela (2012) — Internet Archive"
+    url: https://archive.org/details/orchhabeyonddesi0000roth
+  - title: "Thakur Lachhman Singh Gaur, Orchha ka Itihas (Hindi) — Internet Archive"
+    url: https://archive.org/details/plgd_orchha-ka-itihas-by-thakur-lachhman-singh-gaur-hindi-history-orchha-1982-th
 image:
   src: /images/lekh/orchha-bundela.webp
   alt: "चतुर्भुज मंदिर से दिखता ओरछा का महल परिसर: आगे राजा महल की ऊँची दीवारें और पीछे जहाँगीर महल के गुंबद और छतरियाँ, नीचे पेड़ और परकोटे की दीवार"

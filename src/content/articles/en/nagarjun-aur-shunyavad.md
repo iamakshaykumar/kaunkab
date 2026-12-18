@@ -1,12 +1,15 @@
 ---
 title: "Nagarjuna and Shunyavada — Madhyamaka Philosophy and the Mulamadhyamakakarika"
-seoTitle: "Nagarjuna and Shunyavada: Madhyamaka"
 era: prachin
 kab: { start: 150, end: 250, circa: true, label: "About 150-250 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nagarjuna", "Aryadeva", "Chandrakirti", "Kumarajiva"]
 kahan: ["South India", "Sriparvata (Andhra Pradesh, according to tradition)"]
 saar: "The Buddhist philosopher Nagarjuna of South India (about 150-250 CE) laid the foundation of Madhyamaka philosophy. His 'Mulamadhyamakakarika' teaches that nothing exists in itself, with an independent nature — everything arises depending on other things, and this is 'emptiness' (shunyata). Tibetan tradition calls him the 'second Buddha'."
+description: "The Buddhist philosopher Nagarjuna (c. 150–250 CE) founded Madhyamaka. His Mulamadhyamakakarika teaches that nothing has independent nature; this is emptiness."
+seoTitle: "Nagarjuna and Shunyata: Madhyamaka Philosophy"
 tags: ["buddhism", "mahayana", "philosophy", "nagarjuna", "south-india", "ancient-india"]
 series: { id: maurya-se-gupta, order: 16 }
 sources:

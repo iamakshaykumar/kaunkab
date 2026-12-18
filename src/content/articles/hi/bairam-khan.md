@@ -3,11 +3,14 @@ title: बैरम ख़ाँ — अकबर के संरक्षक �
 era: madhyakaal
 kab: { start: 1556, end: 1561, label: "1556–1560 (संरक्षक काल)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बैरम ख़ाँ, अकबर, हुमायूँ, हेमू, तर्दी बेग, माहम अनगा, अब्दुर्रहीम ख़ान-ए-ख़ानाँ, सलीमा सुल्तान बेगम]
 kahan: [कलानौर, पानीपत, दिल्ली, आगरा, पाटन (गुजरात)]
 saar: हुमायूँ के विश्वस्त सेनापति बैरम ख़ाँ 1556 में तेरह वर्ष के अकबर के संरक्षक (वकील) बने। उनके नेतृत्व में मुग़लों ने पानीपत की दूसरी लड़ाई में हेमू को हराकर उत्तर भारत में सत्ता फिर से जमाई। 1560 में अकबर ने उन्हें पद से हटा दिया और 1561 में हज के रास्ते पाटन में उनकी हत्या कर दी गई।
+description: "बैरम ख़ाँ 1556 में तेरह वर्ष के अकबर के संरक्षक बने और पानीपत की दूसरी लड़ाई में हेमू को हराया। 1560 में अकबर ने उन्हें हटाया; 1561 में उनकी हत्या हुई।"
 tags: [mughal-samrajya, akbar, panipat, bairam-khan, sanrakshak]
-series: { id: mughal-samrajya-ka-uday, order: 9 }
+series: { id: mughal-samrajya-ka-uday, order: 10 }
 sources:
   - title: "Bairam Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bairam_Khan

@@ -4,9 +4,12 @@ seoTitle: "Srinivasa Ramanujan (1887–1920): Mathematician"
 era: adhunik
 kab: { start: 1887, end: 1920, month: 12, day: 22 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Srinivasa Ramanujan", "G. H. Hardy", "J. E. Littlewood", "Janaki Ammal", "George Andrews"]
 kahan: ["Erode", "Kumbakonam", "Madras (Chennai)", "Trinity College, Cambridge", "London"]
 saar: "Srinivasa Ramanujan (1887–1920), who learned mathematics almost alone and without any degree, produced results in number theory, infinite series and partition functions that are still researched today. His 1913 letter to G. H. Hardy took him to Cambridge, where he became a Fellow of the Royal Society. He died on 26 April 1920 at the age of only 32."
+description: "Srinivasa Ramanujan (1887-1920), largely self-taught, produced lasting results in number theory. His 1913 letter to Hardy took him to Cambridge; he died at 32."
 tags: ["mathematics", "science", "british-rule", "tamil-nadu", "cambridge"]
 series: { id: vigyan-kala-aur-khel, order: 5 }
 sources:

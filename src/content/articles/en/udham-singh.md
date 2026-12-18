@@ -3,9 +3,12 @@ title: Udham Singh and Caxton Hall (1940)
 era: adhunik
 kab: { start: 1940, month: 3, day: 13 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Udham Singh", "Michael O'Dwyer", "Lord Zetland", "Louis Dane", "Lord Lamington", "Bhagat Singh"]
 kahan: ["Sunam (Punjab)", "Amritsar", "Caxton Hall (London)", "Pentonville Prison (London)"]
 saar: "On 13 March 1940, Udham Singh shot Michael O'Dwyer, the former Lieutenant Governor of Punjab, at Caxton Hall in London, whom he held responsible for the Jallianwala Bagh massacre. He was hanged at Pentonville Prison on 31 July 1940."
+description: "On 13 March 1940 Udham Singh shot Michael O'Dwyer at Caxton Hall, London, blaming him for Jallianwala Bagh. He was hanged at Pentonville on 31 July 1940."
 tags: ["freedom-struggle", "revolution", "punjab", "jallianwala-bagh", "udham-singh"]
 series: { id: krantikari-andolan, order: 31 }
 sources:

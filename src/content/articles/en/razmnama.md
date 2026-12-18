@@ -3,11 +3,14 @@ title: The Razmnama — Akbar's Persian Mahabharata
 era: madhyakaal
 kab: { start: 1582, end: 1599, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Naqib Khan", "Abdul Qadir Badauni", "Faizi", "Abu'l-Fazl", "Daswanth", "Basawan"]
 kahan: ["Fatehpur Sikri", "City Palace Museum, Jaipur", "Birla Academy, Kolkata", "British Library, London"]
 saar: "The Razmnama, 'the Book of War', is a Persian rendering of the Mahabharata, ordered by Akbar in 1582 and prepared at Fatehpur Sikri between 1584 and 1586. Sanskrit pandits explained the story and scholars such as Naqib Khan and Badauni wrote it in Persian. Its imperial copy has about 160–170 full-page paintings by artists such as Daswanth and Basawan and is today in the City Palace Museum, Jaipur. Several copies were made later, whose pages are now in museums around the world."
+description: "The Razmnama is a Persian version of the Mahabharata, ordered by Akbar in 1582 and prepared at Fatehpur Sikri in 1584-86. Its imperial copy is in Jaipur."
 tags: ["mughal", "akbar", "mahabharata", "translation", "painting", "persian"]
-series: { id: mughal-samrajya-ka-uday, order: 27 }
+series: { id: mughal-samrajya-ka-uday, order: 28 }
 sources:
   - title: "Razmnama — Wikipedia"
     url: https://en.wikipedia.org/wiki/Razmnama

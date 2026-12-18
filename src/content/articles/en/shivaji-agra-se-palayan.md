@@ -4,9 +4,12 @@ seoTitle: "Shivaji's Escape from Agra (1666)"
 era: madhyakaal
 kab: { start: 1665, end: 1666, label: "1665–1666" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shivaji", "Sambhaji", "Aurangzeb", "Mirza Raja Jai Singh", "Ram Singh", "Dilir Khan", "Murarbaji Deshpande"]
 kahan: ["Purandar Fort", "Agra", "Mathura", "Rajgad"]
 saar: "In 1665, under pressure from Mirza Raja Jai Singh, Shivaji had to sign the Treaty of Purandar, hand over 23 forts to the Mughals and present himself at Aurangzeb's court in Agra. Feeling humiliated at the court of 12 May 1666, he flared up and was placed under house arrest. In August 1666 he slipped out of the guard; this escape is among the most talked-about events of Maratha history."
+description: "After the 1665 Treaty of Purandar, Shivaji reached Aurangzeb's court at Agra on 12 May 1666, was put under house arrest and escaped in August 1666."
 tags: ["maratha", "shivaji", "mughal-empire", "aurangzeb", "agra", "treaty"]
 series: { id: maratha-shakti, order: 9 }
 sources:

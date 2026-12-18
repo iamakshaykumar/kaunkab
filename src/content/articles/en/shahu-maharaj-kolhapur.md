@@ -3,9 +3,13 @@ title: "Rajarshi Shahu Maharaj — Kolhapur's Reservation Order of 1902"
 era: adhunik
 kab: { start: 1874, end: 1922 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Shahu Maharaj", "Anandibai", "Sir Stuart Fraser", "Narayan Bhat", "Dr. B. R. Ambedkar", "Jyotiba Phule"]
 kahan: ["Kagal", "Kolhapur", "Rajkot", "Mangaon", "Mumbai"]
 saar: "Born in 1874 into the Ghatge family of Kagal, Yeshwantrao was adopted by the Kolhapur royal family in 1884 and took the throne in 1894 as Shahu Chhatrapati. On 26 July 1902 he ordered that 50 per cent of government posts in his state be reserved for the backward classes, which is counted among the earliest reservation policies in India. He passed laws on hostels, free and compulsory primary education, widow remarriage and inter-caste marriage, and supported the young Ambedkar. He died in 1922."
+description: "Shahu Maharaj of Kolhapur (1874-1922) reserved 50 per cent of state posts for backward classes on 26 July 1902, among India's earliest reservation policies."
+seoTitle: "Rajarshi Shahu Maharaj: Kolhapur's 1902 Reservation Order"
 tags: ["shahu-maharaj", "kolhapur", "reservation", "social-reform", "maharashtra", "ambedkar"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 44 }
 sources:

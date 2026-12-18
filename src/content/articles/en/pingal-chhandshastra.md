@@ -3,9 +3,13 @@ title: "Pingala's Chhandahshastra — Metre, Binary Patterns and the Meru-Prasta
 era: prachin
 kab: { start: -200, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Pingala", "Panini", "Halayudha", "Virahanka", "Hemachandra", "Kedara Bhatta"]
 kahan: ["India"]
 saar: "Pingala's 'Chhandahshastra' is the oldest surviving work on Sanskrit metre, generally dated to about the third–second century BCE. Treating metres as patterns of light (laghu) and heavy (guru) syllables, Pingala devised methods to count all possible patterns and arrange them in order, which correspond to today's binary numbers. The tenth-century commentator Halayudha explained the 'Meru-prastara' on the basis of these sutras, a figure later called Pascal's triangle in Europe. The work shows how deep mathematics emerged in India from the study of poetry."
+description: "Pingala's Chhandahshastra (c. 3rd-2nd century BCE) is the oldest surviving work on Sanskrit metre. Its light-heavy patterns match binary numbers."
+seoTitle: "Pingala's Chhandahshastra: Metre, Binary, Meru-Prastara"
 tags: ["mathematics", "sanskrit", "metre", "vedanga", "binary"]
 series: { id: prachin-gyan-aur-kala, order: 9 }
 sources:

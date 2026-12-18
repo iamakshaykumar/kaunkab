@@ -1,11 +1,15 @@
 ---
 title: रुख़माबाई का मुक़दमा — बाल-विवाह, अदालत और सहमति आयु क़ानून (1891)
+seoTitle: "रुख़माबाई का मुक़दमा 1884-91: कारण, फ़ैसला, क़ानून"
 era: adhunik
 kab: { start: 1884, end: 1891 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [रुख़माबाई, दादाजी भीकाजी, जयंतीबाई, सखाराम अर्जुन, बहरामजी मलबारी, फूलमणि दासी, एंड्रयू स्कोबल, बाल गंगाधर तिलक]
 kahan: [बंबई, कलकत्ता, लंदन, एडिनबरा, सूरत, राजकोट]
 saar: रुख़माबाई (1864–1955) का विवाह 11 वर्ष की उम्र में हुआ था, पर बड़ी होकर उन्होंने पति के साथ रहने से इनकार कर दिया। 1884 में पति दादाजी भीकाजी ने 'दांपत्य अधिकारों की बहाली' का मुक़दमा किया; 1887 में अदालत ने उन्हें पति के पास जाने या छह महीने की जेल का आदेश दिया, पर उन्होंने जेल चुनना बेहतर बताया। इस मुक़दमे और 1889 में दस वर्षीय फूलमणि दासी की मौत ने बाल-विवाह पर देशव्यापी बहस छेड़ी, जिसके बाद 1891 का सहमति आयु क़ानून बना। रुख़माबाई आगे चलकर डॉक्टर बनीं और 35 साल तक महिलाओं का इलाज किया।
+description: "रुख़माबाई का मुक़दमा (1884-1888): बाल-विवाहिता ने पति के पास लौटने के बजाय जेल चुनी। इस बहस से 1891 का सहमति आयु क़ानून बना; वे आगे डॉक्टर बनीं।"
 tags: [rukhmabai, age-of-consent-act, bal-vivah, mahila-adhikar, kanoon, bombay, sudhar]
 series: { id: sudhar-aur-rashtriya-chetna, order: 46 }
 sources:
@@ -15,6 +19,9 @@ sources:
     url: https://en.wikipedia.org/wiki/Age_of_Consent_Act,_1891
   - title: "Behramji Malabari — Wikipedia"
     url: https://en.wikipedia.org/wiki/Behramji_Malabari
+  - title: "Dr Rukhmabai Raut: Life, Court Case and Legacy — Rukhmabai Initiatives"
+    url: https://rukhmabai.com/dr-rukhmabai-raut/
+  - title: "Sudhir Chandra, Enslaved Daughters: Colonialism, Law and Women's Rights (Oxford University Press, 1998)"
 image:
   src: /images/lekh/rukhmabai-mukadma.webp
   alt: "नीले कार्ड पर चिपका अंडाकार श्वेत-श्याम चित्र, जिसमें साड़ी का पल्लू कंधे पर डाले रुख़माबाई कुर्सी पर बैठी हैं; नीचे अंग्रेज़ी में 'Dr. Rukhma Bai 1864-1955, A pioneer medical woman of India' लिखा है"

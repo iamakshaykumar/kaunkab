@@ -3,6 +3,8 @@ title: "Rajiv Gandhi: The Youngest Prime Minister"
 era: adhunik
 kab: { start: 1944, end: 1991, label: "20 August 1944 – 21 May 1991" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajiv Gandhi", "Indira Gandhi", "Sonia Gandhi", "Sanjay Gandhi", "Sam Pitroda", "Vishwanath Pratap Singh", "Harchand Singh Longowal"]
 kahan: ["Mumbai", "Amethi", "New Delhi", "Sriperumbudur (Tamil Nadu)", "Vir Bhumi"]
 saar: "Rajiv Gandhi became India's youngest Prime Minister at the age of 40 on 31 October 1984, after the assassination of his mother Indira Gandhi. His tenure (1984–1989) saw the promotion of computers and telecommunications, the founding of C-DOT, the anti-defection law, a new education policy and the lowering of the voting age from 21 to 18, while he also faced sharp criticism over the Shah Bano case and the Bofors controversy. On 21 May 1991 he was assassinated at Sriperumbudur by an LTTE suicide bomber."

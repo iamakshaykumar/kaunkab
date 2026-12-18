@@ -3,9 +3,13 @@ title: "Guru Granth Sahib — Compilation, Contributors and Guruship (1708)"
 era: madhyakaal
 kab: { start: 1604, end: 1708 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Arjan Dev", "Bhai Gurdas", "Baba Buddha", "Guru Gobind Singh", "Bhai Mani Singh", "Kabir", "Sheikh Farid", "Namdev", "Ravidas"]
 kahan: ["Amritsar", "Goindwal", "Kartarpur", "Talwandi Sabo (Damdama Sahib)", "Nanded"]
 saar: "The Guru Granth Sahib is the holy scripture of the Sikhs, who regard it as their living Guru. Its first form, the Adi Granth, was written down by Bhai Gurdas at Guru Arjan Dev's dictation and installed in the Harmandir Sahib in 1604. Later Guru Gobind Singh had the hymns of Guru Tegh Bahadur added to it and, in October 1708 at Nanded, conferred the Guruship on it. This 1,430-page scripture contains, alongside six Gurus, the hymns of saints of different castes and faiths such as Kabir, Farid, Namdev and Ravidas."
+description: "Guru Granth Sahib: Guru Arjan Dev's Adi Granth of 1604, Guru Gobind Singh's additions and the 1708 guruship. Its 1430 angs include Kabir, Farid and Ravidas."
+seoTitle: "Guru Granth Sahib: Compilation and Guruship (1708)"
 tags: ["sikh", "guru-granth-sahib", "adi-granth", "gurbani", "gurmukhi", "punjab"]
 series: { id: sikh-itihas, order: 6 }
 sources:

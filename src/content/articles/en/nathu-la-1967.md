@@ -3,6 +3,8 @@ title: "The Nathu La and Cho La Clashes (1967)"
 era: adhunik
 kab: { start: 1967, end: 1967, month: 9, day: 11, label: "11 September – 1 October 1967" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Major General Sagat Singh", "Lieutenant General Jagjit Singh Aurora", "Brigadier M. M. S. Bakshi", "Lieutenant Colonel Rai Singh", "Major Harbhajan Singh", "Captain Dagar"]
 kahan: ["Nathu La", "Cho La", "Sebu La", "Camel's Back", "Sikkim", "Chumbi Valley", "Tibet"]
 saar: "Five years after the 1962 defeat, the Indian Army began laying a wire fence along the border at the Nathu La pass on the Sikkim-Tibet frontier; in protest, Chinese soldiers opened fire on 11 September 1967. In the artillery battle that lasted several days, the Indian Army, holding the heights, inflicted heavy damage on Chinese positions. On 1 October a clash also took place at nearby Cho La, where Chinese troops had to fall back. These clashes are seen as a symbol of the Indian Army's renewed confidence after 1962."

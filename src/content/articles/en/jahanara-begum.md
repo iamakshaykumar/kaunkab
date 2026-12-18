@@ -3,9 +3,12 @@ title: "Jahanara Begum — Mughal Princess, Sufi Writer and Builder"
 era: madhyakaal
 kab: { start: 1614, end: 1681 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jahanara Begum", "Shah Jahan", "Mumtaz Mahal", "Dara Shikoh", "Aurangzeb", "Mulla Shah Badakhshi", "Khwaja Moinuddin Chishti"]
 kahan: ["Ajmer", "Agra", "Shahjahanabad", "Srinagar", "Surat", "Nizamuddin, Delhi"]
 saar: "Jahanara Begum, the eldest surviving child of Shah Jahan and Mumtaz Mahal, became 'Padshah Begum' at the age of seventeen after her mother's death in 1631 and was counted among the most powerful women of the empire. She was initiated into the Qadiri Sufi order and wrote 'Mu'nis al-Arwah', a biography of Khwaja Moinuddin Chishti. Buildings such as the Jama Masjid of Agra and the caravanserai of Chandni Chowk are linked to her name. In the war of succession she sided with Dara, then served her father for eight years in Agra Fort, and she died in Delhi in 1681."
+description: "Jahanara Begum became Padshah Begum at 17 in 1631 after Mumtaz Mahal died. A Sufi author of Munis al-Arwah, she also built Agra's Jama Masjid."
 tags: ["mughal", "jahanara", "shahjahan", "sufi", "women", "architecture", "chandni-chowk", "agra"]
 series: { id: mughal-shikhar-aur-patan, order: 8 }
 sources:

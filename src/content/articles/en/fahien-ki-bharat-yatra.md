@@ -4,9 +4,12 @@ seoTitle: "Faxian's Journey to India (399–412 CE)"
 era: prachin
 kab: { start: 399, end: 412 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Faxian (Fa-Hien)", "Daojing", "Chandragupta II"]
 kahan: ["Chang'an (China)", "Khotan", "Gandhara", "Mathura", "Pataliputra", "Bodh Gaya", "Tamralipti", "Sri Lanka"]
 saar: "The Chinese Buddhist monk Faxian set out on foot from China in 399 CE in search of the Buddhist Vinaya texts and reached India through Central Asia. After spending about ten years in India, he returned to China by sea via Sri Lanka in 412 CE. His travel account gives a rare glimpse of north India in the time of Chandragupta II."
+description: "The Chinese monk Faxian left China in 399 CE, spent about ten years in India and returned by sea in 412. His account glimpses India under Chandragupta II."
 tags: ["traveller", "china", "gupta", "buddhism", "magadha"]
 series: { id: maurya-se-gupta, order: 28 }
 sources:

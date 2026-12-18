@@ -3,9 +3,12 @@ title: "The Trial and Hanging of Maharaja Nandakumar (1775)"
 era: adhunik
 kab: { start: 1775, month: 8, day: 5 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharaja Nandakumar", "Warren Hastings", "Elijah Impey", "Philip Francis", "John Clavering", "George Monson", "Mohan Prasad", "Munni Begum"]
 kahan: ["Calcutta", "Fort William", "Burdwan", "Hooghly", "Birbhum", "London"]
 saar: "Maharaja Nandakumar was an influential Bengal official who in March 1775 accused Governor-General Warren Hastings of taking bribes. Within a few weeks he was put on trial for forging a bond several years old, and Calcutta's new Supreme Court, whose Chief Justice was Hastings's school friend Elijah Impey, sentenced him to death under English law. He was hanged on 5 August 1775. The trial has often been called a 'judicial murder', although some historians hold that the court decided independently."
+description: "In March 1775 Nandakumar accused Warren Hastings of bribery. Tried for forgery, he was sentenced to death by the Supreme Court and hanged on 5 August 1775."
 tags: [company, bengal, kolkata, angrez, nyay, hastings]
 series: { id: company-raj, order: 16 }
 sources:

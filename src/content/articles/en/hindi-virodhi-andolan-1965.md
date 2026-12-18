@@ -3,9 +3,13 @@ title: "The Anti-Hindi Agitation of 1965 — The Official Languages Act and the 
 era: adhunik
 kab: { start: 1965, month: 1, day: 25 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["C. N. Annadurai", "Lal Bahadur Shastri", "Jawaharlal Nehru", "M. Bhaktavatsalam", "C. Subramaniam", "O. V. Alagesan", "K. Kamaraj", "Periyar"]
 kahan: ["Madras State", "Madurai", "Tiruchirappalli", "New Delhi"]
 saar: "Under the Constitution, Hindi was to become the sole official language of the Union from 26 January 1965 and the use of English was to decline. Fearing that non-Hindi speakers would lose out in jobs and administration, a major agitation led by students and the DMK broke out in Madras State (today's Tamil Nadu), in which about 70 people died according to government estimates. Prime Minister Shastri pledged to honour Nehru's assurances, and the 1967 amendment ensured that the use of English would continue indefinitely."
+description: "Fear that Hindi would become the sole official language on 26 January 1965 sparked a student and DMK agitation in Madras; a 1967 law kept English indefinitely."
+seoTitle: "Anti-Hindi Agitation 1965: Causes, Events, Outcome"
 tags: ["language", "official-language", "hindi", "tamil-nadu", "dmk", "independent-india", "lal-bahadur-shastri"]
 series: { id: badalta-bharat, order: 35 }
 sources:

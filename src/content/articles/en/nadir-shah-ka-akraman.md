@@ -1,14 +1,16 @@
 ---
 title: "Nadir Shah's Invasion and the Battle of Karnal (1739)"
-seoTitle: "Nadir Shah's Invasion and Battle of Karnal (1739)"
 era: madhyakaal
 kab: { start: 1739, month: 2, day: 24 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nadir Shah", "Muhammad Shah", "Saadat Khan", "Khan-i-Dauran", "Nizam-ul-Mulk"]
 kahan: ["Karnal", "Delhi", "Lahore", "Kabul"]
 saar: On 24 February 1739 the ruler of Iran, Nadir Shah, defeated the huge army of the Mughal emperor Muhammad Shah at Karnal in less than three hours. The massacre in Delhi that followed, and the plunder of the Peacock Throne and the Koh-i-Noor, exposed the weakness of the Mughal Empire to the whole world.
+description: "On 24 February 1739 Nadir Shah beat Muhammad Shah's Mughal army at Karnal in under three hours. Delhi's massacre and the loss of the Peacock Throne followed."
 tags: ["mughal-empire", "foreign-invasion", "delhi", "iran", "war"]
-series: { id: mughal-shikhar-aur-patan, order: 31 }
+series: { id: mughal-shikhar-aur-patan, order: 32 }
 sources:
   - title: "Battle of Karnal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Battle_of_Karnal

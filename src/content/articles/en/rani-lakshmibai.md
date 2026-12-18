@@ -3,9 +3,12 @@ title: "Rani Lakshmibai — The Heroine of Jhansi"
 era: adhunik
 kab: { start: 1857, end: 1858 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rani Lakshmibai", "Gangadhar Rao", "Damodar Rao", "Tatya Tope", "Hugh Rose", "Lord Dalhousie"]
 kahan: ["Jhansi", "Varanasi", "Kalpi", "Gwalior"]
 saar: "Manikarnika, born in Varanasi, grew up to become Rani Lakshmibai of Jhansi. After her kingdom was taken away under the Doctrine of Lapse, she fought the British firmly in the revolt of 1857-58 and was martyred fighting near Gwalior on 18 June 1858."
+description: "After Jhansi was annexed under the Doctrine of Lapse, Rani Lakshmibai fought the British in the 1857-58 revolt and died near Gwalior on 18 June 1858."
 tags: ["heroine", "revolt-1857", "british-rule", "bundelkhand"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 26 }
 sources:

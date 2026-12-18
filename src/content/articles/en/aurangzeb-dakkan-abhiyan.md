@@ -3,9 +3,13 @@ title: "Aurangzeb's Deccan Wars — Bijapur, Golconda and the Maratha Struggle (
 era: madhyakaal
 kab: { start: 1681, end: 1707 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aurangzeb", "Prince Akbar", "Chhatrapati Sambhaji", "Sikandar Adil Shah", "Abul Hasan Qutb Shah (Tana Shah)", "Chhatrapati Rajaram", "Maharani Tarabai", "Zulfiqar Khan"]
 kahan: ["Aurangabad", "Bijapur", "Golconda", "Raigad", "Jinji", "Satara", "Ahmednagar", "Khuldabad"]
 saar: "In 1681 Aurangzeb reached the Deccan in pursuit of his rebel son Akbar and the Marathas, and never returned to north India. He conquered Bijapur in 1686 and Golconda in 1687, bringing the Mughal empire to its greatest extent, and in 1689 he captured Sambhaji and had him put to death. But Maratha resistance continued under Rajaram and Tarabai. By the time Aurangzeb died at Ahmednagar in 1707, this long war had exhausted the empire's treasury and administration."
+seoTitle: "Aurangzeb's Deccan Wars (1681-1707): Bijapur, Golconda"
+description: "Aurangzeb's Deccan wars (1681-1707): the conquest of Bijapur and Golconda, Sambhaji's execution, Maratha resistance and the strain on the Mughal empire."
 tags: ["mughal", "aurangzeb", "deccan", "bijapur", "golconda", "maratha", "sambhaji"]
 series: { id: mughal-shikhar-aur-patan, order: 22 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Bijapur
   - title: "Siege of Golconda — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siege_of_Golconda
+  - title: "Jadunath Sarkar, History of Aurangzib, Vol. V (Calcutta, 1924) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.62675
 image:
   src: /images/lekh/aurangzeb-dakkan-abhiyan.webp
   alt: "An eighteenth-century Indian gouache painting: at the top a fort with red walls and domes, in the middle rows of cavalry and foot soldiers with guns and spears, and at the bottom Aurangzeb, with a halo, seated under a parasol"

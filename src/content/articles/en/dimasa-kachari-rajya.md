@@ -3,9 +3,13 @@ title: "The Dimasa Kachari Kingdom — Three Capitals: Dimapur, Maibang and Khas
 era: madhyakaal
 kab: { start: 1520, end: 1832, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khorapha", "Detsung", "Suhungmung", "Meghanarayan", "Tamradhwaj", "Rudra Singha", "Govindachandra", "Tularam"]
 kahan: ["Dimapur, Nagaland", "Maibang, Dima Hasao", "Khaspur, Cachar", "Dhansiri valley", "Silchar"]
 saar: "The Dimasa Kachari kingdom was a major medieval kingdom of northeast India, whose capital moved over time from Dimapur to Maibang and then to Khaspur in the plains of Cachar. Dimapur was abandoned after an Ahom attack in 1536; mushroom-like stone pillars still stand there today. From Maibang the kings ruled from the Dhansiri valley to Cachar, but they kept struggling against Ahom, Koch, Jaintia and Burmese pressure. In 1832 the British annexed its plains, which today form the Cachar and Dima Hasao areas of Assam."
+description: "The Dimasa Kachari kingdom of the north-east moved its capital from Dimapur to Maibang and Khaspur. Read about the 1536 Ahom attack and the Dimapur pillars."
+seoTitle: "Dimasa Kachari Kingdom: Dimapur, Maibang, Khaspur"
 tags: ["dimasa", "kachari", "dimapur", "maibang", "assam", "northeast"]
 series: { id: kshetriya-shaktiyan, order: 25 }
 sources:

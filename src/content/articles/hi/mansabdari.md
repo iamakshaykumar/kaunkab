@@ -3,11 +3,14 @@ title: मनसबदारी और जागीरदारी — मुग
 era: madhyakaal
 kab: { start: 1573, end: 1707, circa: true, label: "1570 का दशक – 1707 ई." }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अकबर, शाहजहाँ, औरंगज़ेब, अबुल फ़ज़ल, राजा टोडरमल]
 kahan: [आगरा, फ़तेहपुर सीकरी, दिल्ली, दक्कन]
 saar: अकबर ने 1570 के दशक में मुग़ल अधिकारियों को 'मनसब' (पद या दर्जा) देने की एक व्यवस्थित प्रणाली खड़ी की, जिसमें हर अधिकारी का वेतन, प्रतिष्ठा और रखे जाने वाले घुड़सवारों की संख्या एक अंक से तय होती थी। वेतन अक्सर नक़द के बजाय 'जागीर' — किसी इलाक़े का भू-राजस्व वसूलने के अधिकार — के रूप में मिलता था। यही मनसबदारी-जागीरदारी व्यवस्था साम्राज्य की सेना और प्रशासन की रीढ़ बनी।
+description: "अकबर ने 1570 के दशक में मनसबदारी बनाई, जिसमें अधिकारी का वेतन, दर्जा और घुड़सवारों की संख्या एक अंक से तय होती थी। जागीर के रूप में वेतन इसकी रीढ़ बना।"
 tags: [mughal-samrajya, prashasan, akbar, bhu-rajasv, sena]
-series: { id: mughal-samrajya-ka-uday, order: 19 }
+series: { id: mughal-samrajya-ka-uday, order: 20 }
 sources:
   - title: "Mansabdar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mansabdar

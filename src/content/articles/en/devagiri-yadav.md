@@ -4,9 +4,12 @@ seoTitle: "Yadavas of Devagiri (c. 1187–1317)"
 era: madhyakaal
 kab: { start: 1187, end: 1317, circa: true, label: "c. 1187–1317 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhillama V", "Singhana II", "Mahadeva", "Ramachandra", "Hemadri", "Sharngadeva", "Alauddin Khilji", "Malik Kafur", "Harapaladeva"]
 kahan: ["Devagiri (today's Daulatabad, Maharashtra)", "Kalyani", "The Deccan from the Narmada to the Tungabhadra"]
 saar: "From about 1187 to 1317, the Yadava (Seuna) kings of Devagiri ruled a large part of the Deccan. Their period saw learned ministers such as Hemadri, gave the Marathi language official importance, and produced the Dnyaneshwari. Alauddin Khilji's raid in 1296 was the beginning of the end of this kingdom."
+description: "The Yadava (Seuna) kings of Devagiri ruled the Deccan c. 1187-1317. Read about Hemadri, Marathi's rise, the Jnaneshwari and Alauddin Khilji's 1296 raid."
 tags: ["yadava-dynasty", "devagiri", "deccan", "maharashtra", "dynasty"]
 series: { id: dakshin-ke-rajvansh, order: 14 }
 sources:

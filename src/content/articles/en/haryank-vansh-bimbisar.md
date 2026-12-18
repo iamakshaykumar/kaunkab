@@ -1,12 +1,15 @@
 ---
 title: The Haryanka Dynasty — Bimbisara, Ajatashatru and the Rise of Magadha
-seoTitle: "Haryanka Dynasty: Bimbisara and Ajatashatru"
 era: prachin
 kab: { start: -544, end: -413, circa: true, label: "c. 544 – 413 BCE (traditional date based on the Mahavamsa; many scholars place it about a century later)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bimbisara", "Ajatashatru", "Udayin", "Jivaka", "Kosala Devi", "Chellana"]
 kahan: ["Rajagriha (Rajgir, Bihar)", "Magadha", "Anga (Champa)", "Vaishali", "Pataliputra"]
 saar: In the 6th–5th centuries BCE, the Haryanka king Bimbisara and his son Ajatashatru made Magadha the most powerful of the sixteen mahajanapadas. Rajagriha was their capital, and the Buddha and Mahavira were their contemporaries. On this foundation the Nanda and Maurya empires later rose.
+description: "Haryanka kings Bimbisara and Ajatashatru made Magadha the strongest mahajanapada from Rajagriha in the 6th–5th century BCE, preparing the Nanda and Maurya rise."
+seoTitle: "Haryanka Dynasty: Bimbisara, Ajatashatru, Magadha"
 tags: ["magadha", "mahajanapada", "buddhism", "jainism", "bihar", "dynasty"]
 series: { id: vaidik-se-magadh, order: 26 }
 sources:

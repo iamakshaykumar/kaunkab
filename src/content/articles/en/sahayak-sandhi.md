@@ -4,9 +4,12 @@ seoTitle: "Subsidiary Alliance: Wellesley (1798–1805)"
 era: adhunik
 kab: { start: 1798, end: 1805, month: 9, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Wellesley", "Nizam Ali Khan (Asaf Jah II)", "Tipu Sultan", "Nawab Saadat Ali Khan", "Peshwa Baji Rao II", "Daulat Rao Scindia"]
 kahan: ["Hyderabad", "Mysore", "Thanjavur", "Awadh", "Pune", "Bassein"]
 saar: "Governor-General Lord Wellesley (1798–1805) bound Indian rulers in the web of the 'Subsidiary Alliance' — the ruler had to keep the Company's army in his state, pay for it, accept a British Resident and have no relations with anyone else without the Company's permission. On 1 September 1798 the Nizam of Hyderabad became the first major ruler to enter this arrangement; after this Mysore, Awadh, the Peshwa and other Maratha chiefs were also bound by it."
+description: "Under Lord Wellesley's Subsidiary Alliance (1798-1805), rulers kept and paid for Company troops. The Nizam of Hyderabad was first to join, on 1 September 1798."
 tags: ["british-rule", "east-india-company", "princely-states", "diplomacy", "hyderabad"]
 series: { id: company-raj, order: 25 }
 sources:

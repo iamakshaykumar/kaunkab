@@ -3,6 +3,8 @@ title: अरुणा आसफ़ अली और गोवालिया �
 era: adhunik
 kab: { start: 1942, month: 8, day: 9, label: "9 अगस्त 1942 (जीवन 1909–1996)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अरुणा आसफ़ अली, आसफ़ अली, महात्मा गांधी, राम मनोहर लोहिया, जयप्रकाश नारायण, अच्युत पटवर्धन]
 kahan: ["कालका (आज हरियाणा)", "गोवालिया टैंक मैदान (आज अगस्त क्रांति मैदान), बंबई", दिल्ली, "तिहाड़ जेल"]
 saar: 9 अगस्त 1942 की सुबह, जब गांधी समेत कांग्रेस के लगभग सभी बड़े नेता गिरफ़्तार कर लिए गए, तब 33 वर्षीय अरुणा आसफ़ अली ने बंबई के गोवालिया टैंक मैदान में तिरंगा फहराकर भारत छोड़ो आंदोलन का बिगुल बजा दिया। इसके बाद वे लगभग चार साल भूमिगत रहकर आंदोलन चलाती रहीं। आज़ादी के बाद वे दिल्ली की पहली महापौर बनीं और 1997 में उन्हें मरणोपरांत भारत रत्न मिला।
@@ -16,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Quit_India_Movement
   - title: "August Kranti Maidan — Wikipedia"
     url: https://en.wikipedia.org/wiki/August_Kranti_Maidan
+  - title: "Mumbai's Historic Maidans (August Kranti Maidan) — Live History India"
+    url: https://www.livehistoryindia.com/story/religious-places-/mumbais-historic-maidans
 image:
   src: /images/lekh/aruna-asaf-ali.webp
   alt: "1940 के दशक की श्वेत-श्याम तस्वीर में अरुणा आसफ़ अली — सिर पर हल्का दुपट्टा, बिखरे घुँघराले बाल और गंभीर, दृढ़ चेहरा"

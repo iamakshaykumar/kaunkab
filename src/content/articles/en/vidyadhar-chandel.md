@@ -3,9 +3,13 @@ title: Vidyadhara Chandela — The King Who Held Out Against Mahmud of Ghazni
 era: madhyakaal
 kab: { start: 1003, end: 1035, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vidyadhara", "Ganda", "Satyabhama", "Mahmud of Ghazni", "Rajyapala Pratihara", "Kirtiraja Kachchhapaghata", "Bhoja Paramara", "Gangeyadeva Kalachuri"]
 kahan: ["Jejakabhukti (Bundelkhand)", "Khajuraho", "Kalinjar", "Gwalior", "Kannauj", "Mahoba"]
 saar: "Vidyadhara was a king of the Chandela dynasty who ruled the Bundelkhand region from about 1003 to 1035 CE. In 1018 he punished the Pratihara king who had abandoned Kannauj before Mahmud of Ghazni's attack, and in 1019 and 1022 he faced two of Mahmud's campaigns. Mahmud could not take the fort of Kalinjar and the two sides came to terms, which Persian historians recorded as tribute and some modern historians see as an exchange of gifts. The grand Kandariya Mahadeva temple of Khajuraho is attributed to his time."
+seoTitle: "Vidyadhara Chandela: The King Who Faced Mahmud of Ghazni"
+description: "The Chandela king Vidyadhara (c. 1003-1035 CE) faced Mahmud of Ghazni in 1019 and 1022, and Mahmud could not take Kalinjar fort. Read the full story."
 tags: ["chandela", "khajuraho", "bundelkhand", "mahmud", "madhya-pradesh", "temple"]
 series: { id: harsh-se-tarain, order: 26 }
 sources:

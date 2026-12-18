@@ -3,9 +3,13 @@ title: Govind Ballabh Pant — From Kumaon to the Nation's Home Ministry
 era: adhunik
 kab: { start: 1887, end: 1961, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Govind Ballabh Pant", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel", "Ram Prasad Bismil", "Ashfaqulla Khan"]
 kahan: ["Khoont (Almora)", "Allahabad", "Kashipur", "Lucknow", "Ahmednagar Fort", "New Delhi"]
 saar: "Born in 1887 in the village of Khoont near Almora, Govind Ballabh Pant came into politics from the law and was involved in defending the revolutionaries in the Kakori case. In 1928 a lathi charge during the protest against the Simon Commission left him with a lifelong injury. He became Premier of the United Provinces in 1937 and the first Chief Minister of Uttar Pradesh in 1950. As Union Home Minister from 1955 to 1961 he played a key role in the linguistic reorganisation of states and in making Hindi the official language; in 1957 he received the Bharat Ratna."
+description: "Govind Ballabh Pant (1887–1961) was UP's first chief minister and Home Minister (1955–61), shaping state reorganisation and Hindi as official language."
+seoTitle: "Govind Ballabh Pant: Life, UP and Home Ministry"
 tags: ["congress", "uttar-pradesh", "kumaon", "home-minister", "bharat-ratna", "hindi"]
 series: { id: aazadi-ke-nayak, order: 18 }
 sources:

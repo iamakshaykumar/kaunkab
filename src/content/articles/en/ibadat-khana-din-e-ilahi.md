@@ -3,11 +3,15 @@ title: "The Ibadat Khana, the Mahzar and Din-i Ilahi — Akbar's Religious Exper
 era: madhyakaal
 kab: { start: 1575, end: 1582 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Akbar", "Shaikh Mubarak", "Abu'l-Fazl", "Abdul Qadir Badayuni", "Makhdum-ul-Mulk", "Shaikh Abdun Nabi", "Hiravijaya Suri", "Rodolfo Acquaviva"]
 kahan: ["Fatehpur Sikri", "Goa", "Agra"]
 saar: "In 1575 Akbar built the Ibadat Khana at Fatehpur Sikri, where first Sunni ulema and later scholars of Hindu, Jain, Zoroastrian, Christian and other faiths came to debate. The Mahzar of 1579 gave Akbar the right of final decision in religious disputes, and around 1582 he formed a small circle of close disciples that was later called Din-i Ilahi. Historians disagree on whether Din-i Ilahi was a new religion or merely an order of spiritual loyalty to the emperor."
+description: "Akbar built the Ibadat Khana at Fatehpur Sikri in 1575. What were the 1579 Mahzar and the Din-i Ilahi (c. 1582), and why do historians disagree about them?"
+seoTitle: "Ibadat Khana, Mahzar and Din-i Ilahi: Akbar's Experiment"
 tags: ["akbar", "mughal", "ibadat-khana", "din-i-ilahi", "mahzar", "fatehpur-sikri"]
-series: { id: mughal-samrajya-ka-uday, order: 25 }
+series: { id: mughal-samrajya-ka-uday, order: 26 }
 sources:
   - title: "Ibadat Khana — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ibadat_Khana

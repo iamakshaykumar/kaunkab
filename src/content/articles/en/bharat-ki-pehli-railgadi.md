@@ -4,6 +4,8 @@ seoTitle: "First Train in India (1853): Bombay to Thane, 16 April"
 era: adhunik
 kab: { start: 1853, month: 4, day: 16 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Lord Dalhousie", "Great Indian Peninsula Railway"]
 kahan: ["Bori Bunder (Mumbai)", "Thane"]

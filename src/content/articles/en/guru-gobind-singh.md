@@ -1,12 +1,15 @@
 ---
 title: Guru Gobind Singh — The Life of the Tenth Guru from Patna to Nanded
-seoTitle: "Guru Gobind Singh (1666–1708): Tenth Sikh Guru"
 era: madhyakaal
 kab: { start: 1666, end: 1708 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Guru Gobind Singh", "Guru Tegh Bahadur", "Mata Gujri", "Sahibzada Ajit Singh", "Sahibzada Jujhar Singh", "Sahibzada Zorawar Singh", "Sahibzada Fateh Singh", "Wazir Khan", "Aurangzeb", "Bahadur Shah", "Banda Singh Bahadur"]
 kahan: ["Patna", "Anandpur Sahib", "Paonta Sahib", "Chamkaur", "Sirhind", "Muktsar", "Damdama Sahib (Talwandi Sabo)", "Nanded"]
 saar: "Born in Patna in 1666, Gobind Rai became the tenth Guru of the Sikhs at the age of nine after the martyrdom of his father Guru Tegh Bahadur. After struggles with the hill rajas and the Mughals, the founding of the Khalsa in 1699, the siege of Anandpur and the martyrdom of all four sons, he died at Nanded in 1708; he declared the Guru Granth Sahib itself to be the Guru thereafter."
+description: "Born in Patna in 1666, Guru Gobind Singh founded the Khalsa in 1699, fought the Mughals and hill chiefs, and in 1708 at Nanded named the Granth Sahib the Guru."
+seoTitle: "Guru Gobind Singh: Life, Khalsa 1699 and Nanded"
 tags: ["sikh-history", "sikh-gurus", "guru-gobind-singh", "anandpur-sahib", "mughal-empire", "nanded"]
 series: { id: sikh-itihas, order: 11 }
 sources:

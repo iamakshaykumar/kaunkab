@@ -1,12 +1,14 @@
 ---
 title: "Mahatma Gandhi — Truth, Non-violence and Mass Movements"
-seoTitle: "Mahatma Gandhi (1869–1948): Truth, Non-violence"
 era: adhunik
 kab: { start: 1869, end: 1948, month: 10, day: 2, label: "1869–1948" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mohandas Karamchand Gandhi", "Kasturba Gandhi", "Gopal Krishna Gokhale", "Vallabhbhai Patel", "Jawaharlal Nehru", "B. R. Ambedkar", "Nathuram Godse"]
 kahan: ["Porbandar", "London", "South Africa", "Champaran", "Ahmedabad", "Dandi", "Wardha (Sevagram)", "Delhi"]
 saar: "Born at Porbandar on 2 October 1869, Mohandas Karamchand Gandhi tried out 'satyagraha' in South Africa and, on returning to India, turned the freedom struggle into a mass movement. Non-cooperation, the Salt Satyagraha and Quit India were major milestones of his leadership; khadi, village industries and the fight against untouchability were his 'constructive programme'. He was assassinated in Delhi on 30 January 1948."
+description: "Born at Porbandar on 2 October 1869, Gandhi made satyagraha a mass movement. Non-Cooperation, the Salt March and Quit India followed; he was shot on 30 January 1948."
 tags: ["mahatma-gandhi", "freedom-struggle", "satyagraha", "ahimsa", "congress", "biography"]
 series: { id: aazadi-ke-nayak, order: 3 }
 sources:

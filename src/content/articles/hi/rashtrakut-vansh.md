@@ -3,9 +3,12 @@ title: राष्ट्रकूट वंश — दंतिदुर्ग 
 era: madhyakaal
 kab: { start: 753, end: 814, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [दंतिदुर्ग, कृष्ण प्रथम, गोविंद द्वितीय, ध्रुव धारावर्ष, गोविंद तृतीय, कीर्तिवर्मन द्वितीय, वत्सराज, धर्मपाल, नागभट द्वितीय]
 kahan: [एलोरा, बादामी, कन्नौज, "लाट (दक्षिण गुजरात)", कांची, मान्यखेट]
 saar: आठवीं शताब्दी के मध्य में दंतिदुर्ग ने बादामी के चालुक्यों को हराकर दक्कन में राष्ट्रकूट सत्ता की नींव रखी। उनके चाचा कृष्ण प्रथम ने राज्य को कर्नाटक तक फैलाया और एलोरा के कैलास मंदिर का निर्माण कराया। ध्रुव धारावर्ष और गोविंद तृतीय ने गंगा-यमुना दोआब तक अभियान चलाकर प्रतिहारों और पालों को हराया। लगभग 753 से 814 ई. के इन साठ वर्षों में राष्ट्रकूट एक क्षेत्रीय सामंत से भारत की सबसे बड़ी शक्तियों में बदल गए।
+description: "राष्ट्रकूट वंश (लगभग 753–814 ई.): दंतिदुर्ग से गोविंद तृतीय तक दक्कन का उत्कर्ष, एलोरा का कैलास मंदिर और प्रतिहारों-पालों पर विजय।"
 tags: [rashtrakuta, deccan, dantidurga, govinda-iii, dhruva, ellora, kannauj, karnataka, maharashtra]
 series: { id: dakshin-ke-rajvansh, order: 2 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Dhruva_Dharavarsha
   - title: "Govinda III — Wikipedia"
     url: https://en.wikipedia.org/wiki/Govinda_III
+  - title: "A. S. Altekar, The Rashtrakutas and Their Times (1934) — Internet Archive"
+    url: https://archive.org/details/dli.csl.8147
+  - title: "Ellora Caves — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/243
 image:
   src: /images/lekh/rashtrakut-vansh.webp
   alt: "एलोरा की गुफा 15 (दशावतार गुफा) के भीतर का दृश्य: मोटे पत्थर के स्तंभों के बीच अँधेरा द्वार, दीवार पर बैठी हुई देव-आकृति की नक्काशी और खड़ा द्वारपाल, फ़र्श पर धूप और छाया की पट्टियाँ"

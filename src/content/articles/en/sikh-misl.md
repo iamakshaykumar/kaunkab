@@ -3,9 +3,12 @@ title: The Sikh Misls and the Dal Khalsa (1748–1799)
 era: madhyakaal
 kab: { start: 1748, end: 1799 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nawab Kapur Singh", "Jassa Singh Ahluwalia", "Jassa Singh Ramgarhia", "Baghel Singh", "Charat Singh", "Ahmad Shah Abdali", "Ranjit Singh"]
 kahan: ["Amritsar", "Lahore", "Kup (near Malerkotla)", "Delhi", "Punjab"]
 saar: "In 1748, at the Sarbat Khalsa in Amritsar, the Sikh bands were organised into eleven misls and their joint army, the 'Dal Khalsa', was formed. Amid the Afghan invasions and the decline of the Mughals, these misls took control of a large part of Punjab, which Ranjit Singh joined into one state after 1799."
+description: "In 1748 the Sarbat Khalsa at Amritsar organised Sikh bands into eleven misls and the Dal Khalsa; they took much of Punjab, which Ranjit Singh united after 1799."
 tags: ["sikh-history", "misl", "dal-khalsa", "punjab", "ahmad-shah-abdali", "amritsar"]
 series: { id: sikh-itihas, order: 18 }
 sources:

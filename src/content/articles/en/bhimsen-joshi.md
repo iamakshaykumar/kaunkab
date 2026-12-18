@@ -3,9 +3,13 @@ title: Pandit Bhimsen Joshi — The Kirana Gharana Maestro Who Left Home to Find
 era: adhunik
 kab: { start: 1922, end: 2011, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhimsen Joshi", "Sawai Gandharva", "Abdul Karim Khan", "Gangubai Hangal"]
 kahan: ["Gadag (Karnataka)", "Kundgol (Karnataka)", "Gwalior", "Jalandhar", "Pune", "Mumbai"]
 saar: "Born in Gadag, Karnataka, in 1922, Bhimsen Joshi left home at the age of eleven in search of a guru and finally learned music from Sawai Gandharva of the Kirana gharana. Along with his khayal singing, his abhangs and bhajans echoed in every home, and in 1988's 'Mile Sur Mera Tumhara' the whole country heard his voice. In 1953 he started the Sawai Gandharva music festival in Pune in memory of his guru. He received the Bharat Ratna (announced 2008, presented 2009) and died in Pune in 2011."
+description: "Born in Gadag in 1922, Bhimsen Joshi left home to find a guru and trained with Sawai Gandharva of the Kirana gharana. His voice filled homes in 'Mile Sur'."
+seoTitle: "Bhimsen Joshi (1922-2011): Life, Kirana Gharana, Awards"
 tags: ["music", "classical", "kirana", "karnataka", "pune", "modern"]
 series: { id: vigyan-kala-aur-khel, order: 36 }
 sources:

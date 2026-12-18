@@ -3,9 +3,12 @@ title: Nizamuddin Auliya — Delhi's 'Mahbub-e-Ilahi'
 era: madhyakaal
 kab: { start: 1238, end: 1325 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Nizamuddin Auliya", "Baba Farid", "Amir Khusrau", "Nasiruddin Chiragh-e-Dehli", "Amir Hasan Sijzi", "Mubarak Shah Khalji"]
 kahan: ["Badaun (Uttar Pradesh)", "Ajodhan (Pakpattan)", "Ghiyaspur, Delhi"]
 saar: Born in Badaun in 1238, Nizamuddin Auliya is counted among the most famous saints of the Chishti Sufi tradition. His khanqah at Ghiyaspur in Delhi was open to rich and poor alike. His dargah, built after his death in 1325, is still a centre of qawwali and shared faith today.
+description: "Born at Badaun in 1238, Nizamuddin Auliya was a leading Chishti Sufi saint. His Delhi khanqah was open to all; his dargah is a shared place of faith."
 tags: ["sufi", "chishti-silsila", "delhi", "delhi-sultanate", "qawwali", "bhakti-and-sufi"]
 series: { id: bhakti-aur-sufi, order: 14 }
 sources:

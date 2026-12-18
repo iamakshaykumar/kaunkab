@@ -3,9 +3,13 @@ title: "Abanindranath Tagore — 'Bharat Mata' and the Bengal School of Painting
 era: adhunik
 kab: { start: 1871, end: 1951 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Abanindranath Tagore", "E. B. Havell", "Sister Nivedita", "Gaganendranath Tagore", "Nandalal Bose", "Okakura Kakuzo", "Yokoyama Taikan"]
 kahan: ["Kolkata", "Jorasanko", "Santiniketan"]
 saar: "Abanindranath Tagore (1871–1951) is regarded as the founder of the 'Bengal School' of modern Indian painting. Instead of the Western academic style of the British art schools, he shaped a new Indian style from the Mughal, Rajput and Ajanta traditions and the Japanese 'wash' technique. His 'Bharat Mata', made in 1905 during the Swadeshi movement, became a famous visual symbol of nationalism. He is also remembered for the stories he wrote in Bengali for children."
+seoTitle: "Abanindranath Tagore: Bharat Mata and Bengal School"
+description: "Abanindranath Tagore (1871-1951) painted 'Bharat Mata' in 1905 and founded the Bengal School of painting. His style, his pupils and the Swadeshi link."
 tags: ["chitrakala", "bengal-school", "bharat-mata", "swadeshi", "kolkata", "adhunik-kala"]
 series: { id: vigyan-kala-aur-khel, order: 10 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Bengal_School_of_Art
   - title: "Indian Society of Oriental Art — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_Society_of_Oriental_Art
+  - title: "Bharat Mata [Mother India] — Victoria Memorial Hall, Museums of India"
+    url: https://museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706
+  - title: "Bharat Mata: From Art to Reality — Live History India"
+    url: https://www.livehistoryindia.com/story/art-history/bharat-mata-from-art-to-reality
 image:
   src: /images/lekh/abanindranath-tagore.webp
   alt: "Abanindranath Tagore's 1905 watercolour 'Bharat Mata': a haloed, four-armed woman in a saffron robe holding a book, sheaves of paddy, a white cloth and a rosary, with white lotuses at her feet"

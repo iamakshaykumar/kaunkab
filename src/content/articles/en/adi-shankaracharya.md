@@ -3,9 +3,12 @@ title: "Adi Shankaracharya and Advaita Vedanta"
 era: madhyakaal
 kab: { start: 788, end: 820, circa: true, label: "8th century CE (traditional dates 788-820)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Adi Shankaracharya", "Govinda Bhagavatpada", "Mandana Mishra", "Sureshvara", "Padmapada"]
 kahan: ["Kalady (Kerala)", "Sringeri", "Dwarka", "Puri", "Jyotirmath", "Kedarnath"]
 saar: "Born at Kalady in Kerala, Adi Shankaracharya gave Advaita Vedanta a systematic form by writing commentaries on the Upanishads, the Brahma Sutras and the Bhagavad Gita. Tradition credits him with founding monasteries in the four corners of the country."
+description: "Adi Shankaracharya, born at Kalady in Kerala, systematised Advaita Vedanta through commentaries on the Upanishads and Gita; he is credited with four mathas."
 tags: ["philosophy", "vedanta", "religion", "kerala", "saint"]
 series: { id: bhakti-aur-sufi, order: 4 }
 sources:

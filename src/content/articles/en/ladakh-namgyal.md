@@ -3,9 +3,13 @@ title: The Namgyal Dynasty of Ladakh — Sengge Namgyal, Basgo and Leh
 era: madhyakaal
 kab: { start: 1460, end: 1842, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhagan", "Tashi Namgyal", "Jamyang Namgyal", "Gyal Khatun", "Sengge Namgyal", "Stagtsang Raspa", "Deldan Namgyal", "Zorawar Singh", "Tsepal Namgyal"]
 kahan: ["Leh", "Basgo", "Shey", "Skardu", "Guge (Tsaparang)", "Hanle", "Stok", "Tingmosgang"]
 saar: "Around 1460 a prince named Bhagan founded the Namgyal (\"victorious\") dynasty in Ladakh, which ruled for about four hundred years. Its most famous king was Sengge Namgyal (reigned 1616–1642), whose mother Gyal Khatun was a princess of Baltistan. Sengge extended the kingdom into western Tibet, had a huge Maitreya statue made at Basgo and raised a nine-storey palace at Leh. After the attack of the Dogra general Zorawar Singh in 1834, the dynasty's power came to an end."
+description: "Bhagan founded Ladakh's Namgyal dynasty around 1460, which lasted about four centuries. Sengge Namgyal (1616-1642) expanded it and built at Basgo and Leh."
+seoTitle: "Namgyal Dynasty of Ladakh: Sengge Namgyal, Basgo, Leh"
 tags: ["ladakh", "namgyal", "leh", "basgo", "buddhism", "himalaya"]
 series: { id: kshetriya-shaktiyan, order: 18 }
 sources:

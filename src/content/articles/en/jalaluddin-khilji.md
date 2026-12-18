@@ -1,11 +1,15 @@
 ---
 title: "Jalaluddin Khilji — The Khalji Revolution of 1290 and a Gentle Sultan"
+seoTitle: "Jalaluddin Khilji: Khalji Revolution 1290, Reign, Death"
 era: madhyakaal
 kab: { start: 1290, end: 1296 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jalaluddin Firuz Khilji", "Alauddin Khilji (Ali Gurshasp)", "Qaiqabad", "Shamsuddin Kayumars", "Malik Chhajju", "Sidi Maula", "Amir Khusrau", "Ziauddin Barani"]
 kahan: ["Kilokhri", "Delhi", "Kara-Manikpur", "Ranthambore", "Jhain", "Devagiri"]
 saar: "In 1290 the elderly general Jalaluddin Khilji removed the last rulers of Balban's line and founded the Khalji dynasty in the Delhi Sultanate, an event historians call the 'Khalji Revolution'. Becoming sultan at about seventy, Jalaluddin was known as a gentle ruler who forgave even rebels. He repelled a Mongol invasion but abandoned the siege of Ranthambore. In July 1296 at Kara-Manikpur, his nephew and son-in-law Alauddin had him killed."
+description: "Jalaluddin Khilji (r. 1290-1296): the Khalji Revolution, a gentle sultan, the Mongol repulse, the retreat from Ranthambore and his murder by Alauddin."
 tags: ["delhi-sultanate", "khilji", "medieval", "mongol", "politics", "delhi"]
 series: { id: dilli-saltanat-ki-kahani, order: 15 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Khalji_Revolution
   - title: "Khalji dynasty — Wikipedia"
     url: https://en.wikipedia.org/wiki/Khalji_dynasty
+  - title: "K. S. Lal, History of the Khaljis, 1290-1320 (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.98691
+  - title: "Sultanates: Delhi — Encyclopedia.com"
+    url: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sultanates-delhi
 image:
   src: /images/lekh/jalaluddin-khilji.webp
   alt: "A silver tanka of Jalaluddin Firuz Khilji (1290–1296) from the Delhi mint, inscribed in Arabic script; displayed at the INHCRF Coin Museum, Nashik"

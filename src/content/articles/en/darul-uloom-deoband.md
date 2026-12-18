@@ -3,6 +3,8 @@ title: "The Founding of Darul Uloom Deoband (1866)"
 era: adhunik
 kab: { start: 1866, month: 5, day: 31, label: "31 May 1866 (15 Muharram 1283 AH)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maulana Muhammad Qasim Nanautavi", "Haji Sayyid Muhammad Abid", "Maulana Rashid Ahmad Gangohi", "Mulla Mahmud Deobandi", "Maulana Mahmud Hasan", "Maulana Hussain Ahmad Madani", "Maulana Ubaidullah Sindhi"]
 kahan: ["Deoband", "Chhatta Masjid", "Saharanpur district (Uttar Pradesh)", "Malta"]
 saar: "After the revolt of 1857, on 31 May 1866, a small Arabic madrasa began in the Chhatta Masjid of Deoband, a town in Saharanpur district, which later grew into Darul Uloom Deoband. Scholars such as Maulana Muhammad Qasim Nanautavi and Haji Sayyid Muhammad Abid ran it on public donations instead of government aid. It is counted among the most influential centres of Islamic learning in South Asia, and many of its scholars took part in the freedom movement."
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Foundation_of_Darul_Uloom_Deoband
   - title: "Silk Letter Movement — Wikipedia"
     url: https://en.wikipedia.org/wiki/Silk_Letter_Movement
+  - title: "The Silk Letter Movement — Shaikhul Hind Academy, Darul Uloom Deoband (Internet Archive)"
+    url: https://archive.org/details/thesilklettermovement
+  - title: "Ziya-ul-Hasan Faruqi, The Deoband School and the Demand for Pakistan (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.119160
 image:
   src: /images/lekh/darul-uloom-deoband.webp
   alt: "The campus of Darul Uloom Deoband (Saharanpur) — a pink building with a white dome and green windows, an open ground in front, palm trees and students walking about (2018)"

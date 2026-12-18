@@ -3,9 +3,13 @@ title: "The Samyukta Maharashtra and Mahagujarat Movements — The End of Biling
 era: adhunik
 kab: { start: 1956, end: 1960 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Yashwantrao Chavan", "Morarji Desai", "Indulal Yagnik", "S. A. Dange", "S. M. Joshi", "C. D. Deshmukh", "Jivraj Mehta", "Jawaharlal Nehru"]
 kahan: ["Bombay", "Ahmedabad", "Pune", "Hutatma Chowk (Flora Fountain)", "Nagpur", "Belgaum"]
 saar: "Even after the 1956 reorganisation of states, Bombay remained a shared bilingual state of Marathi and Gujarati speakers, which bred discontent on both sides. Marathi speakers demanded a united Maharashtra including the city of Bombay, and Gujarati speakers, led by Indulal Yagnik, demanded Mahagujarat. Police firing killed about 106 people in Bombay and several students in Ahmedabad. Finally, under the Bombay Reorganisation Act, 1960, Maharashtra and Gujarat became two separate states on 1 May 1960."
+description: "Bilingual Bombay state bred discontent after 1956. After the Samyukta Maharashtra and Mahagujarat movements, Maharashtra and Gujarat split on 1 May 1960."
+seoTitle: "Samyukta Maharashtra Movement (1960): Causes and Result"
 tags: ["samyukta-maharashtra", "mahagujarat", "linguistic-states", "bombay", "maharashtra", "gujarat", "independent-india"]
 series: { id: naye-bharat-ka-nirman, order: 26 }
 sources:

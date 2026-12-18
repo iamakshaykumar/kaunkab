@@ -3,9 +3,13 @@ title: "Bombay's First Cotton Mill, 1854 — The Initiative of Cowasji Nanabhai 
 era: adhunik
 kab: { start: 1854, end: 1856 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Cowasji Nanabhai Davar", "Edwin Heycock"]
 kahan: ["Tardeo, Bombay (Mumbai)", "Parel", "Worli", "Bharuch (Broach)", "Lancashire"]
 saar: "On 7 July 1854 the Parsi merchant Cowasji Nanabhai Davar laid the foundation of the 'Bombay Spinning and Weaving Company' at Tardeo in Bombay, regarded as Bombay's first cotton textile mill. Production at the mill began in February 1856. After this the number of mills in Bombay grew rapidly and the city came to be called the 'Manchester of India'. Historians disagree about which mill should be called India's 'first'."
+description: "On 7 July 1854 Cowasji Nanabhai Davar laid Bombay's first cotton mill at Tardeo, starting the 'Manchester of India'. Which mill was 'first' is disputed."
+seoTitle: "Bombay's First Cotton Mill (1854): Cowasji Davar"
 tags: ["industry", "textiles", "mill", "mumbai", "parsi", "cotton"]
 series: { id: company-raj, order: 45 }
 sources:

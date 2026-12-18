@@ -3,9 +3,13 @@ title: "Bhartrihari — Poet of the Shatakatraya and Philosopher of the Vakyapad
 era: prachin
 kab: { start: 485, end: 540, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhartrihari", "Patanjali", "Yijing", "Helaraja", "Punyaraja", "Gorakhnath"]
 kahan: ["Ujjayini", "Malwa", "Kashmir"]
 saar: "Two completely different kinds of work are linked to the name Bhartrihari — the 'Shatakatraya', with a hundred verses each on ethics, love and renunciation, and the 'Vakyapadiya', a serious treatise on the philosophy of language. In the Vakyapadiya he set out the theory of 'sphota' and 'shabda-brahman', which deeply influenced Indian thinking about language. Modern scholars place Bhartrihari the grammarian in about the fifth century, while they disagree on whether the poet and the grammarian were the same person. Folk tradition makes him a king of Ujjain and a brother of Vikramaditya, for which there is no historical evidence."
+seoTitle: "Bhartrihari: Shatakatraya, Vakyapadiya and Sphota Theory"
+description: "Bhartrihari, poet of the Shatakatraya and philosopher of the Vakyapadiya: his sphota theory, his c. 5th-century date and the debate over one author or two."
 tags: ["sanskrit", "philosophy", "grammar", "poetry", "ujjain"]
 series: { id: prachin-gyan-aur-kala, order: 25 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Śatakatraya
   - title: "Bhartrihari — Hindi Wikipedia"
     url: https://hi.wikipedia.org/wiki/भर्तृहरि
+  - title: "Bhartrihari — Internet Encyclopedia of Philosophy"
+    url: https://iep.utm.edu/bhartrihari/
+  - title: "The Practice of Translation in India (on Bhartrihari's Vakyapadiya) — Sahapedia"
+    url: https://www.sahapedia.org/the-practice-of-translation-india
 image:
   src: /images/lekh/bhartrihari.webp
   alt: "A handwritten manuscript of Bhartrihari's Shatakatraya on two strips of old brownish-yellow paper with torn edges: Sanskrit text in black ink, red numerals here and there, and flower-like decorative marks in the middle of the upper strip"

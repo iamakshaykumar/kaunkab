@@ -3,9 +3,12 @@ title: "Pandit Ravi Shankar — The Artist Who Took the Sitar to the World"
 era: adhunik
 kab: { start: 1920, end: 2012, month: 4, day: 7, label: "7 April 1920 – 11 December 2012" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Ravi Shankar", "Uday Shankar", "Ustad Allauddin Khan", "Ali Akbar Khan", "Annapurna Devi", "Yehudi Menuhin", "George Harrison", "Satyajit Ray", "Anoushka Shankar"]
 kahan: ["Varanasi", "Paris", "Maihar", "Delhi", "New York", "London", "San Diego"]
 saar: "Born in Banaras, Ravi Shankar spent his childhood touring Europe and America with his brother Uday Shankar's dance troupe, and then underwent seven years of rigorous training under Ustad Allauddin Khan in Maihar. After making his name as music director of All India Radio and composer for Satyajit Ray's 'Apu Trilogy', from 1956 onwards he popularised Indian classical music in the West. His association with Yehudi Menuhin and George Harrison, the stages of Monterey and Woodstock, and the 1971 'Concert for Bangladesh' became milestones of his journey. He received the Bharat Ratna in 1999 and died on 11 December 2012."
+seoTitle: "Pandit Ravi Shankar (1920-2012): Sitar Maestro, Life"
 description: "The story of Pandit Ravi Shankar: training in Maihar, music for the Apu Trilogy, Menuhin and George Harrison, Woodstock and the sitar's world journey."
 tags: ["ravi-shankar", "sitar", "music", "hindustani-classical-music", "maihar-gharana", "bharat-ratna", "biography"]
 series: { id: vigyan-kala-aur-khel, order: 32 }
@@ -16,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/The_Concert_for_Bangladesh
   - title: "Uday Shankar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Uday_Shankar
+  - title: "Ravi Shankar, Raga Mala: The Autobiography of Ravi Shankar (1997) — Internet Archive"
+    url: https://archive.org/details/ragamalaautobiog00shank
 image:
   src: /images/lekh/ravi-shankar-sitar.webp
   alt: "The stage of a 2005 concert: Pandit Ravi Shankar seated in the centre in a saffron kurta, an accompanist holding a sitar behind him, tabla and tanpura players on the left, and on the right his daughter Anoushka Shankar sitting beside a sitar laid on the floor"

@@ -3,9 +3,12 @@ title: Sree Narayana Guru and Aruvippuram (1888)
 era: adhunik
 kab: { start: 1888 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sree Narayana Guru", "Dr. Padmanabhan Palpu", "Kumaran Asan", "Sahodaran Ayyappan", "Rabindranath Tagore", "Mahatma Gandhi"]
 kahan: ["Chempazhanthy (Thiruvananthapuram, Kerala)", "Aruvippuram (Neyyar river, Kerala)", "Sivagiri (Varkala, Kerala)", "Aluva (Alwaye, Kerala)", "Travancore princely state"]
 saar: On the night of Shivaratri in 1888, Sree Narayana Guru consecrated a stone taken from the Neyyar river at Aruvippuram in Kerala as a Shivalinga. At that time this right was considered to belong only to Brahmins. The Guru, who gave the message "One caste, one religion, one God for man", laid the foundation of the SNDP Yogam in 1903 and gave direction to the anti-caste reform movement in Kerala.
+description: "On Shivaratri 1888 Sree Narayana Guru consecrated a river stone as a Shiva lingam at Aruvippuram, a Brahmin-only rite. He founded the SNDP Yogam in 1903."
 tags: ["social-reform", "anti-untouchability", "kerala", "travancore", "bhakti-and-philosophy"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 22 }
 sources:

@@ -3,9 +3,13 @@ title: "Jatindra Nath Das — The 63-Day Hunger Strike in Lahore Jail (1929)"
 era: adhunik
 kab: { start: 1904, end: 1929 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jatindra Nath Das", "Bhagat Singh", "Batukeshwar Dutt", "Kiran Chandra Das", "Subhas Chandra Bose", "Durgawati Devi", "Motilal Nehru", "Jawaharlal Nehru"]
 kahan: ["Calcutta", "Lahore", "Borstal Jail", "Mymensingh", "Agra"]
 saar: "Born in Calcutta, Jatindra Nath Das (Jatin Das) was the bomb expert of the Hindustan Socialist Republican Association. Arrested in 1929 in the Lahore Conspiracy Case, he began a hunger strike on 13 July demanding equal treatment for political prisoners. On the 63rd day, 13 September 1929, he died in Lahore's Borstal Jail at the age of 24. His last journey from Lahore to Calcutta became an enormous display of public grief and anger."
+description: "Jatindra Nath Das began a hunger strike in Lahore Jail on 13 July 1929 for equal treatment of political prisoners and died on 13 September 1929, aged 24."
+seoTitle: "Jatin Das: 63-Day Hunger Strike, Lahore Jail 1929"
 tags: ["revolutionary", "hsra", "hunger-strike", "lahore", "kolkata", "political-prisoners"]
 series: { id: krantikari-andolan, order: 24 }
 sources:

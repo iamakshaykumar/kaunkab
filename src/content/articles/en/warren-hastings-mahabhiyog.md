@@ -1,11 +1,15 @@
 ---
 title: "The Impeachment of Warren Hastings — A Historic Trial That Lasted Seven Years (1788–1795)"
+seoTitle: "Warren Hastings Impeachment (1788-95): Trial, Verdict"
 era: adhunik
 kab: { start: 1788, end: 1795 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Warren Hastings", "Edmund Burke", "Richard Brinsley Sheridan", "Charles James Fox", "Philip Francis", "Maharaja Nandakumar", "Raja Chait Singh"]
 kahan: ["Westminster Hall", "London", "Calcutta", "Benares", "Awadh"]
 saar: "When Warren Hastings, the first Governor-General of Bengal, returned to England in 1785, charges of corruption, oppression and abuse of power were brought against him under the leadership of Edmund Burke. On 13 February 1788 his impeachment trial began before the House of Lords in Westminster Hall, London, and it went on, with breaks, for seven years. In April 1795 he was acquitted of all charges, but the trial ruined him financially. The trial became a symbol of the question of to whom English officials in India were accountable."
+description: "Impeachment of Warren Hastings (1788-1795): Burke's charges, the seven-year trial in Westminster Hall and Hastings' acquittal on all charges in April 1795."
 tags: ["company-raj", "warren-hastings", "impeachment", "edmund-burke", "bengal", "east-india-company"]
 series: { id: company-raj, order: 22 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Warren_Hastings
   - title: "Edmund Burke — Wikipedia"
     url: https://en.wikipedia.org/wiki/Edmund_Burke
+  - title: "The Impeachment Trial of Warren Hastings (1788-1795) — Edgepedia"
+    url: https://www.edgepedia.org/impeachment-of-warren-hastings
+  - title: "Warren Hastings — Encyclopedia.com"
+    url: https://www.encyclopedia.com/people/history/south-asian-history-biographies/warren-hastings
 image:
   src: /images/lekh/warren-hastings-mahabhiyog.webp
   alt: "An 18th-century black-and-white engraving: under the high timber roof of Westminster Hall, galleries packed with spectators on both sides and, in the middle, the seats of judges, lawyers and lords — the trial of Hastings"

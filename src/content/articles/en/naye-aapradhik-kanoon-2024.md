@@ -4,10 +4,12 @@ seoTitle: "New Criminal Laws 2024: BNS, BNSS, BSA"
 era: adhunik
 kab: { start: 2024, end: 2024, month: 7, day: 1, label: "1 July 2024 (date of commencement)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Amit Shah", "Droupadi Murmu", "Parliamentary Standing Committee on Home Affairs"]
 kahan: ["New Delhi", "Parliament House", "All of India"]
 saar: "From 1 July 2024 three new criminal laws came into force in India. The Bharatiya Nyaya Sanhita replaced the Indian Penal Code of 1860, the Bharatiya Nagarik Suraksha Sanhita replaced the Code of Criminal Procedure, and the Bharatiya Sakshya Adhiniyam replaced the Indian Evidence Act of 1872. The government described them as freedom from colonial-era laws and a shift 'from punishment to justice', while critics raised questions about police powers and the lack of debate in Parliament."
-description: "In force from 1 July 2024, the BNS, BNSS and BSA replaced the IPC, CrPC and Evidence Act — the main changes and the debate around them."
+description: "From 1 July 2024 the Bharatiya Nyaya Sanhita, Nagarik Suraksha Sanhita and Sakshya Adhiniyam replaced the IPC, the CrPC and the 1872 Evidence Act."
 tags: ["new-criminal-laws", "bharatiya-nyaya-sanhita", "bnss", "sakshya-adhiniyam", "legal-reform", "independent-india"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 55 }
 sources:

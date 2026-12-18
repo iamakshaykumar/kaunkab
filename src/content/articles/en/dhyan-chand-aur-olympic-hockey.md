@@ -4,9 +4,12 @@ seoTitle: "Dhyan Chand: Olympic Hockey Golds (1928–1936)"
 era: adhunik
 kab: { start: 1928, end: 1936, month: 5, day: 26 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dhyan Chand", "Roop Singh", "Jaipal Singh", "Lal Shah Bokhari", "Tito Warnholtz"]
 kahan: ["Prayagraj (Allahabad)", "Jhansi", "Amsterdam", "Los Angeles", "Berlin"]
 saar: "With the hockey 'wizard' Dhyan Chand (1905–1979) in the team, India won three consecutive Olympic gold medals, at Amsterdam 1928, Los Angeles 1932 and Berlin 1936. In 1928 he was the top goal-scorer of the tournament, and in 1936, as captain, he led the team in defeating host Germany 8–1 in the final. His birthday, 29 August, is celebrated as National Sports Day."
+description: "With Dhyan Chand (1905-1979), India won hockey gold at the 1928, 1932 and 1936 Olympics, beating hosts Germany 8-1 in the 1936 final."
 tags: ["sports", "hockey", "olympics", "british-rule", "uttar-pradesh"]
 series: { id: vigyan-kala-aur-khel, order: 23 }
 sources:

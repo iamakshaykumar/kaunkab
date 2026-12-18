@@ -4,7 +4,7 @@ description: "From Champaran to Jallianwala, Non-Cooperation, Dandi, Quit India 
 order: 21
 ---
 
-Thirty-one years separate the Lucknow Pact of 1916 from independence on 15 August 1947, and the forty-two parts of this series walk through them event by event. It is the longest series on the site.
+Thirty-one years separate the Lucknow Pact of 1916 from independence on 15 August 1947, and this series walks through them event by event. It is the longest series on the site.
 
 Gandhi's first campaigns in India, at [Champaran](/en/lekh/champaran-satyagraha/) in 1917 and at Kheda and Ahmedabad in 1918, come early. The Rowlatt Act and the [Jallianwala Bagh massacre](/en/lekh/jallianwala-bagh/) of 1919 lead into the Khilafat movement and the Non-Cooperation movement, which Gandhi called off after Chauri Chaura in 1922. The 1920s also bring the Malabar rebellion, the Swaraj Party, the Vaikom Satyagraha, Periyar's Self-Respect movement and the Bardoli Satyagraha.
 

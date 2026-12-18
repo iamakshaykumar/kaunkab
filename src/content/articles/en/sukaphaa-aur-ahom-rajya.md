@@ -3,9 +3,12 @@ title: Sukaphaa and the Founding of the Ahom Kingdom
 era: madhyakaal
 kab: { start: 1228, end: 1268, label: "1228 CE (arrival in Assam)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sukaphaa (Chaolung Sukaphaa)", "Sutephaa", "Moran and Borahi communities"]
 kahan: ["Mong Mao (Yunnan)", "Patkai Hills", "Namrup", "Charaideo (Assam)"]
 saar: "In the thirteenth century the Tai prince Sukaphaa, with his companions, crossed the Patkai Hills and reached the Brahmaputra valley in 1228 and laid the foundation of the Ahom kingdom, which ruled Assam for about six hundred years. The 'Moidams' of the Ahom kings at Charaideo, the capital he founded, became a UNESCO World Heritage Site in 2024."
+description: "The Tai prince Sukaphaa crossed the Patkai Hills in 1228 and founded the Ahom kingdom, which ruled Assam about 600 years; its Moidams became World Heritage."
 tags: ["ahom", "assam", "northeast-india", "dynasty", "world-heritage"]
 series: { id: kshetriya-shaktiyan, order: 3 }
 sources:

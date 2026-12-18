@@ -4,9 +4,12 @@ seoTitle: "Simla Agreement (1972): India-Pakistan"
 era: adhunik
 kab: { start: 1972, month: 7, day: 2, label: "2 July 1972" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Indira Gandhi", "Zulfikar Ali Bhutto", "Benazir Bhutto", "Sardar Swaran Singh", "Kamal Hussain", "Aziz Ahmed"]
 kahan: ["Barnes Court (Raj Bhavan, Shimla)", "Shimla", "Jammu and Kashmir", "Line of Control", "New Delhi", "Dhaka"]
 saar: "Six months after the 1971 war, India's Prime Minister Indira Gandhi and Pakistan's President Zulfikar Ali Bhutto signed an agreement at Shimla, dated 2 July 1972. In it both countries agreed to settle disputes through bilateral talks, to treat the ceasefire line of 17 December 1971 as the 'Line of Control' in Jammu and Kashmir, and to return captured land."
+description: "Indira Gandhi and Bhutto signed the Shimla Agreement of 2 July 1972, agreeing to bilateral talks and to treat the 17 December 1971 line as the Line of Control."
 tags: ["simla-agreement", "india-pakistan-relations", "indira-gandhi", "line-of-control", "kashmir", "bangladesh", "independent-india"]
 series: { id: badalta-bharat, order: 14 }
 sources:

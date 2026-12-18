@@ -3,9 +3,13 @@ title: "Job Charnock and Sutanuti — The Beginning of Calcutta (1690)"
 era: madhyakaal
 kab: { start: 1690, end: 1698 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Job Charnock", "Shaista Khan", "Ibrahim Khan", "Charles Eyre", "Azim-ush-Shan", "Sabarna Roy Choudhury family"]
 kahan: ["Sutanuti", "Gobindapur", "Kalikata", "Hooghly", "Kasimbazar", "Madras"]
 saar: "On 24 August 1690 the East India Company official Job Charnock raised the Company's flag at Sutanuti on the bank of the Hooghly river, and this is regarded as the beginning of English Calcutta. Before this, a clash with the Mughal governor had forced the English to leave Bengal. In 1698 the Company bought the rights to the villages of Sutanuti, Gobindapur and Kalikata from the Sabarna Roy Choudhury family. In 2003 the Calcutta High Court said that Charnock cannot be regarded as the sole founder of the city, because the place was already inhabited."
+description: "On 24 August 1690 Job Charnock raised the Company flag at Sutanuti, traditionally Calcutta's start. In 2003 the High Court said he was not its sole founder."
+seoTitle: "Job Charnock and the Founding of Calcutta (1690)"
 tags: ["company-raj", "kolkata", "calcutta", "east-india-company", "bengal", "hooghly"]
 series: { id: company-raj, order: 7 }
 sources:

@@ -1,12 +1,14 @@
 ---
 title: "Megalithic Culture — The Stone Graves of South India"
-seoTitle: "Megalithic Culture of South India"
 era: prachin
 kab: { start: -1200, end: 300, circa: true, label: "c. 1200 BCE – 300 CE (the start date is debated)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mortimer Wheeler", "Alexander Rea", "T. Sathyamurthy"]
 kahan: ["Brahmagiri (Chitradurga, Karnataka)", "Adichanallur (Thoothukudi, Tamil Nadu)", "Hire Benakal (Koppal, Karnataka)", "Hallur (Karnataka)"]
 saar: "In the Iron Age of South India, people buried their dead in large graves made of huge stones — dolmens, cists, stone circles and urns. These are called megaliths. Brahmagiri, Adichanallur and Hire Benakal are famous sites of this culture."
+description: "Iron Age south India's Megalithic culture buried its dead in stone graves: dolmens, cists, circles and urns. Brahmagiri, Adichanallur and Hire Benkal are key sites."
 tags: ["megalith", "iron-age", "south-india", "archaeology", "karnataka", "tamil-nadu", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 23 }
 sources:

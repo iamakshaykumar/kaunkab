@@ -3,9 +3,12 @@ title: "Sant Tukaram — The Abhanga Poet of Dehu"
 era: madhyakaal
 kab: { start: 1608, end: 1650, circa: true, label: "c. 1608–1649/50 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sant Tukaram", "Bahinabai", "Mambaji Gosavi", "Shivaji"]
 kahan: ["Dehu (near Pune)", "Indrayani river", "Pandharpur", "Maharashtra"]
 saar: "The seventeenth-century Marathi saint Tukaram composed thousands of abhangs in devotion to Vitthal of Pandharpur, which in simple Marathi strike at hypocrisy, caste distinctions and showy religion. In the Warkari tradition he is regarded as the 'finial' (crowning pinnacle) of the temple of devotion."
+description: "Tukaram, a seventeenth-century saint, composed thousands of abhangs for Vitthal of Pandharpur that attack hypocrisy, caste and showy religion in plain Marathi."
 tags: ["bhakti", "sant-poet", "marathi-literature", "varkari", "maharashtra"]
 series: { id: bhakti-aur-sufi, order: 44 }
 sources:

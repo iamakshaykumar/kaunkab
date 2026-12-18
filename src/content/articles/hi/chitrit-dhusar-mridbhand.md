@@ -3,9 +3,13 @@ title: चित्रित धूसर मृद्भांड संस्�
 era: prachin
 kab: { start: -1200, end: -600, circa: true, label: "परंपरागत रूप से लगभग 1200 – 600 ई.पू. (कुछ नई खुदाइयाँ इसे और पहले ले जाती हैं)" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [बी. बी. लाल, अलेक्ज़ेंडर कनिंघम, आर. सी. गौड़, जे. पी. जोशी, जिम शैफ़र]
 kahan: [हस्तिनापुर, "अहिच्छत्र, बरेली", अतरंजीखेड़ा, भगवानपुरा, जखेड़ा, मथुरा, कुरुक्षेत्र, गंगा-यमुना दोआब]
 saar: चित्रित धूसर मृद्भांड (पेंटेड ग्रे वेयर) उत्तर भारत की एक लौह युगीन संस्कृति है, जिसका नाम उसके महीन, स्लेटी रंग के बर्तनों से पड़ा, जिन पर काले रंग से रेखाएँ, बिंदु और वृत्त बने होते थे। लगभग 1200 से 600 ई.पू. के बीच यह संस्कृति घग्गर-हकरा घाटी से लेकर गंगा-यमुना दोआब तक फैली थी, और इसके डेढ़ हज़ार से अधिक स्थल ज्ञात हैं। हस्तिनापुर और अहिच्छत्र जैसे स्थलों की खुदाई ने इसे उत्तर वैदिक काल के कुरु-पांचाल क्षेत्र से जोड़ा। इसी दौर में गंगा के मैदान में लोहे का प्रयोग, धान की खेती और बड़े गाँवों का उदय दिखता है।
+seoTitle: "चित्रित धूसर मृद्भांड संस्कृति: काल, स्थल, हस्तिनापुर"
+description: "चित्रित धूसर मृद्भांड (PGW) संस्कृति: लगभग 1200–600 ई.पू. की गंगा-घग्गर क्षेत्र की लौह युगीन संस्कृति, हस्तिनापुर और अहिच्छत्र की खुदाई और कुरु-पांचाल संबंध।"
 tags: [iron-age, painted-grey-ware, vedic-period, hastinapur, ahichchhatra, uttarpradesh, archaeology]
 series: { id: sabhyata-ki-shuruaat, order: 24 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Hastinapur
   - title: "Ahichchhatra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ahichchhatra
+  - title: "Ahichchhatra: One City, Many Lives — Live History India"
+    url: https://www.livehistoryindia.com/story/history-daily/ahichhatra
 image:
   src: /images/lekh/chitrit-dhusar-mridbhand.webp
   alt: "स्लेटी कपड़े पर रखे चित्रित धूसर मृद्भांड के आठ ठीकरे, जिन पर काले रंग से बिंदुओं की पंक्तियाँ, धारियाँ और वृत्त बने हैं — हस्तिनापुर और राधाकुंड से, लगभग 1000 ई.पू. (ब्रिटिश म्यूज़ियम)"

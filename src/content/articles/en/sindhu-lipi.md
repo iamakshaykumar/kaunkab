@@ -4,9 +4,12 @@ seoTitle: "Indus Script: Undeciphered Harappan Signs"
 era: prachin
 kab: { start: -2600, end: -1900, circa: true, label: "Mature Harappan period, c. 2600–1900 BCE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Iravatham Mahadevan", "Asko Parpola", "Alexander Cunningham"]
 kahan: ["Harappa (Punjab, Pakistan)", "Mohenjo-daro (Sindh, Pakistan)", "Dholavira (Kutch, Gujarat)", "Lothal (Gujarat)"]
 saar: "The people of the Indus Valley Civilisation engraved lines of small signs on seals, potsherds and copper tablets. Despite thousands of inscriptions being found and more than 400 distinct signs being identified, the script has still not been deciphered — its language is unknown, and it is not even fully settled whether it wrote a language at all."
+description: "Indus people engraved small signs on seals and potsherds. Despite thousands of inscriptions and 400+ signs, the script is undeciphered and its language unknown."
 tags: ["indus-valley", "harappa", "script", "inscription", "archaeology", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 8 }
 sources:

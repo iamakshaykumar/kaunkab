@@ -1,11 +1,15 @@
 ---
 title: "Mahendravarman I — The Playwright Pallava King and Temples Cut from Rock"
+seoTitle: "Mahendravarman I: Pallava King, Plays and Rock-Cut Temples"
 era: prachin
 kab: { start: 590, end: 630, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahendravarman I", "Simhavishnu", "Narasimhavarman I", "Pulakeshin II", "Appar (Tirunavukkarasar)"]
 kahan: ["Kanchipuram", "Mandagapattu", "Mahendravadi", "Mamandur", "Pallavaram", "Tiruchirappalli", "Pullalur"]
 saar: "The Pallava king Mahendravarman I (about 590–630 CE), ruling from Kanchi, made his name not only in war but also in art and literature. He wrote the Sanskrit comic play 'Mattavilasa Prahasana' and began the tradition of cutting temples out of rock in the Tamil country, as the famous Mandagapattu inscription shows. He clashed with the Chalukya king Pulakeshin II of Badami. According to tradition, he gave up Jainism and became a Shaiva under the influence of the Shaiva saint Appar."
+description: "The Pallava king Mahendravarman I (c. 590-630 CE): the farce 'Mattavilasa Prahasana', the first rock-cut temples of Tamil country and war with Pulakeshin II."
 tags: ["pallava", "mahendravarman", "kanchipuram", "sanskrit-drama", "cave-temples", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 22 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Mattavilasa_Prahasana
   - title: "Pulakeshin II — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pulakeshin_II
+  - title: "G. Jouveau-Dubreuil, Pallava Antiquities (Internet Archive)"
+    url: https://archive.org/details/pallavaantiquiti00jouv
+  - title: "R. Gopalan, History of the Pallavas of Kanchi (Internet Archive)"
+    url: https://archive.org/details/in.ernet.dli.2015.530018
 image:
   src: /images/lekh/mahendravarman-pallava.webp
   alt: "The Pallava cave temple cut into a huge granite boulder at Mandagapattu, with square pillars across its front and relief figures of door guardians on either side"

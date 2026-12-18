@@ -3,9 +3,13 @@ title: "Meluhha — Mesopotamia, the Gulf and Indus Seals Across the Sea"
 era: prachin
 kab: { start: -2600, end: -1800, circa: true, label: "c. 2600 BCE to 1800 BCE (contact at its height in the Akkadian and Ur III periods)" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sargon of Akkad", "Shu-ilishu", "Gudea of Lagash", "Gregory Possehl", "Jonathan Mark Kenoyer"]
 kahan: ["Meluhha", "Mesopotamia", "Ur", "Kish", "Dilmun (Bahrain)", "Magan (Oman)", "Susa", "Lothal", "Shortugai"]
 saar: "Mesopotamian cuneiform texts repeatedly mention a distant land called 'Meluhha', from which ships brought carnelian, ivory, gold and precious wood; most scholars identify it with the Indus Valley civilisation. Sargon, emperor of Akkad, proudly wrote that ships from Meluhha, Magan and Dilmun moored at the quay of his capital. Indus seals found at Ur, Kish and Susa, etched carnelian beads, and the seal of Shu-ilishu, 'interpreter of the Meluhhan language', are solid evidence of this sea trade. After about 1900 BCE this direct trade gradually came to a halt."
+description: "Most scholars identify 'Meluhha' in Mesopotamian texts with the Indus civilization. Indus seals at Ur, Kish and Susa prove the sea trade, which faded by c. 1900 BCE."
+seoTitle: "Meluhha: Indus-Mesopotamia Sea Trade and Seals"
 tags: ["indus-valley", "harappan", "trade", "mesopotamia", "meluhha", "maritime", "seals"]
 series: { id: sabhyata-ki-shuruaat, order: 12 }
 sources:

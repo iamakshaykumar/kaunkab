@@ -3,9 +3,13 @@ title: "The Rani of Jhansi Regiment and Captain Lakshmi Sahgal — The Women Sol
 era: adhunik
 kab: { start: 1943, end: 1945, month: 7, day: 12 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lakshmi Sahgal (Swaminathan)", "Subhas Chandra Bose", "Janaki Thevar", "Ammu Swaminathan", "Prem Kumar Sahgal"]
 kahan: ["Singapore", "Rangoon", "Bangkok", "Maymyo", "Malaya", "Kanpur"]
 saar: "In July 1943 Subhas Chandra Bose announced in Singapore the formation of a women's regiment of the Indian National Army and named it the Rani of Jhansi Regiment after Rani Lakshmibai, the heroine of 1857. Its command went to Dr. Lakshmi Swaminathan of Madras — 'Captain Lakshmi' — and most of its soldiers were teenage girls of Indian origin from the rubber plantations of Malaya. The regiment received military training and did nursing and relief work in Burma during the Imphal campaign, but it did not go into direct combat. After independence Lakshmi Sahgal remained active in Kanpur as a doctor, social worker and left-wing leader."
+description: "The Rani of Jhansi Regiment: the Indian National Army's women's unit raised in Singapore in July 1943 under Captain Lakshmi, and its service on the Burma front."
+seoTitle: "Rani of Jhansi Regiment: Captain Lakshmi and the INA"
 tags: ["rani-jhansi-regiment", "lakshmi-sahgal", "ina", "azad-hind", "women-in-history", "world-war-ii"]
 series: { id: azadi-ki-raah, order: 47 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Provisional_Government_of_Free_India
   - title: "Indian National Army — Wikipedia"
     url: https://en.wikipedia.org/wiki/Indian_National_Army
+  - title: "Warrior Women: The Rani of Jhansi Regiment — BiblioAsia, National Library Board Singapore"
+    url: https://biblioasia.nlb.gov.sg/vol-14/issue-1/apr-jun-2018/warrior-women-rani/
+  - title: "Lakshmi Sahgal Papers (1946-2010) — Archives of Contemporary India, Ashoka University"
+    url: https://archives.ashoka.edu.in/paper_details/70
 image:
   src: /images/lekh/rani-jhansi-regiment.webp
   alt: "Close-up of a black-and-white photograph from the 1940s: a smiling Lakshmi Sahgal salutes with her right hand raised to her forehead, her hair tied back"

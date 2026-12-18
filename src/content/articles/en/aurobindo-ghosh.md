@@ -3,9 +3,12 @@ title: "Sri Aurobindo — From Revolutionary to Philosopher"
 era: adhunik
 kab: { start: 1908, end: 1910, month: 5, day: 2 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Aurobindo Ghose (Sri Aurobindo)", "Barindra Kumar Ghosh", "Bipin Chandra Pal", "Chittaranjan Das", "C. P. Beachcroft", "Mirra Alfassa ('The Mother')"]
 kahan: ["Calcutta (Kolkata)", "King's College (Cambridge)", "Baroda", "Alipore Jail", "Uttarpara", "Chandernagore", "Pondicherry (Puducherry)"]
 saar: "Educated in England, Aurobindo Ghose left his job in Baroda and became a leading thinker of Bengal's extremist nationalism. After his arrest in the Alipore Bomb Case in May 1908 he spent about a year in deep spiritual practice in jail, was acquitted on 6 May 1909, and in 1910 went to Pondicherry, where he gave up politics and devoted his life to yoga and philosophy."
+description: "Aurobindo Ghose, a leading extremist nationalist of Bengal, was arrested in the 1908 Alipore case, turned to spiritual practice and became Sri Aurobindo."
 tags: ["freedom-struggle", "extremists", "alipore-bomb-case", "bengal", "philosophy", "yoga"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 52 }
 sources:

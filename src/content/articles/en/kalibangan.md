@@ -4,9 +4,12 @@ seoTitle: "Kalibangan: Indus Valley Site on the Ghaggar"
 era: prachin
 kab: { start: -3500, end: -1750, circa: true, label: "c. 3500 – 1750 BCE (approximate; scholars differ on the chronology)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Luigi Pio Tessitori", "Amalananda Ghosh", "B. B. Lal", "B. K. Thapar"]
 kahan: ["Kalibangan (Hanumangarh district, Rajasthan)", "Ghaggar river"]
 saar: "Kalibangan, on the Ghaggar river in Hanumangarh district of Rajasthan, is among the few sites where settlements of both the pre-Harappan and the Harappan periods are found one above the other. The world's oldest known ploughed field and fire altars built in a row have been found here."
+description: "Kalibangan on the Ghaggar in Rajasthan has pre-Harappan and Harappan settlements, one above the other, with a ploughed field and fire altars."
 tags: ["indus-valley", "harappa", "rajasthan", "archaeology", "agriculture", "ancient-india"]
 series: { id: sabhyata-ki-shuruaat, order: 9 }
 sources:

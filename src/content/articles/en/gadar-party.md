@@ -3,9 +3,12 @@ title: "The Ghadar Party (1913)"
 era: adhunik
 kab: { start: 1913, end: 1915 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lala Har Dayal", "Sohan Singh Bhakna", "Kartar Singh Sarabha", "Rash Behari Bose", "Gurdit Singh"]
 kahan: ["San Francisco (USA)", "Astoria (Oregon)", "Vancouver (Canada)", "Budge Budge (Bengal)", "Lahore", "Punjab"]
 saar: "In 1913 Indians settled in the United States and Canada, especially Punjabi farmers and labourers, formed the Ghadar Party, whose aim was to overthrow British rule by armed revolution. Its plan of 1915 failed, but martyrs such as Kartar Singh Sarabha inspired the next generation of revolutionaries."
+description: "Founded in 1913 by Indian immigrants in the US and Canada, the Ghadar Party sought armed revolt. Its 1915 plan failed, but Kartar Singh Sarabha inspired many."
 tags: ["freedom-struggle", "revolution", "overseas-indians", "punjab", "ghadar"]
 series: { id: krantikari-andolan, order: 9 }
 sources:

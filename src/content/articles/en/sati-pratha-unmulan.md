@@ -4,9 +4,12 @@ seoTitle: "Abolition of Sati (1829): Regulation XVII"
 era: adhunik
 kab: { start: 1829, month: 12, day: 4 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord William Bentinck", "Raja Ram Mohan Roy", "William Carey", "Radhakanta Deb"]
 kahan: ["Calcutta", "Bengal Presidency", "Madras", "Bombay", "London"]
 saar: "On 4 December 1829 the council of Governor-General Lord William Bentinck passed Bengal Regulation XVII, declaring sati, the practice of burning or burying widows alive, illegal and punishable. Raja Ram Mohan Roy's years-long campaign prepared the ground; the appeal of orthodox groups was rejected by the Privy Council in 1832."
+description: "On 4 December 1829 Bentinck's council passed Bengal Regulation XVII, making sati illegal and punishable, after Raja Ram Mohan Roy's long campaign."
 tags: ["social-reform", "sati", "rammohun-roy", "british-rule", "women-rights", "bengal"]
 series: { id: company-raj, order: 34 }
 sources:

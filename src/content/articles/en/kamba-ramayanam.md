@@ -4,9 +4,12 @@ seoTitle: "Kamba Ramayanam: Kambar's Tamil Ramayana"
 era: madhyakaal
 kab: { start: 1180, end: 1250, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kambar (Kamban)", "Sadaiyappa Vallal", "Kulottunga Chola III", "Ottakkuttar", "C. Rajagopalachari"]
 kahan: ["Therezhundur (Tamil Nadu)", "Tiruvennainallur", "Srirangam", "Nattarasankottai", "Chola kingdom"]
 saar: "The Tamil poet Kambar's 'Ramavataram', popularly called the 'Kamba Ramayanam', is a Tamil epic based on Valmiki's Ramayana but with its own independent vision. With six books and about 10,500 verses, most scholars date it to the twelfth century. It differs from Valmiki in episodes such as the abduction of Sita, and it is still recited in Tamil homes and temples today."
+description: "Kambar's Ramavataram (Kamba Ramayanam) is a Tamil epic based on Valmiki's Ramayana, with six books and about 10,500 verses, mostly dated to the twelfth century."
 tags: ["kamba-ramayanam", "tamil-literature", "ramayana", "chola-empire", "bhakti-movement", "tamil-nadu"]
 series: { id: dakshin-ke-rajvansh, order: 12 }
 sources:

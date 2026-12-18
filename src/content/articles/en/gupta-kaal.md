@@ -3,6 +3,8 @@ title: The Gupta Period
 era: prachin
 kab: { start: 320, end: 550, circa: true }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 updated: 2026-11-30
 kaun: ["Chandragupta I", "Samudragupta", "Chandragupta II", "Kumaragupta I", "Skandagupta", "Kalidasa", "Aryabhata", "Harishena", "Faxian"]
 kahan: ["Pataliputra", "Ujjain", "Prayag", "Nalanda", "Deogarh", "Udayagiri"]

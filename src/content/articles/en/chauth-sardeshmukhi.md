@@ -3,9 +3,12 @@ title: "Chauth and Sardeshmukhi — The Maratha Revenue Claims"
 era: madhyakaal
 kab: { start: 1670, end: 1751, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Chhatrapati Shivaji", "Chhatrapati Shahu", "Balaji Vishwanath", "Sayyid brothers", "Peshwa Bajirao I", "Nizam-ul-Mulk", "Raghuji Bhonsle", "Alivardi Khan"]
 kahan: ["Deccan", "Delhi", "Palkhed", "Malwa", "Gujarat", "Bengal", "Odisha"]
 saar: "Chauth, one-fourth (25 per cent) of a region's revenue, and sardeshmukhi, a further 10 per cent on top — these two claims were the economic backbone of Maratha expansion. From Shivaji's time chauth began to be demanded from Mughal and other territories, and in 1719 Balaji Vishwanath obtained from the Sayyid brothers sanads, in the name of Chhatrapati Shahu, for the chauth and sardeshmukhi of the six provinces of the Deccan. Later the claim spread to the Nizam, Malwa, Gujarat and Bengal. Historians are divided on whether it was a tax taken in return for protection or 'protection money' paid to avoid attack."
+description: "Chauth (one-fourth of revenue) and Sardeshmukhi (a further 10 percent) were the backbone of Maratha expansion; in 1719 the Deccan rights were granted."
 tags: [maratha, rajasv, shahu, peshwa, mughal, arthvyavastha]
 series: { id: maratha-shakti, order: 11 }
 sources:

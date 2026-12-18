@@ -4,9 +4,12 @@ seoTitle: "Rana Kumbha (r. 1433–1468) of Mewar"
 era: madhyakaal
 kab: { start: 1433, end: 1468 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rana Kumbha", "Rana Mokal", "Mahmud Khalji", "Mandan", "Udai Singh (Uda)"]
 kahan: ["Chittorgarh", "Kumbhalgarh", "Sarangpur", "Ranakpur", "Mewar (Rajasthan)"]
 saar: "Rana Kumbha, who ruled Mewar from 1433 to 1468, fought long wars with the sultans of Malwa and Gujarat, built the Vijay Stambh of Chittor and the vast fort of Kumbhalgarh, and also wrote works on music and literature himself."
+description: "Rana Kumbha ruled Mewar from 1433 to 1468, fought the sultans of Malwa and Gujarat, and built Chittor's Vijay Stambh and Kumbhalgarh fort."
 tags: ["mewar", "rajput", "rajasthan", "fort", "architecture", "rana-kumbha"]
 series: { id: kshetriya-shaktiyan, order: 15 }
 sources:

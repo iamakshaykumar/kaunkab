@@ -3,9 +3,12 @@ title: "Rajput and Pahari Painting — From Mewar to Kangra"
 era: madhyakaal
 kab: { start: 1605, end: 1850, circa: true, label: "c. 1600–1850 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sahibdin", "Nisardin", "Nihal Chand", "Sawant Singh (Nagaridas)", "Devidas", "Pandit Seu", "Manaku", "Nainsukh", "Balwant Singh"]
 kahan: ["Udaipur (Mewar)", "Chawand", "Bundi", "Kota", "Kishangarh", "Basohli", "Guler", "Jasrota", "Kangra"]
 saar: "From the seventeenth to the nineteenth century, many styles of miniature painting flourished at the Rajput courts of Rajasthan and the hills of Punjab. The bright colours of Mewar, the hunting scenes of Bundi-Kota, the 'Bani Thani' of Kishangarh, the intense hues of Basohli and the gentle pre-Kangra style of Nainsukh — at the centre of all these were Krishna devotion, the Ragamala and the life of the royal court."
+description: "From the 17th to 19th century the Rajput courts of Rajasthan and the Punjab hills nurtured miniature styles such as Mewar, Bundi-Kota, Kishangarh and Basohli."
 tags: ["painting", "art", "rajput", "rajasthan", "krishna-bhakti", "mewar"]
 series: { id: kshetriya-shaktiyan, order: 31 }
 sources:

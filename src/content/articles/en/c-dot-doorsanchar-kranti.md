@@ -3,9 +3,13 @@ title: "C-DOT and Sam Pitroda — The Telephone Revolution That Began with Yello
 era: adhunik
 kab: { start: 1984, month: 8, day: 25 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sam Pitroda", "Rajiv Gandhi", "Indira Gandhi", "M. V. Pitke"]
 kahan: ["New Delhi", "Bengaluru", "Kittur, Karnataka", "Titlagarh, Odisha", "Chicago"]
 saar: "In the early 1980s people in India had to wait years for a telephone connection, and most villages were cut off from the phone. On 25 August 1984, on Sam Pitroda's initiative, the government set up C-DOT (Centre for Development of Telematics), whose goal was to build indigenous digital exchanges in '36 months, 36 crores'. In 1986 the first Rural Automatic Exchange (RAX) was installed at Kittur in Karnataka, and the technology was given to dozens of Indian companies. These exchanges and STD-PCO booths brought long-distance telephone service to ordinary people."
+description: "C-DOT was set up on 25 August 1984 on Sam Pitroda's initiative to build indigenous digital exchanges. See how yellow STD booths took phones to villages."
+seoTitle: "C-DOT and Sam Pitroda: India's Telecom Revolution (1984)"
 tags: ["c-dot", "sam-pitroda", "telephone", "telecommunications", "rajiv-gandhi", "science-technology", "independent-india"]
 series: { id: badalta-bharat, order: 43 }
 sources:

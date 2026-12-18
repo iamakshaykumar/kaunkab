@@ -3,9 +3,12 @@ title: Khusrau Khan — The End of the Khaljis (1320)
 era: madhyakaal
 kab: { start: 1320, end: 1320, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Khusrau Khan (Nasiruddin Khusrau Shah)", "Qutbuddin Mubarak Shah", "Ghazi Malik (Ghiyasuddin Tughlaq)", "Juna Khan (Muhammad bin Tughlaq)", "Ziauddin Barani", "Amir Khusrau"]
 kahan: ["Delhi", "Veraval (Gujarat)", "Malwa", "Warangal", "Dipalpur", "Lahrawat"]
 saar: "Khusrau Khan was a young man from the Baradu community of Gujarat who was taken captive and brought to Delhi around 1305, and who became the closest and most powerful noble of Sultan Qutbuddin Mubarak Shah. In July 1320 he and his companions killed Mubarak Shah, ending the Khalji dynasty, and he became sultan under the name Nasiruddin. About two months later Ghazi Malik, governor of Dipalpur, defeated and killed him, and the Tughlaq dynasty began. Contemporary accounts of him are considered biased, so historians read them with caution."
+description: "Khusrau Khan of the Barwar community killed Sultan Mubarak Shah in July 1320 and took the throne. Ghiyasuddin Tughluq defeated him, ending the Khalji dynasty."
 tags: ["khalji", "tughlaq", "delhisultanate", "delhi", "gujarat", "rajneeti"]
 series: { id: dilli-saltanat-ki-kahani, order: 20 }
 sources:

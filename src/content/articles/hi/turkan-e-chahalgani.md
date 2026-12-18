@@ -3,9 +3,12 @@ title: तुर्कान-ए-चहलगानी — 'चालीस' त
 era: madhyakaal
 kab: { start: 1211, end: 1287, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [इल्तुतमिश, रुक्नुद्दीन फ़िरोज़, रज़िया सुल्तान, मुइज़ुद्दीन बहराम, नासिरुद्दीन महमूद, बलबन, ज़ियाउद्दीन बरनी]
 kahan: [दिल्ली, बदायूँ, बठिंडा, अवध]
 saar: तुर्कान-ए-चहलगानी, यानी 'चालीस', इल्तुतमिश के उन तुर्क ग़ुलाम-अमीरों का समूह था जिन्होंने उसकी मृत्यु (1236) के बाद लगभग तीस साल तक दिल्ली के सिंहासन को अपनी इच्छा से बनाया और गिराया। रुक्नुद्दीन, रज़िया, बहराम और मसूद जैसे सुल्तान इन्हीं अमीरों की खींचतान में गद्दी से हटाए गए। इसी समूह से निकले बलबन ने सुल्तान बनकर 'चालीस' की शक्ति तोड़ दी। इस समूह की जानकारी मुख्य रूप से ज़ियाउद्दीन बरनी से मिलती है, और कुछ इतिहासकार मानते हैं कि 'चालीस' शब्द एक सटीक संख्या से अधिक एक प्रतीक था।
+description: "तुर्कान-ए-चहलगानी, इल्तुतमिश के 'चालीस' तुर्क अमीर, जिन्होंने 1236 के बाद दिल्ली के सुल्तान बनाए और हटाए, और बलबन ने कैसे उनकी ताक़त तोड़ी।"
 tags: [delhi-sultanate, chahalgani, iltutmish, balban, razia-sultan, nobility]
 series: { id: dilli-saltanat-ki-kahani, order: 10 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban
   - title: "Ziauddin Barani — Wikipedia"
     url: https://en.wikipedia.org/wiki/Ziauddin_Barani
+  - title: "Peter Jackson, The Delhi Sultanate: A Political and Military History (Cambridge University Press, 1999)"
+  - title: "Ziauddin Barani, Tarikh-i-Firuz Shahi (c. 1357)"
 image:
   src: /images/lekh/turkan-e-chahalgani.webp
   alt: "क़ुतुब परिसर, दिल्ली में इल्तुतमिश का मक़बरा: बिना छत का वर्गाकार पत्थर का भवन, जिसके बीच में लाल बलुआ पत्थर पर नक़्क़ाशीदार नुकीले मेहराब वाला प्रवेश-द्वार है; आगे खंडहरों के पत्थर और कुछ पर्यटक"

@@ -3,9 +3,12 @@ title: "The Gajapati (Suryavamsi) Dynasty of Odisha"
 era: madhyakaal
 kab: { start: 1434, end: 1541, label: "1434–1541 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Kapilendra Deva", "Hambira Deva", "Purushottama Deva", "Prataparudra Deva", "Krishnadevaraya", "Chaitanya Mahaprabhu", "Govinda Vidyadhara"]
 kahan: ["Cuttack (Odisha)", "Puri", "Rajahmundry", "Kondavidu", "Udayagiri", "Kanchi"]
 saar: "In 1434 Kapilendra Deva replaced the Eastern Ganga dynasty in Odisha and founded the Suryavamsi Gajapati dynasty. At its height the kingdom extended from near the Ganga to the Kaveri. Under Purushottama Deva and Prataparudra Deva the Jagannath temple at Puri, Odia literature and Vaishnava devotion flourished, but by 1541 the dynasty had come to an end."
+description: "Kapilendra Deva founded Odisha's Gajapati (Suryavamsi) dynasty in 1434. It ruled from near the Ganga to the Kaveri and ended by 1541."
 tags: ["gajapati", "odisha", "dynasty", "east-india", "jagannath", "vaishnava"]
 series: { id: kshetriya-shaktiyan, order: 10 }
 sources:

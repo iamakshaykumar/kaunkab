@@ -1,11 +1,15 @@
 ---
 title: "Jijabai — Shivaji's Mother and the First Inspiration of Swarajya"
+seoTitle: "Jijabai: Shivaji's Mother, Life and Role in Swarajya"
 era: madhyakaal
 kab: { start: 1598, end: 1674 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Jijabai", "Shivaji", "Shahaji Bhonsle", "Lakhuji Jadhav", "Dadoji Konddev", "Sambhaji (son of Shahaji)"]
 kahan: ["Sindkhed Raja", "Shivneri", "Pune", "Rajgad", "Raigad", "Pachad"]
 saar: "Jijabai was born in 1598 at Sindkhed in Vidarbha, in the house of Lakhuji Jadhav, and as a child she was married to Shahaji Bhonsle. Because her husband lived far away in the south, the main responsibility for the Pune jagir and for bringing up the boy Shivaji fell on her. When Shivaji went to Agra in 1666, she looked after the state. She died in June 1674 at Pachad below Raigad, only a few days after Shivaji's coronation."
+description: "Jijabai (1598-1674): born at Sindkhed, married to Shahaji, raised Shivaji, looked after the state in 1666 and died at Pachad after his coronation."
 tags: ["maratha", "shivaji", "jijabai", "women", "pune", "raigad", "maharashtra"]
 series: { id: maratha-shakti, order: 2 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Shivaji
   - title: "Lal Mahal — Wikipedia"
     url: https://en.wikipedia.org/wiki/Lal_Mahal
+  - title: "Sivaji — Encyclopedia.com"
+    url: https://www.encyclopedia.com/people/history/south-asian-history-biographies/sivaji
+  - title: "Sindkhed Raja — Department of Tourism, Maharashtra"
+    url: https://maharashtratourism.gov.in/temple/sindkhed-raja/
 image:
   src: /images/lekh/jijabai.webp
   alt: "The samadhi at Pachad (Raigad): a garlanded golden bust of Jijabai inside a black-stone canopy with a pointed arch, with a red tulsi planter in front"

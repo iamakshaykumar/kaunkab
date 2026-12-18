@@ -1,12 +1,15 @@
 ---
 title: "Muhammad bin Tughluq — Daulatabad, Token Currency and Bold Experiments"
-seoTitle: "Muhammad bin Tughluq (r. 1325–1351)"
 era: madhyakaal
 kab: { start: 1325, end: 1351 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad bin Tughluq", "Ghiyasuddin Tughluq", "Ziauddin Barani", "Ibn Battuta"]
 kahan: ["Delhi", "Daulatabad (Devagiri)", "Tughluqabad", "Thatta (Sindh)"]
 saar: Muhammad bin Tughluq, who ruled the Delhi Sultanate from 1325 to 1351, made bold experiments such as shifting the capital to Daulatabad and issuing a token currency of copper and brass. The plans were grand, but their harsh and hasty execution caused great suffering and the empire began to break up.
+description: "Muhammad bin Tughluq ruled the Delhi Sultanate from 1325 to 1351. His Daulatabad move and token currency were hastily applied and weakened the empire."
+seoTitle: "Muhammad bin Tughluq: Daulatabad, Token Currency"
 tags: ["delhi-sultanate", "tughluq-dynasty", "sultan", "currency", "economy"]
 series: { id: dilli-saltanat-ki-kahani, order: 21 }
 sources:

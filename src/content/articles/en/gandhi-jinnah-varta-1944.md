@@ -3,9 +3,13 @@ title: "The Rajaji Formula and the Gandhi–Jinnah Talks (1944) — An Attempt t
 era: adhunik
 kab: { start: 1944, month: 9, day: 9, end: 1944 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["C. Rajagopalachari", "Mahatma Gandhi", "Muhammad Ali Jinnah", "Lord Wavell", "Master Tara Singh"]
 kahan: ["Malabar Hill, Bombay", "Madras", "Punjab", "Bengal"]
 saar: "In 1944 the Congress leader C. Rajagopalachari put forward a proposal to break the deadlock between the Congress and the Muslim League, which came to be called the Rajaji formula or C.R. formula. It provided that after the war, the question of separation would be decided in Muslim-majority districts by a plebiscite of all adults. Taking this as his basis, Gandhi held talks with Jinnah in Bombay for about three weeks in September 1944. Jinnah rejected it as a 'maimed, mutilated and moth-eaten Pakistan', and the talks failed."
+description: "The 1944 Rajaji Formula proposed a plebiscite in Muslim-majority districts. Gandhi and Jinnah talked in Bombay for three weeks in September 1944 and failed."
+seoTitle: "Rajaji Formula and Gandhi–Jinnah Talks (1944)"
 tags: ["freedom-struggle", "gandhi", "jinnah", "rajaji", "muslim-league", "partition"]
 series: { id: azadi-ki-raah, order: 48 }
 sources:

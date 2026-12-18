@@ -4,9 +4,12 @@ seoTitle: "Partition of Bengal and Swadeshi (1905–1911)"
 era: adhunik
 kab: { start: 1905, end: 1911, month: 10, day: 16 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Curzon", "Rabindranath Tagore", "Surendranath Banerjee", "Bal Gangadhar Tilak", "Bipin Chandra Pal", "Lala Lajpat Rai", "Aurobindo Ghose"]
 kahan: ["Calcutta", "Dhaka", "Eastern Bengal and Assam"]
 saar: "On 16 October 1905, Viceroy Lord Curzon divided the province of Bengal into two parts. The Swadeshi and boycott movement that rose in protest turned the national movement into a mass movement, and in 1911 the partition finally had to be annulled."
+description: "Curzon partitioned Bengal on 16 October 1905. The Swadeshi and boycott movement made the national movement a mass one, and the partition was annulled in 1911."
 tags: ["freedom-struggle", "swadeshi", "bengal", "boycott"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 37 }
 sources:

@@ -4,6 +4,8 @@ seoTitle: "Muhammad Ali Jinnah (1876–1948)"
 era: adhunik
 kab: { start: 1876, end: 1948, label: "1876–1948" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad Ali Jinnah", "Dadabhai Naoroji", "Gopal Krishna Gokhale", "Sarojini Naidu", "Mahatma Gandhi", "Jawaharlal Nehru", "Muhammad Iqbal", "Fatima Jinnah", "Lord Mountbatten"]
 kahan: ["Karachi", "London", "Bombay", "Lucknow", "Lahore", "Delhi"]
 saar: "Born in Karachi and trained in London, barrister Muhammad Ali Jinnah began his political life in the Congress and played a major role in the 1916 Lucknow Pact, for which he was called the 'ambassador of Hindu-Muslim unity'. He drifted away from the Congress in 1920, rebuilt the Muslim League after 1934 and, after the Lahore Resolution of 1940, became the foremost leader of the demand for Pakistan. On 14 August 1947 he became Pakistan's first Governor-General, and he died on 11 September 1948."

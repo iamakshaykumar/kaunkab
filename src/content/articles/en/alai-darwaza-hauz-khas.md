@@ -3,9 +3,13 @@ title: "Alai Darwaza and Hauz Khas — Sultanate Architecture and the 'True Arch
 era: madhyakaal
 kab: { start: 1295, end: 1354, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Alauddin Khalji", "Balban", "Firoz Shah Tughlaq", "Iltutmish", "Qutbuddin Aibak", "Timur"]
 kahan: ["Qutb complex, Mehrauli", "Hauz Khas, Delhi", "Siri", "Mehrauli Archaeological Park"]
 saar: "With the Delhi Sultanate a new building technique came to India — the 'true arch' and the dome, held up by lime mortar and wedge-shaped stones. Its first example appears in the tomb of Balban of about 1287, and in 1311 it took a complete and beautiful form in Alauddin Khalji's Alai Darwaza. Alauddin built a huge reservoir called the Hauz-i-Alai for the city of Siri, which Firoz Shah Tughlaq later had cleaned, building a madrasa and his own tomb on its banks. These buildings tell the story of a meeting of Indian craftsmanship and West Asian technique."
+seoTitle: "Alai Darwaza (1311) and Hauz Khas: True Arch Explained"
+description: "Alai Darwaza (1311) and Hauz Khas: the Delhi Sultanate's true arch and dome, Alauddin Khalji's reservoir and Firuz Shah Tughlaq's madrasa and tomb."
 tags: ["delhi-sultanate", "architecture", "alai-darwaza", "hauz-khas", "qutb-complex", "delhi"]
 series: { id: dilli-saltanat-ki-kahani, order: 16 }
 sources:
@@ -15,6 +19,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Hauz_Khas_Complex
   - title: "Tomb of Balban — Wikipedia"
     url: https://en.wikipedia.org/wiki/Tomb_of_Balban
+  - title: "Qutb Minar and its Monuments (Alai Darwaza) — Archaeological Survey of India"
+    url: https://asi.nic.in/pages/WorldHeritageQutbMinar
+  - title: "The Qutb Complex and the Arcuate System of Construction in India — Sahapedia"
+    url: http://www.sahapedia.org/the-qutb-complex-and-the-arcuate-system-of-construction-india
 image:
   src: /images/lekh/alai-darwaza-hauz-khas.webp
   alt: "The Alai Darwaza in the Qutb complex: a square building decorated with bands of red sandstone and white marble, a low dome above, a fringed horseshoe arch in the middle and lattice windows on both sides; on the right, the white-domed tomb of Imam Zamin"

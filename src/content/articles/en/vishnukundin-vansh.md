@@ -1,11 +1,15 @@
 ---
 title: "The Vishnukundina Dynasty — The Forgotten Kingdom Between the Krishna and the Godavari"
+seoTitle: "Vishnukundin (Vishnukundina) Dynasty: Kings and Capital"
 era: prachin
 kab: { start: 420, end: 624, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Madhava Varma I", "Madhava Varma II", "Vikramendra Varma I", "Indra Bhattaraka Varma", "Vikramendra Varma II", "Janashraya Madhava Varma IV", "Pulakeshin II", "Kubja Vishnuvardhana"]
 kahan: ["Indrapalanagara", "Amarapura (Dharanikota)", "Denduluru", "Vengi", "Undavalli", "Bhairavakona", "Vijayawada"]
 saar: "The Vishnukundina dynasty ruled large parts of present-day Andhra Pradesh and Telangana from about 420 to 624 CE. Its most powerful king, Madhava Varma II, conquered coastal Andhra by removing the Salankayanas of Vengi, formed a marriage alliance with the Vakatakas and performed Vedic sacrifices such as the Ashvamedha. The caves of Undavalli and Bhairavakona are associated with this dynasty. Early in the seventh century the Chalukya king Pulakeshin II of Badami conquered Vengi, and from there the Eastern Chalukya dynasty began."
+description: "Vishnukundin (Vishnukundina) dynasty, c. 420-624 CE: kings, capitals, Madhava Varma II's conquests, the Undavalli caves and the fall to the Chalukyas of Badami."
 tags: ["vishnukundina", "andhra", "telangana", "vengi", "undavalli", "cave-temples", "ancient-south-india"]
 series: { id: prachin-dakshin-bharat, order: 18 }
 sources:
@@ -15,6 +19,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Madhava_Varma_II
   - title: "Undavalli Caves — Wikipedia"
     url: https://en.wikipedia.org/wiki/Undavalli_Caves
+  - title: "Viṣṇukuṇḍin dynasty — The Indosphere"
+    url: https://theindosphere.com/vishnukundina-dynasty/
+  - title: "Undavalli caves beckon tourists — The Hans India (16 June 2018)"
+    url: https://www.thehansindia.com/posts/index/sunday-hans/2018-06-16/undavalli-caves-beckon-tourists/389769
+  - title: "K. A. Nilakanta Sastri, A History of South India (Oxford University Press)"
 image:
   src: /images/lekh/vishnukundin-vansh.webp
   alt: "The facade of the multi-storeyed Undavalli cave near Vijayawada: pillared halls cut into the rock, seated figures on the upper level and green lawn in front"

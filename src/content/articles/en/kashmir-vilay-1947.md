@@ -4,9 +4,12 @@ seoTitle: "Kashmir Accession and India-Pak War (1947–49)"
 era: adhunik
 kab: { start: 1947, end: 1949, month: 10, day: 26, label: "October 1947 – January 1949" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Maharaja Hari Singh", "Sheikh Abdullah", "Lord Mountbatten", "Jawaharlal Nehru", "Muhammad Ali Jinnah", "V. P. Menon", "Major William Brown", "Colonel Sher Jung Thapa"]
 kahan: ["Srinagar", "Baramulla", "Muzaffarabad", "Poonch", "Mirpur", "Gilgit", "Skardu", "Uri", "Zoji La"]
 saar: "In October 1947, amid an attack by tribal fighters from the North-West Frontier, Maharaja Hari Singh of Jammu and Kashmir signed the Instrument of Accession with India, and the Indian Army reached Srinagar by air. The first war between India and Pakistan followed, and it was halted by the ceasefire of 1 January 1949 through UN mediation. The future of the state remains a matter of dispute between the two countries to this day."
+description: "In October 1947, amid a tribal invasion, Maharaja Hari Singh signed accession to India. The first India-Pakistan war ended in a ceasefire on 1 January 1949."
 tags: ["kashmir", "jammu-kashmir", "instrument-of-accession", "india-pakistan-war", "integration-of-princely-states", "united-nations", "independent-india"]
 series: { id: naye-bharat-ka-nirman, order: 2 }
 sources:

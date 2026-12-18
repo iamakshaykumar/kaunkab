@@ -3,9 +3,12 @@ title: "The Portuguese Conquest of Goa (1510)"
 era: madhyakaal
 kab: { start: 1510, month: 11, day: 25, label: "25 November 1510" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Afonso de Albuquerque", "Ismail Adil Shah", "Timoji", "Francisco de Almeida", "King Manuel I"]
 kahan: ["Goa", "Mandovi River", "Old Goa (Velha Goa)", "Bijapur", "Cochin"]
 saar: "On 25 November 1510 the Portuguese governor Afonso de Albuquerque seized Goa from the Bijapur Sultanate. From 1530 Goa became the capital of the Portuguese empire in Asia, the 'Estado da India', and a centre of control over sea trade through arrangements like the 'cartaz'. Portuguese rule here lasted until 1961."
+description: "Afonso de Albuquerque seized Goa from Bijapur on 25 November 1510. It was the Portuguese Estado da India's capital from 1530; rule lasted until 1961."
 tags: ["portuguese", "goa", "sea-trade", "europe", "colonialism"]
 series: { id: kshetriya-shaktiyan, order: 24 }
 sources:

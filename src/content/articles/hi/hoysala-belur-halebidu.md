@@ -3,9 +3,12 @@ title: बेलूर और हलेबिडु — होयसल मं�
 era: madhyakaal
 kab: { start: 1117, circa: true, label: "1117 ई. से (बेलूर मंदिर का आरंभ)" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [विष्णुवर्धन, शांतला देवी, केतमल्ल, दासोज, चावण, रामानुजाचार्य]
 kahan: ["बेलूर (हासन ज़िला, कर्नाटक)", हलेबिडु (द्वारसमुद्र), सोमनाथपुर, यगची नदी]
 saar: "कर्नाटक के होयसल राजा विष्णुवर्धन ने 1117 ई. में बेलूर का चेन्नकेशव मंदिर बनवाना शुरू किया, और कुछ ही वर्ष बाद उनकी राजधानी द्वारसमुद्र (हलेबिडु) में होयसलेश्वर मंदिर बनने लगा। तारे जैसे नक्शे और सेलखड़ी पत्थर पर बेहद बारीक नक्काशी वाले ये मंदिर 2023 में सोमनाथपुर के केशव मंदिर के साथ यूनेस्को विश्व धरोहर बने।"
+description: "बेलूर के चेन्नकेशव (1117) और हलेबिडु के होयसलेश्वर मंदिर: होयसल स्थापत्य, तारानुमा योजना, बारीक पत्थर की नक्काशी और 2023 में यूनेस्को दर्जा।"
 tags: [mandir, vastukala, karnataka, hoysala-vansh, dakshin-bharat, vishwa-dharohar]
 series: { id: dakshin-ke-rajvansh, order: 13 }
 sources:
@@ -17,6 +20,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Hoysaleswara_Temple
   - title: "Hoysala Empire — Wikipedia"
     url: https://en.wikipedia.org/wiki/Hoysala_Empire
+  - title: "Sacred Ensembles of the Hoysalas — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/1670/
 image:
   src: /images/lekh/hoysala-belur-halebidu.webp
   alt: "हलेबिडु का होयसलेश्वर मंदिर — नारियल के पेड़ों और बगीचे के बीच, सपाट छत वाला नक्काशीदार पत्थर का मंदिर और बाईं ओर नंदी मंडप"

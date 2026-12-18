@@ -4,9 +4,12 @@ seoTitle: "Rajendra Chola's Campaigns: Ganga to Srivijaya"
 era: madhyakaal
 kab: { start: 1019, end: 1025, circa: true, label: "Ganga campaign c. 1019–1021; naval expedition 1025 CE" }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Rajendra I", "Mahipala (Pala)", "Sangrama Vijayottungavarman", "Mahinda V"]
 kahan: ["Gangaikonda Cholapuram", "Bengal", "Kadaram (Kedah, Malaysia)", "Srivijaya (Sumatra)", "Sri Lanka"]
 saar: "In the time of the Chola emperor Rajendra I (reigned 1014–1044), Chola armies reached the Ganga in the north, and in 1025 CE the Chola navy attacked the Srivijaya kingdom of South-East Asia across the sea. In memory of the Ganga victory he founded a new capital named 'Gangaikonda Cholapuram'."
+description: "Under Rajendra I (r. 1014-1044) Chola armies reached the Ganga and in 1025 the navy attacked Srivijaya. He founded the new capital Gangaikonda Cholapuram."
 tags: ["chola", "south-india", "war", "navy", "empire", "trade"]
 series: { id: dakshin-ke-rajvansh, order: 7 }
 sources:

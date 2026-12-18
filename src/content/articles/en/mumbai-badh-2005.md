@@ -3,9 +3,13 @@ title: "The Mumbai Floods, 26 July 2005 — When the City Drowned in a Day"
 era: adhunik
 kab: { start: 2005, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Citizens of Mumbai", "Brihanmumbai Municipal Corporation (BMC)", "India Meteorological Department", "Madhav Chitale committee", "Government of Maharashtra"]
 kahan: ["Mumbai", "Santacruz (weather station)", "Mithi River", "Powai Lake", "Kurla and Kalina", "Maharashtra"]
 saar: "On 26 July 2005 the Santacruz weather station in Mumbai recorded 944 millimetres of rain in 24 hours, the wettest day in the city's history. Roads, railways and airports came to a halt and lakhs of people were stranded on the way; according to a Maharashtra government report, 1,094 people died in the state in this flood. Investigations named the old drainage system, encroachment on the Mithi River and the destruction of mangroves as major causes. The event became a major lesson in climate and planning for India's cities."
+description: "On 26 July 2005 Santacruz got 944 mm of rain in 24 hours and Mumbai stopped. A state report counted 1,094 deaths; poor drainage and encroachment were blamed."
+seoTitle: "Mumbai Floods 26 July 2005: 944 mm Rain, Causes, Deaths"
 tags: ["flood", "disaster", "mumbai", "maharashtra", "weather", "2005"]
 series: { id: ikkisvi-sadi-ka-bharat, order: 9 }
 sources:

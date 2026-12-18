@@ -3,9 +3,12 @@ title: "Vasco da Gama's Arrival at Calicut"
 era: madhyakaal
 kab: { start: 1498, month: 5, day: 20 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vasco da Gama", "Zamorin (Samuthiri)", "King Manuel I", "Pedro Álvares Cabral", "Afonso de Albuquerque"]
 kahan: ["Calicut (Kozhikode)", "Kappad", "Lisbon", "Malindi", "Cochin", "Goa"]
 saar: "On 20 May 1498 the Portuguese navigator Vasco da Gama, having sailed around Africa, reached the coast of Calicut in Kerala. This discovery of a direct sea route from Europe to India changed the course of Indian Ocean trade and, later, of Indian history."
+description: "On 20 May 1498 Portuguese navigator Vasco da Gama reached Calicut in Kerala after rounding Africa. The direct sea route changed Indian Ocean trade."
 tags: ["portuguese", "maritime-trade", "kerala", "europe", "spices"]
 series: { id: company-raj, order: 1 }
 sources:

@@ -1,11 +1,15 @@
 ---
 title: "The Battles of Imphal and Kohima (1944) — The Decisive Turn of the Second World War in the Northeast"
+seoTitle: "Battles of Imphal and Kohima 1944: Causes, Events, Outcome"
 era: adhunik
 kab: { start: 1944, end: 1944, month: 3, label: "March – July 1944" }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Renya Mutaguchi", "Kotoku Sato", "William Slim", "Subhas Chandra Bose", "Shah Nawaz Khan", "Shaukat Malik", "Charles Pawsey"]
 kahan: ["Imphal, Manipur", "Kohima, Nagaland", "Moirang", "Palel", "Dimapur", "Chindwin River"]
 saar: "Between March and July 1944 Japan's Fifteenth Army attacked India from Burma under 'Operation U-Go', besieging Imphal in Manipur and assaulting Kohima in the Naga Hills. Units of the Indian National Army also took part in the campaign, and on 14 April 1944 the tricolour was hoisted at Moirang. Through the defence of Kohima and supply by air, British and Indian troops defeated the offensive; the siege was broken on 22 June and on 3 July the Japanese called off the campaign. It was the biggest defeat of the Japanese army up to that time, and it is regarded as the turning point of the Burma campaign."
+description: "The battles of Imphal and Kohima, March-July 1944: Japan's Operation U-Go, the sieges, supply by air, the relief of 22 June and the turn of the Burma campaign."
 tags: ["imphal", "kohima", "world-war-ii", "ina", "manipur", "nagaland", "northeast-india"]
 series: { id: azadi-ki-raah, order: 49 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Kohima_War_Cemetery
   - title: "Moirang — Wikipedia"
     url: https://en.wikipedia.org/wiki/Moirang
+  - title: "Battles of Imphal and Kohima — National Army Museum"
+    url: https://www.nam.ac.uk/explore/battle-imphal
+  - title: "Photos of the Battles of Imphal and Kohima — Imperial War Museums"
+    url: https://www.iwm.org.uk/history/second-world-war/war-against-japan/photos-of-the-battles-of-imphal-and-kohima
 image:
   src: /images/lekh/kohima-imphal-1944.webp
   alt: "The stone memorial of the British 2nd Division in the Kohima War Cemetery: a blue plaque at the top reads 'For your tomorrow we gave our today', a bronze plaque below carries an inscription in memory of the men who fell in the Battle of Kohima, with stone walls and greenery all around"

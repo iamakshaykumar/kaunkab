@@ -3,9 +3,13 @@ title: Vijaya Lakshmi Pandit — From a Prison Cell to the Chair of the UN Gener
 era: adhunik
 kab: { start: 1900, end: 1990, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vijaya Lakshmi Pandit", "Motilal Nehru", "Jawaharlal Nehru", "Ranjit Sitaram Pandit", "Indira Gandhi", "Nayantara Sahgal"]
 kahan: ["Prayagraj", "Lucknow", "New York", "Moscow", "Washington", "London", "Mumbai", "Dehradun"]
 saar: "Vijaya Lakshmi Pandit, daughter of Motilal Nehru and sister of Jawaharlal Nehru, went to prison three times during the freedom movement. By becoming a minister in the United Provinces in 1937, she became the first Indian woman to hold cabinet office before independence. After independence she was India's ambassador or high commissioner in the Soviet Union, the United States and Britain, and in 1953 she was elected the first woman President of the UN General Assembly. Later she was Governor of Maharashtra and an MP from Phulpur, and became an open critic of the Emergency."
+seoTitle: "Vijaya Lakshmi Pandit: From Jail to UN General Assembly"
+description: "Vijaya Lakshmi Pandit went to jail three times, became a minister in the United Provinces in 1937 and was later elected president of the UN General Assembly."
 tags: ["freedom-struggle", "women", "united-nations", "diplomacy", "nehru", "modern"]
 series: { id: aazadi-ke-nayak, order: 21 }
 sources:

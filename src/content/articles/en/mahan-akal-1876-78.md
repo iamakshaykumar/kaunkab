@@ -4,6 +4,8 @@ seoTitle: "Great Famine of 1876–78 (Madras Famine)"
 era: adhunik
 kab: { start: 1876, end: 1878, label: "1876 – 1878" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Lord Lytton", "Sir Richard Temple", "Sir Richard Strachey", "W. R. Cornish", "William Digby"]
 kahan: ["Madras Presidency", "Bombay Presidency", "Mysore", "Hyderabad", "Deccan Plateau", "Central Provinces", "North-Western Provinces", "Punjab"]
 saar: "In 1876 the failure of the monsoon destroyed crops on the Deccan Plateau, and a terrible famine struck Madras, Bombay, Mysore and Hyderabad, spreading to north India in 1877. It is estimated that between 5.6 and 9.6 million people died. Viceroy Lord Lytton's government continued grain exports and cut relief, for which it was sharply criticised. The recommendations of the Famine Commission (1880) that followed led to the Famine Codes."

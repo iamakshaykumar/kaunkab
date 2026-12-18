@@ -3,9 +3,13 @@ title: औरंगज़ेब के दक्कन युद्ध — ब�
 era: madhyakaal
 kab: { start: 1681, end: 1707 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [औरंगज़ेब, शहज़ादा अकबर, छत्रपति संभाजी, सिकंदर आदिल शाह, "अबुल हसन क़ुतुब शाह (तानाशाह)", छत्रपति राजाराम, महारानी ताराबाई, ज़ुल्फ़िक़ार ख़ान]
 kahan: [औरंगाबाद, बीजापुर, गोलकुंडा, रायगढ़, जिंजी, सतारा, अहमदनगर, ख़ुल्दाबाद]
 saar: 1681 में औरंगज़ेब अपने विद्रोही बेटे अकबर और मराठों का पीछा करते हुए दक्कन पहुँचे और फिर कभी उत्तर भारत नहीं लौटे। उन्होंने 1686 में बीजापुर और 1687 में गोलकुंडा को जीतकर मुग़ल साम्राज्य को उसके सबसे बड़े विस्तार तक पहुँचाया और 1689 में संभाजी को बंदी बनाकर मरवा दिया। पर मराठों का प्रतिरोध राजाराम और ताराबाई के नेतृत्व में जारी रहा। 1707 में अहमदनगर में औरंगज़ेब की मृत्यु तक यह लंबा युद्ध साम्राज्य के ख़ज़ाने और व्यवस्था को थका चुका था।
+seoTitle: "औरंगज़ेब के दक्कन युद्ध 1681–1707: बीजापुर, गोलकुंडा"
+description: "औरंगज़ेब के दक्कन युद्ध (1681–1707): बीजापुर और गोलकुंडा की विजय, संभाजी की मृत्यु, मराठा प्रतिरोध और मुग़ल साम्राज्य पर पड़ा भारी बोझ।"
 tags: [mughal, aurangzeb, deccan, bijapur, golconda, maratha, sambhaji]
 series: { id: mughal-shikhar-aur-patan, order: 22 }
 sources:
@@ -15,6 +19,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Bijapur
   - title: "Siege of Golconda — Wikipedia"
     url: https://en.wikipedia.org/wiki/Siege_of_Golconda
+  - title: "Jadunath Sarkar, History of Aurangzib, Vol. V (Calcutta, 1924) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.62675
 image:
   src: /images/lekh/aurangzeb-dakkan-abhiyan.webp
   alt: "अठारहवीं सदी का भारतीय गुआश चित्र: ऊपर लाल दीवारों और गुंबदों वाला क़िला, बीच में बंदूक़ें और भाले लिए घुड़सवार-पैदल सैनिकों की कतारें, और नीचे छत्र के नीचे प्रभामंडल के साथ बैठे औरंगज़ेब"

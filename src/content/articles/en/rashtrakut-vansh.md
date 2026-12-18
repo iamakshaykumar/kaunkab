@@ -3,9 +3,13 @@ title: "The Rashtrakuta Dynasty — The Rise of the Deccan from Dantidurga to Go
 era: madhyakaal
 kab: { start: 753, end: 814, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dantidurga", "Krishna I", "Govinda II", "Dhruva Dharavarsha", "Govinda III", "Kirtivarman II", "Vatsaraja", "Dharmapala", "Nagabhata II"]
 kahan: ["Ellora", "Badami", "Kannauj", "Lata (southern Gujarat)", "Kanchi", "Manyakheta"]
 saar: "In the middle of the eighth century Dantidurga defeated the Chalukyas of Badami and laid the foundation of Rashtrakuta power in the Deccan. His uncle Krishna I extended the kingdom into Karnataka and had the Kailasa temple at Ellora built. Dhruva Dharavarsha and Govinda III campaigned as far as the Ganga-Yamuna doab and defeated the Pratiharas and the Palas. In these sixty years, from about 753 to 814 CE, the Rashtrakutas changed from a regional feudatory into one of the greatest powers in India."
+description: "The Rashtrakuta dynasty (c. 753-814 CE): the Deccan's rise from Dantidurga to Govinda III, the Kailasa temple at Ellora and victories over Pratiharas and Palas."
+seoTitle: "Rashtrakuta Dynasty: Dantidurga to Govinda III, Ellora"
 tags: ["rashtrakuta", "deccan", "dantidurga", "govinda-iii", "dhruva", "ellora", "kannauj", "karnataka", "maharashtra"]
 series: { id: dakshin-ke-rajvansh, order: 2 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Dhruva_Dharavarsha
   - title: "Govinda III — Wikipedia"
     url: https://en.wikipedia.org/wiki/Govinda_III
+  - title: "A. S. Altekar, The Rashtrakutas and Their Times (1934) — Internet Archive"
+    url: https://archive.org/details/dli.csl.8147
+  - title: "Ellora Caves — UNESCO World Heritage Centre"
+    url: https://whc.unesco.org/en/list/243
 image:
   src: /images/lekh/rashtrakut-vansh.webp
   alt: "Inside Cave 15 (the Dashavatara cave) at Ellora: a dark doorway between thick stone pillars, a carved seated divine figure on the wall and a standing door guardian, with bands of sunlight and shadow on the floor"

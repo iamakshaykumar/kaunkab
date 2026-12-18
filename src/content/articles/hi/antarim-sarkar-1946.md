@@ -3,9 +3,13 @@ title: अंतरिम सरकार (सितंबर 1946) — आज�
 era: adhunik
 kab: { start: 1946, month: 9, day: 2, end: 1947 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [जवाहरलाल नेहरू, वल्लभभाई पटेल, लियाक़त अली ख़ान, लॉर्ड वेवेल, लॉर्ड माउंटबेटन, राजेंद्र प्रसाद, जोगेंद्र नाथ मंडल, मुहम्मद अली जिन्ना]
 kahan: ["वायसराय भवन, नई दिल्ली", कलकत्ता]
 saar: कैबिनेट मिशन योजना के तहत 2 सितंबर 1946 को वायसराय की कार्यकारी परिषद को भारतीय नेताओं की अंतरिम सरकार में बदल दिया गया, जिसके उपाध्यक्ष के रूप में जवाहरलाल नेहरू ने लगभग प्रधानमंत्री की भूमिका निभाई। मुस्लिम लीग पहले अलग रही और 26 अक्टूबर 1946 को शामिल हुई; लियाक़त अली ख़ान वित्त सदस्य बने। साझा सरकार के भीतर कांग्रेस और लीग के बीच लगातार खींचतान ने यह दिखा दिया कि मिलकर शासन करना कितना कठिन है। यह सरकार 15 अगस्त 1947 तक चली, जब भारत और पाकिस्तान दो स्वतंत्र डोमिनियन बने।
+seoTitle: "अंतरिम सरकार 1946: नेहरू, मुस्लिम लीग और परिणाम"
+description: "2 सितंबर 1946 की अंतरिम सरकार: नेहरू के नेतृत्व में पहली भारतीय सरकार, 26 अक्टूबर को मुस्लिम लीग का प्रवेश और कांग्रेस-लीग टकराव, 15 अगस्त 1947 तक।"
 tags: [swatantrata-sangram, nehru, patel, muslim-league, cabinet-mission, vibhajan]
 series: { id: azadi-ki-raah, order: 56 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Direct_Action_Day
   - title: "Liaquat Ali Khan — Wikipedia"
     url: https://en.wikipedia.org/wiki/Liaquat_Ali_Khan
+  - title: "Remembering the time Nehru and Jinnah were forced to work together a year before independence — Scroll.in"
+    url: https://scroll.in/video/321/remembering-the-time-nehru-and-jinnah-were-forced-to-work-together-a-year-before-independence
 image:
   src: /images/lekh/antarim-sarkar-1946.webp
   alt: "2 सितंबर 1946, नई दिल्ली: शपथ ग्रहण से ठीक पहले वायसराय भवन के परिषद कक्ष के बाहर सीढ़ियों पर कतार में खड़े सफ़ेद धोती-कुर्ता, अचकन और गांधी टोपी पहने अंतरिम सरकार के सदस्य (श्वेत-श्याम फ़ोटो)"

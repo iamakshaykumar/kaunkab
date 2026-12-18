@@ -3,9 +3,12 @@ title: Dadu Dayal and the Dadu Panth
 era: madhyakaal
 kab: { start: 1544, end: 1603 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Dadu Dayal", "Baba Buddha (Buddhan)", "Rajjab", "Jangopal", "Garibdas", "Sundardas", "Bhagwant Das (Amer)"]
 kahan: ["Ahmedabad", "Sambhar", "Amer", "Naraina (Jaipur)", "Bhairana", "Karadala"]
 saar: "Dadu Dayal (1544–1603) was a nirguna saint-poet of Rajasthan. Coming from a dhunia (cotton-carding) family of Ahmedabad, Dadu stressed inner experience and remembrance of the Name instead of caste, idol worship, pilgrimage and ritual. About five thousand of his sakhis and padas are compiled in the 'Dadu Vani'. The 'Dadu Panth' of his followers is still centred at Naraina near Jaipur."
+description: "Dadu Dayal (1544-1603) was a nirguna saint-poet who stressed inner experience and the divine name over caste and ritual. His sakhis and the Dadu Panth."
 tags: ["bhakti", "sant-tradition", "nirguna-bhakti", "rajasthan", "dadu-panth"]
 series: { id: bhakti-aur-sufi, order: 40 }
 sources:

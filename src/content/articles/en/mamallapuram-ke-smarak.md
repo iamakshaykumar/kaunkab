@@ -1,12 +1,15 @@
 ---
 title: "The Monuments of Mamallapuram — The Pallavas' Poetry Written in Stone"
-seoTitle: "Mamallapuram Monuments of the Pallavas"
 era: prachin
 kab: { start: 630, end: 728, circa: true, label: "c. 630–728 CE (seventh-eighth century)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Mahendravarman I", "Narasimhavarman I 'Mamalla'", "Narasimhavarman II 'Rajasimha'"]
 kahan: ["Mamallapuram (Mahabalipuram)", "Chengalpattu district", "Tamil Nadu", "Coromandel Coast"]
 saar: "At Mamallapuram, on the Bay of Bengal about 60 kilometres south of Chennai, the Pallava kings in the seventh-eighth century had rathas, cave mandapas and huge relief sculptures cut out of granite rock, and then raised the Shore Temple by joining stones. In 1984 this group of monuments became a UNESCO World Heritage Site."
+description: "At Mamallapuram near Chennai the Pallavas carved rathas, cave temples and reliefs in the 7th–8th centuries. With the Shore Temple it joined UNESCO's list in 1984."
+seoTitle: "Mamallapuram Monuments: Pallava Rathas, Shore Temple"
 tags: ["south-india", "pallava", "temple-art", "dravidian-style", "world-heritage", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 20 }
 sources:

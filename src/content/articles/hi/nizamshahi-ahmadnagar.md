@@ -3,9 +3,12 @@ title: अहमदनगर की निज़ामशाही — दक्
 era: madhyakaal
 kab: { start: 1490, end: 1636 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [मलिक अहमद निज़ाम शाह, बुरहान निज़ाम शाह प्रथम, शाह ताहिर, हुसैन निज़ाम शाह प्रथम, मुर्तज़ा निज़ाम शाह प्रथम, चाँद बीबी, मलिक अंबर, शाहजी भोसले]
 kahan: [अहमदनगर, जुन्नर, दौलताबाद, बरार, "खिड़की (औरंगाबाद)", फ़राह बाग़]
 saar: 1490 में बहमनी सल्तनत के बिखराव के समय मलिक अहमद ने स्वतंत्रता घोषित कर निज़ामशाही वंश की स्थापना की और 1494 में अहमदनगर शहर बसाया। इस सल्तनत ने 1565 में तालीकोटा के युद्ध में भाग लिया और 1574 में बरार को जीतकर अपना सबसे बड़ा विस्तार पाया। 1600 में मुग़लों ने अहमदनगर का क़िला जीत लिया, पर हब्शी सेनापति मलिक अंबर ने लगभग तीन दशक तक मुग़लों को रोके रखा। 1636 में सल्तनत का अंत हुआ और उसका इलाका मुग़लों और बीजापुर में बँट गया।
+description: "अहमदनगर की निज़ामशाही (1490–1636): मलिक अहमद की स्थापना, 1565 के तालीकोटा युद्ध में भागीदारी, 1600 में मुग़लों के हाथों क़िले का पतन और अंत।"
 tags: [nizam-shahi, ahmednagar, deccan-sultanates, malik-ambar, chand-bibi, mughal, maharashtra, bahmani]
 series: { id: dakshin-ke-rajvansh, order: 28 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Burhan_Nizam_Shah_I
   - title: "Malik Ambar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Malik_Ambar
+  - title: "The History of the Nizam Shahi Kings of Ahmadnagar (1923) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.72241
+  - title: "Mahomed Kasim Ferishta, History of the Rise of the Mahomedan Power in India (trans. J. Briggs) — Internet Archive"
+    url: https://archive.org/details/history-of-the-rise-of-the-mahomedan-power-in-india-vol.-1
 image:
   src: /images/lekh/nizamshahi-ahmadnagar.webp
   alt: "अहमदनगर के फ़राह बाग़ महल की जर्जर दीवारें: नीले आसमान और सफ़ेद बादलों के सामने मेहराबदार खिड़कियों, आलों और टूटी ऊपरी मंज़िलों वाला गेरुआ-काला पत्थर का ढाँचा"

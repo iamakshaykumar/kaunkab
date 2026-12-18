@@ -3,11 +3,14 @@ title: पाटलिपुत्र — गंगा-सोन संगम �
 era: prachin
 kab: { start: -490, circa: true, label: "लगभग 5वीं शताब्दी ई.पू. (अजातशत्रु के दुर्ग से; परंपरागत तिथि, कई विद्वान इसे कुछ बाद रखते हैं)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अजातशत्रु, उदयिन (उदयभद्र), मेगस्थनीज़, अशोक, लॉरेंस वैडेल, डी. बी. स्पूनर]
 kahan: ["पाटलिपुत्र (पटना, बिहार)", कुम्हरार, बुलंदीबाग़]
 saar: गंगा और सोन नदियों के संगम के पास एक छोटे दुर्ग "पाटलिग्राम" के रूप में शुरू हुआ पाटलिपुत्र आगे चलकर मगध, नंद, मौर्य और गुप्त राजाओं की राजधानी बना। यूनानी राजदूत मेगस्थनीज़ ने इसे भारत का सबसे बड़ा नगर बताया, और पटना के कुम्हरार में मिला मौर्यकालीन "80 स्तंभों वाला सभा-भवन" इसकी भव्यता का गवाह है।
+description: "गंगा-सोन संगम पर बसा पाटलिपुत्र मगध, नंद, मौर्य और गुप्तों की राजधानी था। कुम्हरार में मिला 80 स्तंभों का सभा-भवन इसकी भव्यता का प्रमाण है।"
 tags: [pataliputra, magadh, maurya, patna, bihar, nagar, puratattva, prachin-bharat]
-series: { id: maurya-samrajya-ki-kahani, order: 7 }
+series: { id: maurya-samrajya-ki-kahani, order: 8 }
 sources:
   - title: "Pataliputra — Wikipedia"
     url: https://en.wikipedia.org/wiki/Pataliputra

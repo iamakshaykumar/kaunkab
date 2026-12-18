@@ -3,9 +3,13 @@ title: Balshastri Jambhekar — 'Darpan' and the Birth of Marathi Journalism
 era: adhunik
 kab: { start: 1812, end: 1846, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Balshastri Jambhekar", "Govind Kunte (Bhau Mahajan)", "Dadabhai Naoroji", "Atmaram Pandurang", "Shripad Sheshadri"]
 kahan: ["Pombhurle", "Devgad", "Sindhudurg", "Mumbai", "Elphinstone College", "Colaba Observatory"]
 saar: "Balshastri Jambhekar (1812–1846) started 'Darpan' from Bombay on 6 January 1832, regarded as the first Marathi newspaper. Printed in two columns, Marathi and English, the paper ran for about eight and a half years and carried debates on reforms such as widow remarriage and on scientific thinking. In 1840 he also brought out 'Digdarshan', the first Marathi monthly, taught at Elphinstone College and was director of the Colaba Observatory. He is called the 'father of Marathi journalism', and 6 January is observed in Maharashtra as 'Patrakar Din' (Journalists' Day)."
+description: "Balshastri Jambhekar (1812 to 1846) began 'Darpan' in Bombay on 6 January 1832, regarded as the first Marathi newspaper, printed in Marathi and English."
+seoTitle: "Balshastri Jambhekar and Darpan (1832)"
 tags: ["patrakarita", "marathi", "mumbai", "samajsudhar", "shiksha", "maharashtra"]
 series: { id: sudhar-aur-rashtriya-chetna, order: 2 }
 sources:

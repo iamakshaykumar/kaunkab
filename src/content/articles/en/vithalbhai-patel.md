@@ -3,9 +3,13 @@ title: Vithalbhai Patel — The First Indian President of the Central Legislativ
 era: adhunik
 kab: { start: 1873, end: 1933, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vithalbhai Patel", "Vallabhbhai Patel", "Chittaranjan Das", "Motilal Nehru", "Subhas Chandra Bose", "T. Rangachariar", "Sir Frederick Whyte"]
 kahan: ["Nadiad", "Borsad", "Bombay", "London", "Shimla", "Delhi", "Vienna", "Geneva"]
 saar: "Born in Nadiad, Vithalbhai Patel was the elder brother of Sardar Vallabhbhai Patel and himself a sharp lawyer and legislator. In August 1925 he became the first elected and first Indian President of the Central Legislative Assembly, defeating the government-backed candidate by just two votes. As President he laid the foundations of an impartial Chair and a separate Assembly secretariat, regarded as the basis of today's Lok Sabha traditions. In 1930 he resigned in support of civil disobedience, and he died in Europe in 1933."
+seoTitle: "Vithalbhai Patel: First Indian President of Assembly"
+description: "Vithalbhai Patel, Sardar Patel's elder brother, became the first Indian president of the Central Legislative Assembly in August 1925, winning by two votes."
 tags: ["freedom-struggle", "parliament", "legislature", "swaraj-party", "gujarat", "modern"]
 series: { id: aazadi-ke-nayak, order: 7 }
 sources:

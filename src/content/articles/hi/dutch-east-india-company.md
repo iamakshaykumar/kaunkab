@@ -1,11 +1,15 @@
 ---
 title: डच ईस्ट इंडिया कंपनी (VOC) भारत में — पुलिकट, चिनसुरा और कोचीन
+seoTitle: "डच ईस्ट इंडिया कंपनी भारत में: पुलिकट, चिनसुरा, कोचीन"
 era: madhyakaal
 kab: { start: 1605, end: 1825, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [डच ईस्ट इंडिया कंपनी (VOC), हेंड्रिक फ़ान रीड, कर्नल फ़्रांसिस फ़ोर्ड, मार्तंड वर्मा, कोचीन के राजा]
 kahan: [पुलिकट, मछलीपट्टनम, नागपट्टिनम, "चिनसुरा, हुगली", कोचीन, सूरत, सद्रास]
 saar: 1602 में बनी डच ईस्ट इंडिया कंपनी (VOC) ने 1605 के आसपास से भारत के कोरोमंडल तट पर कोठियाँ बनाईं और पुलिकट का फ़ोर्ट गेल्ड्रिया उसका पहला बड़ा केंद्र बना। बाद में सूरत, बंगाल के चिनसुरा और 1663 में पुर्तगालियों से छीने कोचीन तक डच व्यापार फैला। डचों की मुख्य रुचि मसालों और भारतीय सूती कपड़े में थी, पर अठारहवीं सदी में कोलाचल और चिनसुरा की हारों तथा अंग्रेज़ों की बढ़ती ताक़त से उनका प्रभाव घटा। 1824 की आंग्ल-डच संधि के बाद 1825 में भारत की उनकी अंतिम बस्तियाँ अंग्रेज़ों को सौंप दी गईं।
+description: "डच ईस्ट इंडिया कंपनी (VOC, 1602) का भारत में इतिहास: पुलिकट, चिनसुरा और कोचीन की बस्तियाँ, कोलाचेल की हार और 1825 में अंग्रेज़ों को हस्तांतरण।"
 tags: [dutch, voc, pulicat, chinsurah, kochi, vyapar, company-raj]
 series: { id: company-raj, order: 3 }
 sources:
@@ -17,6 +21,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Dutch_Malabar
   - title: "Chinsurah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chinsurah
+  - title: "Dutch United East India Company — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dutch-united-east-india-company
+  - title: "Coromandel, Europeans and Maritime Trade — Encyclopedia.com"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/coromandel-europeans-and-maritime-trade
+  - title: "Nationaal Archief (The Hague), Inventory 1.11.06.11: digital duplicates of VOC archives in the Tamil Nadu Archives, Chennai"
+    url: https://www.nationaalarchief.nl/en/research/archive/1.11.06.11
 image:
   src: /images/lekh/dutch-east-india-company.webp
   alt: "1665 का तैलचित्र: हुगली नदी के किनारे ऊँची दीवारों से घिरी डच ईस्ट इंडिया कंपनी की कोठी, भीतर सफ़ेद इमारतें और बाग़, बाहर डच झंडा, नदी में जहाज़ और दाईं ओर तंबुओं, हाथियों और घोड़ों के साथ लोगों का जमावड़ा"

@@ -3,9 +3,12 @@ title: होमी भाभा, TIFR और भारत का परमा�
 era: adhunik
 kab: { start: 1945, end: 1966, month: 6, day: 1 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [होमी जहाँगीर भाभा, जवाहरलाल नेहरू, जे. आर. डी. टाटा, सी. वी. रमन, लाल बहादुर शास्त्री]
 kahan: [मुंबई (बंबई), "भारतीय विज्ञान संस्थान, बेंगलुरु", "TIFR, कोलाबा", ट्रॉम्बे, जिनेवा, मों ब्लां (आल्प्स)]
 saar: भौतिकविद होमी जहाँगीर भाभा (1909–1966) ने 1 जून 1945 को टाटा मूलभूत अनुसंधान संस्थान (TIFR) की स्थापना की, 1948 से परमाणु ऊर्जा आयोग की अध्यक्षता की और 1954 में ट्रॉम्बे में परमाणु ऊर्जा प्रतिष्ठान (आज BARC) शुरू किया। उन्होंने थोरियम पर आधारित तीन-चरणीय परमाणु कार्यक्रम की रूपरेखा दी। 24 जनवरी 1966 को एक विमान दुर्घटना में उनकी मृत्यु हो गई।
+description: "होमी जहाँगीर भाभा (1909–1966): TIFR की स्थापना (1945), परमाणु ऊर्जा आयोग, ट्रॉम्बे का संस्थान और थोरियम पर आधारित त्रिस्तरीय परमाणु कार्यक्रम।"
 tags: [vigyan, parmanu-urja, bhautiki, swatantra-bharat, mumbai]
 series: { id: vigyan-kala-aur-khel, order: 24 }
 sources:
@@ -15,6 +18,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Tata_Institute_of_Fundamental_Research
   - title: "Bhabha Atomic Research Centre — Wikipedia"
     url: https://en.wikipedia.org/wiki/Bhabha_Atomic_Research_Centre
+  - title: "India's Three-Stage Nuclear Power Programme — PIB factsheet"
+    url: https://www.pib.gov.in/FactsheetDetails.aspx?Id=150617&lang=1&reg=3
 image:
   src: /images/lekh/homi-bhabha-aur-parmanu-urja.webp
   alt: "TIFR में भारत के पहले डिजिटल कंप्यूटर TIFRAC के नामकरण समारोह का पुराना चित्र — बाईं ओर सफ़ेद सूट में होमी भाभा खड़े हैं, टोपी पहने जवाहरलाल नेहरू मशीन देख रहे हैं"

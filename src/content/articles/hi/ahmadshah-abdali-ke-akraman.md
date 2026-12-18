@@ -3,9 +3,12 @@ title: अहमद शाह अब्दाली के भारत पर �
 era: madhyakaal
 kab: { start: 1748, end: 1767 }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [अहमद शाह अब्दाली (दुर्रानी), नादिर शाह, आलमगीर द्वितीय, नजीबुद्दौला, तैमूर शाह, सदाशिवराव भाऊ, जहान ख़ान, मुईन-उल-मुल्क]
 kahan: [कंधार, लाहौर, मुल्तान, दिल्ली, मथुरा, वृंदावन, पानीपत, "कुप (मलेरकोटला के पास, पंजाब)", अमृतसर]
 saar: 1747 में नादिर शाह की हत्या के बाद अफ़ग़ानों के सरदार बने अहमद शाह अब्दाली ने 1748 से 1767 के बीच भारत पर बार-बार आक्रमण किए। उसने पंजाब और मुल्तान को अपने साम्राज्य में मिलाया, 1757 में दिल्ली, मथुरा और वृंदावन को लूटा, 1761 में पानीपत की तीसरी लड़ाई में मराठों को हराया और 1762 में सिखों का भारी संहार किया। फिर भी वह भारत में स्थायी राज्य नहीं बना सका।
+description: "अहमद शाह अब्दाली ने 1748 से 1767 के बीच भारत पर बार-बार हमले किए: दिल्ली की लूट (1757), पानीपत (1761), सिखों का संहार (1762) और उसकी सीमाएँ।"
 tags: [afghan, mughal, maratha, sikh, punjab, dilli, akraman]
 series: { id: maratha-shakti, order: 29 }
 sources:
@@ -17,6 +20,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Third_Battle_of_Panipat
   - title: "Vadda Ghallughara — Wikipedia"
     url: https://en.wikipedia.org/wiki/Vadda_Ghallughara
+  - title: "Third Battle of Panipat (1761) — Panipat district administration"
+    url: https://panipat.gov.in/third-battle/
+  - title: "Three Battles of Panipat that changed the course of Indian history — Scroll.in"
+    url: https://scroll.in/article/754691/pictures-three-battles-of-panipat-that-changed-the-course-of-indian-history
 image:
   src: /images/lekh/ahmadshah-abdali-ke-akraman.webp
   alt: "अहमद शाह अब्दाली का लगभग 1757 का लघुचित्र — दाईं ओर मुख किए काली दाढ़ी वाले शासक, धारीदार रत्नजड़ित पगड़ी, पीला अंगरखा और मोतियों की मालाएँ, हरी पृष्ठभूमि और फूलदार किनारी"

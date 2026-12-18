@@ -3,9 +3,13 @@ title: "P. V. Sindhu — India's Olympic Medallist and World Champion in Badmint
 era: adhunik
 kab: { start: 1995, circa: false }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["P. V. Sindhu", "Pullela Gopichand", "P. V. Ramana", "Carolina Marín", "Nozomi Okuhara", "He Bingjiao", "An Se-young"]
 kahan: ["Hyderabad", "Rio de Janeiro", "Basel (Switzerland)", "Tokyo", "Birmingham", "Paris"]
 saar: "Born in Hyderabad on 5 July 1995, P. V. Sindhu is among India's most successful badminton players. She won silver at the 2016 Rio Olympics and bronze at the 2020 Tokyo Olympics (held in 2021), becoming the first Indian woman to win two Olympic medals. In Basel in 2019 she became the first Indian to become badminton world champion. Her hard work with coach Pullela Gopichand played a big part in making badminton popular in India."
+description: "P. V. Sindhu won silver at Rio 2016 and bronze at Tokyo (2021), the first Indian woman with two Olympic medals, and became badminton world champion in 2019."
+seoTitle: "P. V. Sindhu: Olympic Medals and World Championship"
 tags: ["sport", "badminton", "olympics", "hyderabad", "women"]
 series: { id: vigyan-kala-aur-khel, order: 50 }
 sources:

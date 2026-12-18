@@ -3,6 +3,8 @@ title: बैंकों का राष्ट्रीयकरण (1969) औ
 era: adhunik
 kab: { start: 1969, end: 1971, month: 7, day: 19, label: "19 जुलाई 1969 – 1971" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [इंदिरा गांधी, मोरारजी देसाई, रुस्तम कावसजी कूपर, माधवराव सिंधिया]
 kahan: [नई दिल्ली, बंबई, कलकत्ता, भारत के गाँव और क़स्बे]
 saar: 19 जुलाई 1969 की रात इंदिरा गांधी की सरकार ने एक अध्यादेश जारी कर देश के 14 सबसे बड़े निजी व्यावसायिक बैंकों का राष्ट्रीयकरण कर दिया, जिनमें से हर एक के पास 50 करोड़ रुपये से अधिक जमा थे। इसका घोषित उद्देश्य था कि बैंकों का पैसा केवल बड़े उद्योगपतियों तक सीमित न रहे, बल्कि किसानों, छोटे कारोबारियों और गाँवों तक पहुँचे। इसी दौर में पूर्व राजाओं को मिलने वाले 'प्रिवी पर्स' को ख़त्म करने की लड़ाई भी चली, जो 1971 में 26वें संविधान संशोधन से पूरी हुई।
@@ -16,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/R._C._Cooper
   - title: "Privy purse in India — Wikipedia"
     url: https://en.wikipedia.org/wiki/Privy_purse_in_India
+  - title: "Chronology of Events 1968 to 1985 — RBI History"
+    url: https://rbi.org.in/history/Brief_Chro1968to1985.html
+  - title: "Rustom Cavasjee Cooper v. Union of India (10 February 1970) — Indian Kanoon"
+    url: https://indiankanoon.org/doc/513801/
 image:
   src: /images/lekh/bank-rashtriyakaran-1969.webp
   alt: "कोलकाता के बी. बी. डी. बाग़ में इलाहाबाद बैंक का प्रधान कार्यालय — नीली खिड़कियों वाली सफ़ेद पुरानी इमारत, पीले बोर्ड पर 'इलाहाबाद बैंक हेड ऑफ़िस', पीछे लाल-सफ़ेद धारियों वाले गुंबददार भवन और आगे एक पीली टैक्सी; इलाहाबाद बैंक 1969 में राष्ट्रीयकृत 14 बैंकों में से एक था"

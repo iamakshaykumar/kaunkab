@@ -3,9 +3,12 @@ title: पुराण साहित्य — अठारह महापु
 era: prachin
 kab: { start: 300, end: 1000, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: [वेदव्यास, लोमहर्षण, उग्रश्रवा, होरेस हेमैन विल्सन, एफ़. ई. पार्जिटर]
 kahan: [नैमिषारण्य, उत्तर भारत, नेपाल, बंगाल]
 saar: पुराण संस्कृत के विशाल ग्रंथ हैं, जिनमें सृष्टि, देवताओं, ऋषियों और राजवंशों की कथाओं के साथ तीर्थ, व्रत, ज्योतिष और दर्शन तक की जानकारी है। परंपरा अठारह महापुराण और अठारह उपपुराण गिनाती है और इनकी रचना का श्रेय वेदव्यास को देती है, जबकि विद्वान मानते हैं कि ये कई सदियों में अनेक लेखकों द्वारा बने और बदलते रहे। पारंपरिक रूप से पुराण के पाँच लक्षण माने गए — सर्ग, प्रतिसर्ग, वंश, मन्वंतर और वंशानुचरित। इतिहासकारों के लिए इनकी राजवंश-सूचियाँ प्राचीन भारत के कालक्रम को समझने का एक महत्वपूर्ण, पर सावधानी से पढ़ा जाने वाला, स्रोत हैं।
+description: "पुराण साहित्य: अठारह महापुराण और अठारह उपपुराण, पुराण के पाँच लक्षण (पंचलक्षण), रचना-काल पर विद्वानों के मत और इनका धार्मिक-ऐतिहासिक महत्व।"
 tags: [puran, sanskrit, sahitya, dharm, gupta-kaal]
 series: { id: prachin-gyan-aur-kala, order: 20 }
 sources:
@@ -15,6 +18,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Mahapurana_(Hinduism)
   - title: "पुराण — हिन्दी विकिपीडिया"
     url: https://hi.wikipedia.org/wiki/पुराण
+  - title: "F. E. Pargiter, The Purana Text of the Dynasties of the Kali Age (1913) — Internet Archive"
+    url: https://archive.org/details/pts_puranatextofdyna_3720-1089
+  - title: "H. H. Wilson (trans.), The Vishnu Purana, Vol. 1 — Internet Archive"
+    url: https://archive.org/details/TheVishnuPuranaVolI
 image:
   src: /images/lekh/puran-sahitya.webp
   alt: "पुराने पीले-भूरे कागज़ की दो लंबी पट्टियों पर पद्म पुराण के उत्तर खंड की हस्तलिखित पांडुलिपि, काली स्याही में घनी संस्कृत पंक्तियाँ, बीच में पाठ के लिए ख़ाली छोड़ी गई जगह और डोरी पिरोने के लिए गोल छेद"

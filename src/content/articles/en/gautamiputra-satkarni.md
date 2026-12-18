@@ -3,9 +3,13 @@ title: "Gautamiputra Satakarni and the Nasik Inscription of Gautami Balashri —
 era: prachin
 kab: { start: 106, end: 130, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gautamiputra Satakarni", "Gautami Balashri", "Vasishthiputra Pulumavi", "Nahapana", "Ushavadata", "Rudradaman I"]
 kahan: ["Nashik (Pandavleni)", "Pratishthana (Paithan)", "Govardhana", "Karla", "Saurashtra", "Avanti", "Vidarbha"]
 saar: "Gautamiputra Satakarni was the most famous king of the Satavahana dynasty, who defeated the Shaka satrap Nahapana and re-established Satavahana power in the Deccan and western India. The most important source about him is the eulogy inscribed in Cave 3 of the Pandavleni caves at Nashik, which his mother Gautami Balashri had written in the 19th regnal year of his son Pulumavi. In this inscription he is called the destroyer of the Shakas, Yavanas and Pahlavas, the one who wiped out the Kshaharata dynasty, and the master of 'horses that drank the water of three oceans'. Historians still debate his dates and many of the inscription's claims."
+description: "Gautamiputra Satakarni defeated the Shaka satrap Nahapana and revived Satavahana power. His mother's Nasik inscription is the key source; dates are debated."
+seoTitle: "Gautamiputra Satakarni and the Nasik Inscription"
 tags: ["satavahana", "gautamiputra", "nashik", "inscription", "prashasti", "maharashtra"]
 series: { id: maurya-se-gupta, order: 14 }
 sources:

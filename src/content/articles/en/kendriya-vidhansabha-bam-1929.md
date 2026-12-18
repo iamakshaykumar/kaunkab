@@ -3,9 +3,13 @@ title: "The Central Legislative Assembly Bomb (8 April 1929) — Bhagat Singh an
 era: adhunik
 kab: { start: 1929, month: 4, day: 8 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhagat Singh", "Batukeshwar Dutt", "Vithalbhai Patel", "Sir George Schuster", "Asaf Ali", "Sukhdev"]
 kahan: ["Delhi", "Council House (today's Samvidhan Sadan)", "Lahore", "Andaman"]
 saar: "On 8 April 1929 Bhagat Singh and Batukeshwar Dutt of the Hindustan Socialist Republican Association threw two low-power bombs from the visitors' gallery onto empty benches in the Central Legislative Assembly in Delhi, shouted 'Inquilab Zindabad' and showered leaflets. The protest was against repressive laws such as the Public Safety Bill and the Trade Disputes Bill, and the aim was not to kill anyone but to be arrested and turn the court into a platform for their ideas. In June 1929 both were sentenced to life imprisonment. The event is among the best-known that made the revolutionary movement a subject of discussion across the country."
+description: "On 8 April 1929 Bhagat Singh and Batukeshwar Dutt threw low-intensity bombs in the Central Assembly, Delhi, and surrendered, which began Bhagat Singh's trial."
+seoTitle: "Assembly Bomb 1929: Bhagat Singh and Batukeshwar Dutt"
 tags: ["bhagat-singh", "batukeshwar-dutt", "hsra", "revolutionary", "delhi", "central-legislative-assembly"]
 series: { id: krantikari-andolan, order: 30 }
 sources:

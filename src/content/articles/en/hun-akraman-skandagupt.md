@@ -1,12 +1,15 @@
 ---
 title: The Hun Invasions and Skandagupta — From the Bhitari Pillar to Mihirakula
-seoTitle: "Hun Invasions and Skandagupta (c. 455–528 CE)"
 era: prachin
 kab: { start: 455, end: 528, circa: true, label: "c. 455–528 CE" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Skandagupta", "Kumaragupta I", "Parnadatta", "Chakrapalita", "Purugupta", "Toramana", "Mihirakula", "Bhanugupta", "Narasimhagupta Baladitya", "Yashodharman"]
 kahan: ["Bhitari (Ghazipur)", "Junagadh", "Eran", "Gwalior", "Sakala (Sialkot)", "Sondani (Mandsaur)", "Gandhara"]
 saar: In the middle of the fifth century the Huns from Central Asia attacked North-West India. The Gupta emperor Skandagupta (c. 455–467 CE) pushed them back, and his glory is sung in the Bhitari pillar inscription. But in the early sixth century the Alchon Hun kings Toramana and Mihirakula reached central India, until Yashodharman defeated Mihirakula in about 528 CE.
+description: "Huns attacked India in the mid-5th century. Skandagupta (c. 455–467 CE) repelled them, per the Bhitari pillar; Yashodharman beat Mihirakula c. 528 CE."
+seoTitle: "Hun Invasions and Skandagupta: Bhitari Pillar, Mihirakula"
 tags: ["gupta", "huns", "skandagupta", "inscription", "invasion", "north-india"]
 series: { id: maurya-se-gupta, order: 32 }
 sources:

@@ -3,9 +3,12 @@ title: "Macaulay's Minute and English Education in India"
 era: adhunik
 kab: { start: 1835, end: 1857, month: 2, day: 2, label: "2 February 1835 (Macaulay's Minute)" }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Thomas Babington Macaulay", "Lord William Bentinck", "Henry Thoby Prinsep", "Raja Ram Mohan Roy", "Charles Wood"]
 kahan: ["Calcutta", "Bombay", "Madras"]
 saar: "On 2 February 1835 Thomas Babington Macaulay argued in his famous 'Minute on Education' that government funds should be spent on Western knowledge through the English medium rather than on Sanskrit and Persian. Governor-General Bentinck put it into effect by his resolution of 7 March 1835. Later the Wood's Despatch of 1854 and the universities of Calcutta, Bombay and Madras in 1857 gave this policy an institutional form."
+description: "On 2 February 1835 Macaulay's Minute argued that public funds go to Western learning in English. Bentinck adopted the policy by resolution on 7 March 1835."
 tags: ["education", "british-rule", "east-india-company", "bengal", "administration"]
 series: { id: company-raj, order: 37 }
 sources:

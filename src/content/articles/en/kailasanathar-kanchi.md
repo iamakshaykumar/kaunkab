@@ -3,9 +3,13 @@ title: "The Kailasanatha Temple of Kanchi — Rajasimha's Temple Built of Joined
 era: prachin
 kab: { start: 690, end: 728, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narasimhavarman II (Rajasimha)", "Mahendravarman III", "Vikramaditya II", "Rajaraja Chola I"]
 kahan: ["Kanchipuram", "Mamallapuram", "Pattadakal", "Thanjavur"]
 saar: "The Kailasanatha temple at Kanchipuram in Tamil Nadu was built around 700 CE by the Pallava king Narasimhavarman II 'Rajasimha'. It counts among the earliest large temples in South India built by joining blocks of stone rather than cutting a cave. Its enclosure wall holds 58 small shrines, finely carved sandstone sculptures and remains of paintings. The Chalukya king Vikramaditya II left the temple unharmed even after conquering Kanchi, and it became the model for many later temples."
+description: "The Kailasanatha Temple at Kanchipuram was built by the Pallava king Rajasimha around 700 CE, of joined stone blocks, and became a model for later temples."
+seoTitle: "Kailasanatha Temple, Kanchipuram: Pallava Temple c. 700 CE"
 tags: ["pallava", "rajasimha", "kanchipuram", "temple-architecture", "dravida-style", "tamil-nadu"]
 series: { id: prachin-dakshin-bharat, order: 26 }
 sources:

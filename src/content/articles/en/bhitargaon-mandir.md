@@ -3,9 +3,13 @@ title: The Bhitargaon Temple — A Gupta-Period Brick Temple near Kanpur
 era: prachin
 kab: { start: 450, end: 500, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Gupta rulers", "Alexander Cunningham", "Archaeological Survey of India"]
 kahan: ["Bhitargaon", "Kanpur Nagar district", "Uttar Pradesh", "Behta Bujurg"]
 saar: "The temple at Bhitargaon near Kanpur was built of fired brick in the second half of the fifth century, in the Gupta period, and is regarded as the largest surviving brick temple of the Gupta age. It is counted among the oldest surviving Hindu temples with a roof and a tall shikhara. Terracotta (fired clay) panels on its walls showed Shiva, Vishnu, Ganesha, Durga and scenes from the Ramayana. The doorway of its sanctum has one of the oldest examples of a 'true arch' in India."
+description: "The Bhitargaon temple near Kanpur is a late 5th-century Gupta brick temple with a tall shikhara and terracotta panels. Learn about its design."
+seoTitle: "Bhitargaon Temple, Kanpur: Gupta Brick Temple"
 tags: ["bhitargaon", "gupta", "mandir", "temple", "terracotta", "kanpur", "uttar-pradesh"]
 series: { id: maurya-se-gupta, order: 31 }
 sources:

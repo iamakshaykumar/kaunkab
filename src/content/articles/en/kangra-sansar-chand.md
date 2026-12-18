@@ -3,9 +3,13 @@ title: Raja Sansar Chand Katoch — The 'Emperor of the Hills' of Kangra
 era: adhunik
 kab: { start: 1765, end: 1823, circa: true }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Sansar Chand Katoch", "Ghamand Chand", "Saif Ali Khan", "Jai Singh Kanhaiya", "Amar Singh Thapa", "Maharaja Ranjit Singh", "Anirudh Chand"]
 kahan: ["Kangra", "Kangra Fort", "Sujanpur Tira", "Jwalamukhi", "Kahlur (Bilaspur)", "Chamba"]
 saar: "Sansar Chand Katoch (c. 1765–1823) was the most famous king of the Katoch dynasty of Kangra. With the help of the Sikh Kanhaiya misl he recovered his ancestral Kangra Fort, which had passed to the Mughals, and dominated the hill states for about two decades. After 1806 Gorkha attacks broke his power, and in 1809 the fort passed to Maharaja Ranjit Singh in return for his help. He is remembered as the greatest patron of Kangra painting."
+description: "Sansar Chand Katoch (c. 1765-1823), Kangra's great king, regained Kangra Fort, lost it to Ranjit Singh in 1809, and patronised Kangra painting."
+seoTitle: "Sansar Chand Katoch of Kangra (c. 1765-1823)"
 tags: ["kangra", "katoch", "himachal", "pahari-painting", "gorkha", "ranjit-singh"]
 series: { id: kshetriya-shaktiyan, order: 45 }
 sources:

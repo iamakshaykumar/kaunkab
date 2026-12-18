@@ -3,9 +3,13 @@ title: "Bhasa's Plays — Svapnavasavadatta and the Trivandrum Discovery (1912)"
 era: prachin
 kab: { start: 100, end: 300, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bhasa", "Kalidasa", "Rajashekhara", "T. Ganapati Sastri", "Udayana", "Vasavadatta", "Yaugandharayana", "Padmavati"]
 kahan: ["Trivandrum (Thiruvananthapuram)", "Kerala", "Ujjayini (Avanti)", "Kaushambi (Vatsa)", "Magadha"]
 saar: "Bhasa is among the oldest known Sanskrit playwrights, a name Kalidasa himself mentioned with respect, but his plays were lost for centuries. In the early twentieth century the Trivandrum scholar T. Ganapati Sastri found thirteen plays in palm-leaf manuscripts in Kerala, which he published from 1912 onwards in the 'Trivandrum Sanskrit Series' under Bhasa's name. Of these, 'Svapnavasavadatta' is the most famous, and 'Urubhanga' and 'Karnabhara' are rare tragedies in Sanskrit. Scholars still disagree about the author and date of these plays."
+seoTitle: "Bhasa's Plays: Svapnavasavadatta and the 1912 Discovery"
+description: "Bhasa's plays: the thirteen manuscripts found by T. Ganapati Sastri and published from 1912, Svapnavasavadatta, Urubhanga and the debate over authorship."
 tags: ["drama", "sanskrit", "literature", "kerala", "koodiyattam"]
 series: { id: prachin-gyan-aur-kala, order: 13 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Svapnavasavadattam
   - title: "T. Ganapati Sastri — Wikipedia"
     url: https://en.wikipedia.org/wiki/T._Ganapati_Sastri
+  - title: "Bhasa — Sahapedia"
+    url: http://www.sahapedia.org/bhasa
+  - title: "Bhasa: A Literary Rebel of the Ancient World — Live History India"
+    url: https://www.livehistoryindia.com/story/history-daily/bhasa
 image:
   src: /images/lekh/bhas-ke-natak.webp
   alt: "A scene from the Koodiyattam performance 'Balivadham': an actor as a monkey character in a golden crown, a round red-and-white halo, white-and-red make-up on a green face and brown furry costume, a burning brass lamp on the left, and musicians playing large clay mizhavu drums in front of a black curtain behind"

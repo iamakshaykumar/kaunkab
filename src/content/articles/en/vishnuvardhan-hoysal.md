@@ -1,11 +1,15 @@
 ---
 title: "Vishnuvardhana Hoysala — The Conqueror of Talakad and the Rise of the Hoysalas"
+seoTitle: "Vishnuvardhana Hoysala (1108-1152): Talakad, Belur Temple"
 era: madhyakaal
 kab: { start: 1108, end: 1152, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishnuvardhana (Bittideva)", "Shantala Devi", "Ramanujacharya", "Veera Ballala I", "Narasimha I", "Vikramaditya VI", "Marasingayya"]
 kahan: ["Belur", "Halebidu (Dwarasamudra)", "Talakad", "Shravanabelagola", "Shivaganga", "Nolambavadi", "Kanchi"]
 saar: "Bittideva, who later came to be known as Vishnuvardhana, was the Hoysala king from about 1108 to 1152 and laid the foundation for turning a small hill kingdom into a major power of South India. Around 1116 he defeated a Chola general at Talakad, recovered the Gangavadi region and took the title 'Talakadugonda'. According to tradition he converted from Jainism to Vaishnavism, while his chief queen Shantala Devi remained a Jain all her life. The Chennakeshava temple at Belur, consecrated in 1117, is the greatest symbol of his reign."
+description: "Hoysala king Vishnuvardhana (c. 1108-1152): his Talakad victory over the Cholas (c. 1116), the title Talakadugonda and the Belur Chennakeshava temple of 1117."
 tags: ["hoysala", "karnataka", "belur", "chola", "jain", "vaishnav", "south-india"]
 series: { id: dakshin-ke-rajvansh, order: 11 }
 sources:
@@ -17,6 +21,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Shantala_Devi
   - title: "Chennakeshava Temple, Belur — Wikipedia"
     url: https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur
+  - title: "Temples of Belur — Kamat's Potpourri"
+    url: https://kamat.com/kalranga/deccan/hoysala/belur.htm
+  - title: "Chennakesava Temple Belur — Hidden Routes"
+    url: https://hiddenroutes.in/temple/belur-chennakesava-temple
+  - title: "UNESCO World Heritage List: Sacred Ensembles of the Hoysalas (inscribed 2023)"
 image:
   src: /images/lekh/vishnuvardhan-hoysal.webp
   alt: "A black stone sculpture at the entrance of the Chennakeshava temple, Belur: a warrior with a raised weapon grapples with a huge lion-like beast — the royal emblem of the Hoysalas; carved temple walls behind"

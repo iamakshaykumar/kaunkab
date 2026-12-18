@@ -3,6 +3,8 @@ title: "M. S. Subbulakshmi — Queen of Carnatic Music"
 era: adhunik
 kab: { start: 1916, end: 2004, month: 9, day: 16, label: "1916–2004" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["M. S. Subbulakshmi", "Shanmukhavadivu Ammal", "T. Sadasivam", "Semmangudi Srinivasa Iyer", "Jawaharlal Nehru", "C. Rajagopalachari", "U Thant"]
 kahan: ["Madurai", "Madras (Chennai)", "UN General Assembly (New York)", "Edinburgh"]
 saar: "Born in Madurai on 16 September 1916, Madurai Shanmukhavadivu Subbulakshmi is among the most celebrated singers of Carnatic music. After her first performance at the Madras Music Academy in 1929, she became known across the country through the film 'Meera' (1945). In October 1966 she became the first Indian to sing at the UN General Assembly. In 1998 she became the first musician to receive the Bharat Ratna; she died in Chennai on 11 December 2004."

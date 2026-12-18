@@ -3,11 +3,15 @@ title: "Muhammad Shah 'Rangila' — A Crumbling Empire and a Flowering Culture (
 era: madhyakaal
 kab: { start: 1719, end: 1748 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Muhammad Shah", "The Sayyid brothers", "Nizam-ul-Mulk Asaf Jah", "Bajirao I", "Nadir Shah", "Niamat Khan 'Sadarang'", "Sawai Jai Singh", "Qudsia Begum"]
 kahan: ["Delhi", "Shahjahanabad", "Karnal", "Hasanpur", "Manupur", "Nizamuddin Dargah"]
 saar: "Muhammad Shah came to the Mughal throne in 1719 with the help of the Sayyid brothers and ruled for about 29 years, the longest reign of any Mughal emperor after Aurangzeb. In his time the Deccan, Awadh and Bengal became almost independent, the Marathas reached Delhi, and in 1739 Nadir Shah plundered Delhi. Despite this, his court became a great centre of music, painting and Urdu poetry. The nickname 'Rangila' (the colourful one) is linked to this colourful, art-loving image."
+description: "Muhammad Shah 'Rangila' ruled about 29 years from 1719. The Deccan, Awadh and Bengal drifted free and Nadir Shah sacked Delhi in 1739, yet the court nurtured arts."
+seoTitle: "Muhammad Shah Rangila (1719–1748): Reign and Culture"
 tags: ["mughal", "muhammad-shah", "delhi", "khayal", "nadir-shah", "mughal-painting", "urdu"]
-series: { id: mughal-shikhar-aur-patan, order: 29 }
+series: { id: mughal-shikhar-aur-patan, order: 30 }
 sources:
   - title: "Muhammad Shah — Wikipedia"
     url: https://en.wikipedia.org/wiki/Muhammad_Shah

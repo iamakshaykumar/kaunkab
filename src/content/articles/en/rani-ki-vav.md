@@ -3,9 +3,13 @@ title: "Rani ki Vav — The Solanki Stepwell of Patan That Lay Buried in Silt fo
 era: madhyakaal
 kab: { start: 1063, circa: true }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Queen Udayamati", "Bhimadeva I", "Karnadeva", "Merutunga", "Henry Cousens", "James Burgess"]
 kahan: ["Patan", "Anhilwad Patan, Gujarat", "Saraswati River", "Modhera"]
 saar: "Rani ki Vav is a vast stepped well on the banks of the Saraswati River at Patan in Gujarat, built in the 11th century by the Solanki (Chaulukya) queen Udayamati in memory of her husband Bhimadeva I. About 65 metres long and more than 28 metres deep, it has seven levels and hundreds of sculptures, the Dashavatara of Vishnu being the most prominent. Floods from the river kept it buried in silt for centuries, and excavation in the 20th century brought it back to light. In 2014 it became a UNESCO World Heritage Site, and since 2018 it has appeared on the 100-rupee note."
+description: "Rani ki Vav at Patan, Gujarat, was built in the 11th century by Queen Udayamati in memory of Bhimadeva I. The seven-level stepwell became a UNESCO site in 2014."
+seoTitle: "Rani ki Vav, Patan: History, Architecture, UNESCO Site"
 tags: ["stepwell", "solanki", "chaulukya", "patan", "gujarat", "unesco", "architecture"]
 series: { id: mandir-sthapatya, order: 16 }
 sources:

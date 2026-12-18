@@ -3,9 +3,12 @@ title: Birsa Munda and the Ulgulan (1899–1900)
 era: adhunik
 kab: { start: 1899, end: 1900, month: 12, day: 24 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Birsa Munda", "Sugana Munda", "Karmi Hatu", "Jaipal Nag"]
 kahan: ["Ulihatu (Khunti, Jharkhand)", "Chaibasa", "Dombari Buru", "Khunti", "Ranchi", "Chotanagpur"]
 saar: "The Munda tribal leader Birsa Munda led the 'Ulgulan' (great rebellion) in Chotanagpur to protect land, forest and self-respect, which broke out around Christmas 1899. Birsa, arrested in February 1900, died in Ranchi jail on 9 June 1900."
+description: "Birsa Munda led the Ulgulan in Chotanagpur from late 1899 to defend land and forest. Arrested in February 1900, he died in Ranchi jail on 9 June 1900."
 tags: ["adivasi-movement", "munda", "ulgulan", "jharkhand", "anti-british"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 40 }
 sources:

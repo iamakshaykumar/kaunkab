@@ -4,9 +4,12 @@ seoTitle: "Babur and the Baburnama: Mughal Autobiography"
 era: madhyakaal
 kab: { start: 1483, end: 1530, month: 2, day: 14 }
 published: 2026-11-24
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Zahir-ud-din Muhammad Babur", "Umar Shaikh Mirza", "Qutlugh Nigar Khanum", "Humayun", "Gulbadan Begum", "Abdul Rahim Khan-i-Khanan"]
 kahan: ["Andijan (Fergana)", "Samarkand", "Kabul", "Agra"]
 saar: "Born in Fergana in 1483, Babur took the throne at the age of twelve, won Samarkand three times and lost it, made Kabul his base and finally laid the foundation of the Mughal dynasty in India. His memoir the 'Baburnama', written in Chagatai Turkic, is regarded as unique in world literature for its frankness and its descriptions of nature."
+description: "Babur (1483 to 1530) went from Fergana via Kabul to found the Mughal dynasty in India. His Baburnama, in Chagatai Turkish, is a king's frank autobiography."
 tags: ["mughal-empire", "babur", "autobiography", "literature", "central-asia"]
 series: { id: mughal-samrajya-ka-uday, order: 2 }
 sources:

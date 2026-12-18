@@ -1,12 +1,14 @@
 ---
 title: Narsinh Mehta — Gujarati's Adi Kavi and 'Vaishnav Jan To'
-seoTitle: "Narsinh Mehta: Poet of 'Vaishnav Jan To'"
 era: madhyakaal
 kab: { start: 1414, end: 1481, circa: true }
 published: 2026-11-25
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Narsinh Mehta", "Manekbai", "Kunwarbai", "Shamaldas", "Bansidhar", "Ra Mandlik", "Mahatma Gandhi"]
 kahan: ["Talaja (Bhavnagar)", "Junagadh", "Gopnath", "Mangrol", "Saurashtra"]
 saar: Narsinh Mehta (c. 1414–1481) was a 15th-century devotional poet of Gujarat, regarded as the 'Adi Kavi' (first poet) of the Gujarati language. Living in Junagadh, he composed devotional songs to Krishna and prabhatiyas (morning songs) and opposed caste discrimination. His hymn 'Vaishnav Jan To Tene Kahiye' became a favourite in Mahatma Gandhi's prayer meetings and famous across the country.
+description: "Narsinh Mehta (c. 1414–1481), a devotional poet of Junagadh, is called Gujarati's 'Adi Kavi'. His hymn 'Vaishnav Jan To' was a favourite at Gandhi's prayer meetings."
 tags: ["bhakti", "gujarat", "literature", "krishna-bhakti", "gandhi"]
 series: { id: bhakti-aur-sufi, order: 29 }
 sources:

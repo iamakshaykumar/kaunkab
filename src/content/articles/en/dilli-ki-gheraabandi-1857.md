@@ -1,11 +1,15 @@
 ---
 title: "The Siege of Delhi (1857) — From the Ridge to the Kashmiri Gate"
+seoTitle: "Siege of Delhi 1857: Ridge, Kashmiri Gate, Outcome"
 era: adhunik
 kab: { start: 1857, end: 1857, month: 6, day: 8 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Bahadur Shah Zafar", "Bakht Khan", "Mirza Mughal", "Henry Barnard", "Archdale Wilson", "John Nicholson", "William Hodson"]
 kahan: ["Delhi", "Delhi Ridge", "Badli-ki-Serai", "Kashmiri Gate", "Red Fort", "Humayun's Tomb", "Khooni Darwaza"]
 saar: "In May 1857 the rebel sepoys of Meerut reached Delhi and proclaimed Bahadur Shah Zafar their emperor, making Delhi the symbol of the whole rebellion. From 8 June to 21 September 1857 the British army besieged Delhi from its camp on the Ridge to the north of the city. On 14 September the Kashmiri Gate was blown open and the assault began, and after several days of street fighting the city fell to the British. The emperor was arrested at Humayun's Tomb and later exiled to Rangoon, and the city suffered looting and reprisals."
+description: "The British siege of Delhi in 1857, 8 June to 21 September: the Ridge, the 14 September assault at the Kashmiri Gate and the capture of Bahadur Shah Zafar."
 tags: ["revolt-of-1857", "delhi", "bahadur-shah-zafar", "kashmiri-gate", "mughal", "military-history"]
 series: { id: angrezon-ke-viruddh-vidroh, order: 33 }
 sources:
@@ -17,6 +21,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi
   - title: "Mutiny Memorial (Ajitgarh) — Wikipedia"
     url: https://en.wikipedia.org/wiki/Mutiny_Memorial
+  - title: "Charles John Griffiths, A Narrative of the Siege of Delhi (Project Gutenberg)"
+    url: https://www.gutenberg.org/ebooks/10856
 image:
   src: /images/lekh/dilli-ki-gheraabandi-1857.webp
   alt: "A black-and-white photograph of 1858: Delhi's Kashmiri Gate with walls pitted by shellfire, a small bridge over the dry moat in front and a few people sitting on the bank"

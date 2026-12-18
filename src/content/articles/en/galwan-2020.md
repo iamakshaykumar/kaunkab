@@ -4,6 +4,8 @@ seoTitle: "Galwan Valley Clash (2020)"
 era: adhunik
 kab: { start: 2020, end: 2024, month: 6, day: 15, label: "15 June 2020 (standoff 2020–2024)" }
 published: 2026-11-27
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Colonel B. Santosh Babu", "16 Bihar Regiment", "Narendra Modi", "Rajnath Singh", "S. Jaishankar", "Vikram Misri", "People's Liberation Army"]
 kahan: ["Galwan Valley", "Eastern Ladakh", "Patrolling Point 14", "Pangong Tso", "Gogra–Hot Springs", "Depsang", "Demchok", "Line of Actual Control"]
 saar: "In April–May 2020 Indian and Chinese soldiers came face to face at several places along the Line of Actual Control (LAC) in eastern Ladakh. In a violent clash in the Galwan Valley on the night of 15 June 2020, 20 Indian soldiers including Colonel B. Santosh Babu were killed; China later acknowledged the deaths of 4 of its soldiers. It was the first deadly clash on the India–China border in about 45 years. After long military and diplomatic talks the armies pulled back in phases, and in October 2024 an agreement was reached on patrolling in Depsang and Demchok."

@@ -3,9 +3,13 @@ title: "The Nizam Shahis of Ahmednagar — A Combative Sultanate of the Deccan"
 era: madhyakaal
 kab: { start: 1490, end: 1636 }
 published: 2026-12-02
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Malik Ahmad Nizam Shah", "Burhan Nizam Shah I", "Shah Tahir", "Hussain Nizam Shah I", "Murtaza Nizam Shah I", "Chand Bibi", "Malik Ambar", "Shahaji Bhonsle"]
 kahan: ["Ahmednagar", "Junnar", "Daulatabad", "Berar", "Khirki (Aurangabad)", "Farah Bagh"]
 saar: "In 1490, as the Bahmani Sultanate was breaking up, Malik Ahmad declared independence and founded the Nizam Shahi dynasty, and in 1494 he built the city of Ahmednagar. This sultanate took part in the battle of Talikota in 1565 and reached its greatest extent by conquering Berar in 1574. In 1600 the Mughals took the fort of Ahmednagar, but the Habshi general Malik Ambar held the Mughals back for nearly three decades. The sultanate came to an end in 1636 and its territory was divided between the Mughals and Bijapur."
+description: "The Nizam Shahi sultanate of Ahmadnagar (1490-1636): Malik Ahmad's founding, Talikota in 1565, the Mughal capture of the fort in 1600 and the dynasty's end."
+seoTitle: "Nizam Shahi Ahmadnagar (1490-1636): Malik Ambar, Mughals"
 tags: ["nizam-shahi", "ahmednagar", "deccan-sultanates", "malik-ambar", "chand-bibi", "mughal", "maharashtra", "bahmani"]
 series: { id: dakshin-ke-rajvansh, order: 28 }
 sources:
@@ -17,6 +21,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Burhan_Nizam_Shah_I
   - title: "Malik Ambar — Wikipedia"
     url: https://en.wikipedia.org/wiki/Malik_Ambar
+  - title: "The History of the Nizam Shahi Kings of Ahmadnagar (1923) — Internet Archive"
+    url: https://archive.org/details/in.ernet.dli.2015.72241
+  - title: "Mahomed Kasim Ferishta, History of the Rise of the Mahomedan Power in India (trans. J. Briggs) — Internet Archive"
+    url: https://archive.org/details/history-of-the-rise-of-the-mahomedan-power-in-india-vol.-1
 image:
   src: /images/lekh/nizamshahi-ahmadnagar.webp
   alt: "The decaying walls of the Farah Bagh palace at Ahmednagar: an ochre-and-black stone structure with arched windows, niches and broken upper storeys against a blue sky with white clouds"

@@ -3,9 +3,13 @@ title: Vishwanath Pratap Singh — Raja, Minister and the Mandal Prime Minister
 era: adhunik
 kab: { start: 1931, end: 2008 }
 published: 2026-12-17
+author: Akshay Kumar
+reviewedBy: AMGR Foundation
 kaun: ["Vishwanath Pratap Singh", "Rajiv Gandhi", "Devi Lal", "Chandra Shekhar", "Lal Krishna Advani", "Lalu Prasad Yadav", "B. P. Mandal"]
 kahan: ["Allahabad (Prayagraj)", "Manda", "Lucknow", "New Delhi", "Samastipur"]
 saar: "Born in Allahabad in 1931, V. P. Singh was the adopted son of the Raja of Manda. After serving as Chief Minister of Uttar Pradesh and as Finance and Defence Minister in Rajiv Gandhi's government, he became a symbol of the fight against corruption and on 2 December 1989 became the country's seventh Prime Minister. His announcement in August 1990 of 27 per cent reservation in central government jobs for Other Backward Classes changed the direction of Indian politics. His government fell in November 1990 when the BJP withdrew support; he died on 27 November 2008."
+seoTitle: "V. P. Singh: Raja of Manda, Minister, Mandal PM"
+description: "V. P. Singh (b. 1931) was Uttar Pradesh chief minister and Union finance and defence minister before becoming India's seventh Prime Minister on 2 December 1989."
 tags: ["primeminister", "mandal", "reservation", "janata-dal", "politics", "uttarpradesh"]
 series: { id: badalta-bharat, order: 34 }
 sources:
