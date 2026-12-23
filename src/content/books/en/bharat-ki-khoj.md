@@ -5,7 +5,7 @@ author: "Jawaharlal Nehru"
 authorEn: "Jawaharlal Nehru"
 year: 1946
 published: 2026-12-23
-order: 9
+order: 13
 note: "This is not a copy of the original book. Kaun Kab has retold every chapter in its own words; short quotations are from the original. The opinions in the book are Nehru's. Long chapters are divided into parts for easier reading. Pictures are from Wikimedia Commons, under free licences or in the public domain."
 saar: "The story of India written in a prison: five thousand years of people, ideas, art and struggle, from the Indus Valley to the 1940s, as Jawaharlal Nehru came to understand them in Ahmadnagar Fort."
 description: "All 10 chapters of Jawaharlal Nehru's The Discovery of India (1946), retold in simple English: from the Indus Valley to the Quit India movement, with pictures."

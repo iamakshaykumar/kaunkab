@@ -5,7 +5,7 @@ author: "M. K. Gandhi"
 authorEn: "M. K. Gandhi"
 year: 1909
 published: 2026-12-23
-order: 7
+order: 9
 note: "Kaun Kab has written a plain-language explanation of every part. Below each explanation is the text of Gandhi's own English translation (fifth edition, 1922), which is now in the public domain; a short note by C. Rajagopalachari printed in that edition is left out. Pictures are from Wikimedia Commons, under free licences or in the public domain."
 textNote: "Below is the original English text of this part: Gandhi's own translation, 'Indian Home Rule', fifth edition, Ganesh and Co., Madras, 1922. The book is in the public domain and the text is taken from Wikisource. Plain printing errors have been corrected; old spellings (such as Mahomedan) are kept."
 saar: "Gandhi's short book of 1909, written on board ship: a conversation between an impatient reader and an editor. What is Swaraj, why are the English still in India, and will freedom come by arms or by satyagraha?"

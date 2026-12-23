@@ -5,7 +5,7 @@ author: "M. K. Gandhi"
 authorEn: "M. K. Gandhi"
 year: 1927
 published: 2026-12-23
-order: 8
+order: 11
 note: "Kaun Kab has written a plain-language explanation of every part. From the introduction to Part 5, Chapter 28, each explanation is followed by Mahadev Desai's English translation (1927 and 1929), which is now in the public domain. Chapters 29 to 43 of Part 5 were translated by Pyarelal and are still in copyright in India, so there, and for the farewell, we give only our own explanation. Pictures are from Wikimedia Commons."
 textNote: "Below is the original English text of this part: Mahadev Desai's translation, Navajivan Press, Ahmedabad, 1927 and 1929. The book is in the public domain and the text is taken from Wikisource. Plain printing errors have been corrected."
 saar: "Gandhi's autobiography: from a shy boy in Porbandar to a student in London, a lawyer in South Africa and the satyagrahi of Champaran. He writes about his mistakes as openly as about what he found."

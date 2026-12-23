@@ -5,7 +5,7 @@ author: "Jadunath Sarkar"
 authorEn: "Jadunath Sarkar"
 year: 1920
 published: 2026-12-23
-order: 6
+order: 8
 note: "Kaun Kab has written a plain-language explanation of every chapter. Below each explanation is the full text of Jadunath Sarkar's original book (second edition, 1920), which is now in the public domain; the footnotes, bibliography and index are left out. Pictures are from Wikimedia Commons, under free licences or in the public domain."
 textNote: "Below is the original text of this chapter of Jadunath Sarkar's 'Shivaji and His Times' (second edition, Longmans, Green and Co., 1920). The book is in the public domain. The text was prepared by comparing three scans of the printed book. Sarkar's spellings (Shiva, Aurangzib, Puna and so on) and the short names of his sources in brackets are kept as he wrote them; the footnotes at the bottom of his pages are not included."
 saar: "A life of Chhatrapati Shivaji Maharaj tested against Persian, Marathi, English and Dutch papers: from the Pune estate to the coronation at Raigad, with Afzal Khan, Purandar, Agra, the navy and the way he governed."
