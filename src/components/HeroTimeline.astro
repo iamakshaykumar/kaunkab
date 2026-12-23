@@ -1,0 +1,302 @@
+---
+/**
+ * Homepage hero: a timeline you can move through. Each stop swaps the picture and its caption (year, story).
+ * Every stop is server-rendered (so its link is crawlable); only the first picture is loaded with the page.
+ */
+import { formatYear } from '../lib/dates';
+import { articleUrl, slugOf, type Article } from '../lib/content';
+import { findVideo } from '../lib/videos';
+import { findImage } from '../lib/images';
+import { langFromUrl, localize, pick, ui } from '../i18n';
+import { FIRST_STOP, HERO_STOPS } from '../lib/heroStops';
+
+interface Props {
+  articles: Article[];
+  seriesCount: number;
+  videoHours: number;
+}
+const { articles, seriesCount, videoHours } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const L = (p: string) => localize(p, lang);
+
+const bySlug = new Map(articles.map((a) => [slugOf(a), a]));
+const stops = HERO_STOPS.flatMap((h) => {
+  const a = bySlug.get(h.slug);
+  const img = findImage(`lekh/${h.slug}`);
+  if (!a || !img) return [];
+  const md = findImage(`lekh/${h.slug}-md`);
+  const sm = findImage(`lekh/${h.slug}-sm`);
+  const srcset = [sm && `${sm} 640w`, md && `${md} 960w`, `${img} 1600w`].filter(Boolean).join(', ');
+  const { start, circa } = a.data.kab;
+  return [{
+    a, img, srcset, slug: h.slug, short: lang === 'en' ? h.en : h.hi, pos: h.pos, zoom: h.zoom,
+    year: formatYear(start, lang), circa, video: findVideo(h.slug),
+  }];
+});
+const first = Math.max(0, stops.findIndex((x) => x.slug === FIRST_STOP));
+---
+<section class="hero" data-hero aria-label={s('भारत के इतिहास की समयरेखा', 'Timeline of Indian history')}>
+  <div class="intro">
+    <h1>{s('भारत का इतिहास', 'The history of India')}<span>{s('कौन, कब, कहाँ', 'Who, when, where')}</span></h1>
+    <p class="lead">{s('सिंधु घाटी से इक्कीसवीं सदी तक, सरल हिंदी में और स्रोतों के साथ।', 'From the Indus Valley to the twenty-first century, in simple English and with sources.')}</p>
+    <form class="find" action={L('/khoj/')} method="get" role="search">
+      <label class="sr-only" for="hero-q">{t.search}</label>
+      <input id="hero-q" name="q" type="search" placeholder={s('व्यक्ति, जगह या साल खोजें', 'Person, place or year')} autocomplete="off" />
+      <button type="submit">{s('खोजें', 'Search')}</button>
+    </form>
+  </div>
+
+  <div class="pics" aria-hidden="true" data-pics>
+    {stops.map((x, i) => (
+      <img
+        class:list={[{ on: i === first }]}
+        src={i === first ? x.img : undefined}
+        srcset={i === first ? x.srcset : undefined}
+        data-src={i === first ? undefined : x.img}
+        data-srcset={i === first ? undefined : x.srcset}
+        sizes="100vw" alt="" width="1600" height="900"
+        style={`object-position: ${x.pos}${x.zoom ? `; scale: ${x.zoom}` : ''}`}
+        fetchpriority={i === first ? 'high' : undefined} decoding={i === first ? 'sync' : 'async'}
+      />
+    ))}
+  </div>
+
+  <p class="facts">
+    <a href={L('/timeline/')}><b>{articles.length}</b> {s('लेख', 'articles')}</a>
+    <a href={L('/series/')}><b>{seriesCount}</b> {s('शृंखलाएँ', 'series')}</a>
+    {videoHours > 0 && <a href={L('/dekho/')}><b>{videoHours}+</b> {s('घंटे वीडियो', 'hours of video')}</a>}
+  </p>
+
+  <div class="stories" data-stories>
+    {stops.map((x, i) => (
+      <article class:list={['story', { on: i === first }]} data-story>
+        <p class="year">{x.circa && <small>{s('लगभग', 'c.')}</small>}{x.year}</p>
+        <div class="cap">
+          <h2><a href={articleUrl(x.a)}>{x.a.data.title}</a></h2>
+          <div class="acts">
+            <a href={articleUrl(x.a)}>{s('पूरी कहानी पढ़ें', 'Read the story')} <span aria-hidden="true">→</span></a>
+            {x.video && (
+              <button type="button" data-video={x.video.id} data-video-title={x.a.data.title} data-video-href={articleUrl(x.a)}>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg>
+                {s('वीडियो', 'Video')}, {Math.max(1, Math.round(x.video.sec / 60))} {s('मिनट', 'min')}
+              </button>
+            )}
+          </div>
+          {x.a.data.image?.credit && <p class="credit">{x.a.data.image.credit}</p>}
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <div class="rail">
+    <ol data-rail>
+      {stops.map((x, i) => (
+        <li>
+          <button type="button" data-stop={i} aria-pressed={i === first ? 'true' : 'false'}>
+            <span class="y">{x.year}</span>
+            <span class="n">{x.short}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+  </div>
+  <button type="button" class="pause" data-pause hidden data-l-pause={s('समयरेखा रोकें', 'Pause the timeline')} data-l-play={s('समयरेखा चलाएँ', 'Play the timeline')} aria-label={s('समयरेखा रोकें', 'Pause the timeline')}>
+    <svg class="i-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+    <svg class="i-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>
+  </button>
+</section>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('[data-hero]');
+  if (hero) {
+    const pics = [...hero.querySelectorAll<HTMLImageElement>('[data-pics] img')];
+    const stories = [...hero.querySelectorAll<HTMLElement>('[data-story]')];
+    const btns = [...hero.querySelectorAll<HTMLButtonElement>('[data-stop]')];
+    const rail = hero.querySelector<HTMLElement>('[data-rail]')!;
+    const pause = hero.querySelector<HTMLButtonElement>('[data-pause]')!;
+    const STEP = 8000;
+    let cur = Math.max(0, btns.findIndex((b) => b.getAttribute('aria-pressed') === 'true'));
+    let playing = false;
+    let timer = 0;
+    let ticket = 0;
+
+    const load = async (i: number) => {
+      const im = pics[i];
+      if (im.dataset.src) {
+        if (im.dataset.srcset) im.srcset = im.dataset.srcset;
+        im.src = im.dataset.src;
+        delete im.dataset.src;
+      }
+      try { await im.decode(); } catch {}
+    };
+    const show = async (i: number) => {
+      const mine = ++ticket;
+      btns.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+      cur = i;
+      await load(i);
+      if (mine !== ticket) return; // a later choice won
+      pics.forEach((p, k) => p.classList.toggle('on', k === i));
+      stories.forEach((p, k) => p.classList.toggle('on', k === i));
+      // keep the chosen stop in view on phones without moving the page itself
+      const li = btns[i].parentElement!;
+      rail.scrollTo({ left: li.offsetLeft - (rail.clientWidth - li.clientWidth) / 2 });
+    };
+    const set = (on: boolean) => {
+      playing = on;
+      clearInterval(timer);
+      hero.classList.toggle('playing', on);
+      pause.setAttribute('aria-label', on ? pause.dataset.lPause! : pause.dataset.lPlay!);
+      if (on) timer = window.setInterval(() => {
+        // wait while the reader is on the story, or away from the hero
+        if (document.hidden || document.querySelector('dialog[open]') || scrollY > hero.offsetHeight * 0.6) return;
+        if (hero.querySelector('[data-stories]:hover, .intro:focus-within, [data-stories]:focus-within')) return;
+        show((cur + 1) % btns.length);
+      }, STEP);
+    };
+    btns.forEach((b, i) => b.addEventListener('click', () => { set(false); show(i); }));
+    pause.addEventListener('click', () => set(!playing));
+    // a video opened from the hero also stops the tour
+    hero.addEventListener('click', (e) => { if ((e.target as Element).closest('[data-video]')) set(false); });
+    // left / right swipe on the picture
+    let x0 = 0, y0 = 0;
+    const area = hero.querySelector<HTMLElement>('[data-pics]')!;
+    area.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    area.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(e.changedTouches[0].clientY - y0) * 1.5) return;
+      set(false);
+      show((cur + (dx < 0 ? 1 : -1) + btns.length) % btns.length);
+    }, { passive: true });
+
+    pause.hidden = false;
+    set(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const li = btns[cur].parentElement!;
+    rail.scrollLeft = li.offsetLeft - (rail.clientWidth - li.clientWidth) / 2;
+  }
+</script>
+
+<style>
+  .hero {
+    --m: max(16px, (100% - var(--container)) / 2);
+    display: grid;
+    /* one eight-column grid: every column is a stop of the timeline, and picture and caption start on its ticks */
+    grid-template-columns: [full-start] var(--m) [text-start] repeat(3, minmax(0, 1fr)) [text-end pic-start] repeat(5, minmax(0, 1fr)) [pic-end] var(--m) [full-end];
+    grid-template-rows: minmax(340px, 1fr) auto auto;
+    min-height: min(100svh - var(--header-h) - 4px, 920px);
+  }
+
+  .intro { grid-column: text; grid-row: 1; align-self: end; padding: var(--s-6) clamp(2rem, 4vw, 3.5rem) 0 0; }
+  h1 { margin: 0; font-size: clamp(2.6rem, 4.7vw, 4.2rem); line-height: 1.22; letter-spacing: -.01em; }
+  h1:lang(en) { font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1.15; }
+  h1 span { display: block; color: var(--muted); }
+  .lead { margin: var(--s-4) 0 var(--s-5); font-size: 1.125rem; line-height: 1.6; text-wrap: pretty; }
+  .find { display: flex; height: 60px; background: var(--card); border: 1px solid var(--muted); border-radius: var(--radius-sm); }
+  .find:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .find input {
+    flex: 1; min-width: 0; padding: 0 var(--s-4); border: 0; outline: 0; background: transparent;
+    font: inherit; font-size: var(--t-md); color: var(--fg);
+  }
+  .find input::placeholder { color: var(--muted); opacity: 1; }
+  .find button {
+    flex: none; margin: 5px; padding: 0 var(--s-5); border: 0; cursor: pointer; font: inherit; font-weight: 600;
+    color: var(--on-accent); background: var(--accent); border-radius: 2px; transition: background .15s;
+  }
+  .find button:hover { background: color-mix(in srgb, var(--accent) 84%, #000); }
+
+  .pics { grid-column: pic-start / full-end; grid-row: 1; position: relative; overflow: hidden; background: var(--mat); touch-action: pan-y; }
+  .pics img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .9s ease; }
+  .pics img.on { opacity: 1; }
+
+  .facts { grid-column: text; grid-row: 2; align-self: baseline; display: flex; flex-wrap: wrap; align-content: start; gap: 0 var(--s-5); margin: 0; }
+  .facts a { color: var(--muted); text-decoration: none; font-size: var(--t-sm); }
+  .facts a:hover { color: var(--accent); text-decoration: underline; }
+  .facts b { font-weight: 600; font-size: var(--t-md); color: var(--fg); }
+
+  /* all captions share one grid cell, so changing the stop never moves the page */
+  .stories { grid-column: pic; grid-row: 2; align-self: baseline; display: grid; }
+  .story {
+    grid-area: 1 / 1; display: grid; grid-template-columns: 2fr 3fr; align-items: baseline; padding-top: var(--s-3);
+    visibility: hidden; opacity: 0; transition: opacity .3s ease, visibility 0s .3s;
+  }
+  .story.on { visibility: visible; opacity: 1; transition: opacity .6s ease .2s; }
+  .year { margin: 0; font-family: var(--font-display); font-size: clamp(2.5rem, 4.4vw, 3.75rem); line-height: 1.25; white-space: nowrap; }
+  .year small { font-family: var(--font-ui); font-size: var(--t-sm); margin-right: .35em; color: var(--muted); }
+  .story h2 { margin: 0; font-size: 1.375rem; line-height: 1.4; }
+  .story h2 a { color: inherit; text-decoration: none; }
+  .story h2 a:hover { color: var(--accent); }
+  .acts { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
+  .acts a, .acts button {
+    display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: 0; border: 0; background: none; cursor: pointer;
+    font: inherit; font-weight: 600; line-height: 1.4; color: var(--accent); text-decoration: none;
+  }
+  .acts button { color: var(--fg); }
+  .acts a:hover, .acts button:hover { color: var(--accent); text-decoration: underline; }
+  .credit { margin: 0; font-size: var(--t-xs); line-height: 1.45; color: var(--muted); }
+
+  .rail { grid-column: text-start / pic-end; grid-row: 3; margin-top: var(--s-5); padding-bottom: var(--s-4); }
+  .rail ol {
+    position: relative; display: flex; list-style: none; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none;
+  }
+  .rail ol::-webkit-scrollbar { display: none; }
+  /* a ruler: a hairline with nine fine ticks between two stops */
+  .rail li {
+    position: relative; flex: 1 0 0; min-width: 0; padding-top: 6px;
+    background:
+      linear-gradient(var(--muted), var(--muted)) 0 0 / 100% 1px no-repeat,
+      repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px 10%) 0 0 / 100% 6px no-repeat;
+  }
+  .rail li button {
+    position: relative; display: grid; align-content: start; width: 100%; min-height: 60px; padding: .6rem .6rem .25rem 0; cursor: pointer; text-align: left;
+    font: inherit; line-height: 1.4; color: var(--muted); background: none; border: 0;
+  }
+  .rail li button:focus-visible { outline-offset: -2px; }
+  .rail li button::before { content: ''; position: absolute; left: 0; top: -6px; width: 1px; height: 14px; background: var(--fg); transition: width .2s; }
+  .rail li button::after { content: ''; position: absolute; left: 0; top: -6px; width: 100%; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+  .y { font-size: var(--t-md); font-weight: 600; white-space: nowrap; color: var(--fg); }
+  .n { font-size: var(--t-sm); }
+  .rail li button[aria-pressed='true'] .y { color: var(--accent); }
+  @media (hover: hover) { .rail li button:hover .y { color: var(--accent); } }
+  .rail li button[aria-pressed='true'] .n { color: var(--fg); }
+  .rail li button[aria-pressed='true']::before { width: 3px; background: var(--accent); }
+  .rail li button[aria-pressed='true']::after { transform: none; }
+  .hero.playing .rail li button[aria-pressed='true']::after { animation: elapse 8s linear both; }
+  @keyframes elapse { from { transform: scaleX(0); } }
+
+  .pause {
+    grid-column: pic-start / full-end; grid-row: 1; place-self: end; z-index: 1;
+    display: grid; place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer; color: var(--fg); background: var(--bg); border: 0;
+  }
+  .pause[hidden] { display: none; }
+  .pause:hover { color: var(--accent); }
+  .pause:focus-visible { outline-offset: -4px; }
+  .i-pause, .hero.playing .i-play { display: none; }
+  .hero.playing .i-pause { display: block; }
+
+  @media (max-width: 1024px) {
+    .find input { padding-inline: .85rem; }
+    .find button { padding-inline: var(--s-4); }
+  }
+  @media (max-width: 860px) {
+    .hero { display: flex; flex-direction: column; min-height: 0; position: relative; }
+    .hero > * { margin-inline: 16px; }
+    .intro { align-self: stretch; padding: var(--s-5) 0 0; }
+    h1 { font-size: clamp(2.375rem, 11vw, 4rem); }
+    h1:lang(en) { font-size: clamp(2.1rem, 10vw, 3.75rem); }
+    .lead { margin: var(--s-2) 0 var(--s-4); font-size: var(--t-md); }
+    .find { height: 54px; }
+    .hero > .pics { order: 1; align-self: stretch; margin: var(--s-5) 0 0; aspect-ratio: 3 / 2; max-height: 60svh; }
+    /* the control sits on the lower corner of the picture */
+    .hero > .pause { order: 2; align-self: end; margin: -48px 0 0; }
+    .hero > .rail { order: 3; align-self: stretch; margin: var(--s-4) 0 0; padding: 0; }
+    .rail ol { padding-inline: 16px; }
+    .rail li { min-width: 112px; }
+    .stories { order: 4; align-self: stretch; }
+    .story { grid-template-columns: minmax(0, 1fr); align-content: start; }
+    .year { font-size: 2.5rem; }
+    .acts a, .acts button { min-height: 44px; }
+    .facts { order: 5; align-self: stretch; margin-block: var(--s-5); padding-top: var(--s-3); border-top: 1px solid var(--border); }
+    .facts a { min-height: 44px; display: inline-flex; align-items: center; gap: .35rem; }
+  }
+</style>

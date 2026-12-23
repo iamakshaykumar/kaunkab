@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Ornament from '../../components/Ornament.astro';
 import { render, getEntry, getCollection } from 'astro:content';
 import { bookSlug, bookUrl, chapterSlug, chapterUrl, wordCount, type Book, type Chapter } from '../../lib/books';
 import { LICENSE, abs, breadcrumb, isoDateTime, orgName, personNode, siteBase, websiteRef } from '../../lib/seo';
@@ -37,6 +36,9 @@ const textNote = book.data.textNote
   : null;
 const minutes = Math.max(1, Math.round(wordCount(chapter.body) / 180));
 const img = d.image?.src;
+/** the few chapters around this one, for the side list */
+const from = Math.max(0, Math.min(i - 4, chapters.length - 9));
+const nearby = chapters.slice(from, from + 9);
 const small = img?.replace(/\.webp$/, '-sm.webp');
 
 const site = siteBase(Astro.site);
@@ -81,7 +83,7 @@ const jsonLd = {
 };
 ---
 <Base title={`${d.title} — ${book.data.title}`} description={d.description ?? d.saar} image={img} type="article" translated={translated} jsonLd={jsonLd}
-  preload={img ? { src: img, srcset: `${small} 640w, ${img} 1600w`, sizes: '(max-width: 1240px) 100vw, 1200px' } : undefined}>
+  preload={img ? { src: img, srcset: `${small} 640w, ${img} 1600w`, sizes: '(max-width: 720px) 100vw, 640px' } : undefined}>
   <div class="progress-bar" aria-hidden="true"><span></span></div>
   <article class="container" data-pagefind-body>
     <header class="ch-header">
@@ -90,31 +92,40 @@ const jsonLd = {
         <a href={L('/pustak/')}>{t.books}</a><span aria-hidden="true">/</span>
         <a href={bookUrl(book)}>{book.data.title}</a>
       </nav>
-      <p class="kicker">{book.data.title} · {label(chapter)}</p>
-      <h1>{d.title}</h1>
-      {d.originalTitle !== d.title && <p class="orig">{d.originalTitle}</p>}
-      <Ornament align="left" />
-      <p class="saar">{d.saar}</p>
-      <p class="meta">
-        <span>{book.data.author}, {book.data.year}</span>
-        <span aria-hidden="true">·</span>
-        <span>{s(`${minutes} मिनट में पढ़ें`, `${minutes} min read`)}</span>
-        {FullText && <><span aria-hidden="true">·</span><a href="#mool-path">{s('पूरा मूल पाठ नीचे', 'Full original text below')} ↓</a></>}
-      </p>
-      {img && (
-        <figure class="banner">
-          <img src={img} srcset={`${small} 640w, ${img} 1600w`} sizes="(max-width: 1240px) 100vw, 1200px" alt={d.image!.alt} width="1600" height="900" fetchpriority="high" />
-          <figcaption>{d.image!.credit}</figcaption>
-        </figure>
-      )}
+      <div class="head">
+        <div>
+          {label(chapter) !== d.title && <p class="label">{label(chapter)}</p>}
+          <h1>{d.title}</h1>
+          {d.originalTitle !== d.title && <p class="orig" lang="en">{d.originalTitle}</p>}
+          <p class="saar">{d.saar}</p>
+          <p class="meta">
+            <span>{book.data.author}, {book.data.yearLabel ?? book.data.year}</span>
+            <span>{s(`${minutes} मिनट में पढ़ें`, `${minutes} min read`)}</span>
+            {FullText && <a href="#mool-path">{s('पूरा मूल पाठ नीचे', 'Full original text below')} ↓</a>}
+          </p>
+        </div>
+        {img && (
+          <figure class="banner">
+            <div class="frame"><img src={img} srcset={`${small} 640w, ${img} 1600w`} sizes="(max-width: 720px) 100vw, 640px" alt={d.image!.alt} width="1600" height="900" fetchpriority="high" /></div>
+            <figcaption>{d.image!.credit}</figcaption>
+          </figure>
+        )}
+      </div>
     </header>
 
+    <div class="layout">
+    <nav class="rail" aria-label={s('इस पुस्तक के अध्याय', 'Chapters of this book')} data-pagefind-ignore>
+      <p>{book.data.title}</p>
+      <ol>
+        {nearby.map((c) => <li><a href={chapterUrl(c)} aria-current={c.id === chapter.id ? 'page' : undefined}>{c.data.title}</a></li>)}
+      </ol>
+      <a class="all" href={bookUrl(book)}>{s(`सभी ${chapters.length} भाग`, `All ${chapters.length} parts`)}</a>
+    </nav>
+    <div class="main">
     <div class="prose chapter"><Content /></div>
-    <Ornament />
 
     {FullText && (
       <section class="fulltext" id="mool-path" lang="en">
-        <p class="kicker" lang={lang}>{s('मूल पाठ', 'Original text')}</p>
         <h2 lang={lang}>{s(`${d.title}: पूरा पाठ`, `${d.title}: full text`)}</h2>
         {textNote && <p class="ft-note" lang={lang} set:html={textNote} />}
         <div class="prose ft-body"><FullText /></div>
@@ -132,6 +143,8 @@ const jsonLd = {
       )}
     </nav>
     <p class="back" data-pagefind-ignore><a href={bookUrl(book)}>← {book.data.title}: {s('विषय-सूची', 'contents')}</a></p>
+    </div>
+    </div>
   </article>
 </Base>
 
@@ -152,45 +165,95 @@ const jsonLd = {
 
 <style>
   .progress-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 30; }
-  .progress-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--accent)); transform: scaleX(0); transform-origin: 0 50%; }
-  .ch-header { padding: 2.5rem 0 0; }
-  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .5rem; font-size: .9rem; color: var(--muted); margin-bottom: .5rem; }
+  .progress-bar span { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }
+
+  .ch-header { padding: var(--s-5) 0 0; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-2); font-size: var(--t-xs); color: var(--muted); margin-bottom: var(--s-3); }
   .crumbs a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
-  .crumbs a:hover { color: var(--accent); }
-  h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.2; margin: 0 0 .25rem; max-width: 22ch; }
-  .orig { margin: .25rem 0 0; font-style: italic; color: var(--muted); font-size: 1.1rem; }
-  .saar { font-family: var(--font-body); font-size: clamp(1.1rem, 1.8vw, 1.35rem); line-height: 1.8; color: var(--muted); max-width: 60ch; margin: 1.25rem 0; }
-  .meta { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
-  .banner { margin: 0 0 3rem; }
-  .banner img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius); display: block; box-shadow: var(--shadow-lg); }
-  .banner figcaption { font-size: .875rem; color: var(--muted); margin-top: .6rem; }
-  .chapter { margin: 0 auto; }
-  .chapter :global(figure) { margin: 2.25rem 0; }
-  .chapter :global(figure img) { width: 100%; height: auto; margin: 0; border-radius: var(--radius-sm); }
-  .chapter :global(figcaption) { font-family: var(--font-ui); font-size: .9rem; line-height: 1.6; color: var(--muted); margin-top: .6rem; }
-  .fulltext { margin: 3rem 0 2rem; padding: 2rem 0 0; border-top: 1px solid var(--border); }
-  .fulltext h2 { margin: .25rem 0 1rem; }
-  .ft-note { font-size: .95rem; color: var(--muted); background: var(--bg-alt); border-left: 3px solid var(--gold); padding: .9rem 1.2rem; max-width: 75ch; }
-  .ft-body { font-family: var(--font-body); font-size: 1.02rem; line-height: 1.75; }
+  .crumbs a:hover { color: var(--accent); text-decoration: underline; }
+  .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-8); align-items: start; }
+  .head:not(:has(.banner)) { grid-template-columns: minmax(0, 760px); }
+  h1 { font-size: clamp(2.125rem, 3.7vw, 3.25rem); line-height: 1.28; margin: 0; }
+  .saar { font-family: var(--font-body); font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); line-height: 1.8; color: var(--muted); margin: var(--s-4) 0 0; }
+  .banner { margin: 0; }
+  .frame { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius); background: var(--mat); }
+  .frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .banner figcaption { display: grid; gap: var(--s-1); font-size: var(--t-xs); line-height: 1.55; color: var(--muted); margin-top: var(--s-3); }
+  .label { margin: 0 0 var(--s-2); font-family: var(--font-display); font-size: var(--t-lg); line-height: 1.4; color: var(--accent); }
+  .orig { margin: var(--s-1) 0 0; font-style: italic; font-size: var(--t-lg); line-height: 1.5; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-5); margin: var(--s-5) 0 0; padding-top: var(--s-2); border-top: 1px solid var(--border); font-size: var(--t-sm); color: var(--muted); }
+  .meta > * { display: inline-flex; align-items: center; min-height: 44px; }
+
+  .layout { display: grid; grid-template-columns: 220px minmax(0, 700px) 220px; justify-content: space-between; align-items: start; margin-top: var(--s-7); padding-top: var(--s-7); border-top: 1px solid var(--border); }
+  .main { grid-column: 2; min-width: 0; }
+  .rail { position: sticky; top: calc(var(--header-h) + 24px); font-size: var(--t-sm); line-height: 1.5; }
+  .rail p { margin: 0; padding-bottom: var(--s-3); border-bottom: 1px solid var(--border); font-weight: 700; }
+  .rail ol { list-style: none; margin: var(--s-2) 0; padding: 0; }
+  .rail li a { display: block; padding: var(--s-2) 0; color: var(--muted); text-decoration: none; }
+  .rail li a:hover { color: var(--fg); }
+  .rail li a[aria-current] { color: var(--accent); font-weight: 600; }
+  .rail .all { font-weight: 600; }
+
+  .prose { max-width: none; font-size: 1.1875rem; line-height: 1.9; }
+  .prose :global(h2) { font-size: 1.75rem; line-height: 1.35; margin: 3rem 0 .75rem; }
+  .prose > :global(:first-child) { margin-top: 0; }
+  .prose :global(h3) { font-size: 1.3125rem; line-height: 1.45; margin: 2rem 0 .5rem; }
+  .prose :global(a) { color: inherit; text-decoration-color: var(--accent); }
+  .prose :global(a:hover) { color: var(--accent); }
+  .prose :global(ul), .prose :global(ol) { padding-left: 1.35rem; margin: 0 0 1.25rem; }
+  .prose :global(li::marker) { color: var(--muted); }
+  .prose :global(blockquote) { margin: 2rem 0; padding: 0 0 0 1.5rem; border-left: 1px solid var(--accent); font-size: 1.25rem; font-style: normal; color: var(--fg); }
+  .prose :global(blockquote p:last-child) { margin-bottom: 0; }
+  .prose :global(table) { font-family: var(--font-ui); font-size: 1rem; }
+  .prose :global(th), .prose :global(td) { border: 0; border-bottom: 1px solid var(--border); padding: .7rem 1.25rem .7rem 0; }
+  .prose :global(th) { background: none; border-bottom-color: var(--fg); white-space: nowrap; }
+  .prose :global(figure) { margin: 2.25rem 0; }
+  .prose :global(figure img) { width: 100%; height: auto; margin: 0; border-radius: var(--radius); }
+  .prose :global(figcaption) { font-family: var(--font-ui); font-size: var(--t-xs); line-height: 1.6; color: var(--muted); margin-top: .6rem; }
+  @media (max-width: 640px) {
+    .prose { font-size: 1.09375rem; line-height: 1.85; }
+    .prose :global(h2) { font-size: 1.5rem; margin-top: 2.5rem; }
+  }
+
+  .fulltext { margin-top: var(--s-8); padding-top: var(--s-6); border-top: 1px solid var(--border); }
+  .fulltext > h2 { margin: 0 0 var(--s-3); font-size: var(--t-2xl); }
+  .ft-note { margin: 0 0 var(--s-6); font-size: var(--t-sm); line-height: 1.7; color: var(--muted); }
+  .ft-body {
+    overflow-wrap: anywhere; /* long transliterated Sanskrit words on small phones */ font-size: 1.0625rem; line-height: 1.75; }
   .ft-body :global(h3) { font-size: 1.35rem; margin: 2rem 0 .5rem; }
   .ft-body :global(h4) { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
-  .ft-body :global(h3::before), .ft-body :global(h4::before) { display: none; }
   .ft-body :global(p) { margin: 0 0 .8rem; }
-  .ft-body :global(table) { font-size: .9rem; }
+  .ft-body :global(table) { font-size: .9375rem; }
   .ft-body :global(sup a) { text-decoration: none; padding: 0 .1em; }
-  .ft-body :global(.footnotes) { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .9rem; line-height: 1.65; color: var(--muted); }
-  .ft-body :global(.footnotes h2) { font-size: 1.1rem; margin: 0 0 .75rem; }
+  .ft-body :global(.footnotes) { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .9375rem; line-height: 1.65; color: var(--muted); }
+  .ft-body :global(.footnotes h2) { font-size: 1.2rem; margin: 0 0 .75rem; }
   .ft-body :global(.footnotes li) { margin: 0 0 .6rem; }
   .ft-body :global(.footnotes p) { margin: 0; }
-  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 1rem; }
-  .pg { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.2rem; text-decoration: none; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s; }
-  .pg:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
-  .pg span { font-size: .85rem; font-weight: 700; color: var(--accent); }
-  .pg strong { font-family: var(--font-display); font-size: 1.15rem; }
+
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); margin-top: var(--s-8); padding-top: var(--s-6); border-top: 1px solid var(--border); }
+  .pg { display: block; color: var(--fg); text-decoration: none; }
+  .pg span { display: block; font-size: var(--t-sm); font-weight: 600; color: var(--accent); }
+  .pg strong { display: block; margin-top: var(--s-1); font-family: var(--font-display); font-weight: 400; font-size: var(--t-xl); line-height: 1.4; }
+  .pg:hover strong { color: var(--accent); }
   .next { text-align: right; }
-  .back { margin: 1rem 0 3rem; }
-  @media (max-width: 700px) {
-    .banner img { aspect-ratio: 16 / 10; }
-    .pager { grid-template-columns: 1fr; }
+  .back { margin: var(--s-6) 0 0; font-size: var(--t-sm); }
+  .back a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 1240px) {
+    .layout { grid-template-columns: minmax(0, 700px); justify-content: center; }
+    .main { grid-column: 1; }
+    .rail { display: none; }
+  }
+  @media (max-width: 1000px) { .head { gap: var(--s-6); } }
+  @media (max-width: 720px) {
+    .head { grid-template-columns: minmax(0, 1fr); gap: var(--s-5); }
+  }
+  @media (max-width: 1000px) {
+    .layout { margin-top: var(--s-6); padding-top: var(--s-6); }
+  }
+  @media (max-width: 560px) {
+    .ch-header { padding-top: var(--s-3); }
+    .crumbs { margin-bottom: 0; }
+    .pager { grid-template-columns: 1fr; gap: var(--s-5); }
+    .next { text-align: left; }
   }
 </style>

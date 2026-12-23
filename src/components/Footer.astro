@@ -1,6 +1,7 @@
 ---
 import LogoMark from './LogoMark.astro';
 import { langFromUrl, localize, pick, ui } from '../i18n';
+import { ERAS, eraRangeLabel, eraTitle } from '../lib/eras';
 const lang = langFromUrl(Astro.url);
 const t = ui(lang);
 const s = pick(lang);
@@ -9,82 +10,103 @@ const repo = 'https://github.com/iamakshaykumar/kaunkab';
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
-  <div class="jaali"></div>
+  <nav class="container eras" aria-label={t.eras}>
+    {ERAS.map((e) => (
+      <a class={e.id} href={L(`/kaal/${e.id}/`)}><b>{eraTitle(e.id, lang)}</b><span>{eraRangeLabel(e.id, lang)}</span></a>
+    ))}
+  </nav>
+
   <div class="container cols">
     <div class="brand">
       <a class="logo" href={L('/')} aria-label={`${t.siteName} — ${s('मुखपृष्ठ', 'home')}`}>
-        <LogoMark size={48} bg="#9a3412" fg="#fff7ed" />
+        <LogoMark size={44} bg="#b83b0b" fg="#fff7ed" />
         <span class="word">{s('कौन', 'Kaun ')}<b>{s('कब', 'Kab')}</b></span>
       </a>
-      <p class="tag">{s(`${t.tagline}। एक मुफ़्त, ओपन सोर्स परियोजना — कोई भी सुधार सुझा सकता है।`, `${t.tagline}. A free, open-source project — anyone can suggest a correction.`)}</p>
-      <p class="initiative">An initiative of <strong>AMGR Foundation</strong></p>
-      <a class="gh" href={repo}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
-        {s('GitHub पर देखें', 'View on GitHub')}
-      </a>
+      <p class="tag">{s('भारतीय इतिहास, सरल भाषा में और स्रोतों के साथ।', 'Indian history in simple words, with sources.')}</p>
+      <p class="note">{s('एक मुफ़्त, ओपन सोर्स परियोजना। कोई भी सुधार सुझा सकता है।', 'A free, open-source project. Anyone can suggest a correction.')}</p>
+      <p class="note">{s('AMGR Foundation की पहल', 'An initiative of AMGR Foundation')}</p>
     </div>
-    <div>
-      <p class="h">{t.eras}</p>
+    <nav aria-labelledby="ft-read">
+      <p class="h" id="ft-read">{s('पढ़ें और देखें', 'Read and watch')}</p>
       <ul>
-        <li><a href={L('/kaal/prachin/')}>{t.prachin}</a></li>
-        <li><a href={L('/kaal/madhyakaal/')}>{t.madhyakaal}</a></li>
-        <li><a href={L('/kaal/adhunik/')}>{t.adhunik}</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="h">{s('पढ़ें', 'Read')}</p>
-      <ul>
+        <li><a href={L('/kaun/')}>{t.people}</a></li>
         <li><a href={L('/timeline/')}>{t.timeline}</a></li>
         <li><a href={L('/dekho/')}>{t.videos}</a></li>
         <li><a href={L('/series/')}>{t.allSeries}</a></li>
         <li><a href={L('/pustak/')}>{t.books}</a></li>
         <li><a href={L('/khoj/')}>{t.search}</a></li>
-        <li><a href={L('/rss.xml')}>{s('RSS फ़ीड', 'RSS feed')}</a></li>
       </ul>
-    </div>
-    <div>
-      <p class="h">{s('जुड़ें', 'Get involved')}</p>
+    </nav>
+    <nav aria-labelledby="ft-join">
+      <p class="h" id="ft-join">{s('जुड़ें', 'Get involved')}</p>
       <ul>
         <li><a href={L('/yogdan/')}>{t.contribute}</a></li>
         <li><a href={`${repo}/issues/new/choose`}>{s('विषय सुझाएँ', 'Suggest a topic')}</a></li>
         <li><a href={`${repo}/issues/new/choose`}>{s('गलती बताएँ', 'Report a mistake')}</a></li>
+        <li><a href={repo}>{s('GitHub पर देखें', 'View on GitHub')}</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="ft-about">
+      <p class="h" id="ft-about">{t.siteName}</p>
+      <ul>
         <li><a href={L('/parichay/')}>{t.about}</a></li>
         <li><a href={L('/sampark/')}>{s('संपर्क', 'Contact')}</a></li>
         <li><a href={L('/privacy/')}>{s('गोपनीयता नीति', 'Privacy policy')}</a></li>
+        <li><a href={L('/rss.xml')}>{s('RSS फ़ीड', 'RSS feed')}</a></li>
       </ul>
-    </div>
+    </nav>
   </div>
+
   <div class="container bottom">
     <span>© {year} {s('कौन कब योगदानकर्ता', 'Kaun Kab contributors')}</span>
-    <span>
-      {s('सामग्री', 'Content')} <a href={`https://creativecommons.org/licenses/by-sa/4.0/deed.${lang}`}>CC BY-SA 4.0</a> · {s('कोड MIT लाइसेंस', 'Code MIT licence')}
-    </span>
+    <span>{s('सामग्री', 'Content')} <a href={`https://creativecommons.org/licenses/by-sa/4.0/deed.${lang}`}>CC BY-SA 4.0</a>, {s('कोड MIT लाइसेंस', 'code MIT licence')}</span>
   </div>
 </footer>
 
 <style>
-  .site-footer { background: var(--ink); color: var(--on-ink); padding: 0 0 1.5rem; margin-top: 0; border-top: 1px solid rgba(255,255,255,.08); }
-  .site-footer a { color: inherit; text-decoration: none; opacity: .75; }
-  .site-footer a:hover { opacity: 1; text-decoration: underline; }
-  .jaali { margin-bottom: 3.5rem; }
-  .cols { display: grid; gap: 2.5rem; grid-template-columns: 1.6fr 1fr 1fr 1fr; }
-  .site-footer a.logo { display: inline-flex; align-items: center; gap: .75rem; margin: 0 0 .75rem; opacity: 1; text-decoration: none; }
-  .word { font-family: var(--font-display); font-weight: 700; font-size: 1.8rem; line-height: 1; }
-  .word b { color: #fb923c; }
-  .tag { opacity: .7; max-width: 36ch; margin: 0 0 .75rem; }
-  .initiative { margin: 0 0 1.25rem; font-size: .95rem; opacity: .85; }
-  .initiative strong { color: #fb923c; font-weight: 700; }
-  .gh { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid rgba(255,255,255,.25); padding: .45rem 1rem; border-radius: 0; opacity: 1 !important; }
-  .h { font-weight: 700; margin: 0 0 .75rem; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; opacity: .55; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .site-footer { --soft: #b9aa99; --line: rgba(246, 239, 228, .16); padding: var(--s-8) 0 var(--s-5); color: var(--on-ink); background: var(--ink); }
+  .site-footer a { color: inherit; text-decoration: none; }
+  .site-footer a:hover { text-decoration: underline; }
+  .site-footer :focus-visible { outline-color: #fb923c; }
+
+  /* the site's three-era line, here as the way into each era */
+  .eras { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .eras a { display: grid; gap: .15rem; padding: var(--s-4) var(--s-4) 0 0; border-top: 3px solid var(--c); }
+  .prachin { --c: #f59e0b; }
+  .madhyakaal { --c: #2dd4bf; }
+  .adhunik { --c: #a5b4fc; }
+  .eras b { font-family: var(--font-display); font-weight: 400; font-size: var(--t-2xl); line-height: 1.35; }
+  .eras span { font-size: var(--t-sm); color: var(--soft); }
+  .eras a:hover { text-decoration: none; }
+  .eras a:hover b { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 1px; text-underline-offset: .3em; }
+
+  .cols { display: grid; grid-template-columns: repeat(6, 1fr); margin-top: var(--s-7); padding-top: var(--s-7); border-top: 1px solid var(--line); }
+  .brand { grid-column: span 3; padding-right: var(--s-6); }
+  .logo { display: inline-flex; align-items: center; gap: .75rem; }
+  .site-footer .logo:hover { text-decoration: none; }
+  .word { font-family: var(--font-display); font-size: 2.125rem; line-height: 1.4; }
+  .word b { font-weight: 400; color: #fb923c; }
+  .tag { margin: var(--s-4) 0; max-width: 24ch; font-family: var(--font-display); font-size: var(--t-xl); line-height: 1.5; text-wrap: balance; }
+  .note { margin: 0; font-size: var(--t-sm); color: var(--soft); }
+  .h { margin: 0 0 var(--s-2); font-size: var(--t-sm); line-height: 1.6; color: var(--soft); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: inline-flex; align-items: center; min-height: 36px; line-height: 1.5; }
+
   .bottom {
-    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
-    border-top: 1px solid rgba(255,255,255,.12); margin-top: 3rem; padding-top: 1.25rem; font-size: .88rem; opacity: .65;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 2rem; margin-top: var(--s-7); padding-top: var(--s-4);
+    border-top: 1px solid var(--line); font-size: var(--t-xs); color: var(--soft);
   }
-  .bottom a { opacity: 1; text-decoration: underline; }
-  @media (max-width: 800px) {
-    .cols { grid-template-columns: 1fr 1fr; } .brand { grid-column: 1 / -1; }
-    ul { gap: 0; }
-    ul a { display: inline-flex; align-items: center; min-height: 44px; }
+  .site-footer .bottom a { text-decoration: underline; }
+  .site-footer .bottom a:hover { color: var(--on-ink); }
+
+  @media (max-width: 860px) {
+    .site-footer { padding-top: var(--s-7); }
+    .cols { grid-template-columns: 1fr 1fr; gap: var(--s-6) var(--s-4); }
+    .brand { grid-column: 1 / -1; padding: 0; }
+    li a { min-height: 44px; }
+  }
+  @media (max-width: 600px) {
+    .eras { grid-template-columns: 1fr; gap: var(--s-4); }
+    .eras a { grid-template-columns: 1fr auto; align-items: baseline; padding-right: 0; padding-top: var(--s-2); }
   }
 </style>

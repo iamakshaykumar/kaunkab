@@ -125,7 +125,7 @@ export default defineConfig({
         } else if (rest.match(/^\/series\/([^/]+)\/$/)) date = HUBS[lang].series.get(rest.split('/')[2]);
         else if (rest.match(/^\/kaal\/([^/]+)\/$/)) date = HUBS[lang].era.get(rest.split('/')[2]);
         else if (rest.match(/^\/pustak\/([^/]+)\//)) date = bookDates.get(rest.split('/')[2]);
-        else if (['/', '/series/', '/timeline/', '/dekho/', '/pustak/', '/kaal/'].includes(rest)) date = HUBS[lang].all;
+        else if (['/', '/series/', '/kaun/', '/timeline/', '/dekho/', '/pustak/', '/kaal/'].includes(rest)) date = HUBS[lang].all;
         if (date) item.lastmod = new Date(`${date}T00:00:00Z`).toISOString();
         // x-default -> the Hindi page (same as the <link rel="alternate" hreflang="x-default"> in the page head)
         if (item.links?.length) {

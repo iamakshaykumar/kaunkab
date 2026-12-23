@@ -1,0 +1,119 @@
+### Book IV: Fifteen countries
+
+Relates to fifteen countries, viz., (1) Tseh-kia; (2) Chi-na-po-ti; (3) Che-lan-t’o-lo; (4) K’iu-lu-to; (5) She-to-t’u-lo; (6) Po-li-ye-to-lo; (7) Mo-t’u-lo; (8) Sa-t’a-ni-shi-fa-lo; (9) Su-lo-kin-na; (10) Mo-ti-pu-lo; (11) Po-lo-ki-mo-pu-lo; (12) Kiu-pi-shwong-na; (13) ’O-hi-chi-ta-lo; (14) Pi-lo-shan-na; (15) Kie-pi-ta.
+
+#### 1. Kingdom of Tseh-kia (Takka)
+
+This kingdom is about 10,000 li in circuit. On the east it borders on the river Pi-po-che (Vipasa); on the west it borders on the Sin-tu river. The capital of the country is about 20 li in circuit. The soil is suitable for rice and produces much late-sown corn. It also produces gold, silver, the stone called teou, copper and iron. The climate is very warm, and the land is subject to hurricanes. The people are quick and violent, their language coarse and uncultivated. For clothing they wear a very shining white fabric which they call kiau-che-ye (Kauseya, silk), and also morning-red cloth (chau hia) and other kinds. Few of them believe in Buddha; many sacrifice to the heavenly spirits (Devas and spirits). There are about ten sangharamas and some hundreds of temples. There were formerly in this country many houses of charity (goodness or happiness—Punyasalas) for keeping the poor and the unfortunate. They provided for them medicine and food, clothing and necessaries; so that travellers were never badly off.
+
+To the south-west of the capital about 14 or 15 li we come to the old town of Sakala (She-kie-lo). Although its walls are thrown down, the foundations are still firm and strong. It is about 20 li in circuit. In the midst of it they have built a little town of about 6 or 7 li in circuit; the inhabitants are prosperous and rich. This was the old capital of the country. Some centuries ago there was a king called Mo-hi-lo-kiu-lo (Mahirakula), who established his authority in this town and ruled over India. He was of quick talent, and naturally brave. He subdued all the neighbouring provinces without exception. In his intervals of leisure he desired to examine the law of Buddha, and he commanded that one among the priests of superior talent should wait on him. Now it happened that none of the priests dared to attend to his command. Those who had few desires and were content, did not care about distinction; those of superior learning and high renown despised the royal bounty (glitter). At this time there was an old servant in the king’s household who had long worn the religious garments. He was of distinguished ability and able to enter on discussion, and was very eloquent. The priests put him forward in answer to the royal appeal. The king said, “I have a respect for the law of Buddha, and I invited from far any renowned priest (to come and instruct me), and now the congregation have put forward this servant to discuss with me. I always thought that amongst the priests there were men of illustrious ability; after what has happened to-day what further respect can I have for the priesthood?” He then issued an edict to destroy all the priests through the five Indies, to overthrow the law of Buddha, and leave nothing remaining.
+
+Baladitya-raja, king of Magadha, profoundly honoured the law of Buddha and tenderly nourished his people. When he heard of the cruel persecution and atrocities of Mahirakula (Ta-tso), he strictly guarded the frontiers of his kingdom and refused to pay tribute. Then Mahirakula raised an army to punish his rebellion. Baladitya-raja, knowing his renown, said to his ministers, “I hear that these thieves are coming, and I cannot fight with them (their troops); by the permission of my ministers I will conceal my poor person among the bushes of the morass.”
+
+Having said this, he departed from his palace and wandered through the mountains and deserts. Being very much beloved in his kingdom, his followers amounted to many myriads, who fled with him and hid themselves in the islands of the sea.
+
+Mahirakula-raja, committing the army to his younger brother, himself embarked on the sea to go attack Baladitya. The king guarding the narrow passes, whilst the light cavalry were out to provoke the enemy to fight, sounded the golden drum, and his soldiers suddenly rose on every side and took Mahirakula alive as captive, and brought him into the presence (of Baladitya).
+
+The king Mahirakula being overcome with shame at his defeat, covered his face with his robe. Baladitya sitting on his throne with his ministers round him, ordered one of them to tell the king to uncover himself as he wished to speak with him.
+
+Mahirakula answered, “The subject and the master have changed places; that enemies should look on one another is useless; and what advantage is there in seeing my face during conversation?”
+
+Having given the order three times with no success, the king then ordered his crimes to be published, and said, “The field of religious merit connected with the three precious objects of reverence is a public blessing; but this you have overturned and destroyed like a wild beast. Your religious merit is over, and unprotected by fortune you are my prisoner. Your crimes admit of no extenuation and you must die.”
+
+At this time the mother of Baladitya was of wide celebrity on account of her vigorous intellect and her skill in casting horoscopes. Hearing that they were going to kill Mahirakula, she addressed Baladitya-raja and said, “I have understood that Mahirakula is of remarkable beauty and vast wisdom. I should like to see him once.”
+
+Baladitya-raja (Yeou-jih) ordered them to bring in Mahirakula to the presence of his mother in her palace. Then she said, “Alas! Mahirakula, be not ashamed! Worldly things are impermanent; success and discomfiture follow one another according to circumstances. I regard myself as your mother and you as my son; remove the covering from your face and speak to me.”
+
+Mahirakula said, “A little while ago I was prince of a victorious country, now I am a prisoner condemned to death. I have lost my kingly estate and I am unable to offer my religious services; I am ashamed in the presence of my ancestors and of my people. In very truth I am ashamed before all, whether before heaven or earth. I find no deliverance. Therefore I hide my face with my mantle.” The mother of the king said, “Prosperity or the opposite depends on the occasion; gain and loss come in turn. If you give way to events (things), you are lost; but if you rise above circumstances, though you fall, you may rise again. Believe me, the result of deeds depends on the occasion. Lift the covering from your face and speak with me. I may perhaps save your life.”
+
+Mahirakula, thanking her, said, “I have inherited a kingdom without having the necessary talent for government, and so I have abused the royal power in inflicting punishment; for this reason I have lost my kingdom. But though I am in chains, yet I desire life if only for a day. Let me then thank you with uncovered face for your offer of safety.” Whereupon he removed his mantle and showed his face. The king’s mother said, “My son is well-favoured; he will die after his years are accomplished.” Then she said to Baladitya, “In agreement with former regulations, it is right to forgive crime and to love to give life. Although Mahirakula has long accumulated sinful actions, yet his remnant of merit is not altogether exhausted. If you kill this man, for twelve years you will see him with his pale face before you. I gather from his air that he will be the king of a small country; let him rule over some small kingdom in the north.”
+
+Then Baladitya-raja, obeying his dear mother’s command, had pity on the prince bereft of his kingdom; gave him in marriage to a young maiden and treated him with extreme courtesy. Then he assembled the troops he had left and added a guard to escort him from the island.
+
+Mahirakula-raja’s brother having gone back, established himself in the kingdom. Mahirakula having lost his royal estate, concealed himself in the isles and deserts, and going northwards to Kasmir, he sought there an asylum. The king of Kasmir received him with honour, and moved with pity for his loss, gave him a small territory and a town to govern. After some years he stirred up the people of the town to rebellion, and killed the king of Kasmir and placed himself on the throne. Profiting by this victory and the renown it got him, he went to the west, plotting against the kingdom of Gandhara. He set some soldiers in ambush and took and killed the king. He exterminated the royal family and the chief minister, overthrew the stupas, destroyed the sangharamas, altogether one thousand six hundred foundations. Besides those whom his soldiers had killed there were nine hundred thousand whom he was about to destroy without leaving one. At this time all the ministers addressed him and said, “Great king! your prowess has gained a great victory, and our soldiers are no longer engaged in conflict. Now that you have punished the chief, why would you charge the poor people with fault? Let us, insignificant as we are, die in their stead.”
+
+The king said, “You believe in the law of Buddha and greatly reverence the mysterious law of merit. Your aim is to arrive at the condition of Buddha, and then you will declare fully, under the form of Jatakas, my evil deeds, for the good of future generations. Now go back to your estates, and say no more on the subject.”
+
+Then he slew three ten myriads of people of the first rank by the side of the Sin-tu river; the same number of the middle rank he drowned in the river, and the same number of the third rank he divided among his soldiers (as slaves). Then he took the wealth of the country he had destroyed, assembled his troops, and returned. But before the year was out he died. At the time of his death there was thunder and hail and a thick darkness; the earth shook and a mighty tempest raged. Then the holy saints said in pity, “For having killed countless victims and overthrown the law of Buddha, he has now fallen into the lowest hell, where he shall pass endless ages of revolution.”
+
+In the old town of Sakala (She-ki-lo) is a sangharama with about 100 priests, who study the Little Vehicle. In old days Vasubandhu (Shi-t’sin) Bodhisattva composed in this place the treatise called Shing-i-tai (Paramarthasatya Sastra).
+
+By the side of the convent is a stupa about 200 feet high; on this spot the four former Buddhas preached the law, and here again are the traces of their walking to and fro (king-hing).
+
+To the north-west of the sangharama 5 or 6 li is a stupa about 200 feet high built by Asoka-raja. Here also the four past Buddhas preached.
+
+About 10 li to the north-east of the new capital we come to a stupa of stone about 200 feet in height, built by Asoka. This is where Tathagata, when he was going northward on his work of conversion, stopped in the middle of the road. In the records of India (In-tu-ki) it is said, “In this stupa are many relics; on holidays they emit a bright light.”
+
+From this going east 500 li or so, we come to Chi-na-po-ti (Chinapati) country.
+
+#### Chi-na-po-ti (Chinapati)
+
+This country is about 2000 li in circuit. The capital is about 14 or 15 li round. It produces abundant harvests; the fruit trees are thinly scattered. The people are contented and peaceful; the resources of the country are abundant. The climate is hot and humid; the people are timid and listless. They are given to promiscuous study, and there are amongst them believers and the contrary. There are ten sangharamas and eight Deva temples.
+
+Formerly, when Kanishka-raja was on the throne, his fame spread throughout the neighbouring countries, and his military power was recognised by all. The tributary princes to the west of the (Yellow) River, in recognition of his authority, sent hostages to him. Kanishka-raja having received the hostages, he treated them with marked attention. During the three seasons of the year he appointed them separate establishments, and afforded them special guards of troops. This country was the residence of the hostages during the winter. This is the reason why it is called Chinapati, after the name of the residence of the hostages.
+
+There existed neither pear nor peach in this kingdom and throughout the Indies until the hostages planted them, and therefore the peach is called Chinani, and the pear is called Chinarajaputra. For this reason the men of this country have a profound respect for the Eastern land. Moreover (when they saw me) they pointed with their fingers, and said one to another, “This man is a native of the country of our former ruler.”
+
+To the south-east of the capital 500 li or so, we come to the convent called Ta-mo-su-fa-na (dark forest, i.e., Tamasavana). There are about 300 priests in it, who study the doctrine of the Sarvastivada school. They (the congregation) have a dignified address, and are of conspicuous virtue and pure life. They are deeply versed in the teaching of the Little Vehicle. The 1000 Buddhas of the Bhadrakalpa will explain, in this country, to the assembly of the Devas the principles of the excellent law.
+
+Three hundred years after the Nirvana of Buddha the master of sastras called Katyayana composed here the Fa-chi-lun (Abhidharmajnana-prasthana Sastra).
+
+In the convent of the dark forest there is a stupa about 200 feet high, which was erected by Asoka-raja. By its side are traces of the four past Buddhas, where they sat and walked. There is a succession of little stupas and large stone houses facing one another, of an uncertain number; here, from the beginning of the kalpa till now, saints who have obtained the fruit (of Arhats) have reached Nirvana. To cite all would be difficult. Their teeth and bones still remain. The convents gird the mountain for about 20 li in circuit, and the stupas containing relics of Buddha are hundreds and thousands in number; they are crowded together, so that one overshadows the other.
+
+Going north-east from this country, 140 or 150 li, we come to the country of Che-lan-ta-lo (Jalandhara).
+
+#### Che-lan-t’o-lo (Jalandhara)
+
+This kingdom is about 1000 li from east to west, and about 800 li from north to south. The capital is 12 or 13 li in circuit. The land is favourable for the cultivation of cereals, and it produces much rice. The forests are thick and umbrageous, fruits and flowers abundant. The climate is warm and moist, the people brave and impetuous, but their appearance is common and rustic. The houses are rich and well supplied. There are fifty convents, or so; about 2000 priests. They have students both of the Great and Little Vehicle. There are three temples of Devas and about 500 heretics, who all belong to the Pasupatas (cinder-sprinkled).
+
+A former king of this land showed great partiality for the heretics, but afterwards, having met with an Arhat and heard the law, he believed and understood it. Therefore the king of Mid-India, out of regard for his sincere faith, appointed him sole inspector of the affairs of religion (the three gems) throughout the five Indies. Making light of party distinctions (this or that), with no preference or dislike, he examined into the conduct of the priests, and probed their behaviour with wonderful sagacity. The virtuous and the well-reported of, he reverenced and openly rewarded; the disorderly he punished. Wherever there were traces of the holy one (or, ones), he built either stupas or sangharamas, and there was no place within the limits of India he did not visit and inspect.
+
+Going north-east from this, skirting along some high mountain passes and traversing some deep valleys, following a dangerous road, and crossing many ravines, going 700 li or so, we come to the country of K’iu-lu-to (Kuluta).
+
+#### K’iu-lu-to (Kuluta)
+
+This country is about 3000 li in circuit, and surrounded on every side by mountains. The chief town is about 14 or 15 li round. The land is rich and fertile, and the crops are duly sown and gathered. Flowers and fruits are abundant, and the plants and trees afford a rich vegetation. Being contiguous to the Snowy Mountains, there are found here many medicinal (roots) of much value. Gold, silver, and copper are found here—fire-drops (crystal) and native copper (teou). The climate is unusually cold, and hail or snow continually falls. The people are coarse and common in appearance, and are much afflicted with goitre and tumours. Their nature is hard and fierce; they greatly regard justice and bravery. There are about twenty sangharamas, and 1000 priests or so. They mostly study the Great Vehicle; a few practise (the rules of) other schools (nikayas). There are fifteen Deva temples: different sects occupy them without distinction.
+
+Along the precipitous sides of the mountains and hollowed into the rocks are stone chambers which face one another. Here the Arhats dwell or the Rishis stop.
+
+In the middle of the country is a stupa built by Asoka-raja. Of old the Tathagata came to this country with his followers to preach the law and to save men. This stupa is a memorial of the traces of his presence.
+
+Going north from this, along a road thick with dangers and precipices, about 1800 or 1900 li, along mountains and valleys, we come to the country of Lo-u-lo (Lahul).
+
+North of this 2000 li or so, travelling by a road dangerous and precipitous, where icy winds and flying snow (assault the traveller), we come to the country of Mo-lo-so (called also San-po-ho).
+
+Leaving the country of K’iu-lu-to and going south 700 li or so, passing a great mountain and crossing a wide river, we come to the country of She-to-t’u-lo (Satadru).
+
+#### She-to-t’u-lu (Satadru)
+
+This country is about 2000 li from east to west, and borders on a great river. The capital is 17 or 18 li in circuit. Cereals grow in abundance, and there is very much fruit. There is an abundance of gold and silver found here, and precious stones. For clothing the people wear a very bright silk stuff; their garments are elegant and rich. The climate is warm and moist. The manners of the people are soft and agreeable; the men are docile and virtuous. The high and low take their proper place. They all sincerely believe in the law of Buddha and show it great respect. Within and without the royal city there are ten sangharamas, but the halls are now deserted and cold, and there are but few priests. To the south-east of the city 3 or 4 li is a stupa about 200 feet high, which was built by Asoka-raja. Beside it are the traces where the four past Buddhas sat or walked.
+
+Going again from this south-west about 800 li, we come to the kingdom of Po-li-ye-to-lo (Paryatra).
+
+#### Po-li-ye-to-lo (Paryatra)
+
+This country is about 3000 li in circuit, and the capital about 14 or 15 li. Grain is abundant and late wheat. There is a strange kind of rice grown here, which ripens after sixty days. There are many oxen and sheep, few flowers and fruits. The climate is warm and fiery, the manners of the people are resolute and fierce. They do not esteem learning, and are given to honour the heretics. The king is of the Vaisya caste; he is of a brave and impetuous nature, and very warlike.
+
+There are eight sangharamas, mostly ruined, with a very few priests, who study the Little Vehicle. There are ten Deva temples with about 1000 followers of different sects.
+
+Going east from this 500 li or so, we come to the country of Mo-t’u-lo (Mathura).
+
+#### Mo-t’u-lo (Mathura)
+
+The kingdom of Mo-t’u-lo is about 5000 li in circuit. The capital is 20 li round. The soil is rich and fertile, and fit for producing grain (sowing and reaping). They give principal care to the cultivation of ’An-mo-lo (trees), which grow in clusters like forests. These trees, though called by one name, are of two kinds; the small species, the fruit of which, when young, is green, and becomes yellow as it ripens; and the great species, the fruit of which is green throughout its growth.
+
+This country produces a fine species of cotton fabric and also yellow gold. The climate is warm to a degree. The manners of the people are soft and complacent. They like to prepare secret stores of religious merit. They esteem virtue and honour learning.
+
+There are about twenty sangharamas with 2000 priests or so. They study equally the Great and the Little Vehicles. There are five Deva temples, in which sectaries of all kinds live.
+
+There are three stupas built by Asoka-raja. There are very many traces of the four past Buddhas here. There are also stupas to commemorate the remains of the holy followers of Sakya Tathagata, to wit, of Sariputra (She-li-tseu), of Mudgalaputra (Mo-te-kia-lo-tseu), of Purnamaitrayaniputra (Pu-la-na-mei-ta-li-yen-ni-fo-ta-lo), of Upali (Yeu-po-li), of Ananda (’O-nan-to), of Rahula (Lo-hu-lo), of Manjusri (Man-chu-sse-li), and stupas of other Bodhisattvas. Every year during the three months in which long fasts are observed, and during the six fast-days of each month, the priests resort to these various stupas and pay mutual compliments; they make their religious offerings, and bring many rare and precious objects for presents. According to their school they visit the sacred object (figure) of their veneration. Those who study the Abhidharma honour Sariputra; those who practise meditation honour Mudgalaputra; those who recite the sutras honour Purnamaitrayaniputra; those who study the Vinaya reverence Upali. All the Bhikshunis honour Ananda, the Sramaneras honour Rahula; those who study the Great Vehicle reverence the Bodhisattvas. On these days they honour the stupas with offerings. They spread out (display) their jewelled banners; the rich (precious) coverings (parasols) are crowded together as network; the smoke of incense rises in clouds; and flowers are scattered in every direction like rain; the sun and the moon are concealed as by the clouds which hang over the moist valleys. The king of the country and the great ministers apply themselves to these religious duties with zeal.
+
+To the east of the city about 5 or 6 li we come to a mountain sangharama. The hill-sides are pierced (widened) to make cells (for the priests). We enter it through a valley, as by gates. This was constructed by the honourable Upagupta. There is in it a stupa containing the nail-parings of the Tathagata.
+
+To the north of the sangharama, in a cavern (or between two high banks), is a stone house about 20 feet high and 30 feet wide. It is filled with small wooden tokens (slips) four inches long. Here the honourable Upagupta preached; when he converted a man and wife, so that they both arrived at (confronted) the fruit of Arhatship, he placed one slip (in this house). He made no record of those who attained this condition if they belonged to different families or separate castes (tribes).
+
+Twenty-four or five li to the south-east of the stone house there is a great dry marsh, by the side of which is a stupa. In old days the Tathagata walked to and fro in this place. At this time a monkey holding (a pot of) honey offered it to Buddha. Buddha hereupon ordered him to mingle it with water, and to distribute it everywhere among the great assembly. The monkey, filled with joy, fell into a deep hole and was killed. By the power of his religious merit he obtained birth as a man.
+
+To the north of the lake not very far, in the midst of a great wood, are the traces of the four former Buddhas walking to and fro. By the side are stupas erected to commemorate the spots where Sariputra, Mudgalaputra, and others, to the number of 1250 great Arhats, practised samadhi and left traces thereof. The Tathagata, when in the world, often traversed this country preaching the law. On the places where he stopped there are monuments (trees or posts) with titles on them.
+
+Going north-east 500 li or so, we come to the country of Sa-t’a-ni-shi-fa-lo (Sthanesvara).

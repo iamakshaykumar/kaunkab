@@ -9,8 +9,8 @@ const s = pick(lang);
 const pageDesc = s("कौन कब क्या है और कैसे काम करता है।", "What Kaun Kab is and how it works.");
 ---
 <Base title={t.about} description={pageDesc} jsonLd={pageJsonLd({ type: 'AboutPage', site: siteBase(Astro.site), lang, path: '/parichay/', name: t.about, description: pageDesc, homeName: t.siteName, extra: { about: { '@id': `${siteBase(Astro.site)}/#organization` }, mentions: personNode('Akshay Kumar', siteBase(Astro.site)) } })}>
-  <PageHero kicker={s("हमारे बारे में", "About us")} title={t.about} lead={s("भारतीय इतिहास — सरल हिंदी में, स्रोतों के साथ, सबके लिए मुफ़्त।", "Indian history — in simple words, with sources, free for everyone.")} />
-  <div class="container prose">
+  <PageHero title={t.about} lead={s("भारतीय इतिहास — सरल हिंदी में, स्रोतों के साथ, सबके लिए मुफ़्त।", "Indian history — in simple words, with sources, free for everyone.")} />
+  <div class="container prose doc">
     {lang === 'en' ? (<>
     <p>
       <strong>Kaun Kab</strong> ("Who, When") is a free, open-source place to read Indian history in simple language, with sources.
@@ -36,7 +36,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
     <h2 id="sampadak">Editor</h2>
     <p>
       <strong>Akshay Kumar</strong> founded Kaun Kab and edits it. He is named as the author at the top of every article and is responsible
-      for what the site publishes. Facts are checked and reviewed by <strong>AMGR Foundation</strong>, which runs the site. His work on the site is public on
+      for what the site publishes. Facts are checked and reviewed by <strong>AMGR Foundation</strong>, which runs the site. His work on the site is public on{' '}
       <a href="https://github.com/iamakshaykumar" rel="me">GitHub</a>, where every change to every article can be seen.
     </p>
 
@@ -63,7 +63,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
 
     <h2 id="sudhar">Corrections policy</h2>
     <p>
-      If a fact looks wrong, click "Improve this page" at the bottom of the article, or
+      If a fact looks wrong, click "Improve this page" at the bottom of the article, or{' '}
       <a href="https://github.com/iamakshaykumar/kaunkab/issues/new/choose">report a mistake on GitHub</a>. Reports that come with a source
       are checked first, and when a correction is made the article's updated date changes.
     </p>
@@ -84,7 +84,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
       <li>If you publish a changed or extended version, your version must also be shared under CC BY-SA 4.0.</li>
       <li>Images may have a different licence — each image shows its credit and licence below it.</li>
     </ul>
-    <p><a class="btn btn-primary" href="/en/yogdan/">{t.contribute} →</a></p>
+    <p class="btn-row"><a class="btn btn-primary" href="/en/yogdan/">{t.contribute} →</a></p>
     </>) : (<>
     <p>
       <strong>कौन कब</strong> भारतीय इतिहास को सरल हिंदी में, स्रोतों के साथ पढ़ने की एक मुफ़्त और ओपन सोर्स जगह है।
@@ -109,7 +109,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
     <h2 id="sampadak">संपादक</h2>
     <p>
       <strong>अक्षय कुमार</strong> ने कौन कब की शुरुआत की और वही इसके संपादक हैं। हर लेख के ऊपर लेखक के रूप में उनका नाम दिखता है,
-      और साइट पर जो कुछ छपता है उसकी ज़िम्मेदारी उनकी है। तथ्यों की जाँच और समीक्षा साइट चलाने वाला <strong>AMGR फ़ाउंडेशन</strong> करता है। साइट पर उनका काम
+      और साइट पर जो कुछ छपता है उसकी ज़िम्मेदारी उनकी है। तथ्यों की जाँच और समीक्षा साइट चलाने वाला <strong>AMGR फ़ाउंडेशन</strong> करता है। साइट पर उनका काम{' '}
       <a href="https://github.com/iamakshaykumar" rel="me">GitHub</a> पर सार्वजनिक है, जहाँ हर लेख का हर बदलाव देखा जा सकता है।
     </p>
 
@@ -135,7 +135,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
 
     <h2 id="sudhar">सुधार नीति</h2>
     <p>
-      कोई तथ्य गलत लगे तो लेख के नीचे "इस पेज को सुधारें" पर क्लिक करें, या
+      कोई तथ्य गलत लगे तो लेख के नीचे "इस पेज को सुधारें" पर क्लिक करें, या{' '}
       <a href="https://github.com/iamakshaykumar/kaunkab/issues/new/choose">GitHub पर गलती बताएँ</a>। स्रोत के साथ भेजी गई
       सूचना को प्राथमिकता से जाँचा जाता है, और सुधार होने पर लेख की अद्यतन तारीख़ बदल दी जाती है।
     </p>
@@ -156,7 +156,7 @@ const pageDesc = s("कौन कब क्या है और कैसे क
       <li>अगर आप लेख बदलकर या जोड़कर छापते हैं, तो आपका संस्करण भी CC BY-SA 4.0 के तहत ही साझा होना चाहिए।</li>
       <li>चित्रों का लाइसेंस अलग हो सकता है — हर चित्र के नीचे उसका श्रेय और लाइसेंस लिखा है।</li>
     </ul>
-    <p><a class="btn btn-primary" href="/yogdan/">{t.contribute} →</a></p>
+    <p class="btn-row"><a class="btn btn-primary" href="/yogdan/">{t.contribute} →</a></p>
     </>)}
   </div>
 </Base>

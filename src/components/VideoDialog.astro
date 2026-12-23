@@ -1,0 +1,63 @@
+---
+/**
+ * One video player for the whole page: any <button data-video="<youtube id>" data-video-title data-video-href>
+ * opens it. Nothing is requested from YouTube before the click.
+ */
+import { langFromUrl, pick } from '../i18n';
+const s = pick(langFromUrl(Astro.url));
+---
+<dialog class="vd" data-vd aria-labelledby="vd-title">
+  <div class="vd-head">
+    <p id="vd-title" data-vd-title></p>
+    <button type="button" data-vd-close aria-label={s('वीडियो बंद करें', 'Close video')}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="vd-screen" data-vd-screen></div>
+  <a class="vd-read" data-vd-read href="#">{s('पूरा लेख पढ़ें →', 'Read the full article →')}</a>
+</dialog>
+
+<script>
+  const dlg = document.querySelector<HTMLDialogElement>('[data-vd]');
+  if (dlg) {
+    const screen = dlg.querySelector<HTMLElement>('[data-vd-screen]')!;
+    const title = dlg.querySelector<HTMLElement>('[data-vd-title]')!;
+    const read = dlg.querySelector<HTMLAnchorElement>('[data-vd-read]')!;
+    document.addEventListener('click', (e) => {
+      const b = (e.target as Element).closest<HTMLElement>('[data-video]');
+      if (!b?.dataset.video) return;
+      title.textContent = b.dataset.videoTitle ?? '';
+      read.hidden = !b.dataset.videoHref;
+      if (b.dataset.videoHref) read.href = b.dataset.videoHref;
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0&playsinline=1&iv_load_policy=3`;
+      f.title = b.dataset.videoTitle ?? '';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      screen.replaceChildren(f);
+      dlg.showModal();
+    });
+    dlg.querySelector('[data-vd-close]')!.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    // removing the frame stops the sound
+    dlg.addEventListener('close', () => screen.replaceChildren());
+  }
+</script>
+
+<style>
+  .vd {
+    width: min(1040px, 100vw - 24px, (100vh - 170px) * 16 / 9); max-width: none; max-height: none; padding: 0; border: 0; overflow: hidden;
+    color: #fff; background: #181412; border-radius: var(--radius);
+  }
+  .vd::backdrop { background: rgba(12, 8, 5, .82); }
+  .vd-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .5rem .5rem .5rem 1.1rem; }
+  .vd-head p { margin: 0; font-family: var(--font-display); font-size: var(--t-lg); line-height: 1.4; }
+  .vd-head button { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: inherit; cursor: pointer; border-radius: var(--radius-sm); }
+  .vd-head button:hover { background: rgba(255, 255, 255, .12); }
+  .vd-screen { aspect-ratio: 16 / 9; background: #000; }
+  .vd-screen :global(iframe) { display: block; width: 100%; height: 100%; border: 0; }
+  .vd-read { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.1rem; color: #ffb38f; font-weight: 600; text-decoration: none; }
+  .vd-read[hidden] { display: none; }
+  .vd-read:hover { text-decoration: underline; }
+  .vd-head button:focus-visible, .vd-read:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+</style>

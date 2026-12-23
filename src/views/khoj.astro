@@ -8,7 +8,7 @@ const s = pick(lang);
 const EN = lang === 'en';
 ---
 <Base title={t.search} description={s("कौन कब के सभी लेखों में खोजें।", "Search every Kaun Kab article.")} noindex>
-  <PageHero kicker={s("खोज", "Search")} title={s("क्या ढूँढ रहे हैं?", "What are you looking for?")} lead={s('किसी व्यक्ति, स्थान, घटना या साल से खोजें — जैसे "अशोक", "1857", "पानीपत"।', 'Search by person, place, event or year — for example "Ashoka", "1857", "Panipat".')} />
+  <PageHero title={s("क्या ढूँढ रहे हैं?", "What are you looking for?")} lead={s('किसी व्यक्ति, स्थान, घटना या साल से खोजें — जैसे "अशोक", "1857", "पानीपत"।', 'Search by person, place, event or year — for example "Ashoka", "1857", "Panipat".')} />
   <div class="container search-wrap">
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <div id="search"></div>
@@ -37,7 +37,7 @@ const EN = lang === 'en';
   window.addEventListener('DOMContentLoaded', () => {
     if (!window.PagefindUI) {
       document.getElementById('search').innerHTML =
-        EN ? '<p class="card">Search works only on the built site (npm run build && npm run preview).</p>' : '<p class="card">खोज केवल बिल्ड की गई साइट पर काम करती है (npm run build && npm run preview)।</p>';
+        EN ? '<p class="muted">Search works only on the built site (npm run build && npm run preview).</p>' : '<p class="muted">खोज केवल बिल्ड की गई साइट पर काम करती है (npm run build && npm run preview)।</p>';
       return;
     }
     const ui = new PagefindUI({
@@ -71,11 +71,41 @@ const EN = lang === 'en';
 </script>
 
 <style is:global>
-  .search-wrap { max-width: 820px; min-height: 40vh; }
-  .gsearch { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-  .gsearch h2 { font-size: 1.15rem; margin: 0 0 .75rem; }
-  .gsearch .gsc-control-cse, .gsearch .gsc-control-wrapper-cse { background: transparent; border: 0; padding: 0; font-family: var(--font-ui); }
+  .search-wrap { min-height: 40vh; }
+  .search-wrap > * { max-width: 820px; }
+  .nojs-search { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
+  .nojs-search input { flex: 1; min-width: 200px; min-height: 48px; padding: 0 1rem; font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--muted); border-radius: var(--radius-sm); }
+  .gsearch { margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--border); }
+  .gsearch h2 { margin: 0 0 var(--s-4); font-size: var(--t-xl); }
   .gsearch table { margin: 0; }
+
+  /* Google's widget ships its own light skin: put it on the page's paper, ink and type */
+  .gsearch .gsc-control-cse { padding: 0 !important; font-family: var(--font-ui) !important; background: transparent !important; border: 0 !important; }
+  .gsearch :is(.gsc-control-wrapper-cse, .gsc-results-wrapper-nooverlay, .gsc-webResult, .gsc-result, .gsc-results, .gsc-expansionArea, .gsc-tabsArea, .gsc-tabHeader, .gsc-above-wrapper-area, .gsc-cursor-box, .gsc-cursor-page) { background: transparent !important; }
+  .gsearch :is(.gs-title, .gs-snippet, .gs-visibleUrl, .gsc-result-info, .gsc-orderby-label, .gsc-tabHeader, .gsc-cursor-page, .gsc-selected-option, .gcsc-find-more-on-google) { font-family: var(--font-ui) !important; }
+  .gsearch form.gsc-search-box { margin: 0 !important; }
+  .gsearch .gsc-input-box { min-height: 48px; background: var(--card) !important; border: 1px solid var(--muted) !important; border-radius: var(--radius-sm) !important; box-shadow: none !important; }
+  .gsearch input.gsc-input { font-family: var(--font-ui) !important; font-size: 1rem !important; color: var(--fg) !important; background: transparent !important; }
+  .gsearch .gsc-tabsArea { border-color: var(--border) !important; }
+  .gsearch .gsc-tabHeader { font-size: var(--t-sm) !important; color: var(--muted) !important; }
+  .gsearch .gsc-tabHeader.gsc-tabhActive { color: var(--fg) !important; border-color: var(--accent) !important; }
+  .gsearch .gsc-input-box svg, .gsearch .gsib_b svg { fill: var(--fg) !important; }
+  .gsearch .gsib_b .gscb_a { color: var(--fg) !important; }
+  .gsearch .gsc-tabsArea, .gsearch .gsc-tabsAreaInvisible { padding-left: 0 !important; }
+  .gsearch .gsc-result-info { padding: 0 !important; }
+  .gsearch .gsc-above-wrapper-area { border: 0 !important; }
+  .gsearch :is(.gsc-result-info, .gsc-orderby-label, .gsc-selected-option) { font-size: var(--t-xs) !important; color: var(--muted) !important; }
+  .gsearch :is(.gsc-result-info-container, .gsc-tabHeader:first-child) { padding-left: 0 !important; }
+  .gsearch .gsc-webResult.gsc-result { padding: var(--s-4) 0 !important; border: 0 !important; border-bottom: 1px solid var(--border) !important; }
+  .gsearch .gs-webResult { padding: 0 !important; }
+  .gsearch .gsc-table-result, .gsearch .gsc-thumbnail-inside, .gsearch .gsc-url-top { padding-left: 0 !important; }
+  .gsearch .gs-title { height: auto !important; font-size: 1.1875rem !important; line-height: 1.5 !important; color: var(--fg) !important; text-decoration: none !important; }
+  .gsearch .gs-title b { color: inherit !important; }
+  .gsearch a.gs-title:hover, .gsearch a.gs-title:hover b { color: var(--accent) !important; text-decoration: underline !important; }
+  .gsearch .gs-snippet { font-size: 1rem !important; line-height: 1.65 !important; color: var(--muted) !important; }
+  .gsearch .gs-visibleUrl { font-size: var(--t-xs) !important; line-height: 1.6 !important; color: var(--muted) !important; }
+  .gsearch .gsc-cursor-page { padding: .6rem !important; font-size: 1rem !important; color: var(--fg) !important; }
+  .gsearch .gsc-cursor-current-page { color: var(--accent) !important; }
   #search {
     --pagefind-ui-primary: var(--accent);
     --pagefind-ui-text: var(--fg);

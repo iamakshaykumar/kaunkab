@@ -1,5 +1,6 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import mats from './imageMats.json';
 
 const EXTS = ['.webp', '.jpg', '.jpeg', '.png', '.avif'];
 
@@ -25,4 +26,15 @@ export function smallSrcset(src: string | undefined, fullWidth: number, root = j
   const sm = src.replace(/\.(webp|jpe?g|png|avif)$/, '-sm.$1');
   if (sm === src || !existsSync(join(root, sm.replace(/^\//, '')))) return undefined;
   return `${sm} 640w, ${src} ${fullWidth}w`;
+}
+
+/**
+ * Portrait pictures were padded to 16:9 with a blurred copy of themselves. For those, this returns a style that cuts
+ * the blurred sides away, so the picture sits on its parent's plain background (use background: var(--mat)).
+ * undefined for ordinary wide pictures. Only for 16:9 boxes with object-fit: cover; a portrait box (3/4) needs nothing.
+ */
+export function matStyle(src: string | undefined): string | undefined {
+  const key = src?.replace(/^\/images\//, '').replace(/(-sm|-md)?\.\w+$/, '');
+  const pct = key ? (mats as Record<string, number>)[key] : undefined;
+  return pct ? `clip-path: inset(0 ${pct}%)` : undefined;
 }

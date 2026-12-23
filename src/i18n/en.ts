@@ -38,6 +38,7 @@ export const t: Record<UIKey, string> = {
   readMore: 'Read more',
   allSeries: 'All series',
   books: 'Books',
+  people: 'People',
   articles: 'articles',
   theme: 'Change theme',
 };

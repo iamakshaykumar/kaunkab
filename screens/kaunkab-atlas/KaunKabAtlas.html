@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कौन कब — कैनवास एटलस (Warm Light Cinema)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ground: '#FAF7F2',
+            surface: '#FFFFFF',
+            sand: '#F2ECE1',
+            ink: '#181412',
+            muted: '#5C554E',
+            saffron: '#B83B0B',
+            'saffron-soft': '#FDECE4',
+            teal: '#0F766E',
+            'teal-soft': '#E6F4F1',
+            line: '#E6DFD3',
+          },
+          fontFamily: {
+            sans: ['"Noto Sans Devanagari"', '"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-ground text-ink font-sans antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (YouTube-style Search + Clean Editorial Links) -->
+    <header class="sticky top-0 z-30 bg-ground/95 backdrop-blur-md border-b border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between gap-5">
+        <a href="#top" class="flex items-center gap-2.5 shrink-0">
+          <span class="w-8 h-8 rounded-sm bg-saffron text-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+          </span>
+          <span class="text-lg font-extrabold tracking-tight text-ink">कौन कब</span>
+        </a>
+
+        <!-- Centered Search Bar -->
+        <form role="search" onsubmit="return false;" class="hidden md:flex flex-1 max-w-md items-center rounded-sm bg-surface border border-line focus-within:border-saffron px-3.5 py-2 gap-2">
+          <span class="material-symbols-outlined text-lg text-muted">search</span>
+          <input id="atlas-search" type="search" placeholder="खोजें: अशोक, सूरजमल, 1857, सिंधु घाटी..." class="w-full border-0 bg-transparent p-0 text-sm text-ink placeholder:text-muted focus:ring-0" />
+        </form>
+
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-muted">
+          <a href="#atlas-timeline" class="hover:text-saffron transition-colors whitespace-nowrap">समयरेखा</a>
+          <a href="#atlas-series" class="hover:text-saffron transition-colors whitespace-nowrap">शृंखलाएँ</a>
+          <a href="#atlas-videos" class="hover:text-saffron transition-colors whitespace-nowrap">वीडियो</a>
+          <a href="#atlas-books" class="hover:text-saffron transition-colors whitespace-nowrap">पुस्तकें</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button type="button" class="px-3 py-1.5 rounded-sm bg-sand text-xs font-mono font-bold text-ink hover:bg-saffron-soft transition-colors">EN</button>
+          <a href="#atlas-community" class="px-4 py-1.5 rounded-sm bg-ink text-surface text-xs font-bold hover:bg-saffron transition-colors whitespace-nowrap">
+            योगदान करें
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-7xl w-full mx-auto px-6 lg:px-8 py-6 flex flex-col gap-8">
+
+      <!-- Section 1: Video-First Cinematic Hero + Stacked Square Daily Cards -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <!-- Col 1-8: Cinematic Featured Story Player -->
+        <article class="lg:col-span-8 rounded-sm overflow-hidden border border-line bg-ink relative min-h-[420px] flex flex-col justify-between group">
+          <img src="../../images/surajmal_lohagarh.jpg" alt="महाराजा सूरजमल और भरतपुर का लोहागढ़ क़िला" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/20"></div>
+
+          <!-- Top Bar -->
+          <div class="relative z-10 p-6 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <span class="px-3 py-1 rounded-sm bg-saffron text-surface text-xs font-bold">आज की कहानी</span>
+              <span class="px-2.5 py-1 rounded-sm bg-ink/75 text-surface font-mono text-xs border border-surface/20">1755–1763 ई.</span>
+            </div>
+            <span class="px-2.5 py-1 rounded-sm bg-ink/75 text-surface font-mono text-xs border border-surface/20">HD · 6:15</span>
+          </div>
+
+          <!-- Bottom Content + Chapters -->
+          <div class="relative z-10 p-6 md:p-7 flex flex-col gap-4">
+            <div class="max-w-2xl flex flex-col gap-2">
+              <h1 class="text-2xl md:text-4xl font-extrabold text-surface leading-tight text-balance">
+                महाराजा सूरजमल — भरतपुर और जाट शक्ति का उत्कर्ष
+              </h1>
+              <p class="text-sm text-sand/90 leading-relaxed text-pretty">
+                अजेय लोहागढ़ क़िले की रक्षा, पानीपत के बाद की कूटनीति और 1761 में आगरा विजय की पूरी कहानी।
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" id="hero-play-btn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-saffron text-surface text-xs font-bold hover:bg-surface hover:text-ink transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                अभी देखें (6:15)
+              </button>
+              <a href="#atlas-series" class="px-4 py-2.5 rounded-sm bg-surface/15 backdrop-blur-sm text-surface text-xs font-bold border border-surface/25 hover:bg-surface/25 transition-colors">
+                पूरा लेख पढ़ें →
+              </a>
+              <span id="hero-play-note" class="text-xs text-saffron-soft hidden">अध्याय 01 से प्लेबैक तैयार है — नीचे स्क्रॉल कर अन्य वीडियो देखें।</span>
+            </div>
+
+            <!-- Interactive Story Chapters Strip -->
+            <div class="pt-3 border-t border-surface/15 grid grid-cols-3 gap-3 text-xs">
+              <div class="text-surface">
+                <span class="font-mono text-saffron-soft font-bold block">01 · 0:00</span>
+                <span class="font-semibold">लोहागढ़ की नींव</span>
+              </div>
+              <div class="text-sand/85">
+                <span class="font-mono text-saffron-soft font-bold block">02 · 2:15</span>
+                <span class="font-semibold">पानीपत की शरण</span>
+              </div>
+              <div class="text-sand/85">
+                <span class="font-mono text-saffron-soft font-bold block">03 · 4:30</span>
+                <span class="font-semibold">आगरा क़िला विजय</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Col 9-12: 2 Crisp Square-Cornered Daily Cards -->
+        <div class="lg:col-span-4 flex flex-col gap-5">
+          <!-- Today in History (22 Dec) -->
+          <div class="flex-1 rounded-sm bg-surface border border-line p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-sm bg-saffron-soft text-saffron text-xs font-bold">22 दिसंबर · आज का दिन</span>
+              <span class="material-symbols-outlined text-lg text-saffron">event</span>
+            </div>
+            <div>
+              <span class="font-mono text-xs text-saffron font-bold">1887 ई.</span>
+              <h2 class="text-lg font-extrabold text-ink mt-0.5">श्रीनिवास रामानुजन</h2>
+              <p class="text-xs text-muted mt-1 text-balance">कुंभकोणम से कैम्ब्रिज तक — संख्या सिद्धांत के अद्वितीय भारतीय गणितज्ञ।</p>
+            </div>
+            <div class="pt-2.5 border-t border-line flex items-center justify-between text-xs">
+              <span class="font-mono font-bold text-teal">1992 · 73वाँ-74वाँ संशोधन</span>
+              <a href="#atlas-series" class="font-bold text-saffron hover:underline">पढ़ें →</a>
+            </div>
+          </div>
+
+          <!-- Interactive Mini Quiz -->
+          <div class="flex-1 rounded-sm bg-ink text-surface border border-ink p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-saffron-soft uppercase">त्वरित क्विज़ · <span id="quiz-counter">1/3</span></span>
+              <span class="w-7 h-7 rounded-sm bg-surface/10 text-saffron-soft flex items-center justify-center">
+                <span class="material-symbols-outlined text-base">quiz</span>
+              </span>
+            </div>
+            <p id="quiz-question" class="text-sm font-bold leading-snug text-balance">
+              1761 में सूरजमल ने कौन-सा क़िला जीता था?
+            </p>
+            <div id="quiz-options" class="grid grid-cols-2 gap-2.5">
+              <button type="button" data-ans="true" class="atlas-quiz px-3 py-2 rounded-sm bg-surface/15 text-surface border border-surface/15 text-xs font-semibold hover:bg-surface/25 transition-colors">आगरा क़िला</button>
+              <button type="button" data-ans="false" class="atlas-quiz px-3 py-2 rounded-sm bg-surface/15 text-surface border border-surface/15 text-xs font-semibold hover:bg-surface/25 transition-colors">लाल क़िला</button>
+            </div>
+            <div class="flex items-center justify-between gap-2 min-h-4">
+              <p id="atlas-quiz-msg" class="text-xs text-saffron-soft hidden"></p>
+              <button type="button" id="next-quiz-btn" class="text-xs font-bold text-saffron-soft underline ml-auto hidden">अगला →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive Era & Timeline Scrubber -->
+      <section id="atlas-timeline" class="rounded-sm bg-surface border border-line p-5 flex flex-col gap-4">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-mono text-xs font-bold text-teal uppercase">1500000 ई.पू. — 2025 ई.</span>
+            <h2 class="text-base font-extrabold text-ink">कालखंड चुनें और कहानियाँ छानें</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-era="all" class="era-tab px-3.5 py-1.5 rounded-sm bg-ink text-surface text-xs font-bold transition-colors">सभी (984)</button>
+            <button type="button" data-era="ancient" class="era-tab px-3.5 py-1.5 rounded-sm bg-sand text-ink text-xs font-semibold hover:bg-saffron-soft transition-colors">प्राचीन · आरंभ–699 ई. (182)</button>
+            <button type="button" data-era="medieval" class="era-tab px-3.5 py-1.5 rounded-sm bg-sand text-ink text-xs font-semibold hover:bg-saffron-soft transition-colors">मध्यकाल · 700–1756 ई. (331)</button>
+            <button type="button" data-era="modern" class="era-tab px-3.5 py-1.5 rounded-sm bg-sand text-ink text-xs font-semibold hover:bg-saffron-soft transition-colors">आधुनिक · 1757–आज (471)</button>
+          </div>
+        </div>
+
+        <!-- Historical Milestones Strip -->
+        <div class="pt-3 border-t border-line grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs">
+          <button type="button" data-era-jump="ancient" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-saffron block">3300 ई.पू.</span>
+            <span class="font-semibold text-ink">सिंधु घाटी नगर</span>
+          </button>
+          <button type="button" data-era-jump="ancient" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-saffron block">268 ई.पू.</span>
+            <span class="font-semibold text-ink">सम्राट अशोक</span>
+          </button>
+          <button type="button" data-era-jump="medieval" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-saffron block">1556 ई.</span>
+            <span class="font-semibold text-ink">अकबर का शासन</span>
+          </button>
+          <button type="button" data-era-jump="modern" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-teal block">1761 ई.</span>
+            <span class="font-semibold text-ink">महाराजा सूरजमल</span>
+          </button>
+          <button type="button" data-era-jump="modern" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-teal block">1857 ई.</span>
+            <span class="font-semibold text-ink">प्रथम स्वतंत्रता संग्राम</span>
+          </button>
+          <button type="button" data-era-jump="modern" class="era-jump text-left px-3 py-2 rounded-sm bg-ground border border-line hover:border-saffron transition-colors">
+            <span class="font-mono text-[11px] font-bold text-teal block">1956 ई.</span>
+            <span class="font-semibold text-ink">एम्स की स्थापना</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 3: 4 Full-Bleed Square Poster Cards (Netflix/YouTube Poster Style) -->
+      <section id="atlas-series" class="flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-extrabold text-ink">प्रमुख शृंखलाएँ और नए लेख</h2>
+          <span class="font-mono text-xs text-muted">26 शृंखलाएँ · 984 लेख</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Square Poster 1 -->
+          <article data-era-card="ancient" class="era-card aspect-square rounded-sm overflow-hidden border border-line bg-ink relative flex flex-col justify-between p-4 group">
+            <img src="../../images/thumb_indus.jpg" alt="सभ्यता की शुरुआत — सिंधु घाटी" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/15"></div>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-sm bg-saffron text-surface font-mono text-[11px] font-bold">24 भाग</span>
+              <span class="w-7 h-7 rounded-sm bg-surface/90 text-ink flex items-center justify-center">
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+              </span>
+            </div>
+            <div class="relative z-10 flex flex-col gap-1">
+              <span class="font-mono text-[11px] text-saffron-soft font-bold">प्राचीन भारत · शृंखला</span>
+              <h3 class="text-base font-extrabold text-surface leading-snug">सभ्यता की शुरुआत</h3>
+              <p class="text-xs text-sand/85 line-clamp-2">भीमबेटका से मेहरगढ़ और सिंधु घाटी के नगरों तक।</p>
+            </div>
+          </article>
+
+          <!-- Square Poster 2 -->
+          <article data-era-card="ancient" class="era-card aspect-square rounded-sm overflow-hidden border border-line bg-ink relative flex flex-col justify-between p-4 group">
+            <img src="../../images/thumb_ashoka.jpg" alt="मौर्य साम्राज्य की कहानी" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/15"></div>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-sm bg-saffron text-surface font-mono text-[11px] font-bold">24 भाग</span>
+              <span class="w-7 h-7 rounded-sm bg-surface/90 text-ink flex items-center justify-center">
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+              </span>
+            </div>
+            <div class="relative z-10 flex flex-col gap-1">
+              <span class="font-mono text-[11px] text-saffron-soft font-bold">प्राचीन भारत · शृंखला</span>
+              <h3 class="text-base font-extrabold text-surface leading-snug">मौर्य साम्राज्य की कहानी</h3>
+              <p class="text-xs text-sand/85 line-clamp-2">चंद्रगुप्त, चाणक्य और सम्राट अशोक के शिलालेख।</p>
+            </div>
+          </article>
+
+          <!-- Square Poster 3 -->
+          <article data-era-card="medieval" class="era-card aspect-square rounded-sm overflow-hidden border border-line bg-ink relative flex flex-col justify-between p-4 group">
+            <img src="../../images/akbar_court.jpg" alt="अकबर — शासन और नीतियाँ" class="absolute inset-0 w-full h-full object-cover scale-125 group-hover:scale-[1.32] transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/15"></div>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-sm bg-surface/90 text-ink font-mono text-[11px] font-bold">6 मिनट</span>
+              <span class="font-mono text-[11px] text-surface font-bold bg-ink/60 px-2 py-0.5 rounded-sm">1556–1605 ई.</span>
+            </div>
+            <div class="relative z-10 flex flex-col gap-1">
+              <span class="font-mono text-[11px] text-saffron-soft font-bold">मध्यकाल · लेख</span>
+              <h3 class="text-base font-extrabold text-surface leading-snug">अकबर — शासन और नीतियाँ</h3>
+              <p class="text-xs text-sand/85 line-clamp-2">पानीपत से सुलह-ए-कुल और मुगल दरबार की कहानी।</p>
+            </div>
+          </article>
+
+          <!-- Square Poster 4 -->
+          <article data-era-card="modern" class="era-card aspect-square rounded-sm overflow-hidden border border-line bg-ink relative flex flex-col justify-between p-4 group">
+            <img src="../../images/thumb_modern_india.jpg" alt="एम्स 1956" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/15"></div>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-sm bg-surface/90 text-ink font-mono text-[11px] font-bold">5 मिनट</span>
+              <span class="font-mono text-[11px] text-surface font-bold bg-ink/60 px-2 py-0.5 rounded-sm">1956 ई.</span>
+            </div>
+            <div class="relative z-10 flex flex-col gap-1">
+              <span class="font-mono text-[11px] text-saffron-soft font-bold">आधुनिक भारत · लेख</span>
+              <h3 class="text-base font-extrabold text-surface leading-snug">एम्स — अमृत कौर का सपना</h3>
+              <p class="text-xs text-sand/85 line-clamp-2">आज़ाद भारत में आधुनिक चिकित्सा संस्थान की नींव।</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: YouTube-Style Documentary & Video Gallery -->
+      <section id="atlas-videos" class="flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-extrabold text-ink">वीडियो व डॉक्यूमेंट्री</h2>
+          <span class="font-mono text-xs text-saffron font-bold">41+ घंटे · HD प्लेलिस्ट</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+          <!-- Featured Documentary Card -->
+          <article class="lg:col-span-5 rounded-sm overflow-hidden border border-line bg-ink relative min-h-[260px] flex flex-col justify-between p-6 group">
+            <img src="../../images/indian_history_cinematic.jpg" alt="देखकर समझें इतिहास" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/20"></div>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-sm bg-teal text-surface text-xs font-bold">फीचर्ड प्लेलिस्ट</span>
+              <span class="font-mono text-xs text-surface font-semibold">26 शृंखलाएँ</span>
+            </div>
+            <div class="relative z-10 flex flex-col gap-2">
+              <h3 class="text-xl font-extrabold text-surface leading-snug text-balance">
+                देखकर समझें इतिहास — सिनेमाई कहानियाँ और मानचित्र
+              </h3>
+              <a href="#atlas-books" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-sm bg-surface text-ink text-xs font-bold hover:bg-saffron hover:text-surface transition-colors self-start">
+                <span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">smart_display</span>
+                प्लेलिस्ट खोलें →
+              </a>
+            </div>
+          </article>
+
+          <!-- 3 Square Video Episode Cards -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <article class="era-card aspect-square rounded-sm bg-surface border border-line overflow-hidden flex flex-col justify-between group hover:border-saffron transition-colors" data-era-card="modern">
+              <div class="h-[52%] overflow-hidden bg-sand relative">
+                <img src="../../images/bharat_heritage_sandstone.jpg" alt="1857 — मेरठ से दिल्ली" class="w-full h-full object-cover scale-125 group-hover:scale-[1.32] transition-transform duration-500" />
+                <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-sm bg-ink/85 text-surface font-mono text-[10px] font-bold">8:40</span>
+              </div>
+              <div class="p-3.5 flex-1 flex flex-col justify-between gap-1">
+                <div>
+                  <span class="font-mono text-[11px] font-bold text-saffron">आधुनिक · एपिसोड 14</span>
+                  <h3 class="text-sm font-extrabold text-ink leading-snug mt-0.5">1857 — मेरठ से दिल्ली</h3>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-muted pt-1 border-t border-line">
+                  <span>सिपाही विद्रोह</span>
+                  <span class="font-bold text-saffron">देखें →</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="era-card aspect-square rounded-sm bg-surface border border-line overflow-hidden flex flex-col justify-between group hover:border-saffron transition-colors" data-era-card="ancient">
+              <div class="h-[52%] overflow-hidden bg-sand relative">
+                <img src="../../images/thumb_indus.jpg" alt="हड़प्पा व मोहनजोदड़ो के नगर" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-sm bg-ink/85 text-surface font-mono text-[10px] font-bold">7:12</span>
+              </div>
+              <div class="p-3.5 flex-1 flex flex-col justify-between gap-1">
+                <div>
+                  <span class="font-mono text-[11px] font-bold text-saffron">प्राचीन · एपिसोड 05</span>
+                  <h3 class="text-sm font-extrabold text-ink leading-snug mt-0.5">हड़प्पा व मोहनजोदड़ो के नगर</h3>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-muted pt-1 border-t border-line">
+                  <span>जल-निकासी व व्यापार</span>
+                  <span class="font-bold text-saffron">देखें →</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="era-card aspect-square rounded-sm bg-surface border border-line overflow-hidden flex flex-col justify-between group hover:border-saffron transition-colors" data-era-card="ancient">
+              <div class="h-[52%] overflow-hidden bg-sand relative">
+                <img src="../../images/thumb_ashoka.jpg" alt="सम्राट अशोक के शिलालेख" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-sm bg-ink/85 text-surface font-mono text-[10px] font-bold">9:05</span>
+              </div>
+              <div class="p-3.5 flex-1 flex flex-col justify-between gap-1">
+                <div>
+                  <span class="font-mono text-[11px] font-bold text-saffron">प्राचीन · एपिसोड 19</span>
+                  <h3 class="text-sm font-extrabold text-ink leading-snug mt-0.5">सम्राट अशोक के शिलालेख</h3>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-muted pt-1 border-t border-line">
+                  <span>ब्राह्मी लिपि व धम्म</span>
+                  <span class="font-bold text-saffron">देखें →</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4B: Key Historical Figures (4 Crisp Square-Cornered Cards) -->
+      <section class="flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-extrabold text-ink">प्रमुख ऐतिहासिक व्यक्तित्व</h2>
+          <span class="font-mono text-xs text-muted">जीवनियाँ व योगदान</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article data-era-card="ancient" class="era-card rounded-sm bg-surface border border-line p-4 flex flex-col justify-between gap-3 hover:border-saffron transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-teal">476–550 ई.</span>
+              <span class="px-2 py-0.5 rounded-sm bg-teal-soft text-teal text-[11px] font-bold">गणित व खगोल</span>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-ink">आर्यभट्ट</h3>
+              <p class="text-xs text-muted mt-1 text-pretty">शून्य, दशमलव प्रणाली और पृथ्वी के घूर्णन की सटीक गणना।</p>
+            </div>
+            <a href="#atlas-series" class="text-xs font-bold text-saffron hover:underline">जीवनी पढ़ें →</a>
+          </article>
+
+          <article data-era-card="medieval" class="era-card rounded-sm bg-surface border border-line p-4 flex flex-col justify-between gap-3 hover:border-saffron transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-saffron">1630–1680 ई.</span>
+              <span class="px-2 py-0.5 rounded-sm bg-saffron-soft text-saffron text-[11px] font-bold">स्वराज्य</span>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-ink">छत्रपति शिवाजी महाराज</h3>
+              <p class="text-xs text-muted mt-1 text-pretty">मराठा नौसेना, दुर्ग रणनीति और अष्टप्रधान प्रशासन की नींव।</p>
+            </div>
+            <a href="#atlas-series" class="text-xs font-bold text-saffron hover:underline">जीवनी पढ़ें →</a>
+          </article>
+
+          <article data-era-card="modern" class="era-card rounded-sm bg-surface border border-line p-4 flex flex-col justify-between gap-3 hover:border-saffron transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-saffron">1828–1858 ई.</span>
+              <span class="px-2 py-0.5 rounded-sm bg-saffron-soft text-saffron text-[11px] font-bold">1857 की क्रांति</span>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-ink">रानी लक्ष्मीबाई</h3>
+              <p class="text-xs text-muted mt-1 text-pretty">झाँसी से ग्वालियर तक स्वाधीनता संग्राम का अदम्य नेतृत्व।</p>
+            </div>
+            <a href="#atlas-series" class="text-xs font-bold text-saffron hover:underline">जीवनी पढ़ें →</a>
+          </article>
+
+          <article data-era-card="modern" class="era-card rounded-sm bg-surface border border-line p-4 flex flex-col justify-between gap-3 hover:border-saffron transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-teal">1891–1956 ई.</span>
+              <span class="px-2 py-0.5 rounded-sm bg-teal-soft text-teal text-[11px] font-bold">संविधान</span>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-ink">डॉ. भीमराव अंबेडकर</h3>
+              <p class="text-xs text-muted mt-1 text-pretty">भारतीय संविधान के प्रमुख शिल्पी और सामाजिक न्याय के पुरोधा।</p>
+            </div>
+            <a href="#atlas-series" class="text-xs font-bold text-saffron hover:underline">जीवनी पढ़ें →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 5: Did You Know + Free E-Books + Historical Atlas -->
+      <section id="atlas-books" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <!-- Did You Know (Square-feeling Heritage Card) -->
+        <div class="lg:col-span-3 rounded-sm bg-teal-soft border border-line p-5 flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-teal uppercase">क्या आप जानते हैं?</span>
+            <span class="material-symbols-outlined text-lg text-teal">music_note</span>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-ink">तानसेन समारोह</h3>
+            <p class="text-xs text-muted mt-1.5 text-balance">हर दिसंबर ग्वालियर के बेहट में तानसेन की समाधि पर शास्त्रीय संगीत का विश्व-प्रसिद्ध उत्सव होता है।</p>
+          </div>
+          <span class="font-mono text-[11px] font-bold text-teal">संस्कृति · मध्य प्रदेश</span>
+        </div>
+
+        <!-- Free E-Books -->
+        <div class="lg:col-span-6 rounded-sm bg-surface border border-line p-5 flex flex-col justify-between gap-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-extrabold text-ink">निःशुल्क इतिहास पुस्तकें (PDF / EPUB)</h2>
+            <span class="font-mono text-xs font-bold text-saffron">100% मुफ़्त</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-3.5 rounded-sm bg-ground border border-line border-l-4 border-l-saffron flex flex-col justify-between gap-2">
+              <span class="font-mono text-[11px] text-muted">142 पृष्ठ · PDF</span>
+              <h3 class="text-sm font-extrabold text-ink">सिंधु से गुप्त काल</h3>
+              <a href="#top" class="text-xs font-bold text-saffron hover:underline">पढ़ें →</a>
+            </div>
+            <div class="p-3.5 rounded-sm bg-ground border border-line border-l-4 border-l-teal flex flex-col justify-between gap-2">
+              <span class="font-mono text-[11px] text-muted">196 पृष्ठ · PDF</span>
+              <h3 class="text-sm font-extrabold text-ink">सल्तनत व मुगल</h3>
+              <a href="#top" class="text-xs font-bold text-saffron hover:underline">पढ़ें →</a>
+            </div>
+            <div class="p-3.5 rounded-sm bg-ground border border-line border-l-4 border-l-ink flex flex-col justify-between gap-2">
+              <span class="font-mono text-[11px] text-muted">220 पृष्ठ · EPUB</span>
+              <h3 class="text-sm font-extrabold text-ink">आधुनिक भारत</h3>
+              <a href="#top" class="text-xs font-bold text-saffron hover:underline">पढ़ें →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Historical Atlas -->
+        <div class="lg:col-span-3 rounded-sm bg-saffron-soft border border-line p-5 flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-saffron uppercase">मानचित्र एटलस</span>
+            <span class="material-symbols-outlined text-lg text-saffron">public</span>
+          </div>
+          <div>
+            <h3 class="text-base font-extrabold text-ink">बदलते साम्राज्य व सीमाएँ</h3>
+            <p class="text-xs text-muted mt-1 text-balance">मौर्य, गुप्त, चोल, मराठा और 1947 के मानचित्र एक समयरेखा पर।</p>
+          </div>
+          <a href="#atlas-timeline" class="inline-flex items-center justify-center px-3.5 py-2 rounded-sm bg-ink text-surface text-xs font-bold hover:bg-saffron transition-colors self-start">
+            मानचित्र खोलें →
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 6: Open Source Community Banner -->
+      <section id="atlas-community" class="rounded-sm bg-ink text-surface p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span class="font-mono text-xs text-saffron-soft uppercase font-bold">ओपन सोर्स · CC BY-SA 4.0 · 1,240+ प्राथमिक स्रोत</span>
+          <h2 class="text-2xl font-extrabold leading-tight text-balance">
+            इतिहास सबका है — आप भी लेख सुधारें या नया विषय जोड़ें
+          </h2>
+          <p class="text-xs text-sand/85 text-pretty">
+            AMGR Foundation की यह पहल हर पाठक के लिए मुफ़्त है। प्रत्येक लेख पुरातत्व और प्रामाणिक संदर्भों के साथ लिखा जाता है।
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="#top" class="px-5 py-2.5 rounded-sm bg-saffron text-surface text-xs font-bold hover:bg-surface hover:text-ink transition-colors">
+            GitHub पर योगदान करें
+          </a>
+          <a href="#atlas-timeline" class="px-5 py-2.5 rounded-sm bg-surface/15 text-surface text-xs font-bold hover:bg-surface/25 transition-colors">
+            स्रोत व नियम पढ़ें
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line bg-surface mt-4">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-sm bg-saffron text-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            </span>
+            <span class="text-base font-extrabold text-ink">कौन कब (Kaun Kab)</span>
+          </div>
+          <p class="text-xs text-muted leading-relaxed max-w-sm">
+            AMGR Foundation की ओपन-सोर्स पहल — सरल हिंदी में भारत का संपूर्ण इतिहास, समयरेखा, वीडियो और क्विज़।
+          </p>
+          <span class="font-mono text-[11px] text-muted">लाइसेंस: CC BY-SA 4.0 · सर्वाधिकार मुक्त</span>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2 text-xs">
+          <span class="font-bold text-ink">इतिहास</span>
+          <a href="#atlas-timeline" class="text-muted hover:text-saffron">प्राचीन भारत</a>
+          <a href="#atlas-timeline" class="text-muted hover:text-saffron">मध्यकाल</a>
+          <a href="#atlas-timeline" class="text-muted hover:text-saffron">आधुनिक भारत</a>
+          <a href="#top" class="text-muted hover:text-saffron">आज का दिन</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2 text-xs">
+          <span class="font-bold text-ink">मीडिया</span>
+          <a href="#atlas-videos" class="text-muted hover:text-saffron">डॉक्यूमेंट्री वीडियो</a>
+          <a href="#atlas-series" class="text-muted hover:text-saffron">26 शृंखलाएँ</a>
+          <a href="#atlas-books" class="text-muted hover:text-saffron">निःशुल्क पुस्तकें</a>
+          <a href="#atlas-books" class="text-muted hover:text-saffron">मानचित्र एटलस</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2 text-xs">
+          <span class="font-bold text-ink">परियोजना</span>
+          <a href="#atlas-community" class="text-muted hover:text-saffron">GitHub रिपॉज़िटरी</a>
+          <a href="#atlas-community" class="text-muted hover:text-saffron">लेखक व संपादक बनें</a>
+          <a href="#atlas-community" class="text-muted hover:text-saffron">स्रोत व संदर्भ नीति</a>
+          <a href="#top" class="text-muted hover:text-saffron">शीर्ष पर जाएँ ↑</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var playBtn = document.getElementById('hero-play-btn');
+      var playNote = document.getElementById('hero-play-note');
+      if (playBtn && playNote) {
+        playBtn.addEventListener('click', function () {
+          playNote.classList.toggle('hidden');
+        });
+      }
+
+      // Era Filter Tabs & Milestone Jumps
+      var tabs = document.querySelectorAll('.era-tab');
+      var cards = document.querySelectorAll('.era-card');
+      function applyEra(era) {
+        tabs.forEach(function (t) {
+          if (t.getAttribute('data-era') === era) {
+            t.className = 'era-tab px-3.5 py-1.5 rounded-sm bg-ink text-surface text-xs font-bold transition-colors';
+          } else {
+            t.className = 'era-tab px-3.5 py-1.5 rounded-sm bg-sand text-ink text-xs font-semibold hover:bg-saffron-soft transition-colors';
+          }
+        });
+        cards.forEach(function (c) {
+          if (era === 'all' || c.getAttribute('data-era-card') === era) {
+            c.classList.remove('opacity-35');
+          } else {
+            c.classList.add('opacity-35');
+          }
+        });
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          applyEra(tab.getAttribute('data-era'));
+        });
+      });
+      document.querySelectorAll('.era-jump').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyEra(btn.getAttribute('data-era-jump'));
+        });
+      });
+
+      // Live Search Filter
+      var searchInput = document.getElementById('atlas-search');
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          var q = searchInput.value.trim().toLowerCase();
+          cards.forEach(function (c) {
+            if (!q || c.textContent.toLowerCase().indexOf(q) !== -1) {
+              c.classList.remove('opacity-35');
+            } else {
+              c.classList.add('opacity-35');
+            }
+          });
+        });
+      }
+
+      // Multi-Question Quiz
+      var questions = [
+        {
+          q: '1761 में सूरजमल ने कौन-सा क़िला जीता था?',
+          opts: [
+            { text: 'आगरा क़िला', ans: true },
+            { text: 'लाल क़िला', ans: false }
+          ],
+          ok: 'सही! 1761 में आगरा का क़िला जीता था।',
+          no: 'सही उत्तर: आगरा क़िला।'
+        },
+        {
+          q: 'श्रीनिवास रामानुजन का जन्म किस वर्ष हुआ था?',
+          opts: [
+            { text: '1887 ई.', ans: true },
+            { text: '1905 ई.', ans: false }
+          ],
+          ok: 'सही! 22 दिसंबर 1887 को ईरोड में जन्म हुआ।',
+          no: 'सही उत्तर: 1887 ई.'
+        },
+        {
+          q: 'तानसेन समारोह किस शहर में आयोजित होता है?',
+          opts: [
+            { text: 'ग्वालियर', ans: true },
+            { text: 'उज्जैन', ans: false }
+          ],
+          ok: 'सही! हर दिसंबर ग्वालियर में होता है।',
+          no: 'सही उत्तर: ग्वालियर।'
+        }
+      ];
+
+      var idx = 0;
+      var qEl = document.getElementById('quiz-question');
+      var optsEl = document.getElementById('quiz-options');
+      var msgEl = document.getElementById('atlas-quiz-msg');
+      var nextBtn = document.getElementById('next-quiz-btn');
+      var counterEl = document.getElementById('quiz-counter');
+
+      function renderQuiz() {
+        var item = questions[idx];
+        counterEl.textContent = (idx + 1) + '/' + questions.length;
+        qEl.textContent = item.q;
+        msgEl.classList.add('hidden');
+        nextBtn.classList.add('hidden');
+        optsEl.innerHTML = '';
+        item.opts.forEach(function (o) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'atlas-quiz px-3 py-2 rounded-sm bg-surface/15 text-surface border border-surface/15 text-xs font-semibold hover:bg-surface/25 transition-colors';
+          btn.textContent = o.text;
+          btn.addEventListener('click', function () {
+            Array.prototype.forEach.call(optsEl.children, function (b) {
+              b.className = 'atlas-quiz px-3 py-2 rounded-sm bg-surface/10 text-surface/70 border border-surface/10 text-xs font-semibold';
+            });
+            btn.className = o.ans
+              ? 'atlas-quiz px-3 py-2 rounded-sm bg-teal text-surface border border-teal text-xs font-bold'
+              : 'atlas-quiz px-3 py-2 rounded-sm bg-saffron text-surface border border-saffron text-xs font-bold';
+            msgEl.classList.remove('hidden');
+            msgEl.textContent = o.ans ? item.ok : item.no;
+            nextBtn.classList.remove('hidden');
+          });
+          optsEl.appendChild(btn);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          idx = (idx + 1) % questions.length;
+          renderQuiz();
+        });
+      }
+      renderQuiz();
+    })();
+  </script>
+</body>
+</html>

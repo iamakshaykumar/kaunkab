@@ -1,20 +1,9 @@
 ---
-import { langFromUrl, localize, pick, ui } from '../i18n';
-const lang = langFromUrl(Astro.url);
-const t = ui(lang);
-const s = pick(lang);
-const L = (p: string) => localize(p, lang);
+import { langFromUrl, ui } from '../i18n';
+const t = ui(langFromUrl(Astro.url));
 ---
 <section class="dyk" data-did-you-know aria-live="polite">
-  <div class="head">
-    <span class="icon" aria-hidden="true">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-    </span>
-    <div>
-      <p class="kicker">{t.didYouKnow}</p>
-      <p class="sub">{s("रोज़ एक नया तथ्य", "A new fact every day")}</p>
-    </div>
-  </div>
+  <h3>{t.didYouKnow}</h3>
   <div data-body class="body"><div class="skeleton"></div></div>
 </section>
 
@@ -35,7 +24,7 @@ const L = (p: string) => localize(p, lang);
       const facts: Fact[] = await (await fetch(`${P}/data/jaankari.json`)).json();
       const f = pickDaily(facts, new Date());
       body.innerHTML = f
-        ? `<blockquote class="fact">${esc(f.text)}</blockquote><a class="more" href="${P}/lekh/${esc(f.slug)}/">${S('पढ़ें', 'Read')}: ${esc(f.title)} →</a>`
+        ? `<p class="fact">${esc(f.text)}</p><a class="more" href="${P}/lekh/${esc(f.slug)}/">${esc(f.title)} →</a>`
         : `<p class="empty">${S('जल्द ही नए तथ्य आएँगे।', 'New facts coming soon.')}</p>`;
     } catch {
       body.innerHTML = `<p class="empty">${S('अभी जानकारी लोड नहीं हो सकी।', 'Could not load right now.')}</p>`;
@@ -53,24 +42,19 @@ const L = (p: string) => localize(p, lang);
 </script>
 
 <style>
-  .dyk {
-    position: relative; overflow: hidden; border-radius: var(--radius); padding: 1.5rem;
-    display: flex; flex-direction: column; gap: 1.1rem; color: var(--on-ink);
-    background:
-      radial-gradient(500px 220px at 100% 0%, color-mix(in srgb, var(--madhyakaal) 45%, transparent), transparent 70%),
-      var(--ink);
-    box-shadow: var(--shadow);
+  .dyk { padding: 1.1rem 1.25rem 1rem; background: var(--accent-soft); border: 2px solid var(--accent); border-radius: var(--radius); animation: glow 1.6s ease-in-out infinite; }
+  h3 {
+    display: inline-block; margin: 0 0 .7rem; padding: .2rem .75rem; font-family: var(--font-ui); font-size: var(--t-md); font-weight: 700; line-height: 1.6;
+    color: var(--on-accent); background: var(--accent); border-radius: var(--radius-sm); animation: blink 1.6s ease-in-out infinite;
   }
-  .head { display: flex; align-items: center; gap: .85rem; }
-  .icon { width: 46px; height: 46px; border-radius: 0; display: grid; place-items: center; background: rgba(255,255,255,.1); color: #5eead4; flex: none; }
-  .kicker { margin: 0; color: #5eead4; }
-  .sub { margin: 0; opacity: .65; font-size: .95rem; }
-  .skeleton { height: 120px; border-radius: var(--radius-sm); background: rgba(255,255,255,.06); }
-  .body :global(.fact) {
-    margin: 0; font-family: var(--font-display); font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.75;
-    border-left: 3px solid #5eead4; padding-left: 1rem;
-  }
-  .body :global(.more) { display: inline-block; margin-top: 1rem; color: #fff; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.4); }
-  .body :global(.more:hover) { border-color: #fff; }
-  .body :global(.empty) { opacity: .7; margin: 0; }
+  /* the label and the frame blink; the fact itself stays still so it can be read. Hover or focus pauses it. */
+  @keyframes blink { 0%, 55%, 100% { opacity: 1; } 78% { opacity: .2; } }
+  @keyframes glow { 0%, 55%, 100% { box-shadow: 0 0 0 0 transparent; } 78% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 35%, transparent); } }
+  .dyk:hover, .dyk:hover h3, .dyk:focus-within, .dyk:focus-within h3 { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .dyk, h3 { animation: none; } }
+  .skeleton { height: 110px; background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: var(--radius-sm); }
+  .body :global(.fact) { margin: 0; font-family: var(--font-display); font-size: var(--t-lg); line-height: 1.6; }
+  .body :global(.more) { display: inline-block; margin-top: .5rem; padding-block: .35rem; font-size: var(--t-sm); font-weight: 600; line-height: 1.5; text-decoration: none; }
+  .body :global(.more:hover) { text-decoration: underline; }
+  .body :global(.empty) { margin: 0; color: var(--muted); }
 </style>

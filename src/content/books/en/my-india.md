@@ -6,7 +6,7 @@ authorEn: "Jim Corbett"
 year: 1952
 published: 2026-11-30
 note: "This is not a word-for-word copy of the original book. Kaun Kab has retold the story of every chapter in its own words; short quotations are from the original book. All pictures are from Wikimedia Commons under free licences."
-order: 1
+order: 10
 saar: "The memories of Jim Corbett, hunter of man-eating tigers: stories of the poor, honest and brave people of the Kumaon hills and of Mokameh Ghat on the Ganges, among whom he spent seventy years."
 description: "All 12 chapters of Jim Corbett's My India (1952), retold in simple English: true stories of the people of Kumaon, Naini Tal and Mokameh Ghat, with pictures."
 image:
@@ -29,4 +29,4 @@ Edward James "Jim" Corbett was born in Naini Tal in 1875. He shot a number of ma
 
 ## About this edition
 
-We have retold every chapter of the book here in our own words, so that the whole story, its people and its places come through in simple language. It is not a word-for-word copy; in places short quotations from Corbett are given. Each chapter comes with real pictures of the period, the places and the animals the story mentions. Start with any chapter from the list below, or read in order from the introduction.
+We have retold every chapter of the book here in our own words, so that the whole story, its people and its places come through in simple language. It is not a word-for-word copy; in places short quotations from Corbett are given. Each chapter comes with real pictures of the period, the places and the animals the story mentions. Start with any chapter from the contents list, or read in order from the introduction.

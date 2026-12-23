@@ -1,81 +1,51 @@
 ---
 /**
- * The article's video lesson. Only the poster is on the page; the YouTube player
- * (youtube-nocookie) is put in when the reader presses play.
+ * Play button laid over the article's banner picture (its nearest [data-media] parent).
+ * The YouTube player (youtube-nocookie) replaces the picture when the reader presses play.
  */
-import { langFromUrl, localize, pick } from '../i18n';
+import { langFromUrl, pick } from '../i18n';
 
 interface Props {
   id: string;
   title: string;
   /** length in seconds, when known */
   sec?: number;
-  /** poster image; YouTube's own thumbnail if not given */
-  poster?: string;
 }
-const { id, title, sec, poster } = Astro.props;
-const lang = langFromUrl(Astro.url);
-const s = pick(lang);
-const L = (p: string) => localize(p, lang);
+const { id, title, sec } = Astro.props;
+const s = pick(langFromUrl(Astro.url));
 const len = sec ? `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}` : '';
 ---
-<figure class="avid" data-avid={id} data-title={s(`वीडियो: ${title}`, `Video: ${title}`)} data-pagefind-ignore>
-  <div class="avid-box">
-    <img class="avid-poster" src={poster ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" width="1280" height="720" loading="lazy" decoding="async" />
-    <button type="button" class="avid-play" data-avid-play aria-label={s(`वीडियो चलाएँ: ${title}`, `Play video: ${title}`)}>
-      <span class="avid-gem" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
-      </span>
-      <span class="avid-lbl">{s('वीडियो देखें', 'Watch the video')}{len && <span class="avid-len"> · {len}</span>}</span>
-    </button>
-  </div>
-  <figcaption>
-    {s('यह वीडियो इसी लेख से बना है (हिंदी में)।', 'This video was made from this article (narration in Hindi).')}
-    <a href={L(`/dekho/#v=${id}`)}>{s('वीडियो कक्ष में आगे देखें →', 'Keep watching in the video hall →')}</a>
-    · <a href={`https://youtu.be/${id}`} rel="noopener">YouTube</a>
-  </figcaption>
-</figure>
+<button type="button" class="avid" data-avid={id} data-title={s(`वीडियो: ${title}`, `Video: ${title}`)} aria-label={`${s(`वीडियो चलाएँ: ${title}`, `Play video: ${title}`)}${len ? ` (${len})` : ''}`} data-pagefind-ignore>
+  <span class="lbl" aria-hidden="true">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+    {s('वीडियो देखें', 'Watch the video')}
+    {len && <span class="len">{len}</span>}
+  </span>
+</button>
 
 <script>
-  document.querySelectorAll<HTMLElement>('[data-avid]').forEach((fig) => {
-    const btn = fig.querySelector<HTMLButtonElement>('[data-avid-play]')!;
-    const poster = fig.querySelector<HTMLImageElement>('.avid-poster')!;
-    poster.addEventListener('error', () => {
-      const yt = `https://i.ytimg.com/vi/${fig.dataset.avid}/hqdefault.jpg`;
-      if (poster.src !== yt) poster.src = yt;
-    });
+  document.querySelectorAll<HTMLButtonElement>('[data-avid]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${fig.dataset.avid}?autoplay=1&rel=0&playsinline=1&iv_load_policy=3&hl=${document.documentElement.lang === 'en' ? 'en' : 'hi'}`;
-      f.title = fig.dataset.title || '';
+      f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.avid}?autoplay=1&rel=0&playsinline=1&iv_load_policy=3&hl=${document.documentElement.lang === 'en' ? 'en' : 'hi'}`;
+      f.title = btn.dataset.title || '';
       f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       f.referrerPolicy = 'strict-origin-when-cross-origin';
       f.allowFullscreen = true;
-      fig.querySelector('.avid-box')!.replaceChildren(f);
+      f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;background:#000';
+      btn.closest('[data-media]')!.replaceChildren(f);
       f.focus();
     });
   });
 </script>
 
 <style>
-  .avid { margin: 0 0 2.5rem; }
-  .avid-box { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); background: #000; }
-  .avid-box :global(iframe), .avid-poster { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .avid-poster { object-fit: cover; filter: brightness(.72); transition: filter .3s, transform .6s var(--ease-out, ease); }
-  .avid-play {
-    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem;
-    width: 100%; border: 0; background: linear-gradient(0deg, rgba(0, 0, 0, .55), transparent 60%); color: #fff; font: inherit; cursor: pointer;
+  .avid { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: var(--s-4); border: 0; background: none; font: inherit; cursor: pointer; }
+  .lbl {
+    display: inline-flex; align-items: center; gap: var(--s-2); min-height: 48px; padding: 0 var(--s-4) 0 var(--s-3);
+    border-radius: var(--radius-sm); background: var(--accent); color: var(--on-accent); font-weight: 600; transition: background .15s;
   }
-  .avid-gem {
-    display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; padding-left: 4px;
-    background: var(--accent); box-shadow: 0 0 0 8px rgba(255, 255, 255, .16), var(--shadow-lg); transition: transform .2s;
-  }
-  .avid-lbl { font-weight: 700; font-size: 1.05rem; text-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
-  .avid-len { font-weight: 500; opacity: .85; font-variant-numeric: tabular-nums; }
-  .avid-play:hover .avid-gem { transform: scale(1.07); }
-  .avid-box:hover .avid-poster { filter: brightness(.82); transform: scale(1.02); }
-  .avid-play:focus-visible { outline: 3px solid var(--gold); outline-offset: -6px; }
-  .avid figcaption { font-size: .9rem; color: var(--muted); margin-top: .6rem; }
-  .avid figcaption a { color: var(--accent); font-weight: 600; }
-  @media (max-width: 600px) { .avid-gem { width: 60px; height: 60px; } }
+  .avid:hover .lbl { background: color-mix(in srgb, var(--accent) 86%, #000); }
+  .len { padding-left: var(--s-3); margin-left: var(--s-1); border-left: 1px solid color-mix(in srgb, currentColor 40%, transparent); font-weight: 400; font-variant-numeric: tabular-nums; }
+  .avid:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; border-radius: var(--radius); }
 </style>

@@ -11,11 +11,11 @@ const repo = 'https://github.com/iamakshaykumar/kaunkab';
 const pageDesc = s("कौन कब में गलती सुधारें या नया लेख जोड़ें — GitHub के ज़रिए।", "Fix a mistake or add a new article to Kaun Kab — through GitHub.");
 ---
 <Base title={t.contribute} description={pageDesc} jsonLd={pageJsonLd({ type: 'WebPage', site: siteBase(Astro.site), lang, path: '/yogdan/', name: t.contribute, description: pageDesc, homeName: t.siteName })}>
-  <PageHero kicker={s("समुदाय", "Community")} title={t.contribute} lead={s("कौन कब समुदाय से बनता है। आपको प्रोग्रामिंग आने की ज़रूरत नहीं — बस एक मुफ़्त GitHub अकाउंट चाहिए।", "Kaun Kab is built by its community. You do not need to know programming — just a free GitHub account.")} />
-  <div class="container prose">
+  <PageHero title={t.contribute} lead={s("कौन कब समुदाय से बनता है। आपको प्रोग्रामिंग आने की ज़रूरत नहीं — बस एक मुफ़्त GitHub अकाउंट चाहिए।", "Kaun Kab is built by its community. You do not need to know programming — just a free GitHub account.")}>
+    <p class="btn-row"><a class="btn btn-primary" href="https://github.com/signup">{s("मुफ़्त GitHub अकाउंट बनाएँ", "Create a free GitHub account")}</a></p>
+  </PageHero>
+  <div class="container prose doc">
     {lang === 'en' ? (<>
-    <p><a class="btn btn-primary" href="https://github.com/signup">Create a free GitHub account</a></p>
-
     <h2>1. Fix a small mistake (2 minutes)</h2>
     <ol>
       <li>Click <strong>"{t.editPage}"</strong> at the bottom of any article.</li>
@@ -50,13 +50,11 @@ const pageDesc = s("कौन कब में गलती सुधारे�
       As soon as a Pull Request is created an automatic check runs. If required information is missing (such as a source) or the era and
       year do not match, a clear message appears there. Fix it and save the file again.
     </p>
-    <p>
+    <p class="btn-row">
       <a class="btn btn-primary" href={`${repo}/blob/master/CONTRIBUTING.md`}>Read the full guide</a>
       <a class="btn" href={`${repo}/issues/new/choose`}>Suggest a topic / report a mistake</a>
     </p>
     </>) : (<>
-    <p><a class="btn btn-primary" href="https://github.com/signup">मुफ़्त GitHub अकाउंट बनाएँ</a></p>
-
     <h2>1. छोटी गलती सुधारें (2 मिनट)</h2>
     <ol>
       <li>किसी भी लेख के नीचे <strong>"{t.editPage}"</strong> पर क्लिक करें।</li>
@@ -90,10 +88,14 @@ const pageDesc = s("कौन कब में गलती सुधारे�
       Pull Request बनते ही एक स्वचालित जाँच चलती है। अगर कोई ज़रूरी जानकारी छूट गई (जैसे स्रोत) या काल और साल मेल नहीं खाते,
       तो वहाँ हिंदी में साफ़ संदेश दिखेगा। उसे ठीक करके फ़ाइल फिर से सेव करें।
     </p>
-    <p>
+    <p class="btn-row">
       <a class="btn btn-primary" href={`${repo}/blob/master/CONTRIBUTING.md`}>पूरी गाइड पढ़ें</a>
       <a class="btn" href={`${repo}/issues/new/choose`}>विषय सुझाएँ / गलती बताएँ</a>
     </p>
     </>)}
   </div>
 </Base>
+
+<style>
+  .btn-row { margin: var(--s-4) 0 0; }
+</style>

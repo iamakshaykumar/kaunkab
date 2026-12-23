@@ -1,0 +1,191 @@
+---
+import { pageJsonLd, siteBase } from '../lib/seo';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { articleUrl, getArticles, slugOf } from '../lib/content';
+import { findImage, matStyle } from '../lib/images';
+import { PEOPLE_GROUPS, personName, yearSpan } from '../lib/people';
+import { langFromUrl, pick, ui } from '../i18n';
+
+const lang = langFromUrl(Astro.url);
+const t = ui(lang);
+const s = pick(lang);
+const bySlug = new Map((await getArticles(lang)).map((a) => [slugOf(a), a]));
+const groups = PEOPLE_GROUPS.map((g) => ({
+  id: g.id,
+  title: g[lang],
+  short: g.short[lang],
+  top: g.top,
+  people: g.slugs
+    .flatMap((slug) => {
+      const a = bySlug.get(slug);
+      return a ? [{ slug, url: articleUrl(a), name: personName(slug, a.data, lang), years: yearSpan(a.data.kab, lang), start: a.data.kab.start, title: a.data.title, img: findImage(`lekh/${slug}-sm`) ?? findImage(`lekh/${slug}`) }] : [];
+    })
+    .sort((x, y) => x.start - y.start),
+})).filter((g) => g.people.length > 0);
+const total = groups.reduce((n, g) => n + g.people.length, 0);
+/** portrait pictures are padded to 16:9 with a blur: zoom in when the real part is narrower than the 3:4 frame */
+const zoom = (img: string) => {
+  const real = 100 - 2 * parseFloat(matStyle(img)?.match(/([\d.]+)%/)?.[1] ?? '0');
+  const need = (0.75 / (16 / 9)) * 100;
+  return real < need ? `transform: scale(${(need / real + 0.02).toFixed(2)})` : undefined;
+};
+const pageTitle = s('कौन? इतिहास के सभी लोग', "Who? Everyone in India's history");
+const pageDesc = s(
+  `राजा-रानी, संत, वैज्ञानिक, कवि, क्रांतिकारी, नेता और खिलाड़ी: भारतीय इतिहास के ${total} परिचय, एक ही जगह।`,
+  `Rulers, saints, scientists, poets, revolutionaries, leaders and sportspeople: ${total} profiles from Indian history in one place.`,
+);
+---
+<Base title={pageTitle} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/kaun/', name: pageTitle, description: pageDesc, homeName: t.siteName })}>
+  <PageHero title={s('कौन?', 'Who?')} lead={s(`वे लोग जिनसे भारत का इतिहास बना। ${total} परिचय, सबसे पुराने से नए तक। जिनका चित्र नहीं मिलता, वहाँ उनसे जुड़ी जगह या वस्तु दिखाई है।`, `The people who made India's history. ${total} profiles, oldest first. Where no portrait exists, the picture shows a place or object linked to them.`)} />
+
+  <div class="container" data-people>
+    <div class="filters">
+      <div class="chips" role="group" aria-label={s('समूह चुनें', 'Choose a group')}>
+        <button type="button" data-g="all" aria-pressed="true">{s('सभी', 'All')}</button>
+        {groups.map((g) => <button type="button" data-g={g.id} aria-pressed="false">{g.short}</button>)}
+      </div>
+      <label class="find">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">{s('नाम से ढूँढें', 'Find by name')}</span>
+        <input type="search" placeholder={s('नाम से ढूँढें', 'Find by name')} autocomplete="off" data-find />
+      </label>
+      <p class="status" role="status" data-status></p>
+    </div>
+
+    {groups.map((g) => (
+      <section id={g.id} aria-labelledby={`h-${g.id}`} data-group={g.id}>
+        <header><h2 id={`h-${g.id}`}>{g.title}</h2><p>{g.people.length}</p></header>
+        <ul>
+          {g.people.map((p) => (
+            <li data-hay={`${p.name} ${p.title} ${p.slug.replaceAll('-', ' ')}`.toLowerCase()} class:list={{ extra: g.top.length > 0 && !g.top.includes(p.slug) }}>
+              <a href={p.url}>
+                <span class="pic">{p.img && <img src={p.img} style={zoom(p.img)} alt="" width="640" height="360" loading="lazy" decoding="async" />}</span>
+                <strong>{p.name}</strong>
+                <span class="y">{p.years}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        {g.top.length > 0 && <button type="button" class="btn btn-ghost more" data-more>{s(`सभी ${g.people.length} देखें`, `Show all ${g.people.length}`)}</button>}
+      </section>
+    ))}
+    <p class="empty" data-empty hidden>{s('इस नाम से कोई परिचय नहीं मिला। वर्तनी बदलकर देखें।', 'No profile matches that name. Try another spelling.')}</p>
+  </div>
+</Base>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-people]');
+  if (root) {
+    const en = document.documentElement.lang.startsWith('en');
+    const find = root.querySelector<HTMLInputElement>('[data-find]')!;
+    const chips = [...root.querySelectorAll<HTMLButtonElement>('[data-g]')];
+    const sections = [...root.querySelectorAll<HTMLElement>('[data-group]')];
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const open = new Set<string>();
+    let group = 'all';
+
+    const apply = () => {
+      const q = find.value.trim().toLowerCase();
+      let shown = 0;
+      for (const sec of sections) {
+        const id = sec.dataset.group!;
+        const on = group === 'all' || group === id;
+        const all = q || group === id || open.has(id);
+        let hits = 0;
+        let left = 0;
+        sec.querySelectorAll<HTMLElement>('li').forEach((li) => {
+          const ok = on && (!q || li.dataset.hay!.includes(q));
+          const held = ok && !all && li.classList.contains('extra');
+          if (ok) hits++;
+          if (held) left++;
+          li.hidden = !ok || held;
+        });
+        sec.hidden = hits === 0;
+        sec.querySelector('[data-more]')?.toggleAttribute('hidden', left === 0);
+        shown += hits;
+      }
+      root.querySelector<HTMLElement>('[data-empty]')!.hidden = shown > 0;
+      status.textContent = q ? (en ? `${shown} found` : `${shown} परिचय मिले`) : '';
+    };
+
+    const setGroup = (id: string, scroll = true) => {
+      group = sections.some((x) => x.dataset.group === id) ? id : 'all';
+      chips.forEach((c) => {
+        const on = c.dataset.g === group;
+        c.setAttribute('aria-pressed', String(on));
+        if (on && c.parentElement!.scrollWidth > c.parentElement!.clientWidth) c.parentElement!.scrollTo({ left: c.offsetLeft - 48, behavior: 'smooth' });
+      });
+      apply();
+      history.replaceState(null, '', group === 'all' ? location.pathname : `#${group}`);
+      const top = root.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'));
+      if (scroll && scrollY > top) scrollTo({ top });
+    };
+
+    chips.forEach((c) => c.addEventListener('click', () => setGroup(c.dataset.g!)));
+    find.addEventListener('input', apply);
+    root.addEventListener('click', (e) => {
+      const more = (e.target as Element).closest('[data-more]');
+      if (!more) return;
+      const sec = more.closest<HTMLElement>('[data-group]')!;
+      open.add(sec.dataset.group!);
+      apply();
+      sec.querySelector<HTMLAnchorElement>('li a')?.focus();
+    });
+    root.toggleAttribute('data-on', true);
+    if (location.hash) setGroup(location.hash.slice(1), false);
+    else apply();
+  }
+</script>
+<noscript><style>[data-people]:not([data-on]) .extra { display: block !important; } [data-people] .more, [data-people] .filters { display: none !important; }</style></noscript>
+
+<style>
+  .filters {
+    position: sticky; top: var(--header-h); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-6);
+    margin-top: calc(-1 * var(--s-4)); background: var(--bg); border-block: 1px solid var(--border);
+  }
+  .chips { position: relative; flex: 1 1 0; min-width: 0; display: flex; gap: var(--s-5); overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips::after { content: ''; flex: 0 0 24px; }
+  .chips button {
+    flex: none; min-width: 32px; min-height: 56px; padding: 0; font: inherit; font-weight: 600; white-space: nowrap; color: var(--muted);
+    background: none; border: 0; cursor: pointer; transition: color .15s;
+  }
+  .chips button:hover { color: var(--fg); }
+  .chips button[aria-pressed='true'] { color: var(--fg); box-shadow: inset 0 -3px 0 var(--accent); }
+  .chips button:focus-visible { outline-offset: -3px; }
+  .find { flex: 0 0 180px; display: flex; align-items: center; gap: var(--s-2); color: var(--muted); }
+  .find:focus-within { box-shadow: inset 0 -2px 0 var(--accent); color: var(--fg); }
+  .find input { flex: 1; min-width: 0; min-height: 48px; padding: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 1rem; color: var(--fg); }
+  .find input::placeholder { color: var(--muted); opacity: 1; }
+  .status { flex-basis: 100%; margin: 0; padding: var(--s-2) 0; font-size: var(--t-sm); color: var(--muted); border-top: 1px solid var(--border); }
+  .status:empty { display: none; }
+
+  section { padding-top: clamp(2.5rem, 5vw, 4rem); scroll-margin-top: calc(var(--header-h) + 56px); }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4); margin-bottom: var(--s-5); padding-bottom: var(--s-3); border-bottom: 1px solid var(--fg); }
+  h2 { margin: 0; font-size: var(--t-2xl); line-height: 1.3; }
+  header p { margin: 0; color: var(--muted); font-variant-numeric: tabular-nums; }
+  ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s-6) clamp(.75rem, 2vw, 1.5rem); margin: 0; padding: 0; list-style: none; }
+  /* before the script runs; afterwards it decides with [hidden] */
+  .container:not([data-on]) .extra, [hidden] { display: none !important; }
+  li a { display: block; color: var(--fg); text-decoration: none; }
+  .pic { display: block; aspect-ratio: 3 / 4; overflow: hidden; background: var(--mat); border-radius: var(--radius-sm); }
+  .pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
+  strong { display: block; margin-top: .6rem; font-weight: 600; line-height: 1.35; overflow-wrap: break-word; }
+  .y { display: block; font-size: var(--t-xs); line-height: 1.5; color: var(--muted); }
+  li a:hover strong { color: var(--accent); }
+  li a:hover img { opacity: .85; }
+  .more { margin-top: var(--s-6); }
+  .empty { padding: var(--s-7) 0; font-size: var(--t-lg); color: var(--muted); }
+
+  @media (max-width: 1000px) { ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 700px) {
+    .filters { margin-top: calc(-1 * var(--s-5)); }
+    .chips { flex-basis: 100%; margin-right: -16px; }
+    .chips button { min-height: 48px; }
+    .find { flex-basis: 100%; border-top: 1px solid var(--border); }
+    ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-5) .75rem; }
+    strong { font-size: var(--t-sm); }
+    .more { width: 100%; }
+  }
+</style>

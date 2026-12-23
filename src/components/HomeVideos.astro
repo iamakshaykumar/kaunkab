@@ -1,0 +1,146 @@
+---
+/** Homepage video wall: one tab per era, five hand-picked videos in each. */
+import { ERAS, eraLabel } from '../lib/eras';
+import { REELS, reelVideos, type Reel } from '../lib/videos';
+import { clip } from '../lib/text';
+import { findImage, matStyle } from '../lib/images';
+import type { Article } from '../lib/content';
+import { langFromUrl, localize, pick } from '../i18n';
+
+interface Props { articles: Article[] }
+const { articles } = Astro.props;
+const lang = langFromUrl(Astro.url);
+const s = pick(lang);
+
+/** article slugs; the first one is shown large */
+const PICKS: Record<Reel, string[]> = {
+  prachin: ['ajanta-gufayen', 'sindhu-ghati-sabhyata', 'ashok-aur-kalinga-yuddh', 'nalanda-mahavihar', 'sanchi-stup'],
+  madhyakaal: ['taj-mahal-nirman', 'konark-surya-mandir', 'maharana-pratap', 'fatehpur-sikri', 'shivaji-ka-rajyabhishek'],
+  adhunik: ['1857-ka-sangram', 'dandi-march', 'cellular-jail-kalapani', 'bharat-ki-pehli-railgadi', 'aditya-l1'],
+};
+const tabs = REELS.map((r) => {
+  const all = reelVideos(r, articles, lang).filter((v) => v.href && v.img);
+  const slug = (v: { href?: string }) => v.href!.split('/').at(-2)!;
+  const chosen = PICKS[r].flatMap((k) => all.find((v) => slug(v) === k) ?? []);
+  const list = [...chosen, ...all.filter((v) => !chosen.includes(v))].slice(0, 5);
+  return { r, n: all.length, list: list.map((v, i) => ({ ...v, pic: i === 0 ? (findImage(`lekh/${slug(v)}-md`) ?? v.img) : v.img })) };
+}).filter((x) => x.list.length);
+const mmss = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
+---
+<section class="wall" aria-labelledby="wall-h">
+  <div class="container">
+    <div class="head">
+      <h2 id="wall-h">{s('देखकर समझें', 'Watch it happen')}</h2>
+      <div class="tabs" role="tablist" aria-label={s('काल चुनें', 'Choose an era')}>
+        {tabs.map((x, i) => (
+          <button type="button" role="tab" id={`vt-${x.r}`} aria-controls={`vp-${x.r}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} class={`era-${x.r}`}>
+            {eraLabel(ERAS.find((e) => e.id === x.r)!.id, lang)} <span>{x.n}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    {tabs.map((x, i) => {
+      const [lead, ...rest] = x.list;
+      return (
+        <div class="panel" role="tabpanel" id={`vp-${x.r}`} aria-labelledby={`vt-${x.r}`} hidden={i !== 0}>
+          <button type="button" class="v lead" data-video={lead.id} data-video-title={lead.title} data-video-href={lead.href}>
+            <span class="pic">
+              <img src={lead.pic} style={matStyle(lead.pic)} alt="" width="960" height="540" loading="lazy" decoding="async" />
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </span>
+            <span class="txt">
+              <strong>{lead.title}</strong>
+              <span class="meta">{lead.yearLabel} · {mmss(lead.sec)}</span>
+              <span class="saar">{clip(lead.saar, 170)}</span>
+            </span>
+          </button>
+          <ul>
+            {rest.map((v) => (
+              <li>
+                <button type="button" class="v" data-video={v.id} data-video-title={v.title} data-video-href={v.href}>
+                  <span class="pic"><img src={v.pic} style={matStyle(v.pic)} alt="" width="640" height="360" loading="lazy" decoding="async" /></span>
+                  <span class="txt">
+                    <strong>{v.title}</strong>
+                    <span class="meta">{v.yearLabel} · {mmss(v.sec)}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
+    })}
+
+    <p class="foot">
+      <span>{s('हर वीडियो हमारे एक लेख से बना है।', 'Each video is made from one of our articles. The narration is in Hindi.')}</span>
+      <a href={localize('/dekho/', lang)}>{s('सभी वीडियो →', 'All videos →')}</a>
+    </p>
+  </div>
+</section>
+
+<script>
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('.wall [role="tab"]')];
+  const select = (i: number, focus = false) => {
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', String(k === i));
+      t.tabIndex = k === i ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')!)!.hidden = k !== i;
+    });
+    if (focus) tabs[i].focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); select((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+</script>
+
+<style>
+  .wall { margin-top: var(--s-section); padding: clamp(3rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); color: #f6efe4; background: #181412; }
+  .head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .75rem 2rem; margin-bottom: 1.75rem; }
+  h2 { margin: 0; font-size: var(--t-3xl); }
+  .tabs { display: flex; gap: 1.75rem; }
+  .tabs .era-prachin { --era: #f59e0b; }
+  .tabs .era-madhyakaal { --era: #2dd4bf; }
+  .tabs .era-adhunik { --era: #a5b4fc; }
+  .tabs button {
+    min-height: 44px; padding: 0; cursor: pointer; font: inherit; font-size: 1.0625rem; font-weight: 600; color: rgba(246, 239, 228, .72);
+    background: none; border: 0; box-shadow: inset 0 -1px rgba(255, 255, 255, .2);
+  }
+  .tabs button span { margin-left: .2rem; font-size: var(--t-xs); font-weight: 400; }
+  .tabs button:hover { color: #fff; }
+  .tabs button[aria-selected='true'] { color: #fff; box-shadow: inset 0 -3px var(--era); }
+  .tabs button:focus-visible, .v:focus-visible, .foot a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+  .panel { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 1.5rem clamp(1.5rem, 3vw, 3rem); align-items: start; }
+  .panel[hidden] { display: none; }
+  ul { display: grid; margin: 0; padding: 0; list-style: none; }
+  li + li { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, .14); }
+  .v { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; align-items: center; width: 100%; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; background: none; border: 0; }
+  .v.lead { grid-template-columns: minmax(0, 1fr); }
+  .pic { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #2a231e; border-radius: var(--radius-sm); }
+  .pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
+  .v:hover .pic img { opacity: .82; }
+  .play { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 76px; height: 76px; translate: -50% -50%; color: #181412; background: #fff; border-radius: 50%; transition: background .2s, color .2s; }
+  .play svg { width: 36px; height: 36px; margin-left: 3px; }
+  .v:hover .play { color: #fff; background: #b83b0b; }
+  .txt { display: grid; }
+  .txt strong { font-weight: 600; line-height: 1.45; }
+  .lead strong { font-family: var(--font-display); font-size: var(--t-xl); font-weight: 400; line-height: 1.4; }
+  .v:hover strong { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .meta { font-size: var(--t-xs); font-variant-numeric: tabular-nums; color: rgba(246, 239, 228, .72); }
+  .saar { max-width: 68ch; margin-top: .4rem; line-height: 1.6; color: rgba(246, 239, 228, .82); }
+  .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; margin: 2rem 0 0; padding-top: .75rem; border-top: 1px solid rgba(255, 255, 255, .14); color: rgba(246, 239, 228, .72); }
+  .foot a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: #ffb38f; text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+  @media (max-width: 860px) { .panel { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+  @media (max-width: 560px) {
+    .tabs { gap: 1.25rem; }
+    .v:not(.lead) { grid-template-columns: 8rem minmax(0, 1fr); }
+    .play { width: 60px; height: 60px; }
+    li + li { margin-top: .8rem; padding-top: .8rem; }
+  }
+</style>

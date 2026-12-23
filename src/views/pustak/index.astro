@@ -2,7 +2,8 @@
 import { pageJsonLd, siteBase } from '../../lib/seo';
 import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
-import { bookSlug, bookUrl, getBooks, getChapters } from '../../lib/books';
+import BookCover from '../../components/BookCover.astro';
+import { bookSlug, bookUrl, chapterUrl, getBooks, getChapters } from '../../lib/books';
 import { langFromUrl, pick, ui } from '../../i18n';
 
 const lang = langFromUrl(Astro.url);
@@ -19,46 +20,64 @@ const pageDesc = s(
 <Base title={t.books} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/pustak/', name: t.books, description: pageDesc, homeName: t.siteName })}>
   <PageHero kicker={s('पढ़ने के लिए', 'To read')} title={t.books} lead={s('भारत के लोगों, जगहों और दौर को समझाने वाली किताबें। हर अध्याय हमने अपने शब्दों में फिर से लिखा है, ताकि आप पूरी कहानी आसानी से पढ़ सकें।', 'Books that bring alive the people, places and times of India. We have retold every chapter in our own words, so you can follow the whole story with ease.')} />
   <div class="container list">
-    {list.map(({ b, chapters }) => (
-      <a class="row" href={bookUrl(b)}>
-        <div class="media">{b.data.image && <img src={b.data.image.src} alt="" width="1600" height="900" loading="lazy" />}</div>
+    {list.map(({ b, chapters }, i) => (
+      <article class:list={['book', { lead: i === 0 }]}>
+        <a class="cv" href={bookUrl(b)} tabindex="-1" aria-hidden="true"><BookCover book={b} eager={i === 0} /></a>
         <div class="body">
-          <p class="kicker">{b.data.author} · {b.data.year} · {chapters.length} {s('अध्याय', 'chapters')}</p>
-          <h2>{b.data.title}</h2>
-          {b.data.originalTitle !== b.data.title && <p class="orig">{b.data.originalTitle}</p>}
-          <p class="muted">{b.data.saar}</p>
-          <ol>
-            {chapters.slice(0, 5).map((c) => <li>{c.data.title}</li>)}
-            {chapters.length > 5 && <li class="more">{s(`और ${chapters.length - 5} अध्याय…`, `and ${chapters.length - 5} more…`)}</li>}
-          </ol>
-          <span class="foot"><span class="link-arrow">{s('पढ़ना शुरू करें →', 'Start reading →')}</span></span>
+          <h2><a href={bookUrl(b)}>{b.data.title}</a></h2>
+          {b.data.originalTitle !== b.data.title && <p class="orig" lang="en">{b.data.originalTitle}</p>}
+          <p class="by">{b.data.author}, {b.data.yearLabel ?? b.data.year}</p>
+          <p class="saar">{b.data.saar}</p>
+          {i === 0 && chapters[0] && <a class="btn btn-primary" href={chapterUrl(chapters[0])}>{s('पढ़ना शुरू करें', 'Start reading')}</a>}
+          {i > 0 && <a class="all" href={bookUrl(b)}>{s(`सभी ${chapters.length} भाग देखें`, `See all ${chapters.length} parts`)}</a>}
         </div>
-      </a>
+        {i === 0 && (
+          <div class="toc">
+            <h3>{s('विषय-सूची', 'Contents')}</h3>
+            <ol>
+              {chapters.slice(0, 7).map((c) => <li><a href={chapterUrl(c)}>{c.data.title}</a></li>)}
+            </ol>
+            {chapters.length > 7 && <a class="all" href={bookUrl(b)}>{s(`सभी ${chapters.length} भाग देखें`, `See all ${chapters.length} parts`)}</a>}
+          </div>
+        )}
+      </article>
     ))}
   </div>
 </Base>
 
 <style>
-  .list { display: grid; gap: 1.5rem; }
-  .row {
-    display: grid; grid-template-columns: 1fr 1.1fr; overflow: hidden; text-decoration: none; color: var(--fg);
-    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s;
+  .list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-8); padding-top: var(--s-7); }
+  .book { display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: var(--s-6); align-items: start; }
+  .lead { grid-column: 1 / -1; grid-template-columns: 288px minmax(0, 1fr) 300px; gap: var(--s-8); padding-bottom: var(--s-8); border-bottom: 1px solid var(--border); }
+  .cv { display: block; text-decoration: none; }
+  h2 { margin: 0; font-size: var(--t-xl); line-height: 1.35; }
+  .lead h2 { font-size: var(--t-3xl); line-height: 1.28; }
+  h2 a { color: var(--fg); text-decoration: none; }
+  h2 a:hover, .cv:hover + .body h2 a { color: var(--accent); }
+  .body p { margin: 0; }
+  .orig { font-style: italic; color: var(--muted); line-height: 1.5; }
+  .body .by { margin-top: var(--s-2); font-weight: 600; }
+  .body .saar { margin-top: var(--s-3); color: var(--muted); font-size: var(--t-sm); line-height: 1.7; }
+  .lead .saar { font-family: var(--font-body); font-size: var(--t-md); line-height: 1.8; }
+  .btn { margin-top: var(--s-5); min-height: 48px; }
+  .all { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--s-1); font-size: var(--t-sm); font-weight: 600; }
+  .toc h3 { margin: 0; padding-bottom: var(--s-3); border-bottom: 1px solid var(--border); font-size: var(--t-lg); }
+  .toc ol { list-style: none; counter-reset: n; margin: 0; padding: 0; }
+  .toc li { counter-increment: n; display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-items: baseline; border-bottom: 1px solid var(--border); font-size: var(--t-sm); line-height: 1.5; }
+  .toc li::before { content: counter(n); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .toc li a { padding: .65rem 0; color: var(--fg); text-decoration: none; }
+  .toc li a:hover { color: var(--accent); }
+  @media (max-width: 1100px) {
+    .list { gap: var(--s-7); }
+    .lead { grid-template-columns: 240px minmax(0, 1fr); gap: var(--s-6); padding-bottom: var(--s-7); }
+    .toc { grid-column: 1 / -1; }
   }
-  .row:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-  .media { background: var(--bg-alt); min-height: 260px; overflow: hidden; }
-  .media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease-out); }
-  .row:hover .media img { transform: scale(1.04); }
-  .body { padding: 2rem; display: flex; flex-direction: column; gap: .4rem; }
-  h2 { margin: 0; transition: color .2s; }
-  .row:hover h2 { color: var(--accent); }
-  .orig { margin: 0; font-style: italic; color: var(--muted); }
-  .muted { margin: 0; }
-  ol { margin: .75rem 0 0; padding-left: 1.2rem; font-weight: 500; display: grid; gap: .2rem; }
-  .more { list-style: none; margin-left: -1.2rem; color: var(--muted); font-weight: 400; }
-  .foot { display: flex; justify-content: flex-end; margin-top: auto; padding-top: 1.25rem; }
-  @media (max-width: 800px) {
-    .row { grid-template-columns: 1fr; }
-    .media { min-height: 0; aspect-ratio: 16 / 9; }
-    .body { padding: 1.25rem 1.3rem 1.4rem; }
+  @media (max-width: 860px) {
+    .list { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .book, .lead { grid-template-columns: 116px minmax(0, 1fr); gap: var(--s-4); }
+    .lead h2 { font-size: var(--t-2xl); }
+    .body .saar { font-size: var(--t-sm); line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
   }
 </style>

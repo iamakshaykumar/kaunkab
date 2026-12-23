@@ -1,16 +1,15 @@
 ---
-import { langFromUrl, localize, pick, ui } from '../i18n';
+import { langFromUrl, localize, pick } from '../i18n';
 const lang = langFromUrl(Astro.url);
-const t = ui(lang);
 const s = pick(lang);
 const L = (p: string) => localize(p, lang);
 import type { Article } from '../lib/content';
 import { slugOf } from '../lib/content';
 import { formatDate, formatKab } from '../lib/dates';
 import { isoDate, personName } from '../lib/seo';
-import { eraTitle, getEra } from '../lib/eras';
-import { findImage } from '../lib/images';
-import Ornament from './Ornament.astro';
+import { eraTitle } from '../lib/eras';
+import { findImage, matStyle } from '../lib/images';
+import ArticleVideo from './ArticleVideo.astro';
 
 interface Props {
   article: Article;
@@ -19,12 +18,15 @@ interface Props {
   srcset?: string;
   sizes?: string;
   series?: { title: string; id: string };
+  /** the article's video, played inside the banner */
+  video?: { id: string; sec?: number };
 }
-const { article, readingMinutes, srcset, sizes, series } = Astro.props;
+const { article, readingMinutes, srcset, sizes, series, video } = Astro.props;
 const d = article.data;
 const updated = d.updated && d.updated.getTime() !== d.published.getTime() ? d.updated : undefined;
-const era = getEra(d.era);
 const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
+const mat = matStyle(img);
+const poster = img ?? (video && `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`);
 ---
 <header class={`article-header era-${d.era}`}>
   <nav class="crumbs" aria-label={s("ब्रेडक्रम्ब", "Breadcrumb")}>
@@ -32,42 +34,51 @@ const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
     <a href={L(`/kaal/${d.era}/`)}>{eraTitle(d.era, lang)}</a>
     {series && <><span aria-hidden="true">/</span><a href={L(`/series/${series.id}/`)}>{series.title}</a></>}
   </nav>
-  <h1>{d.title}</h1>
-  <Ornament align="left" />
-  <p class="saar">{d.saar}</p>
-  <p class="meta">
-    <span class="era-chip">{lang === "en" ? era.labelEn : era.label}</span>
-    <span>{formatKab(d.kab, lang)}</span>
-    <span aria-hidden="true">·</span>
-    <span>{s(`${readingMinutes} मिनट में पढ़ें`, `${readingMinutes} min read`)}</span>
-    <span aria-hidden="true">·</span>
-    <span>{d.sources.length} {s("स्रोत", d.sources.length === 1 ? "source" : "sources")}</span>
-    <button type="button" class="share" data-share data-title={d.title}>
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>
-      <span data-share-label>{s("साझा करें", "Share")}</span>
-    </button>
-  </p>
-  <p class="byline">
-    {d.author && <span>{s("लेखक", "Author")}: <a href={L("/parichay/#sampadak")} rel="author"><strong>{personName(d.author, lang)}</strong></a></span>}
-    {d.reviewedBy && <span>{s("तथ्य-जाँच", "Fact-checked by")}: <a href={L("/parichay/#sampadak")}><strong>{personName(d.reviewedBy, lang)}</strong></a></span>}
-    {!d.author && <span>{s("लेखन", "Written by")}: <a href={L("/parichay/#sampadan")}>{s("कौन कब संपादकीय टीम", "the Kaun Kab editorial team")}</a></span>}
-    <span>{s("प्रकाशित", "Published")}: <time datetime={isoDate(d.published)}>{formatDate(d.published, lang)}</time></span>
-    {updated && <span>{s("अद्यतन", "Updated")}: <time datetime={isoDate(updated)}>{formatDate(updated, lang)}</time></span>}
-  </p>
-  {img && (
-    <figure class="banner">
-      <img src={img} srcset={srcset} sizes={sizes} alt={d.image?.alt ?? d.title} width="1600" height="900" fetchpriority="high" />
-      {d.image?.credit && <figcaption>{d.image.credit}</figcaption>}
-    </figure>
-  )}
-  <!-- the video comes after the lead and banner, so the summary stays one extractable answer block -->
-  <slot />
+  <div class:list={['head', !poster && 'no-media']}>
+    <div class="intro">
+      <p class="kab">{formatKab(d.kab, lang)}</p>
+      <h1>{d.title}</h1>
+      <p class="saar">{d.saar}</p>
+      <div class="credits">
+        <p class="byline">
+          {d.author && <span>{s("लेखक", "Author")}: <a href={L("/parichay/#sampadak")} rel="author">{personName(d.author, lang)}</a></span>}
+          {d.reviewedBy && <span>{s("तथ्य-जाँच", "Fact-checked by")}: <a href={L("/parichay/#sampadak")}>{personName(d.reviewedBy, lang)}</a></span>}
+          {!d.author && <span>{s("लेखन", "Written by")}: <a href={L("/parichay/#sampadan")}>{s("कौन कब संपादकीय टीम", "the Kaun Kab editorial team")}</a></span>}
+          <span>{s("प्रकाशित", "Published")}: <time datetime={isoDate(d.published)}>{formatDate(d.published, lang)}</time></span>
+          {updated && <span>{s("अद्यतन", "Updated")}: <time datetime={isoDate(updated)}>{formatDate(updated, lang)}</time></span>}
+        </p>
+        <p class="meta">
+          <span>{s(`${readingMinutes} मिनट में पढ़ें`, `${readingMinutes} min read`)}</span>
+          <a href="#sources-h">{d.sources.length} {s("स्रोत", d.sources.length === 1 ? "source" : "sources")}</a>
+          <button type="button" class="share" data-share data-title={d.title}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>
+            <span data-share-label>{s("साझा करें", "Share")}</span>
+          </button>
+        </p>
+      </div>
+    </div>
+    {poster && (
+      <figure class:list={['banner', mat && 'portrait']}>
+        <div class="frame" data-media>
+          <img src={poster} srcset={img ? srcset : undefined} sizes={img ? sizes : undefined} alt={img ? (d.image?.alt ?? d.title) : ''} width="1600" height="900" fetchpriority="high" style={mat} />
+          {video && <ArticleVideo id={video.id} sec={video.sec} title={d.title} />}
+        </div>
+        <figcaption>
+          {d.image?.credit && <span>{d.image.credit}</span>}
+          {video && (
+            <span data-pagefind-ignore>
+              {s('वीडियो इसी लेख से बना है (हिंदी में)', 'The video is made from this article (in Hindi)')}: <a href={L(`/dekho/#v=${video.id}`)}>{s('वीडियो कक्ष', 'video hall')}</a>, <a href={`https://youtu.be/${video.id}`} rel="noopener">YouTube</a>
+            </span>
+          )}
+        </figcaption>
+      </figure>
+    )}
+  </div>
 </header>
 
 <script>
   const EN = document.documentElement.lang === 'en';
   const S = (hi: string, en: string) => (EN ? en : hi);
-  const P = EN ? '/en' : '';
   document.querySelectorAll<HTMLButtonElement>('[data-share]').forEach((btn) => {
     const label = btn.querySelector<HTMLElement>('[data-share-label]')!;
     btn.addEventListener('click', async () => {
@@ -88,24 +99,41 @@ const img = d.image?.src ?? findImage(`lekh/${slugOf(article)}`);
 </script>
 
 <style>
-  .article-header { padding: 2.5rem 0 0; }
-  .share {
-    display: inline-flex; align-items: center; gap: .4rem; margin-left: auto; cursor: pointer; font: inherit; font-size: .9rem; font-weight: 600;
-    padding: .35rem .85rem; background: var(--card); color: var(--fg); border: 1px solid var(--border); transition: border-color .15s, color .15s;
-  }
-  .share:hover { border-color: var(--accent); color: var(--accent); }
-  @media (max-width: 560px) { .share { margin-left: 0; } }
-  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .5rem; font-size: .9rem; color: var(--muted); margin-bottom: .5rem; }
+  .article-header { padding: var(--s-5) 0 0; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-2); font-size: var(--t-xs); color: var(--muted); margin-bottom: var(--s-3); }
   .crumbs a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
-  .byline { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: -1.25rem 0 2rem; font-size: .92rem; color: var(--muted); }
-  .byline strong { color: var(--fg); font-weight: 600; }
-  .share { min-height: 44px; }
-  .crumbs a:hover { color: var(--accent); }
-  h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.2; margin: 0 0 .25rem; max-width: 22ch; }
-  .saar { font-family: var(--font-body); font-size: clamp(1.1rem, 1.8vw, 1.35rem); line-height: 1.8; color: var(--muted); max-width: 60ch; margin: 1.25rem 0 1.25rem; }
-  .meta { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
-  .banner { margin: 0 0 3rem; }
-  .banner img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius); display: block; box-shadow: var(--shadow-lg); }
-  .banner figcaption { font-size: .875rem; color: var(--muted); margin-top: .6rem; }
-  @media (max-width: 700px) { .banner img { aspect-ratio: 16 / 10; } }
+  .crumbs a:hover { color: var(--accent); text-decoration: underline; }
+  .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-8); align-items: start; }
+  .head.no-media { grid-template-columns: minmax(0, 760px); }
+  h1 { font-size: clamp(2.125rem, 3.7vw, 3.25rem); line-height: 1.28; margin: 0; }
+  .saar { font-family: var(--font-body); font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); line-height: 1.8; color: var(--muted); margin: var(--s-4) 0 0; }
+  .banner { margin: 0; }
+  .frame { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius); background: var(--mat); }
+  .frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .banner figcaption { display: grid; gap: var(--s-1); font-size: var(--t-xs); line-height: 1.55; color: var(--muted); margin-top: var(--s-3); }
+  .kab { margin: 0 0 var(--s-2); font-family: var(--font-display); font-size: var(--t-lg); line-height: 1.4; color: var(--era); }
+  .credits { margin-top: var(--s-5); padding-top: var(--s-3); border-top: 1px solid var(--border); font-size: var(--t-sm); color: var(--muted); }
+  .byline { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); margin: 0; }
+  .byline a { color: var(--fg); font-weight: 600; text-decoration-color: var(--border); }
+  .byline a:hover { color: var(--accent); text-decoration-color: currentColor; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-5); margin: 0; }
+  .meta a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--border); }
+  .meta a:hover { color: var(--accent); }
+  .share { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
+  .share:hover { text-decoration: underline; text-underline-offset: 3px; }
+  /* the picture file is 16:9 with padded sides (clipped by matStyle): let its height fill the taller frame */
+  .portrait .frame { aspect-ratio: 4 / 3; }
+  .portrait img { position: absolute; top: 0; left: 50%; width: auto; max-width: none; aspect-ratio: 16 / 9; transform: translateX(-50%); }
+  .banner figcaption a { color: inherit; }
+  .banner figcaption a:hover { color: var(--accent); }
+  @media (max-width: 1000px) { .head { gap: var(--s-6); } }
+  @media (max-width: 720px) {
+    .head { grid-template-columns: minmax(0, 1fr); gap: var(--s-5); }
+    .credits { margin-top: var(--s-4); }
+  }
+  @media (max-width: 560px) {
+    .article-header { padding-top: var(--s-3); }
+    .crumbs { margin-bottom: 0; }
+    .portrait .frame { aspect-ratio: 1; }
+  }
 </style>

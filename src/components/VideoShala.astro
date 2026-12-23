@@ -1,12 +1,13 @@
 ---
-import { clip } from '../lib/text';
 /**
- * Video hall: the channel's videos in three reels (ancient, medieval, modern) as a timeline index + a framed stage.
+ * Video hall: the channel's videos in three reels (ancient, medieval, modern) as a timeline index beside a stage.
  * Nothing from YouTube loads until the visitor presses play; the poster is the article's image.
  */
 import { eraLabel, eraRangeLabel } from '../lib/eras';
 import { REELS, playlistUrl, reelVideos, type Reel } from '../lib/videos';
 import type { Article } from '../lib/content';
+import { matStyle } from '../lib/images';
+import { clip } from '../lib/text';
 import { langFromUrl, pick } from '../i18n';
 
 interface Props {
@@ -40,7 +41,7 @@ const reels = REELS.map((id) => {
 const payload = Object.fromEntries(
   reels.map((r) => [
     r.id,
-    r.videos.map((v) => ({ id: v.id, t: v.title, s: clip(v.saar, 220), d: v.sec, y: v.yearLabel, h: v.href ?? '', p: v.img ?? '' })),
+    r.videos.map((v) => ({ id: v.id, t: v.title, s: clip(v.saar, 220), d: v.sec, y: v.yearLabel, h: v.href ?? '', p: v.img ?? '', c: matStyle(v.img) ?? '' })),
   ]),
 ) as Record<Reel, unknown[]>;
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
@@ -48,20 +49,15 @@ const first = reels[0].videos[0];
 const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
 ---
 <div class="vs" data-vs data-lang={lang}>
-  <!-- ===== the two parts ===== -->
   <div class="reels" role="tablist" aria-label={tr('खंड चुनें', 'Choose a part')}>
     {reels.map((r, n) => (
       <button type="button" role="tab" class={`reel era-${r.id}`} id={`vs-tab-${r.id}`} data-reel={r.id}
         aria-selected={n === 0 ? 'true' : 'false'} aria-controls="vs-hall" tabindex={n === 0 ? 0 : -1}>
-        <span class="r-no" aria-hidden="true">{['I', 'II', 'III'][n]}</span>
-        <span class="r-body">
-          <span class="r-kicker">{tr('खंड', 'Part')} {n + 1} · {eraRangeLabel(r.id, lang)}</span>
-          <strong class="r-name">{eraLabel(r.id, lang)} {tr('भारत', 'India')}</strong>
-          <span class="r-meta">{r.videos.length} {tr('वीडियो', 'videos')} · {hoursMin(r.sec)}</span>
-          <span class="r-prog">
-            <span class="r-track"><i data-r-bar={r.id}></i></span>
-            <span class="r-done" data-r-done={r.id}>0 / {r.videos.length} {tr('देखे', 'watched')}</span>
-          </span>
+        <strong class="r-name">{eraLabel(r.id, lang)}<span class="r-in"> {tr('भारत', 'India')}</span></strong>
+        <span class="r-meta">
+          <span class="r-range">{eraRangeLabel(r.id, lang)}</span>
+          <span>{r.videos.length} {tr('वीडियो', 'videos')}, {hoursMin(r.sec)}</span>
+          <span class="r-done" data-r-done={r.id} hidden></span>
         </span>
       </button>
     ))}
@@ -71,31 +67,26 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
     <!-- ===== stage ===== -->
     <section class={`stage era-${reels[0].id}`} data-stage aria-label={tr('वीडियो', 'Video')}>
       <div class="screen" data-screen>
-        <img class="poster" data-poster src={poster(first)} alt="" width="1280" height="720" decoding="async" />
-        <span class="stamp" data-stamp>{first.yearLabel}</span>
+        <img class="poster" data-poster src={poster(first)} style={matStyle(first.img)} alt="" width="1280" height="720" decoding="async" />
         <button type="button" class="start" data-start>
-          <span class="start-gem" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+          <span class="start-lbl">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>
+            <span data-start-lbl>{tr('वीडियो चलाएँ', 'Play video')}</span>
           </span>
-          <span class="start-lbl" data-start-lbl>{tr('वीडियो चलाएँ', 'Play video')}</span>
         </button>
         <div class="mount" data-mount hidden></div>
       </div>
 
       <div class="plate">
         <p class="pl-meta">
-          <span class="era-dot" aria-hidden="true"></span>
-          <span data-pl-year>{first.yearLabel}</span>
-          <span class="sep" aria-hidden="true"></span>
-          <span data-pl-pos>1 / {reels[0].videos.length}</span>
-          <span class="sep" aria-hidden="true"></span>
+          <strong data-pl-year>{first.yearLabel}</strong>
           <span data-pl-dur>{fmt(first.sec)}</span>
+          <span data-pl-pos>1 / {reels[0].videos.length}</span>
         </p>
         <h2 class="pl-title" data-pl-title>{first.title}</h2>
         <p class="pl-saar" data-pl-saar>{first.saar}</p>
         <div class="pl-actions">
-          <a class="pl-read" data-pl-href href={first.href}>
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></svg>
+          <a class="btn btn-primary" data-pl-href href={first.href}>
             {tr('पूरा लेख पढ़ें', 'Read the article')}
           </a>
           <button type="button" class="pl-tog on" data-auto aria-pressed="true">
@@ -110,13 +101,13 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
         <button type="button" class="hop prev" data-prev>
           <span class="hop-k">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-            {tr('पिछला पड़ाव', 'Previous stop')}
+            {tr('पिछला वीडियो', 'Previous')}
           </span>
           <span class="hop-t clamp-1" data-prev-t></span>
         </button>
         <button type="button" class="hop next" data-next>
           <span class="hop-k">
-            {tr('अगला पड़ाव', 'Next stop')}
+            {tr('अगला वीडियो', 'Next')}
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </span>
           <span class="hop-t clamp-1" data-next-t></span>
@@ -127,11 +118,11 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
     <!-- ===== timeline index ===== -->
     <nav class="index" aria-label={tr('वीडियो की कालरेखा', 'Video timeline')}>
       <div class="ix-head">
-        <p class="ix-title">{tr('कालरेखा', 'Timeline')}</p>
+        <h2 class="ix-title">{tr('समय-क्रम में', 'In time order')}</h2>
         <label class="ix-find">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <span class="sr-only">{tr('वीडियो खोजें', 'Search videos')}</span>
-          <input type="search" data-find placeholder={tr('व्यक्ति, जगह या साल…', 'Person, place or year…')} autocomplete="off" />
+          <input type="search" data-find placeholder={tr('व्यक्ति, जगह या साल', 'Person, place or year')} autocomplete="off" />
         </label>
         <p class="ix-status" aria-live="polite" data-status></p>
       </div>
@@ -144,19 +135,14 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
                 {b.items.map(({ v, i }) => (
                   <li class="ep" data-i={i}>
                     <button type="button" class="ep-btn" aria-label={`${v.yearLabel}: ${v.title} (${fmt(v.sec)})`}>
-                      <span class="ep-year">{v.yearLabel}</span>
                       <span class="ep-node" aria-hidden="true"></span>
-                      <span class="ep-body">
-                        <span class="ep-title">{v.title}</span>
-                        <span class="ep-meta">
-                          <span>{fmt(v.sec)}</span>
-                          <span class="ep-now">{tr('अभी', 'Now')}</span>
-                          <span class="ep-seen">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>
-                            {tr('देख लिया', 'Watched')}
-                          </span>
-                        </span>
+                      <span class="ep-meta">
+                        <span class="ep-year">{v.yearLabel}</span>
+                        <span class="ep-now">{tr('अभी', 'Now')}</span>
+                        <span class="ep-seen">{tr('देख लिया', 'Watched')}</span>
+                        <span class="ep-dur">{fmt(v.sec)}</span>
                       </span>
+                      <span class="ep-title">{v.title}</span>
                     </button>
                   </li>
                 ))}
@@ -179,7 +165,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
 </div>
 
 <script>
-  type Item = { id: string; t: string; s: string; d: number; y: string; h: string; p: string };
+  type Item = { id: string; t: string; s: string; d: number; y: string; h: string; p: string; c: string };
   type Reel = 'prachin' | 'madhyakaal' | 'adhunik';
   // minimal surface of the YouTube IFrame API that this page uses
   type YTPlayer = {
@@ -214,7 +200,6 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
     const hall = $('[data-hall]');
     const screen = $('[data-screen]');
     const poster = $<HTMLImageElement>('[data-poster]');
-    const stamp = $('[data-stamp]');
     const startBtn = $<HTMLButtonElement>('[data-start]');
     const startLbl = $('[data-start-lbl]');
     const mountWrap = $('[data-mount]');
@@ -244,8 +229,9 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
       (Object.keys(data) as Reel[]).forEach((r) => {
         const n = data[r].length;
         const done = data[r].filter((v) => seen.has(v.id)).length;
-        root.querySelector<HTMLElement>(`[data-r-bar="${r}"]`)!.style.width = `${(done / Math.max(n, 1)) * 100}%`;
-        root.querySelector(`[data-r-done="${r}"]`)!.textContent = `${done} / ${n} ${tr('देखे', 'watched')}`;
+        const out = root.querySelector<HTMLElement>(`[data-r-done="${r}"]`)!;
+        out.hidden = done === 0;
+        out.textContent = tr(`${n} में से ${done} देखे`, `${done} of ${n} watched`);
       });
       root.querySelectorAll<HTMLLIElement>('[data-rekha] .ep').forEach((li) => {
         const r = li.closest<HTMLElement>('[data-rekha]')!.dataset.rekha as Reel;
@@ -361,7 +347,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
       const v = cur();
       const L = list();
       poster.src = v.p || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
-      stamp.textContent = v.y;
+      poster.style.cssText = v.p ? v.c : '';
       $('[data-pl-year]').textContent = v.y;
       $('[data-pl-pos]').textContent = `${idx + 1} / ${L.length}`;
       $('[data-pl-dur]').textContent = fmt(v.d);
@@ -375,7 +361,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
       const n = L[idx + 1];
       prevBtn.disabled = !p;
       nextBtn.disabled = !n;
-      $('[data-prev-t]').textContent = p ? p.t : tr('यह पहला पड़ाव है', 'This is the first stop');
+      $('[data-prev-t]').textContent = p ? p.t : tr('यह पहला वीडियो है', 'This is the first video');
       $('[data-next-t]').textContent = n ? n.t : tr('खंड यहीं पूरा होता है', 'End of this part');
       items().forEach((li) => {
         const on = +li.dataset.i! === idx;
@@ -438,7 +424,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
       });
       empty.hidden = shown > 0;
       const total = list().length;
-      status.textContent = q ? tr(`${total} में से ${shown} वीडियो`, `${shown} of ${total} videos`) : tr(`${total} वीडियो, समय-क्रम में`, `${total} videos, in time order`);
+      status.textContent = q ? tr(`${total} में से ${shown} वीडियो`, `${shown} of ${total} videos`) : tr(`${total} वीडियो`, `${total} videos`);
     }
 
     /* ---------- wiring ---------- */
@@ -456,7 +442,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
         const li = (e.target as Element).closest<HTMLLIElement>('.ep');
         if (!li) return;
         go(+li.dataset.i!, true);
-        if (matchMedia('(max-width: 900px)').matches) stage.scrollIntoView({ block: 'start' });
+        if (matchMedia('(max-width: 960px)').matches) stage.scrollIntoView({ block: 'start' });
       }),
     );
     startBtn.addEventListener('click', play);
@@ -475,7 +461,7 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
     addEventListener('pagehide', savePos);
     poster.addEventListener('error', () => {
       const yt = `https://i.ytimg.com/vi/${cur().id}/hqdefault.jpg`;
-      if (poster.src !== yt) poster.src = yt;
+      if (poster.src !== yt) { poster.style.cssText = ''; poster.src = yt; }
     });
     screen.addEventListener('dblclick', (e) => { if (!player && e.target === poster) play(); });
 
@@ -491,193 +477,114 @@ const poster = (v: typeof first) => v.img ?? `https://i.ytimg.com/vi/${v.id}/hqd
 </script>
 
 <style>
-  .vs { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
-
   /* ---------- parts ---------- */
-  .reels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+  .reels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1rem, 3vw, 2.5rem); margin-bottom: var(--s-6); }
   .reel {
-    position: relative; display: flex; align-items: stretch; gap: 1rem; padding: 1rem 1.25rem; text-align: left; cursor: pointer;
-    font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--era);
-    transition: background .2s, box-shadow .2s, transform .2s var(--ease-out);
+    display: grid; align-content: start; padding: var(--s-4) 0; text-align: left; cursor: pointer; font: inherit; color: var(--muted);
+    background: none; border: 0; border-top: 1px solid var(--border); transition: color .15s;
   }
-  .reel:hover { box-shadow: var(--shadow); transform: translateY(-1px); }
-  .reel[aria-selected='true'] { background: color-mix(in srgb, var(--era) 9%, var(--card)); box-shadow: 4px 4px 0 color-mix(in srgb, var(--era) 45%, transparent); }
-  .reel[aria-selected='true']::after { content: ''; position: absolute; inset: 6px; border: 1px solid var(--gold-line); pointer-events: none; }
-  .r-no {
-    flex: none; display: grid; place-items: center; width: 3.25rem; font-family: var(--font-display); font-size: 1.6rem; font-weight: 700;
-    color: var(--era); border-right: 1px solid var(--border); padding-right: 1rem;
-  }
-  .r-body { display: grid; gap: .2rem; min-width: 0; flex: 1; }
-  .r-kicker { font-family: var(--font-ui); font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-  .r-name { font-family: var(--font-display); font-size: clamp(1.2rem, 2.4vw, 1.5rem); line-height: 1.25; }
-  .r-meta { font-family: var(--font-ui); font-size: .92rem; color: var(--muted); }
-  .r-prog { display: flex; align-items: center; gap: .6rem; margin-top: .35rem; font-family: var(--font-ui); font-size: .8rem; color: var(--muted); }
-  .r-track { flex: 1; height: 4px; background: var(--border); overflow: hidden; }
-  .r-track i { display: block; height: 100%; width: 0; background: var(--era); transition: width .4s var(--ease-out); }
-  .r-done { flex: none; }
+  .reel:hover { color: var(--fg); }
+  .reel[aria-selected='true'] { color: var(--fg); border-top-color: var(--era); box-shadow: inset 0 3px 0 var(--era); }
+  .r-name { font-family: var(--font-display); font-size: var(--t-xl); font-weight: 400; line-height: 1.4; }
+  .r-meta { display: flex; flex-wrap: wrap; gap: 0 var(--s-3); font-size: var(--t-sm); color: var(--muted); }
+  .reel[aria-selected='true'] .r-range { font-weight: 600; color: var(--era); }
 
-  /* ---------- hall: stage + index ---------- */
-  .hall { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 1.5rem; align-items: start; }
-
-  .stage {
-    position: relative; padding: clamp(.75rem, 2vw, 1.25rem); background: var(--ink); color: var(--on-ink);
-    border-top: 4px solid var(--era); box-shadow: var(--shadow-lg);
+  /* ---------- stage + index ---------- */
+  .hall { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 360px); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; }
+  .screen { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--mat); border-radius: var(--radius); }
+  .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .start { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: clamp(.75rem, 2vw, 1.5rem); cursor: pointer; font: inherit; background: none; border: 0; }
+  .start:focus-visible { outline-offset: -4px; }
+  .start-lbl {
+    display: inline-flex; align-items: center; gap: .6rem; min-height: 56px; padding: 0 1.5rem 0 1.25rem; font-size: 1.125rem; font-weight: 600;
+    color: var(--on-accent); background: var(--accent); border-radius: var(--radius-sm); transition: background .15s;
   }
-  .stage::before {
-    --c: var(--gold); --l: 22px; --w: 2px;
-    content: ''; position: absolute; inset: 5px; pointer-events: none; z-index: 3;
-    background:
-      linear-gradient(var(--c), var(--c)) top left / var(--l) var(--w) no-repeat,
-      linear-gradient(var(--c), var(--c)) top left / var(--w) var(--l) no-repeat,
-      linear-gradient(var(--c), var(--c)) top right / var(--l) var(--w) no-repeat,
-      linear-gradient(var(--c), var(--c)) top right / var(--w) var(--l) no-repeat,
-      linear-gradient(var(--c), var(--c)) bottom left / var(--l) var(--w) no-repeat,
-      linear-gradient(var(--c), var(--c)) bottom left / var(--w) var(--l) no-repeat,
-      linear-gradient(var(--c), var(--c)) bottom right / var(--l) var(--w) no-repeat,
-      linear-gradient(var(--c), var(--c)) bottom right / var(--w) var(--l) no-repeat;
-  }
-
-  .screen { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; isolation: isolate; }
-  .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.85); transition: transform 1.2s var(--ease-out); }
-  .screen::after {
-    content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-    background: radial-gradient(ellipse at center, transparent 35%, rgba(12, 8, 5, .7)), linear-gradient(0deg, rgba(12, 8, 5, .55), transparent 45%);
-  }
-  .screen:hover .poster { transform: scale(1.03); }
-  .stamp {
-    position: absolute; top: 1rem; left: 1rem; z-index: 2; padding: .3rem .75rem; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;
-    color: var(--ink); background: var(--gold); box-shadow: 3px 3px 0 rgba(0, 0, 0, .35);
-  }
-  .start {
-    position: absolute; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: 1rem;
-    border: 0; background: transparent; color: #fff; cursor: pointer; font: inherit;
-  }
-  .start-gem {
-    display: grid; place-items: center; width: 84px; height: 84px; transform: rotate(45deg);
-    background: color-mix(in srgb, var(--accent) 88%, transparent); border: 2px solid var(--gold); outline: 1px solid rgba(255, 255, 255, .4); outline-offset: 5px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, .45); transition: transform .3s var(--ease-out), background .2s;
-  }
-  .start-gem svg { transform: rotate(-45deg) translateX(2px); }
-  .start:hover .start-gem, .start:focus-visible .start-gem { transform: rotate(45deg) scale(1.08); background: var(--accent); }
-  .start-lbl { font-family: var(--font-ui); font-weight: 700; font-size: 1rem; letter-spacing: .02em; padding: .25rem .8rem; background: rgba(12, 8, 5, .55); }
+  .start:hover .start-lbl { background: color-mix(in srgb, var(--accent) 85%, #000); }
   .start:disabled { cursor: progress; }
-  .start:disabled .start-gem { animation: gem 1.2s ease-in-out infinite; }
-  @keyframes gem { 50% { transform: rotate(225deg) scale(.92); } }
-  .mount { position: absolute; inset: 0; z-index: 4; background: #000; }
-  .mount :global(iframe) { width: 100%; height: 100%; border: 0; display: block; }
-  .stage.is-on .start, .stage.is-on .stamp { display: none; }
+  .mount { position: absolute; inset: 0; z-index: 1; background: #000; }
+  .mount :global(iframe) { display: block; width: 100%; height: 100%; border: 0; }
+  .stage.is-on .start { display: none; }
 
-  .plate { padding: 1.1rem .35rem .5rem; }
-  .pl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 .35rem; font-family: var(--font-ui); font-size: .92rem; color: rgba(246, 239, 228, .72); }
-  .pl-meta [data-pl-year] { color: var(--gold); font-weight: 700; }
-  .sep { width: 4px; height: 4px; background: currentColor; transform: rotate(45deg); opacity: .6; }
-  .pl-title { margin: 0 0 .5rem; font-family: var(--font-display); font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.35; color: #fff; }
+  .plate { padding: var(--s-5) 0; }
+  .pl-meta { display: flex; flex-wrap: wrap; gap: 0 var(--s-4); margin: 0 0 var(--s-1); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pl-meta strong { font-weight: 600; color: var(--era); }
+  .pl-title { margin: 0 0 var(--s-2); font-size: var(--t-2xl); line-height: 1.35; }
   .pl-saar {
-    margin: 0 0 1rem; max-width: 70ch; color: rgba(246, 239, 228, .82); line-height: 1.75;
+    margin: 0 0 var(--s-5); max-width: 68ch; line-height: 1.75; color: var(--muted);
     display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
   }
-  .pl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
-  .pl-read {
-    display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1.1rem; font-family: var(--font-ui); font-weight: 700;
-    color: var(--ink); background: var(--gold); text-decoration: none; box-shadow: 3px 3px 0 rgba(0, 0, 0, .45); transition: transform .15s, box-shadow .15s;
-  }
-  .pl-read:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 rgba(0, 0, 0, .45); }
-  .pl-tog {
-    display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; padding: 0 .25rem; border: 0; background: none; cursor: pointer;
-    font: inherit; font-family: var(--font-ui); font-size: .95rem; color: rgba(246, 239, 228, .85);
-  }
-  .sw { position: relative; width: 36px; height: 20px; border: 1px solid rgba(246, 239, 228, .45); transition: background .2s, border-color .2s; }
-  .sw i { position: absolute; top: 3px; left: 3px; width: 12px; height: 12px; background: rgba(246, 239, 228, .7); transition: transform .2s var(--ease-out), background .2s; }
-  .pl-tog.on .sw { background: color-mix(in srgb, var(--era) 55%, transparent); border-color: var(--era); }
-  .pl-tog.on .sw i { transform: translateX(16px); background: #fff; }
-  .pl-yt { margin-left: auto; font-family: var(--font-ui); font-size: .9rem; color: rgba(246, 239, 228, .7); }
-  .pl-yt:hover { color: #fff; }
+  .pl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-5); }
+  .pl-actions .btn { min-height: 48px; }
+  .pl-actions .btn[hidden] { display: none; }
+  .pl-tog { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0; cursor: pointer; font: inherit; font-size: 1rem; color: var(--fg); background: none; border: 0; }
+  .sw { position: relative; width: 38px; height: 22px; border-radius: 11px; background: color-mix(in srgb, var(--muted) 70%, transparent); transition: background .2s; }
+  .sw i { position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: transform .2s var(--ease-out); }
+  .pl-tog.on .sw { background: var(--accent); }
+  .pl-tog.on .sw i { transform: translateX(16px); }
+  .pl-yt { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; color: var(--muted); }
+  .pl-yt:hover { color: var(--accent); }
 
-  .hops { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: .75rem; padding-top: .75rem; border-top: 1px solid rgba(212, 162, 76, .3); }
-  .hop {
-    display: grid; gap: .2rem; min-width: 0; padding: .6rem .8rem; text-align: left; cursor: pointer; font: inherit;
-    color: var(--on-ink); background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .1); transition: background .15s, border-color .15s;
-  }
+  .hops { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s-6); border-top: 1px solid var(--border); }
+  .hop { display: grid; align-content: start; min-width: 0; padding: var(--s-4) 0; text-align: left; cursor: pointer; font: inherit; color: var(--fg); background: none; border: 0; }
   .hop.next { text-align: right; }
-  .hop:hover:not(:disabled) { background: rgba(255, 255, 255, .08); border-color: var(--gold); }
-  .hop:disabled { opacity: .45; cursor: default; }
-  .hop-k { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--font-ui); font-size: .8rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--gold); }
+  .hop:hover:not(:disabled) .hop-t { color: var(--accent); }
+  .hop:disabled { cursor: default; color: var(--muted); }
+  .hop-k { display: inline-flex; align-items: center; gap: .4rem; font-size: var(--t-sm); color: var(--muted); }
   .hop.next .hop-k { justify-content: flex-end; }
-  .hop-t { font-size: .98rem; }
+  .hop-t { font-weight: 600; transition: color .15s; }
 
-  /* ---------- timeline index ---------- */
-  .index {
-    position: sticky; top: calc(var(--header-h) + 1rem); display: flex; flex-direction: column;
-    max-height: calc(100vh - var(--header-h) - 2rem); background: var(--card); border: 1px solid var(--border);
-  }
-  .ix-head { padding: 1rem 1rem .6rem; border-bottom: 1px solid var(--border); }
-  .ix-title { display: flex; align-items: center; gap: .55rem; margin: 0 0 .7rem; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
-  .ix-title::before { content: ''; width: .5rem; height: .5rem; background: var(--gold); transform: rotate(45deg); }
-  .ix-find { display: flex; align-items: center; gap: .5rem; padding: 0 .75rem; background: var(--bg); border: 1px solid var(--border); color: var(--muted); }
-  .ix-find:focus-within { border-color: var(--accent); }
-  .ix-find input { flex: 1; min-width: 0; padding: .6rem 0; border: 0; outline: 0; background: transparent; font: inherit; font-family: var(--font-ui); color: var(--fg); }
-  .ix-status { margin: .5rem 0 0; font-family: var(--font-ui); font-size: .85rem; color: var(--muted); }
-  .ix-scroll { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: .25rem 0 1rem; scrollbar-width: thin; }
-  .ix-empty { margin: 1.5rem 1rem; color: var(--muted); }
-  .ix-foot { margin: 0; padding: .6rem 1rem; border-top: 1px solid var(--border); font-family: var(--font-ui); font-size: .85rem; color: var(--muted); }
+  /* ---------- index ---------- */
+  .index { position: sticky; top: calc(var(--header-h) + var(--s-4)); display: flex; flex-direction: column; max-height: calc(100vh - var(--header-h) - 2rem); border-top: 1px solid var(--fg); }
+  .ix-head { display: grid; grid-template-columns: 1fr auto; align-items: baseline; border-bottom: 1px solid var(--border); }
+  .ix-title { margin: 0; padding: var(--s-3) 0 0; font-size: var(--t-lg); line-height: 1.5; }
+  .ix-status { grid-row: 1; grid-column: 2; margin: 0; font-size: var(--t-sm); color: var(--muted); }
+  .ix-find { grid-column: 1 / -1; display: flex; align-items: center; gap: var(--s-2); color: var(--muted); }
+  .ix-find:focus-within { color: var(--fg); box-shadow: inset 0 -2px 0 var(--accent); }
+  .ix-find input { flex: 1; min-width: 0; min-height: 48px; padding: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 1rem; color: var(--fg); }
+  .ix-find input::placeholder { color: var(--muted); opacity: 1; }
+  .ix-scroll { position: relative; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+  .ix-empty { margin: var(--s-5) 0; color: var(--muted); }
+  .ix-foot { margin: 0; padding: var(--s-3) 0; border-top: 1px solid var(--border); font-size: var(--t-sm); color: var(--muted); }
 
-  .rekha { --yw: 5.6rem; position: relative; list-style: none; margin: 0; padding: 0; }
-  /* the spine */
-  .rekha::before { content: ''; position: absolute; top: 0; bottom: 0; left: calc(var(--yw) + 2rem + 5px); width: 2px; background: color-mix(in srgb, var(--era) 30%, var(--border)); }
-  .band { position: sticky; top: 0; z-index: 2; padding: .65rem 1rem .35rem calc(var(--yw) + 3rem + 12px); background: linear-gradient(var(--card) 75%, transparent); }
-  .band span { font-family: var(--font-ui); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--era); }
+  .rekha { position: relative; isolation: isolate; list-style: none; margin: 0; padding: 0 0 var(--s-4); }
+  .rekha::before { content: ''; position: absolute; top: 0; bottom: 0; left: 11px; z-index: 1; width: 1px; background: color-mix(in srgb, var(--era) 45%, var(--border)); }
+  .band { position: sticky; top: 0; z-index: 2; padding: var(--s-3) 0 var(--s-2) 2rem; font-size: var(--t-sm); font-weight: 600; line-height: 1.4; color: var(--era); background: var(--bg); }
   .ep-btn {
-    position: relative; display: grid; grid-template-columns: var(--yw) 12px 1fr; gap: 0 1rem; align-items: start; width: 100%;
-    padding: .55rem 1rem; text-align: left; cursor: pointer; font: inherit; color: var(--fg); background: none; border: 0;
-    transition: background .15s;
+    position: relative; display: grid; width: 100%; padding: .55rem .75rem .6rem 2rem; text-align: left; cursor: pointer; font: inherit; color: var(--fg);
+    background: none; border: 0; border-radius: var(--radius-sm); transition: background .15s;
   }
   .ep-btn:hover { background: var(--bg-alt); }
-  .ep-year { padding-top: .15rem; font-family: var(--font-ui); font-size: .82rem; font-weight: 600; line-height: 1.3; text-align: right; color: var(--muted); overflow-wrap: anywhere; }
-  .ep-node {
-    position: relative; z-index: 1; width: 12px; height: 12px; margin-top: .35rem; transform: rotate(45deg);
-    background: var(--card); border: 2px solid color-mix(in srgb, var(--era) 60%, var(--border)); transition: background .2s, border-color .2s;
-  }
-  .ep-body { display: grid; gap: .15rem; min-width: 0; }
-  .ep-title { font-size: .98rem; line-height: 1.45; }
-  .ep-meta { display: flex; align-items: center; gap: .6rem; font-family: var(--font-ui); font-size: .8rem; color: var(--muted); }
-  .ep-now, .ep-seen { display: none; align-items: center; gap: .25rem; font-weight: 700; }
-  .ep-seen { color: color-mix(in srgb, var(--era) 80%, var(--fg)); }
-  .ep.seen .ep-seen { display: inline-flex; }
-  .ep.seen .ep-node { background: color-mix(in srgb, var(--era) 35%, var(--card)); border-color: var(--era); }
+  .ep-btn:focus-visible { outline-offset: -2px; }
+  .ep-node { position: absolute; z-index: 1; left: 7px; top: 1rem; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1px solid var(--era); }
+  .ep-meta { display: flex; align-items: baseline; gap: var(--s-2); font-size: var(--t-xs); line-height: 1.5; color: var(--muted); }
+  .ep-year { min-width: 0; }
+  .ep-dur { margin-left: auto; font-variant-numeric: tabular-nums; }
+  .ep-title { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+  .ep-now, .ep-seen { display: none; font-weight: 600; }
+  .ep.seen .ep-seen { display: inline; }
+  .ep.seen .ep-node { background: var(--era); }
   .ep.seen .ep-title { color: var(--muted); }
-  .ep.now .ep-btn { background: color-mix(in srgb, var(--era) 10%, var(--card)); }
-  .ep.now .ep-btn::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--era); }
-  .ep.now .ep-node { background: var(--era); border-color: var(--era); box-shadow: 0 0 0 4px color-mix(in srgb, var(--era) 22%, transparent); }
-  .ep.now .ep-title { color: var(--fg); font-weight: 700; }
-  .ep.now .ep-year { color: var(--era); }
-  .ep.now .ep-now { display: inline-flex; color: var(--era); }
+  .ep.now .ep-btn { background: var(--bg-alt); }
+  .ep.now .ep-node { left: 5px; top: .85rem; width: 13px; height: 13px; background: var(--era); }
+  .ep.now .ep-title { color: var(--fg); }
+  .ep.now .ep-now { display: inline; color: var(--era); }
   .ep.now .ep-seen { display: none; }
-  .ep.live .ep-node { animation: pulse 1.6s ease-in-out infinite; }
-  @keyframes pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--era) 10%, transparent); } }
-  @media (prefers-reduced-motion: reduce) {
-    .ep.live .ep-node, .start:disabled .start-gem { animation: none; }
-    .poster { transition: none; }
-  }
+  .ep.live .ep-node { box-shadow: 0 0 0 4px color-mix(in srgb, var(--era) 25%, transparent); }
 
   /* ---------- small screens: stage first, index below ---------- */
-  @media (max-width: 900px) {
-    .reels { grid-template-columns: 1fr; }
-    .hall { grid-template-columns: 1fr; }
+  @media (max-width: 960px) {
+    .hall { grid-template-columns: minmax(0, 1fr); }
     .stage { scroll-margin-top: calc(var(--header-h) + .5rem); }
     .index { position: static; max-height: 70vh; }
   }
   @media (max-width: 600px) {
-    .reels { gap: .6rem; }
-    .reel { padding: .75rem .9rem; }
-    .r-no { width: 2.4rem; padding-right: .75rem; font-size: 1.25rem; }
-    .r-meta, .r-prog { font-size: .78rem; }
-    .r-prog { flex-direction: column; align-items: stretch; gap: .3rem; }
-    .stage { margin-inline: -16px; }
-    .start-gem { width: 64px; height: 64px; }
+    .reels { gap: 0 var(--s-3); margin-bottom: var(--s-5); }
+    .r-name { font-size: 1.1875rem; }
+    .r-in { display: none; }
+    .r-meta { font-size: var(--t-xs); line-height: 1.5; }
+    .r-meta > span:not(.r-range) { display: none; }
+    .screen { margin-inline: -16px; border-radius: 0; }
     .pl-yt { margin-left: 0; }
-    .hops { grid-template-columns: 1fr; }
-    .hop.next { text-align: left; }
-    .hop.next .hop-k { justify-content: flex-start; }
-    .rekha { --yw: 4.4rem; }
+    .hops { gap: 0 var(--s-4); }
   }
 </style>

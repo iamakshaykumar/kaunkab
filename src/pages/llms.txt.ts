@@ -1,5 +1,6 @@
 import type { APIContext } from 'astro';
 import { articleUrl, getArticles, getSeriesArticles, getSeriesList } from '../lib/content';
+import { bookUrl, getBooks } from '../lib/books';
 import { ERAS, eraRangeLabel, eraTitle } from '../lib/eras';
 import { t } from '../i18n/hi';
 
@@ -30,11 +31,14 @@ export async function llmsText(context: APIContext, full: boolean): Promise<stri
     const n = (await getSeriesArticles(id)).length;
     lines.push(`- [${s.data.title}](${site}/series/${id}/): ${s.data.description} (${n} भाग)`);
   }
+  lines.push('', '## पुस्तकें', '');
+  for (const b of await getBooks('hi')) lines.push(`- [${b.data.title}](${site}${bookUrl(b)}): ${b.data.author}, ${b.data.yearLabel ?? b.data.year}। ${b.data.saar}`);
   lines.push(
     '',
     '## अन्य',
     '',
     `- [समयरेखा](${site}/timeline/): सभी लेख तारीख़ के क्रम में`,
+    `- [व्यक्ति](${site}/kaun/): सभी व्यक्तियों के परिचय, समूह के हिसाब से`,
     `- [वीडियो](${site}/dekho/): लेखों से बने वीडियो — प्राचीन, मध्यकाल और आधुनिक, समय-क्रम में`,
     `- [परिचय और संपादकीय नीति](${site}/parichay/)`,
     `- [गोपनीयता नीति](${site}/privacy/)`,
@@ -48,7 +52,12 @@ export async function llmsText(context: APIContext, full: boolean): Promise<stri
     '',
     ...ERAS.map((e) => `- [${eraTitle(e.id, 'en')}](${site}/en/kaal/${e.id}/): ${eraRangeLabel(e.id, 'en')}. ${e.blurbEn}`),
     `- [Timeline](${site}/en/timeline/): all articles in date order`,
+    `- [People](${site}/en/kaun/): profiles of every person covered, by group`,
     `- [About and editorial policy](${site}/en/parichay/)`,
+    '',
+    '### Books (English)',
+    '',
+    ...(await getBooks('en')).map((b) => `- [${b.data.title}](${site}${bookUrl(b)}): ${b.data.author}, ${b.data.yearLabel ?? b.data.year}. ${b.data.saar}`),
     '',
     '### Series (English)',
     '',

@@ -35,6 +35,7 @@ export const t = {
   readMore: 'पूरा पढ़ें',
   allSeries: 'सभी शृंखलाएँ',
   books: 'पुस्तकें',
+  people: 'व्यक्ति',
   articles: 'लेख',
   theme: 'थीम बदलें',
 } as const;

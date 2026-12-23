@@ -1,0 +1,37 @@
+---
+/** A book cover drawn from the book's own picture, title and author. Decorative: the page repeats the text beside it. */
+import type { Book } from '../lib/books';
+import { bookSlug } from '../lib/books';
+import { findImage } from '../lib/images';
+
+interface Props {
+  book: Book;
+  eager?: boolean;
+}
+const { book, eager = false } = Astro.props;
+const d = book.data;
+const img = findImage(`pustak/${bookSlug(book)}-sm`) ?? d.image?.src;
+const cloth = ['#5a2333', '#4a3a1c', '#6b2a17', '#1f4340', '#2e3357', '#3f4a26', '#4b2e4a', '#26485a', '#5e3a22'][((d.order ?? 1) - 1) % 9];
+---
+<div class="cover" style={`--cloth:${cloth}`} aria-hidden="true">
+  {img && <img src={img} alt="" width="640" height="360" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
+  <div class="plate">
+    <span class="t">{d.title}</span>
+    <span class="a">{d.author}</span>
+  </div>
+</div>
+
+<style>
+  .cover {
+    position: relative; container-type: inline-size; display: flex; flex-direction: column; aspect-ratio: 2 / 3; overflow: hidden;
+    border-radius: 2px 5px 5px 2px; background: var(--cloth); color: #fbf3e6; box-shadow: 0 1px 2px rgba(24, 20, 18, .25), 0 10px 24px rgba(24, 20, 18, .16);
+  }
+  /* the hinge where the board meets the spine */
+  .cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, .28) 0, rgba(255, 255, 255, .14) 2.5%, rgba(0, 0, 0, .2) 5%, transparent 8%); }
+  img { display: block; width: 100%; height: 56%; object-fit: cover; }
+  .plate { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 8cqi 8cqi 8cqi 13cqi; }
+  .t { font-family: var(--font-display); font-size: 12.5cqi; line-height: 1.32; }
+  .a { font-size: max(.75rem, 6cqi); line-height: 1.4; opacity: .85; }
+  /* too small for the author line: it stands beside the cover anyway */
+  @container (max-width: 140px) { .a { display: none; } .t { font-size: 14cqi; } }
+</style>

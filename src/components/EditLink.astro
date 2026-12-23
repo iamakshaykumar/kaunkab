@@ -9,10 +9,10 @@ interface Props {
 }
 const { href } = Astro.props;
 ---
-<div class="edit">
+<div class="edit end-row">
   <div>
     <p class="h">{s("कोई गलती दिखी या कुछ जोड़ना चाहते हैं?", "Spotted a mistake or want to add something?")}</p>
-    <p class="muted">{s("यह लेख समुदाय द्वारा लिखा गया है। आप भी इसे बेहतर बना सकते हैं।", "This article is written by the community. You can help make it better.")}</p>
+    <p class="s">{s("यह लेख समुदाय द्वारा लिखा गया है। आप भी इसे बेहतर बना सकते हैं।", "This article is written by the community. You can help make it better.")}</p>
   </div>
   <div class="actions">
     <a class="btn" href={href} rel="noopener" target="_blank">{t.editPage}</a>
@@ -21,12 +21,9 @@ const { href } = Astro.props;
 </div>
 
 <style>
-  .edit {
-    display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
-    margin-top: 2rem; padding: 1.25rem 1.5rem; border: 1px dashed var(--border); border-radius: var(--radius);
-  }
-  .h { margin: 0; font-weight: 700; }
-  .muted { margin: .15rem 0 0; font-size: .92rem; }
-  .actions { display: flex; align-items: center; gap: 1rem; }
-  .how { font-size: .92rem; }
+  p { margin: 0; }
+  .h { font-weight: 600; font-size: var(--t-md); }
+  .s { margin-top: var(--s-1); font-size: var(--t-sm); line-height: 1.6; color: var(--muted); }
+  .actions { display: flex; align-items: center; gap: var(--s-4); }
+  .how { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-sm); }
 </style>

@@ -22,6 +22,8 @@ const months = (lang: Lang) => (lang === 'en' ? ENGLISH_MONTHS : HINDI_MONTHS);
 
 /** Negative years are BCE. */
 export function formatYear(y: number, lang: Lang = 'hi'): string {
+  // deep prehistory: "15 लाख ई.पू." is readable, "1500000 ई.पू." is not
+  if (y <= -1e5) return lang === 'en' ? `${(-y).toLocaleString('en-US')} BCE` : `${-y / 1e5} लाख ई.पू.`;
   if (lang === 'en') return y < 0 ? `${-y} BCE` : `${y} CE`;
   return y < 0 ? `${-y} ई.पू.` : `${y} ई.`;
 }

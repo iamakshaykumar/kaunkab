@@ -4,7 +4,8 @@ import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import ProgressCount from '../../components/ProgressCount.astro';
 import { getSeriesArticles, getSeriesList, slugOf } from '../../lib/content';
-import { findImage, smallSrcset } from '../../lib/images';
+import { ERAS, eraRangeLabel, eraTitle } from '../../lib/eras';
+import { findImage, matStyle, smallSrcset } from '../../lib/images';
 import { langFromUrl, localize, pick, ui } from '../../i18n';
 
 const lang = langFromUrl(Astro.url);
@@ -17,54 +18,86 @@ const list = await Promise.all(
     return { s: x, id, img: findImage(`series/${id}`), items: await getSeriesArticles(id, lang) };
   }),
 );
+// each series sits under the era most of its articles belong to
+const groups = ERAS.map((era) => ({
+  era,
+  rows: list.filter(({ items }) => {
+    const n = (id: string) => items.filter((a) => a.data.era === id).length;
+    return items.length > 0 && ERAS.reduce((best, e) => (n(e.id) > n(best.id) ? e : best)).id === era.id;
+  }),
+})).filter((g) => g.rows.length > 0);
+/** portrait pictures are padded to 16:9: widen them so only the real part fills the frame (very narrow ones stay whole, on the mat) */
+const frame = (img: string) => {
+  const pad = parseFloat(matStyle(img)?.match(/([\d.]+)%/)?.[1] ?? '0');
+  if (!pad || pad > 35) return matStyle(img);
+  const w = 100 / (1 - (2 * pad + 1) / 100);
+  return `width: ${w.toFixed(1)}%; left: ${((100 - w) / 2).toFixed(1)}%; height: auto; aspect-ratio: 16 / 9; top: 0`;
+};
 const pageDesc = s("एक के बाद एक पढ़ने के लिए चुनी गई लेख शृंखलाएँ।", "Article series chosen to be read one after another.");
 ---
 <Base title={t.allSeries} description={pageDesc} jsonLd={pageJsonLd({ type: 'CollectionPage', site: siteBase(Astro.site), lang, path: '/series/', name: t.allSeries, description: pageDesc, homeName: t.siteName })}>
-  <PageHero kicker={s("क्रम से पढ़ें", "Read in order")} title={t.allSeries} lead={s("एक विषय को शुरू से अंत तक समझने के लिए लेखों को क्रम से पढ़ें। हर शृंखला में आपकी प्रगति अपने आप सेव होती है।", "Read the articles in order to understand a topic from start to finish. Your progress in every series is saved automatically.")} />
-  <div class="container list">
-    {list.map(({ s, id, img, items }) => (
-      <a class="row" href={L(`/series/${id}/`)}>
-        <div class="media">{img && <img src={img} srcset={smallSrcset(img, 1200)} sizes="(max-width: 700px) 100vw, 400px" alt="" width="1200" height="675" loading="lazy" />}</div>
-        <div class="body">
-          <p class="kicker">{s.data.order ? `${pick(lang)("शृंखला", "Series")} ${s.data.order} · ` : ""}{items.length} {pick(lang)("भाग", "parts")}</p>
-          <h2>{s.data.title}</h2>
-          <p class="muted">{s.data.description}</p>
-          <ol>
-            {items.map((a) => <li>{a.data.title}</li>)}
-            {items.length > 4 && <li class="more">{pick(lang)(`और ${items.length - 4} भाग…`, `and ${items.length - 4} more…`)}</li>}
-          </ol>
-          <span class="foot"><ProgressCount slugs={items.map(slugOf)} /><span class="link-arrow">{pick(lang)("शुरू करें →", "Start →")}</span></span>
-        </div>
-      </a>
+  <PageHero title={t.allSeries} lead={s("एक विषय को शुरू से अंत तक समझने के लिए लेखों को क्रम से पढ़ें। हर शृंखला में आपकी प्रगति अपने आप सेव होती है।", "Read the articles in order to understand a topic from start to finish. Your progress in every series is saved automatically.")} />
+  <div class="container">
+    {groups.map(({ era, rows }) => (
+      <section class={`group era-${era.id}`} aria-labelledby={`g-${era.id}`}>
+        <header>
+          <h2 id={`g-${era.id}`}>{eraTitle(era.id, lang)}</h2>
+          <p class="range">{eraRangeLabel(era.id, lang)}</p>
+          <p class="n">{rows.length} {s('शृंखलाएँ', 'series')}</p>
+        </header>
+        <ul>
+          {rows.map(({ s: x, id, img, items }) => (
+            <li>
+              <a href={L(`/series/${id}/`)}>
+                <span class="pic">{img && <img src={img} style={frame(img)} srcset={smallSrcset(img, 1200)} sizes="(max-width: 700px) 200px, 480px" alt="" width="1200" height="675" loading="lazy" decoding="async" />}</span>
+                <span class="txt">
+                  <strong>{x.data.title}</strong>
+                  <span class="d">{x.data.description}</span>
+                </span>
+                <span class="meta">
+                  <span class="parts">{items.length} {s('भाग', 'parts')}</span>
+                  <ProgressCount slugs={items.map(slugOf)} />
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
     ))}
   </div>
 </Base>
 
 <style>
-  .list { display: grid; gap: 1.5rem; }
-  .row {
-    display: grid; grid-template-columns: 1fr 1.1fr; overflow: hidden; text-decoration: none; color: var(--fg);
-    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: box-shadow .2s, transform .2s;
+  .group { display: grid; gap: var(--s-4) clamp(2rem, 5vw, 5rem); }
+  .group + .group { margin-top: clamp(3.5rem, 7vw, 6rem); }
+  h2 { margin: 0; font-size: var(--t-2xl); line-height: 1.3; }
+  .range { margin: 0; font-weight: 600; color: var(--era); }
+  .n { margin: 0; color: var(--muted); }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--fg); }
+  li { border-bottom: 1px solid var(--border); }
+  a {
+    display: grid; grid-template-columns: 168px minmax(0, 1fr) auto; gap: clamp(1rem, 2.5vw, 2rem); align-items: center;
+    padding: var(--s-4) 0; color: var(--fg); text-decoration: none;
   }
-  .row:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-  .media { background: var(--bg-alt); min-height: 260px; }
-  .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .body { padding: 2rem; display: flex; flex-direction: column; gap: .4rem; }
-  h2 { margin: 0; }
-  .muted { margin: 0; }
-  ol { margin: .75rem 0 0; padding-left: 1.2rem; font-weight: 500; display: grid; gap: .2rem; }
-  .foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 1.25rem; }
-  .more { display: none; list-style: none; margin-left: -1.2rem; color: var(--muted); font-weight: 400; }
-  .media { overflow: hidden; }
-  .media img { transition: transform .6s var(--ease-out); }
-  .row:hover .media img { transform: scale(1.04); }
-  .row:hover h2 { color: var(--accent); }
-  h2 { transition: color .2s; }
-  @media (max-width: 800px) {
-    .row { grid-template-columns: 1fr; }
-    .media { min-height: 0; aspect-ratio: 16 / 9; }
-    .body { padding: 1.25rem 1.3rem 1.4rem; }
-    ol li:nth-child(n + 5):not(.more) { display: none; }
-    .more { display: list-item; }
+  .pic { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--mat); border-radius: var(--radius-sm); }
+  .pic img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: filter .2s; }
+  .txt { display: grid; gap: var(--s-1); min-width: 0; }
+  strong { font-family: var(--font-display); font-size: 1.5rem; font-weight: 400; line-height: 1.35; transition: color .15s; }
+  .d { max-width: 56ch; line-height: 1.6; color: var(--muted); }
+  .meta { display: grid; justify-items: end; gap: .1rem; font-size: var(--t-sm); line-height: 1.6; color: var(--muted); }
+  .parts { font-size: 1rem; font-weight: 600; color: var(--fg); }
+  a:hover strong { color: var(--accent); }
+  a:hover img { filter: brightness(1.06); }
+  @media (min-width: 1000px) {
+    .group { grid-template-columns: 14rem minmax(0, 1fr); }
+    header { position: sticky; top: calc(var(--header-h) + var(--s-5)); align-self: start; padding-top: var(--s-3); }
+  }
+  @media (max-width: 700px) {
+    a { grid-template-columns: 104px minmax(0, 1fr); gap: .35rem var(--s-4); align-items: start; }
+    .pic { grid-row: 1 / 3; aspect-ratio: 1; }
+    strong { font-size: 1.25rem; }
+    .d { font-size: var(--t-sm); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .meta { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-3); }
+    .parts { font-size: var(--t-sm); }
   }
 </style>
